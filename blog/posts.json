@@ -1,6 +1,12 @@
 {
  "posts": [
   {
+   "title": "Areas Related to Circles Class 10: 6 Must-Do Board Questions, Solved (CBSE Maths Chapter 11, Sectors and Segments)",
+   "url": "https://quadacademy.org/blog/areas-related-to-circles-board-questions/",
+   "date": "2026-11-29",
+   "description": "CBSE Class 10 Maths Chapter 11 solved: equal sectors, finding θ from an arc, wheel revolutions, the ½ × r × l shortcut, sector area from an arc and the perimeter of a minor segment, plus two extra practice questions."
+  },
+  {
    "title": "Circles Class 10: 8 Must-Do Board Questions, Solved (CBSE Maths Chapter 10, Tangents)",
    "url": "https://quadacademy.org/blog/circles-board-questions/",
    "date": "2026-11-28",
@@ -149,6 +155,12 @@
      "blogPost": [
       {
        "@type": "BlogPosting",
+       "headline": "Areas Related to Circles Class 10: 6 Must-Do Board Questions, Solved (CBSE Maths Chapter 11, Sectors and Segments)",
+       "url": "https://quadacademy.org/blog/areas-related-to-circles-board-questions/",
+       "datePublished": "2026-11-29"
+      },
+      {
+       "@type": "BlogPosting",
        "headline": "Circles Class 10: 8 Must-Do Board Questions, Solved (CBSE Maths Chapter 10, Tangents)",
        "url": "https://quadacademy.org/blog/circles-board-questions/",
        "datePublished": "2026-11-28"
@@ -280,6 +292,47 @@
        "datePublished": "2026-11-06"
       }
      ]
+    }
+   ]
+  },
+  {
+   "path": "blog/areas-related-to-circles-board-questions/index.html",
+   "priority": 0.6,
+   "jsonld": [
+    {
+     "@type": "BlogPosting",
+     "headline": "Areas Related to Circles Class 10: 6 Must-Do Board Questions, Solved (CBSE Maths Chapter 11, Sectors and Segments)",
+     "description": "CBSE Class 10 Maths Chapter 11 solved: equal sectors, finding θ from an arc, wheel revolutions, the ½ × r × l shortcut, sector area from an arc and the perimeter of a minor segment, plus two extra practice questions.",
+     "url": "https://quadacademy.org/blog/areas-related-to-circles-board-questions/",
+     "mainEntityOfPage": "https://quadacademy.org/blog/areas-related-to-circles-board-questions/",
+     "datePublished": "2026-11-29",
+     "dateModified": "2026-11-29",
+     "inLanguage": "en-IN",
+     "wordCount": 1462,
+     "author": {
+      "@type": "Organization",
+      "name": "Team QUAD",
+      "@id": "https://quadacademy.org/#org"
+     },
+     "publisher": {
+      "@id": "https://quadacademy.org/#org"
+     },
+     "educationalLevel": "Class 10",
+     "keywords": "Maths, Chapter 11, Areas Related to Circles, area of sector, length of arc, area of segment, perimeter of segment, wheel revolutions, minute hand, CBSE board questions",
+     "image": "https://i.ytimg.com/vi/kCdWLUltkY4/hqdefault.jpg",
+     "isPartOf": {
+      "@type": "Blog",
+      "url": "https://quadacademy.org/blog/"
+     },
+     "video": {
+      "@type": "VideoObject",
+      "name": "Areas Related to Circles Class 10 Important Questions: 6 Must-Do | CBSE 2026-27",
+      "description": "CBSE Class 10 Maths Chapter 11 solved: equal sectors, finding θ from an arc, wheel revolutions, the ½ × r × l shortcut, sector area from an arc and the perimeter of a minor segment, plus two extra practice questions.",
+      "thumbnailUrl": "https://i.ytimg.com/vi/kCdWLUltkY4/hqdefault.jpg",
+      "uploadDate": "2026-11-29",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/kCdWLUltkY4",
+      "contentUrl": "https://www.youtube.com/watch?v=kCdWLUltkY4"
+     }
     }
    ]
   },
