@@ -148,7 +148,7 @@ const build3=function(api){
   const seg=(c,n,a,b)=>Array.from({length:n},(_,i)=>c.getPointAt((a||0)+((b==null?1:b)-(a||0))*i/(n-1)));
   const ORG=[
    {name:'Mouth',pts:[V(0,2.65,.62),V(0,2.7,.66),V(0,2.6,.5),V(.12,2.65,.6),V(-.12,2.65,.6)],enter:V(0,2.65,.64)},
-   {name:'Food pipe',pts:seg(oes,14,.2,.55),enter:oes.getPointAt(0)},
+   {name:'Food pipe',pts:seg(oes,20,.0,.8),enter:oes.getPointAt(0)},
    {name:'Stomach',pts:samp('stomach',.13).concat(seg(stomC,8)),enter:stomC.getPointAt(0)},
    {name:'Small intestine',pts:seg(si,80,.05,1).concat(samp('jejunum',.14),samp('ileum',.14)),enter:si.getPointAt(0)},
    {name:'Large intestine',pts:seg(colC,70).concat(samp('colon',.14)),enter:colC.getPointAt(0)},
@@ -163,6 +163,8 @@ const build3=function(api){
   /* labels and journey card */
   const SIDE=[-1,-1,1,-1,1,1],AN=[V(0,2.7,.68),V(0,1.9,-.08),V(.42,.38,.3),V(.04,-1.5,.45),(()=>{let b=null;samp('colon',.14).forEach(v=>{if(v.y>-1.6&&v.y<-.95&&(!b||v.x>b.x))b=v});return b?b.clone():V(.9,-1.05,.2)})(),V(0,-3,-.6)];
   const calls=ORG.map((o,i)=>w.callout(chal?'?':o.name,AN[i],SIDE[i])),labs=calls.map(c=>c.e);
+  labs.forEach((e,i)=>{e.style.pointerEvents='auto';e.style.cursor='pointer';e.addEventListener('click',()=>{if(chal||done||busy||!STEPS[cur])return;if(STEPS[cur][0]===i){sc.put(cur,cur)}else{sc.say('Not that one yet. Tap or drag to the glowing part: '+ORG[STEPS[cur][0]].name+'.','bad')}})});
+
   [['Liver',V(-.5,-.1,.5),-1],['Gall bladder',V(-.44,-.4,.5),-1],['Heart',V(.17,.86,.45),1],['Spleen',V(.63,-.14,-.1),1],['Pancreas',V(.03,-.58,.2),1]].forEach(a=>{const c=w.callout(a[0],a[1],a[2]);c.e.style.opacity='.72';c.e.style.fontWeight='700'});
   const card=document.createElement('div');card.className='d3card '+(P?'row':'col');w.wrap.appendChild(card);
   const chips=STEPS.map((s,i)=>{const c=document.createElement('div');c.className='d3chip'+(i===0?' now':'');c.innerHTML=`<b>${i+1}</b><span>${chal?'Job '+(i+1):ORG[s[0]].name}</span>`;card.appendChild(c);return c});
@@ -208,14 +210,14 @@ const build3=function(api){
   const fx=async o=>{
    buzz(24);
    if(o===0){FOC(V(0,2.65,.6),5.4);for(let n=0;n<4;n++){await w.tween(k=>{jaw.position.y=-.09*k},110);L.snd.pop&&L.snd.pop();await w.tween(k=>{jaw.position.y=-.09*(1-k)},110)}
-    w.burst(wp(V(0,2.6,.72)),0xfff0b0,14,{s:.03,v:.8,g:-2.2,life:.9});w.burst(wp(V(0,2.6,.72)),0x9fdcff,8,{s:.035,v:.6,g:-1.4});await Promise.all([scaleTo(.8,300),colorTo(0xf3e6b8,300)])}
-   if(o===1){FOC(V(0,1.45,0),9.6);await Promise.all([scaleTo(.55,300)]);L.snd.whoosh&&L.snd.whoosh();await Promise.all([along(oes,2200),ringAround(oes,2200)])}
-   if(o===2){FOC(V(.45,.1,.2),6.6);await Promise.all([scaleTo(.8,400)]);L.snd.fizz&&L.snd.fizz();
+    w.burst(wp(V(0,2.6,.72)),0xfff0b0,14,{s:.03,v:.8,g:-2.2,life:.9});w.burst(wp(V(0,2.6,.72)),0x9fdcff,8,{s:.035,v:.6,g:-1.4});await Promise.all([scaleTo(1.05,300),colorTo(0xffeaa0,300)])}
+   if(o===1){FOC(V(0,1.45,0),9.6);await Promise.all([scaleTo(.95,300)]);L.snd.whoosh&&L.snd.whoosh();await Promise.all([along(oes,2200),ringAround(oes,2200)])}
+   if(o===2){FOC(V(.45,.1,.2),6.6);await Promise.all([scaleTo(1.0,400)]);L.snd.fizz&&L.snd.fizz();
     for(let n=0;n<3;n++){await w.tween(k=>{const s=Math.sin(k*3.14);stG.scale.set(1+.1*s,1-.08*s,1+.05*s);stGlow.material.opacity=.35*s},380);w.burst(wp(V(.4+Math.random()*.25,.1+Math.random()*.15,.14)),0x9be8b6,6,{s:.035,v:.5,up:1.2,g:.6,life:1});buzz(14)}
-    await along(stomC,1500);await colorTo(0xc9a06a,400)}
-   if(o===3){FOC(V(0,-1.0,.3),7.6);await scaleTo(.5,300);L.snd.whoosh&&L.snd.whoosh();beat=true;const nut=w.flow(vessel,16,0xffd34d,2800,.055,.05);await along(si,3600);await nut;beat=false;await colorTo(0xa07a4f,300)}
-   if(o===4){FOC(V(0,-1.5,.2),8.4);await scaleTo(.75,300);await along(li,3800,0,FCOL);L.snd.pop&&L.snd.pop();w.burst(wp(V(.86,-.9,.1)),0x6ec6ff,12,{s:.04,v:.7,sx:.8,up:.2,g:-.3,life:1.4});await colorTo(0x7a4a2e,300)}
-   if(o===5){FOC(V(0,-2.7,0),6.4);await Promise.all([along(li,1100,FCOL,1),scaleTo(.55,300)]);L.snd.drop&&L.snd.drop();scene_(ball);const a=ball.position.clone(),b=V(0,-3.3,-.35);await w.tween(k=>{ball.position.lerpVectors(a,b,k*k)},700);w.burst(ball.position.clone(),0xc9a06a,10,{s:.04,v:.8,g:-3,life:.8})}
+    await along(stomC,1500);await colorTo(0xe8c27a,400)}
+   if(o===3){FOC(V(0,-1.0,.3),7.6);await scaleTo(.9,300);L.snd.whoosh&&L.snd.whoosh();beat=true;const nut=w.flow(vessel,16,0xffd34d,2800,.055,.05);await along(si,3600);await nut;beat=false;await colorTo(0xd9a860,300)}
+   if(o===4){FOC(V(0,-1.5,.2),8.4);await scaleTo(.95,300);await along(li,3800,0,FCOL);L.snd.pop&&L.snd.pop();w.burst(wp(V(.86,-.9,.1)),0x6ec6ff,12,{s:.04,v:.7,sx:.8,up:.2,g:-.3,life:1.4});await colorTo(0xb07a45,300)}
+   if(o===5){FOC(V(0,-2.7,0),6.4);await Promise.all([along(li,1100,FCOL,1),scaleTo(.9,300)]);L.snd.drop&&L.snd.drop();scene_(ball);const a=ball.position.clone(),b=V(0,-3.3,-.35);await w.tween(k=>{ball.position.lerpVectors(a,b,k*k)},700);w.burst(ball.position.clone(),0xc9a06a,10,{s:.04,v:.8,g:-3,life:.8})}
    buzz(30)};
   const scene_=b=>{w.scene.attach(b)};
   const celebrate=async()=>{FULL();for(let i=0;i<5;i++){w.burst(V(-1+Math.random()*3,2+Math.random()*2,.8),[0xffd34d,0xff8fc7,0x8fd3ff,0xb9a3ff,0x9be8b6][i%5],16,{s:.05,v:1.6,up:1.8,g:-2.4,life:1.6});L.snd.pop&&L.snd.pop();await w.wait(160)}buzz([40,60,40])};
@@ -241,7 +243,8 @@ const build3=function(api){
    DECOY.forEach((o,i)=>o.pts.forEach(p=>{const q=w.toScreen(w.local(p)),d=Math.hypot(q.x-sp.x,q.y-sp.y)-(o.bonus||0);if(d<dd){dd=d;isD=i}}));
    return{bi,bd,isD,dd}};
   w.pick=pick;w._t={ball,oes,stomC,si,li,colC,pivot,FOC,scaleTo};w._dbg=()=>({org:ORG.map(o=>[o.name,o.pts.length]),dec:DECOY.map(o=>{const mn=[9,9,9],mx=[-9,-9,-9];o.pts.forEach(p=>['x','y','z'].forEach((k,i)=>{mn[i]=Math.min(mn[i],p[k]);mx[i]=Math.max(mx[i],p[k])}));return [o.name,o.pts.length,mn.map(v=>+v.toFixed(2)),mx.map(v=>+v.toFixed(2))]})});
-  w.onDrop=async()=>{dragging=false;const sp=w.toScreen(ball.position);const th=Math.max(46,Math.min(w.W,w.H)*.09);const{bi,bd,isD,dd}=pick(sp);
+  w.onDrop=async()=>{dragging=false;const sp=w.toScreen(ball.position);const th=Math.max(46,Math.min(w.W,w.H)*.09);let{bi,bd,isD,dd}=pick(sp);
+   if(!chal&&STEPS[cur]&&STEPS[cur][0]!==bi){const want=STEPS[cur][0];let m=1e9;ORG[want].pts.forEach(p=>{const q=w.toScreen(w.local(p)),d=Math.hypot(q.x-sp.x,q.y-sp.y);if(d<m)m=d});if(m<=th*.7&&m<=dd+th*.3){bi=want;bd=m;isD=-1;dd=1e9}}
    if(bd>th&&dd>th){await back();return}
    if(dd+4<bd){await back();sc.say(DECOY[isD].say,'bad');L.snd.no&&L.snd.no();return}
    const step=STEPS.findIndex(q=>q[0]===bi);

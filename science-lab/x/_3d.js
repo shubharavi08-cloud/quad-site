@@ -24,7 +24,8 @@ function world(T,stage,sc,o){
  const P=sc.portrait,origSleep=sc.sleep;
  const wrap=document.createElement('div');wrap.className='d3wrap';
  wrap.style.cssText=`position:relative;width:100%;aspect-ratio:${P?'3/4.15':'16/10.9'};background:${o.bg||'radial-gradient(120% 90% at 50% 20%,#ffffff 0%,#f1e8ff 45%,#ffe3f1 80%,#ffedc8 100%)'};touch-action:none;line-height:1.2;user-select:none;-webkit-user-select:none;overflow:hidden`;
- const canvas=document.createElement('canvas');canvas.style.cssText='position:absolute;inset:0;width:100%;height:100%;display:block;touch-action:none;cursor:grab';
+ const CD=`url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='32' height='32' viewBox='0 0 32 32'%3E%3Cpath d='M5 27 L8 29 L22 15 L19 12 Z' fill='%23eaf6ff' stroke='%235b3fd0' stroke-width='1.6' stroke-linejoin='round'/%3E%3Cpath d='M3.5 30 L5 27 L8 29 Z' fill='%235b3fd0'/%3E%3Crect x='17' y='6' width='11' height='7' rx='3.5' transform='rotate%2845 22.5 9.5%29' fill='%23ff6fae' stroke='%235b3fd0' stroke-width='1.6'/%3E%3Crect x='14' y='11' width='8' height='4' rx='1.5' transform='rotate%2845 18 13%29' fill='%23ffd34d' stroke='%235b3fd0' stroke-width='1.4'/%3E%3Cpath d='M3 22 q2 -3 3 0 a1.6 1.6 0 1 1 -3 0z' fill='%235cc3f5'/%3E%3C/svg%3E") 3 29,grab`,CG=`url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='32' height='32' viewBox='0 0 32 32'%3E%3Cpath d='M5 27 L8 29 L22 15 L19 12 Z' fill='%23eaf6ff' stroke='%235b3fd0' stroke-width='1.6' stroke-linejoin='round'/%3E%3Cpath d='M3.5 30 L5 27 L8 29 Z' fill='%235b3fd0'/%3E%3Crect x='17' y='6' width='11' height='7' rx='3.5' transform='rotate%2845 22.5 9.5%29' fill='%23e0303f' stroke='%235b3fd0' stroke-width='1.6'/%3E%3Crect x='14' y='11' width='8' height='4' rx='1.5' transform='rotate%2845 18 13%29' fill='%23ffd34d' stroke='%235b3fd0' stroke-width='1.4'/%3E%3Cpath d='M3.5 24 q2 -3 3 0 a1.6 1.6 0 1 1 -3 0z' fill='%235cc3f5'/%3E%3C/svg%3E") 3 29,grabbing`;
+ const canvas=document.createElement('canvas');canvas.style.cssText='position:absolute;inset:0;width:100%;height:100%;display:block;touch-action:none';canvas.style.cursor=CD;
  wrap.appendChild(canvas);
  const lay=document.createElement('div');lay.style.cssText='position:absolute;inset:0;pointer-events:none;overflow:hidden';wrap.appendChild(lay);
  const say=stage.querySelector('.labsay');stage.insertBefore(wrap,say);sc.svg.style.display='none';
@@ -52,12 +53,12 @@ function world(T,stage,sc,o){
  canvas.addEventListener('pointerdown',e=>{
   setRay(e);const hit=W3.draggables.length?ray.intersectObjects(W3.draggables,true)[0]:null;
   try{canvas.setPointerCapture(e.pointerId)}catch(x){}
-  if(hit&&W3.onGrab&&W3.onGrab(hit,e)!==false){mode='drag';e.preventDefault();canvas.style.cursor='grabbing';return}
+  if(hit&&W3.onGrab&&W3.onGrab(hit,e)!==false){mode='drag';e.preventDefault();canvas.style.cursor=CG;return}
   mode='turn';lx=e.clientX;yawV=0});
  canvas.addEventListener('pointermove',e=>{
   if(mode==='drag'){setRay(e);W3.onMove&&W3.onMove(ray,e)}
   else if(mode==='turn'){const dx=e.clientX-lx;lx=e.clientX;yaw=Math.max(-.9,Math.min(.9,yaw+dx*.008));yawV=dx*.008}});
- const up=e=>{if(mode==='drag'){W3.onDrop&&W3.onDrop(e)}mode=null;canvas.style.cursor='grab'};
+ const up=e=>{if(mode==='drag'){W3.onDrop&&W3.onDrop(e)}mode=null;canvas.style.cursor=CD};
  canvas.addEventListener('pointerup',up);canvas.addEventListener('pointercancel',up);
  /* drag plane that faces the camera through a world point */
  W3.planeHit=(rayObj,point)=>{cam.getWorldDirection(tmp);plane.setFromNormalAndCoplanarPoint(tmp,point);const out=new T.Vector3();return rayObj.ray.intersectPlane(plane,out)?out:null};
