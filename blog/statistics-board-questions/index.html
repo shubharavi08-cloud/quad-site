@@ -1,0 +1,256 @@
+<!doctype html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Statistics Class 10: 10 Must-Do Board Questions, Solved (CBSE Maths Chapter 13, Mean, Median, Mode) · QUAD Academy Blog</title>
+<meta name="description" content="CBSE Class 10 Maths Chapter 13 solved: the empirical relation, overlapping means, a weighted average, monsoon rainfall and test-score case studies, a missing frequency, leaf lengths with gaps and daily wages, each with a shortcut and the common trap.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Statistics Class 10: 10 Must-Do Board Questions, Solved (CBSE Maths Chapter 13, Mean, Median, Mode) · QUAD Academy Blog">
+<meta property="og:description" content="CBSE Class 10 Maths Chapter 13 solved: the empirical relation, overlapping means, a weighted average, monsoon rainfall and test-score case studies, a missing frequency, leaf lengths with gaps and daily wages, each with a shortcut and the common trap.">
+<meta property="og:url" content="https://quadacademy.org/blog/statistics-board-questions/">
+<meta property="og:image" content="https://i.ytimg.com/vi/P0wTpyeOs-A/hqdefault.jpg">
+<link rel="icon" href="/quad_logo.jpg">
+<link rel="alternate" type="application/rss+xml" title="QUAD Academy Blog" href="/blog/feed.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;700;800;900&family=Gochi+Hand&display=swap">
+<style>
+:root{--wall:#f7f2e7;--wall-2:#efe7d6;--stripe:rgba(80,60,20,.025);--ink:#0f3b40;--ink-2:#4d6466;--deep:#0f2a2d;--osh:#0f5258;--gold:#9a6f00;
+--yellow:#ffd21f;--teal:#139fb3;--coral:#ff6b4f;--board:#14231d;--wood:#8a5a2e;--chalk:#f4efe2;--chalk-y:#ffcf5a;--card:#fff;--line:#e3d9c4;--mute:#8a8270;
+--display:"Rubik","Arial Black",system-ui,sans-serif;--body:"Rubik","Segoe UI",system-ui,sans-serif;--chalkf:"Gochi Hand","Comic Sans MS",cursive;color-scheme:light}
+*{box-sizing:border-box}[hidden]{display:none!important}html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;color:var(--ink);font:400 1.02rem/1.6 var(--body);background:repeating-linear-gradient(0deg,var(--stripe) 0 2px,transparent 2px 6px),linear-gradient(180deg,var(--wall),var(--wall-2));background-color:var(--wall)}
+img{max-width:100%}
+.wrap{max-width:1120px;margin:0 auto;padding-inline:max(16px,env(safe-area-inset-left,0px)) max(16px,env(safe-area-inset-right,0px))}
+a{color:var(--osh)}:focus-visible{outline:3px solid var(--teal);outline-offset:3px}
+.bar{position:sticky;top:0;z-index:5;background:rgba(247,242,231,.94);backdrop-filter:blur(6px);border-bottom:2px solid var(--line)}
+.bar .wrap{display:flex;align-items:center;gap:14px;padding-block:10px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink)}
+.brand img{width:46px;height:46px;border-radius:10px;border:1px solid var(--line);background:#fff}
+.brand b{font:900 1.15rem/1 var(--display)}.brand small{display:block;font:500 .72rem/1.3 var(--body);color:var(--ink-2)}
+nav{display:flex;flex-wrap:wrap;gap:4px;margin-left:auto}
+nav a{font:700 .85rem/1 var(--display);text-transform:uppercase;letter-spacing:.04em;text-decoration:none;color:var(--ink);padding:.6rem .7rem;border-radius:10px}
+nav a:hover{background:var(--yellow)}nav a.qlink{background:var(--yellow);color:var(--deep)}
+nav a.boostlink{background:var(--osh);color:#fff}nav a.boostlink:hover{background:var(--deep)}
+@media (max-width:680px){nav{flex-wrap:nowrap;overflow-x:auto;width:100%;margin-left:0;scrollbar-width:none;padding-bottom:2px}nav a{white-space:nowrap}}
+nav a[aria-current="page"]{background:var(--yellow);color:var(--deep);box-shadow:inset 0 -3px 0 var(--osh)}
+.pill{display:inline-block;font:800 .82rem/1 var(--display);letter-spacing:.03em;text-transform:uppercase;padding:.55rem .85rem;border-radius:10px;background:var(--osh);color:#fff;text-decoration:none}
+.pill.y{background:var(--yellow);color:var(--deep)}.pill.t{background:var(--teal)}.pill.c{background:var(--coral)}
+.kicker{display:flex;flex-wrap:wrap;gap:8px}
+h1{font:900 clamp(2.1rem,6vw,3.8rem)/1.02 var(--display);text-transform:uppercase;margin:14px 0 0;letter-spacing:-.01em;text-wrap:balance}
+h1 .hl{display:inline-block;background:var(--yellow);color:var(--deep);padding:.02em .18em .06em;border-radius:12px;margin-block:.06em}
+h1 .t{color:var(--teal)}
+.lede{max-width:60ch;color:var(--ink-2);font-size:1.08rem;margin:16px 0 0}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+.btn{display:inline-flex;align-items:center;gap:8px;font:800 .95rem/1 var(--display);text-transform:uppercase;letter-spacing:.02em;padding:.95rem 1.2rem;border-radius:14px;text-decoration:none;border:3px solid var(--osh);box-shadow:0 5px 0 var(--osh);transition:transform .12s,box-shadow .12s;color:var(--deep);background:#fff}
+.btn.y{background:var(--yellow)}.btn.o{background:var(--osh);color:#fff;box-shadow:0 5px 0 var(--deep);border-color:var(--deep)}
+.btn:hover{transform:translateY(2px);box-shadow:0 3px 0 var(--osh)}
+@media (prefers-reduced-motion:reduce){.btn{transition:none}.btn:hover{transform:none}}
+.board{background:var(--board);border:12px solid var(--wood);border-radius:6px;padding:20px 22px;color:var(--chalk);font-family:var(--chalkf);box-shadow:0 0 0 2px #5e3b1b inset,0 3px 0 #6b4320,0 16px 26px rgba(60,40,10,.28);min-width:0}
+.board.tilt{transform:rotate(-1.2deg)}@media (prefers-reduced-motion:reduce){.board.tilt{transform:none}}
+.board h3{font:400 1.6rem/1.2 var(--chalkf);margin:0 0 6px;color:var(--chalk-y)}
+.board .row{display:flex;justify-content:space-between;gap:14px;font-size:1.3rem;line-height:1.5;border-bottom:1px dashed rgba(244,239,226,.18);padding-block:4px}
+.board .row:last-child{border-bottom:0}.board .y{color:var(--chalk-y);font-variant-numeric:tabular-nums;text-align:right}
+section{padding-block:44px;border-top:2px solid var(--line);scroll-margin-top:80px}
+h2{font:900 clamp(1.5rem,3.6vw,2.2rem)/1.08 var(--display);text-transform:uppercase;margin:0 0 8px;text-wrap:balance}
+h2 .t{color:var(--teal)}.sub{color:var(--ink-2);margin:0 0 22px;max-width:64ch}
+.hero{display:grid;grid-template-columns:1.2fr .8fr;gap:30px;align-items:center;padding-block:34px 44px}
+@media (max-width:860px){.hero{grid-template-columns:1fr}}
+.batches{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:18px}
+.batch{border-radius:18px;padding:22px;background:var(--card);border:3px solid var(--line);display:grid;gap:12px;align-content:start;min-width:0}
+.batch.m{border-color:var(--yellow)}.batch.s{border-color:var(--teal)}
+.batch h3{font:900 1.5rem/1.1 var(--display);text-transform:uppercase;margin:0}.batch.m h3{color:var(--gold)}.batch.s h3{color:#0d7383}
+.batch p{margin:0}.batch dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:8px 14px}
+.batch dt{font:700 .74rem/1.9 var(--display);text-transform:uppercase;letter-spacing:.08em;color:var(--ink-2)}.batch dd{margin:0;font-weight:500}
+.gets{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:14px}
+.item{background:var(--card);border:2px solid var(--line);border-radius:16px;padding:18px;min-width:0}
+.item .n{display:inline-block;font:900 1.4rem/1 var(--display);color:var(--deep);background:var(--yellow);padding:.35rem .6rem;border-radius:10px;margin-bottom:10px;font-variant-numeric:tabular-nums}
+.item:nth-child(3n+2) .n{background:var(--teal);color:#fff}.item:nth-child(3n) .n{background:var(--coral);color:#fff}
+.item h4{font:800 1.05rem/1.25 var(--display);margin:0 0 4px}.item p{margin:0;color:var(--ink-2);font-size:.95rem}
+details{background:var(--card);border:2px solid var(--line);border-radius:14px;padding:14px 18px}details+details{margin-top:10px}
+summary{font-weight:700;cursor:pointer}details p{margin:8px 0 2px;color:var(--ink-2)}
+.contact{background:var(--yellow);color:var(--deep);border-radius:22px;padding:26px;display:grid;gap:12px;border:4px solid var(--osh);box-shadow:0 8px 0 var(--osh)}
+.contact p{margin:0;max-width:62ch}.contact h2{margin:0}
+.small{font-size:.93rem;color:var(--ink-2);margin-top:16px;max-width:68ch}
+footer{background:var(--osh);color:#e6f3f3;margin-top:44px;border-top:6px solid var(--teal)}
+footer .wrap{padding-block:28px 40px;display:grid;gap:16px}
+.family{display:grid;grid-template-columns:1fr auto 1fr;gap:20px;align-items:start;padding-bottom:18px;border-bottom:1px solid rgba(255,255,255,.18)}
+.ent{display:grid;gap:6px;justify-items:start;min-width:0;max-width:360px}.ent.r{justify-self:end;justify-items:end;text-align:right}
+.ent b{font:800 1.08rem/1.2 var(--display);color:#fff;margin-top:6px}
+.ent .tl{font:700 .76rem/1.35 var(--display);text-transform:uppercase;letter-spacing:.08em;color:var(--yellow)}.ent p{margin:0;font-size:.9rem}
+.mark{background:#fff;border-radius:14px;padding:8px;display:inline-flex;height:104px;align-items:center}.mark img{display:block;height:88px;width:auto;border-radius:8px}
+.amp{font:900 2.1rem/1 var(--display);color:var(--yellow);align-self:center}
+@media (max-width:680px){.family{grid-template-columns:1fr}.ent.r{justify-self:start;justify-items:start;text-align:left}}
+footer p.fine{margin:0;font-size:.86rem;opacity:.9}footer a{color:#fff}
+/* blog */
+.crumbs{font:600 .85rem/1.4 var(--display);color:var(--ink-2);padding-top:22px}.crumbs a{color:var(--ink-2)}
+.posthead{padding-block:6px 26px;max-width:860px}
+.postmeta{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;margin-top:16px;color:var(--ink-2);font:500 .92rem/1.3 var(--body)}
+.postgrid{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:40px;align-items:start;padding-bottom:20px}
+.postgrid>div{min-width:0}
+@media (max-width:920px){.postgrid{grid-template-columns:1fr}}
+article.post{background:var(--card);border:2px solid var(--line);border-radius:20px;padding:clamp(18px,4vw,40px);min-width:0;font-size:1.07rem;line-height:1.72}
+article.post h2{font-size:clamp(1.3rem,3vw,1.7rem);margin:1.8em 0 .5em;color:var(--deep)}
+article.post h2:first-child{margin-top:0}
+article.post h3{font:800 1.15rem/1.3 var(--display);margin:1.4em 0 .4em;color:var(--osh)}
+article.post p,article.post ul,article.post ol{margin:0 0 1em}article.post li{margin-bottom:.35em}
+article.post blockquote{margin:0 0 1.2em;padding:14px 18px;border-left:6px solid var(--yellow);background:#fffbea;border-radius:0 12px 12px 0}
+article.post blockquote p{margin:0}
+article.post .eq{font:500 1.12rem/1.6 ui-monospace,"SF Mono",Menlo,Consolas,monospace;background:var(--board);color:var(--chalk);border-radius:12px;padding:14px 18px;overflow-x:auto;white-space:nowrap;border:6px solid var(--wood)}
+article.post .eq .ar{color:var(--chalk-y)}
+article.post strong{color:var(--deep)}
+.vframe{aspect-ratio:16/9;border-radius:16px;overflow:hidden;background:var(--board);border:3px solid var(--osh);margin:6px 0 8px}
+.vframe iframe{width:100%;height:100%;border:0;display:block}
+.vcap{font:600 .9rem/1.35 var(--display);color:var(--ink-2);margin:0 0 26px}
+aside.side{display:grid;gap:18px;position:sticky;top:90px}@media (max-width:920px){aside.side{position:static}}
+.sbox{background:var(--card);border:3px solid var(--line);border-radius:18px;padding:18px;display:grid;gap:10px}
+.sbox.y{background:var(--yellow);border-color:var(--osh);box-shadow:0 6px 0 var(--osh)}
+.sbox h3{font:900 1.05rem/1.2 var(--display);text-transform:uppercase;margin:0}.sbox p{margin:0;font-size:.95rem}
+.sbox .btn{justify-self:start;font-size:.85rem;padding:.75rem 1rem}
+.postlist{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr));gap:18px}
+.pcard{display:grid;gap:10px;align-content:start;text-decoration:none;color:var(--ink);background:var(--card);border:2px solid var(--line);border-radius:18px;padding:12px 12px 18px;transition:border-color .12s,transform .12s}
+.pcard:hover{border-color:var(--osh);transform:translateY(-2px)}@media (prefers-reduced-motion:reduce){.pcard{transition:none}.pcard:hover{transform:none}}
+.pcard .th{aspect-ratio:16/9;border-radius:12px;overflow:hidden;background:var(--board);position:relative}
+.pcard .th img{width:100%;height:100%;object-fit:cover;display:block}
+.pcard .th .pill{position:absolute;left:8px;top:8px;font-size:.7rem;padding:.4rem .55rem}
+.pcard b{font:800 1.12rem/1.28 var(--display);padding-inline:6px}
+.pcard p{margin:0;padding-inline:6px;color:var(--ink-2);font-size:.95rem}
+.pcard small{padding-inline:6px;color:var(--mute);font:600 .82rem/1 var(--display);text-transform:uppercase;letter-spacing:.05em}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px}
+.chips button{font:800 .82rem/1 var(--display);text-transform:uppercase;letter-spacing:.04em;padding:.62rem .9rem;border-radius:10px;border:2px solid var(--osh);background:#fff;color:var(--deep);cursor:pointer}
+.chips button[aria-pressed="true"]{background:var(--osh);color:#fff}
+/* masterclass */
+.status{font:800 .78rem/1 var(--display);text-transform:uppercase;letter-spacing:.05em;padding:.45rem .65rem;border-radius:8px;justify-self:start;background:var(--wall-2);color:var(--deep)}
+.status.soon{background:var(--coral);color:#fff}.status.done{background:var(--line);color:var(--ink-2)}
+.steps{counter-reset:s;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:14px;padding:0;margin:0;list-style:none}
+.steps li{counter-increment:s;background:var(--card);border:2px solid var(--line);border-radius:16px;padding:18px 18px 18px 64px;position:relative}
+.steps li::before{content:counter(s);position:absolute;left:16px;top:16px;width:34px;height:34px;border-radius:10px;background:var(--yellow);color:var(--deep);font:900 1.1rem/34px var(--display);text-align:center}
+.steps b{display:block;font:800 1.02rem/1.25 var(--display)}.steps span{color:var(--ink-2);font-size:.95rem}
+</style>
+<link rel="stylesheet" href="/cursor-quad.css?v=6"><!-- geo:start (generated by geo_build.py; edit geo_sites.py, not here) -->
+<link rel="canonical" href="https://quadacademy.org/blog/statistics-board-questions/">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"Statistics Class 10: 10 Must-Do Board Questions, Solved (CBSE Maths Chapter 13, Mean, Median, Mode)","description":"CBSE Class 10 Maths Chapter 13 solved: the empirical relation, overlapping means, a weighted average, monsoon rainfall and test-score case studies, a missing frequency, leaf lengths with gaps and daily wages, each with a shortcut and the common trap.","url":"https://quadacademy.org/blog/statistics-board-questions/","mainEntityOfPage":"https://quadacademy.org/blog/statistics-board-questions/","datePublished":"2026-12-01","dateModified":"2026-12-01","inLanguage":"en-IN","wordCount":1563,"author":{"@type":"Organization","name":"Team QUAD","@id":"https://quadacademy.org/#org"},"publisher":{"@id":"https://quadacademy.org/#org"},"educationalLevel":"Class 10","keywords":"Maths, Chapter 13, Statistics, mean, median, mode, step deviation, empirical relation, cumulative frequency, CBSE board questions","image":"https://i.ytimg.com/vi/P0wTpyeOs-A/hqdefault.jpg","isPartOf":{"@type":"Blog","url":"https://quadacademy.org/blog/"},"video":{"@type":"VideoObject","name":"Statistics Class 10 Important Questions: 10 Must-Do (Mean, Median, Mode) | CBSE 2026-27","description":"CBSE Class 10 Maths Chapter 13 solved: the empirical relation, overlapping means, a weighted average, monsoon rainfall and test-score case studies, a missing frequency, leaf lengths with gaps and daily wages, each with a shortcut and the common trap.","thumbnailUrl":"https://i.ytimg.com/vi/P0wTpyeOs-A/hqdefault.jpg","uploadDate":"2026-12-01","embedUrl":"https://www.youtube-nocookie.com/embed/P0wTpyeOs-A","contentUrl":"https://www.youtube.com/watch?v=P0wTpyeOs-A"}}</script>
+<!-- geo:end -->
+</head>
+<body>
+<header class="bar">
+  <div class="wrap">
+    <a class="brand" href="/"><img src="/quad_logo.jpg" alt="QUAD Academy logo"><span><b>QUAD Academy</b><small>Your Student Navigator · by OSH</small></span></a>
+    <nav aria-label="Site"><a href="/quest.html" class="qlink">Quest</a><a href="/science-lab/">Virtual Lab</a><a href="/#videos">Videos</a><a href="/#chapters">Chapters</a><a href="/free/">Free PDFs</a><a href="/countdown/">Board Countdown</a><a href="/blog/" aria-current="page">Blog</a><a href="/masterclass/">₹49 Masterclass</a><a href="/board-boost/" class="boostlink">Board Boost · live batches</a></nav>
+  </div>
+</header>
+<main class="wrap">
+<p class="crumbs"><a href="/">QUAD Academy</a> › <a href="/blog/">Blog</a></p>
+<header class="posthead">
+  <div class="kicker"><span class="pill y">Maths</span><span class="pill t">Chapter 13</span><span class="pill">CBSE Class 10</span></div>
+  <h1 style="font-size:clamp(1.8rem,4.6vw,3rem);line-height:1.08">Statistics Class 10: 10 Must-Do Board Questions, Solved (CBSE Maths Chapter 13, Mean, Median, Mode)</h1>
+  <div class="postmeta"><span>By Team QUAD</span><time datetime="2026-12-01">1 Dec 2026</time><span>8 min read</span></div>
+</header>
+<div class="postgrid">
+  <div>
+    <div class="vframe"><iframe src="https://www.youtube-nocookie.com/embed/P0wTpyeOs-A" loading="lazy" title="Statistics Class 10 Important Questions: 10 Must-Do (Mean, Median, Mode) | CBSE 2026-27" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><p class="vcap">▶ Statistics Class 10 Important Questions: 10 Must-Do (Mean, Median, Mode) | CBSE 2026-27 · <a href="https://www.youtube.com/watch?v=P0wTpyeOs-A" target="_blank" rel="noopener">open on YouTube</a></p>
+    <article class="post">
+<p>Chapter 13 of CBSE Class 10 Maths, <em>Statistics</em>, is the most predictable part of the paper: a 5-mark question on grouped data comes almost every year. In the rationalised NCERT book it has three exercises, 13.1 (mean), 13.2 (mode) and 13.3 (median).</p>
+<p>Three ideas carry the whole chapter. <strong>The mean is the balance point</strong> of the data. <strong>The median class is where the running total first passes n/2.</strong> <strong>The modal class is the tallest bar</strong>, the class with the highest frequency. The video above solves ten must-do questions from the CBSE 2025 board paper, the 2026 supplementary paper and the CBSE Sample Paper 2026-27. Each one is below with the working, the trap and a question to try.</p>
+<p>Join our WhatsApp Channel for daily updates: <a href="https://whatsapp.com/channel/0029Vb9DNhtADTOEAMwyH723" target="_blank" rel="noopener">QUAD on WhatsApp</a></p>
+<h2>The formulas you need</h2>
+<p>| What | Formula | Letters | |---|---|---| | Mean (step deviation) | x̄ = a + (Σfu / Σf) × h | a = assumed mean, u = (x − a)/h | | Median | l + ((n/2 − cf) / f) × h | cf = cumulative frequency of the class <em>before</em> | | Mode | l + ((f₁ − f₀) / (2f₁ − f₀ − f₂)) × h | f₀ = class before, f₂ = class after | | Empirical relation | Mode = 3 Median − 2 Mean | |</p>
+<h2>Q1. Mode and mean given, find the median (1 mark, CBSE 2025)</h2>
+<blockquote><p>The mode and mean of some data are 15x and 18x. The median is: (a) x (b) 11x (c) 17x (d) 34x</p></blockquote>
+<ul><li>Mode = 3 Median − 2 Mean, so 15x = 3 Median − 36x.</li><li>3 Median = 51x. <strong>Answer: 17x, option (c).</strong></li></ul>
+<p><strong>Shortcut:</strong> the median sits between the mode and the mean, two parts from the mode and one part from the mean. The gap 15x to 18x is 3x, so one part is x: median = 18x − x. <strong>Trap:</strong> swapping mean and median in the formula. <strong>Try it:</strong> mode 24, mean 30. Median? <em>28.</em></p>
+<h2>Q2. Median and mean given, find the mode (1 mark, CBSE 2025)</h2>
+<blockquote><p>The median and mean of some data are 9.6 and 10.5. The mode is: (a) 7.8 (b) 12.3 (c) 8.4 (d) 7</p></blockquote>
+<ul><li>Mode = 3 × 9.6 − 2 × 10.5 = 28.8 − 21.</li><li><strong>Answer: 7.8, option (a).</strong></li></ul>
+<p><strong>Shortcut:</strong> the mode is on the far side of the median, twice as far as the mean: 9.6 − 2 × 0.9 = 7.8. <strong>Trap:</strong> 12.3 is the formula used backwards. <strong>Try it:</strong> mean 35.5, median 32. Mode? <em>25.</em></p>
+<h2>Q3. Two overlapping groups (1 mark, CBSE 2025)</h2>
+<blockquote><p>The mean of 7 observations is 17. The mean of the first 4 is 15 and the mean of the last 4 is 18. The fourth observation is: (a) 14 (b) 13 (c) 12 (d) 10</p></blockquote>
+<ul><li>All 7: 7 × 17 = 119. First 4: 60. Last 4: 72.</li><li>60 + 72 = 132 counts the fourth number twice.</li><li>132 − 119. <strong>Answer: 13, option (b).</strong></li></ul>
+<p><strong>Trap:</strong> averaging 15 and 18. Always work with totals (mean × count). <strong>Try it:</strong> the mean of 5 numbers is 20, the first 3 have mean 18 and the last 3 have mean 22. The third number? <em>20.</em></p>
+<h2>Q4. Men and women in one group (1 mark, CBSE SQP 2026-27)</h2>
+<blockquote><p>The mean age of a group of men and women is 35 years. The mean age of the men is 38 and of the women 30. The percentage of women is: (a) 15 (b) 25.5 (c) 35 (d) 37.5</p></blockquote>
+<ul><li>38m + 30w = 35(m + w), so 3m = 5w and men : women = 5 : 3.</li><li>Women = 3/8 of the group. <strong>Answer: 37.5%, option (d).</strong></li></ul>
+<p><strong>Shortcut:</strong> a seesaw balanced at 35. Women sit 5 away, men 3 away; the closer side is the heavier side. <strong>Trap:</strong> averaging 38 and 30 works only for equal groups. <strong>Try it:</strong> Class A has 20 students with mean 50, Class B has 30 with mean 60. Combined mean? <em>56.</em></p>
+<h2>Q5. Median class and modal class (assertion-reason, CBSE Supplementary 2026)</h2>
+<blockquote><p>A: In the given table, the difference between the upper limit of the median class and the lower limit of the modal class is 20. R: The median class and the modal class of grouped data are always different.</p></blockquote>
+<ul><li>The table has n = 67, so n/2 = 33.5. Running totals 4, 9, 22, 42: the median class is 125–145.</li><li>The highest frequency, 20, is also in 125–145, so that is the modal class too.</li><li>145 − 125 = 20, so A is true. Here both classes are the same, so R is false.</li><li><strong>Answer: A true, R false, option (c).</strong></li></ul>
+<p><strong>Trap:</strong> trusting the word "always". One example breaks it. The median class comes from the running total; the modal class from the highest frequency.</p>
+<h2>Q6. Monsoon rainfall case study (4 marks, CBSE 2025)</h2>
+<blockquote><p>The 2023 monsoon rainfall (mm) in classes 200–400 up to 1200–1400 had 3, 4, 7, 4, 3 and 3 sub-divisions. Find the modal class, the median or the mean, and how many sub-divisions had at least 800 mm.</p></blockquote>
+<ul><li>Modal class: highest frequency 7, so <strong>600–800</strong>.</li><li>n = 24, n/2 = 12. Running totals 3, 7, 14: median class 600–800. Median = 600 + ((12 − 7)/7) × 200 = <strong>about 742.86 mm</strong>.</li><li>Mean: midpoints 300, 500, …, 1300; Σfx = 18600; 18600 ÷ 24 = <strong>775 mm</strong>.</li><li>At least 800 mm: 4 + 3 + 3 = <strong>10 sub-divisions</strong>.</li></ul>
+<p><strong>Tip:</strong> build the cumulative frequency column once and use it for every part. <strong>Try it:</strong> how many sub-divisions got less than 600 mm? <em>7.</em></p>
+<h2>Q7. Weekly test scores case study (4 marks, CBSE SQP 2026-27)</h2>
+<blockquote><p>Scores out of 50: 0–10: 3, 10–20: 6, 20–30: 12, 30–40: 15, 40–50: 14. Find the most common range, the median class, and the mean or the mode.</p></blockquote>
+<ul><li>Modal class (most common range): <strong>30–40</strong>. n = 50, n/2 = 25; running totals 3, 9, 21, 36: median class <strong>30–40</strong>.</li><li>Mean: Σfx = 15 + 90 + 300 + 525 + 630 = 1560; 1560 ÷ 50 = <strong>31.2</strong>.</li><li>Mode = 30 + ((15 − 12)/(30 − 12 − 14)) × 10 = 30 + 7.5 = <strong>37.5</strong>.</li></ul>
+<p><strong>Trap:</strong> mixing up f₀ and f₂. f₀ is the class before, f₂ the class after. <strong>Try it:</strong> find the median. <em>About 32.67.</em></p>
+<h2>Q8. The missing frequency (5 marks, CBSE 2025, NCERT 13.1 Q3)</h2>
+<blockquote><p>Daily allowance (₹) 11–13 up to 23–25 for 7, 6, 9, 13, f, 5 and 4 children. The mean is 18. Find f, then the mode.</p></blockquote>
+<ul><li>Take deviations from the mean itself: midpoints 12 to 24 give x − 18 = −6, −4, −2, 0, 2, 4, 6.</li><li>f(x − 18): −42, −24, −18, 0, 2f, 20, 24. The sum is 2f − 40, and it must be 0. <strong>f = 20.</strong></li><li>Modal class 19–21 (f₁ = 20, f₀ = 13, f₂ = 5). Mode = 19 + (7/22) × 2 = <strong>about 19.64</strong>.</li></ul>
+<p><strong>Trap:</strong> forgetting f in the total frequency in the usual method. <strong>Try it:</strong> if the last class had 6 children instead of 4, find f. <em>14.</em></p>
+<h2>Q9. Leaf lengths, classes with gaps (5 marks, CBSE Supplementary 2026)</h2>
+<blockquote><p>Lengths of 40 leaves (mm): 118–126: 3, 127–135: 5, 136–144: 9, 145–153: 12, 154–162: 5, 163–171: 4, 172–180: 2. Find the mean and the median.</p></blockquote>
+<ul><li>Mean by step deviation: a = 149, h = 9, u = −3 to 3, Σfu = −9. Mean = 149 − (9/40) × 9 = <strong>about 146.98 mm</strong>.</li><li>Median: close the gaps first (117.5–126.5, …). n/2 = 20; running totals 3, 8, 17, 29: median class 144.5–153.5.</li><li>Median = 144.5 + ((20 − 17)/12) × 9 = <strong>146.75 mm</strong>.</li></ul>
+<p><strong>Trap:</strong> using 145 as l. With gaps, it must be 144.5. <strong>Try it:</strong> find the mode. <em>147.2 mm.</em></p>
+<h2>Q10. Daily wages of 110 workers (5 marks, CBSE Supplementary 2026)</h2>
+<blockquote><p>Wages ₹100–120 up to ₹220–240 for 10, 15, 20, 22, 18, 12 and 13 workers. Find the mean and the modal wage.</p></blockquote>
+<ul><li>a = 170, h = 20, u = −3 to 3. fu: −30, −30, −20, 0, 18, 24, 39; Σfu = 1.</li><li>Mean = 170 + (1/110) × 20 = <strong>about ₹170.18</strong>.</li><li>Modal class 160–180 (f₁ = 22, f₀ = 20, f₂ = 18). Mode = 160 + (2/6) × 20 = <strong>about ₹166.67</strong>.</li></ul>
+<p><strong>Trap:</strong> forgetting to multiply by h at the end. <strong>Try it:</strong> find the median wage. <em>About ₹169.09.</em></p>
+<h2>One-minute revision</h2>
+<ul><li><strong>Mean:</strong> big class marks → step deviation, multiply by h at the end. Mean given → deviations from it add to zero.</li><li><strong>Median:</strong> running totals, first one past n/2. Classes with gaps → close by half a unit.</li><li><strong>Mode:</strong> tallest bar; f₀ before, f₂ after.</li><li><strong>Mode = 3 Median − 2 Mean</strong> for one-mark questions.</li></ul>
+<h2>Free notes and next steps</h2>
+<ul><li>Free Chapter 13 revision notes and chapter guide: <a href="https://quadacademy.org/free/?utm_source=site&amp;utm_medium=post&amp;utm_campaign=quad-20261201-m13-statistics">quadacademy.org/free/</a></li><li>One board question a day: <a href="https://quadacademy.org/countdown/?utm_source=site&amp;utm_medium=post&amp;utm_campaign=quad-20261201-m13-statistics">Board Countdown</a></li><li>The chapter before, solved the same way: <a href="/blog/surface-areas-and-volumes-board-questions/">Surface Areas and Volumes</a></li><li>Two-hour live board revision class: <a href="/masterclass/">₹49 Masterclass</a></li><li>Live batch for Class 10 (seats close Sat 5 Dec): <a href="/board-boost/?utm_source=site&amp;utm_medium=post&amp;utm_campaign=quad-20261201-m13-statistics">Board Boost</a></li></ul>
+<p><em>Sources: NCERT Class 10 Mathematics (rationalised), Chapter 13 Statistics, Exercises 13.1 to 13.3; questions from the CBSE 2025 board paper, the 2026 supplementary paper and the CBSE Sample Paper 2026-27, as solved in the video above.</em></p>
+    </article>
+    <section style="border-top:0;padding-block:30px 0">
+      <div class="contact">
+        <h2>Stuck on a chapter?</h2>
+        <p>Tell us which chapter costs you the most marks, and we will cover it in a video. Send it on WhatsApp.</p>
+        <div class="cta" style="margin-top:4px"><a class="btn o" href="https://wa.me/918088443156?text=Hi%20QUAD%2C%20I%20read%20your%20blog.%20The%20chapter%20where%20I%20lose%20the%20most%20marks%20is%3A%20">Message on WhatsApp</a></div>
+      </div>
+    </section>
+    <section style="border-top:0;padding-block:30px 0"><h2>More from the <span class="t">blog</span></h2><ul><li><a href="/blog/surface-areas-and-volumes-board-questions/">Surface Areas and Volumes Class 10: 10 Must-Do Board Questions, Solved (CBSE Maths Chapter 12, Combination of Solids)</a></li><li><a href="/blog/areas-related-to-circles-board-questions/">Areas Related to Circles Class 10: 6 Must-Do Board Questions, Solved (CBSE Maths Chapter 11, Sectors and Segments)</a></li><li><a href="/blog/circles-board-questions/">Circles Class 10: 8 Must-Do Board Questions, Solved (CBSE Maths Chapter 10, Tangents)</a></li><li><a href="/blog/triangles-board-questions/">Triangles Class 10: 8 Must-Do Board Questions, Solved (CBSE Maths Chapter 6, BPT and Similarity)</a></li></ul></section>
+  </div>
+  <aside class="side">
+  <div class="sbox y">
+    <h3>₹49 Board Masterclass</h3>
+    <p>2 hours live: the 20 questions that come almost every year, solved live, with a PDF to keep. Maths Sun 22 Nov, Science Sun 29 Nov, 10:30 am.</p>
+    <a class="btn o" href="/masterclass/">See the Masterclass</a>
+  </div>
+  <div class="sbox">
+    <h3>Board Boost · live batches</h3>
+    <p>6 weeks from Mon 7 Dec: 18 live classes, a scored mock every Sunday, weekly parent reports. From ₹1,499.</p>
+    <a class="btn" href="/board-boost/">Batches &amp; fees</a>
+  </div>
+  <div class="sbox">
+    <h3>Join our WhatsApp Channel for daily updates</h3>
+    <p>One board-exam trick a day, new revision videos and free PDFs: <a href="https://whatsapp.com/channel/0029Vb9DNhtADTOEAMwyH723" target="_blank" rel="noopener">follow QUAD Academy on WhatsApp</a></p>
+    <a class="btn" href="https://www.youtube.com/@QuadAcademyOSH?sub_confirmation=1" target="_blank" rel="noopener">Subscribe</a>
+    <a class="btn" href="https://whatsapp.com/channel/0029Vb9DNhtADTOEAMwyH723" target="_blank" rel="noopener">WhatsApp channel</a>
+  </div>
+</aside>
+</div>
+</main>
+<footer>
+  <div class="wrap">
+    <div class="family">
+      <div class="ent">
+        <span class="mark"><img src="/quad_logo.jpg" alt="QUAD Academy logo" loading="lazy"></span>
+        <b>QUAD Academy</b>
+        <span class="tl">Learn • Grow • Prepare • Build</span>
+        <p>Board-exam preparation for Class 10: free revision on YouTube, live batches and mock tests. <a href="https://www.youtube.com/@QuadAcademyOSH">@QuadAcademyOSH</a> · <a href="https://whatsapp.com/channel/0029Vb9DNhtADTOEAMwyH723">WhatsApp channel</a></p>
+      </div>
+      <span class="amp" aria-hidden="true">&amp;</span>
+      <div class="ent r">
+        <span class="mark"><img src="/osh_logo.png" alt="OurSchoolHouse logo" loading="lazy"></span>
+        <b>OurSchoolHouse</b>
+        <span class="tl">Achieve your goals</span>
+        <p>India's homeschooling support portal for Classes 1–12, since 2020. <a href="https://ourschoolhouse.in">ourschoolhouse.in</a></p>
+      </div>
+    </div>
+    <p class="fine">We collect only the parent's contact details and the student's name and school, and use them only for QUAD batches. CBSE question papers are © CBSE; solutions and materials © QUAD Academy. Free to use for personal study.</p>
+  </div>
+</footer>
+<script src="/hits.js" defer></script>
+</body>
+</html>

@@ -1,6 +1,12 @@
 {
  "posts": [
   {
+   "title": "Statistics Class 10: 10 Must-Do Board Questions, Solved (CBSE Maths Chapter 13, Mean, Median, Mode)",
+   "url": "https://quadacademy.org/blog/statistics-board-questions/",
+   "date": "2026-12-01",
+   "description": "CBSE Class 10 Maths Chapter 13 solved: the empirical relation, overlapping means, a weighted average, monsoon rainfall and test-score case studies, a missing frequency, leaf lengths with gaps and daily wages, each with a shortcut and the common trap."
+  },
+  {
    "title": "Surface Areas and Volumes Class 10: 10 Must-Do Board Questions, Solved (CBSE Maths Chapter 12, Combination of Solids)",
    "url": "https://quadacademy.org/blog/surface-areas-and-volumes-board-questions/",
    "date": "2026-11-30",
@@ -161,6 +167,12 @@
      "blogPost": [
       {
        "@type": "BlogPosting",
+       "headline": "Statistics Class 10: 10 Must-Do Board Questions, Solved (CBSE Maths Chapter 13, Mean, Median, Mode)",
+       "url": "https://quadacademy.org/blog/statistics-board-questions/",
+       "datePublished": "2026-12-01"
+      },
+      {
+       "@type": "BlogPosting",
        "headline": "Surface Areas and Volumes Class 10: 10 Must-Do Board Questions, Solved (CBSE Maths Chapter 12, Combination of Solids)",
        "url": "https://quadacademy.org/blog/surface-areas-and-volumes-board-questions/",
        "datePublished": "2026-11-30"
@@ -304,6 +316,47 @@
        "datePublished": "2026-11-06"
       }
      ]
+    }
+   ]
+  },
+  {
+   "path": "blog/statistics-board-questions/index.html",
+   "priority": 0.6,
+   "jsonld": [
+    {
+     "@type": "BlogPosting",
+     "headline": "Statistics Class 10: 10 Must-Do Board Questions, Solved (CBSE Maths Chapter 13, Mean, Median, Mode)",
+     "description": "CBSE Class 10 Maths Chapter 13 solved: the empirical relation, overlapping means, a weighted average, monsoon rainfall and test-score case studies, a missing frequency, leaf lengths with gaps and daily wages, each with a shortcut and the common trap.",
+     "url": "https://quadacademy.org/blog/statistics-board-questions/",
+     "mainEntityOfPage": "https://quadacademy.org/blog/statistics-board-questions/",
+     "datePublished": "2026-12-01",
+     "dateModified": "2026-12-01",
+     "inLanguage": "en-IN",
+     "wordCount": 1563,
+     "author": {
+      "@type": "Organization",
+      "name": "Team QUAD",
+      "@id": "https://quadacademy.org/#org"
+     },
+     "publisher": {
+      "@id": "https://quadacademy.org/#org"
+     },
+     "educationalLevel": "Class 10",
+     "keywords": "Maths, Chapter 13, Statistics, mean, median, mode, step deviation, empirical relation, cumulative frequency, CBSE board questions",
+     "image": "https://i.ytimg.com/vi/P0wTpyeOs-A/hqdefault.jpg",
+     "isPartOf": {
+      "@type": "Blog",
+      "url": "https://quadacademy.org/blog/"
+     },
+     "video": {
+      "@type": "VideoObject",
+      "name": "Statistics Class 10 Important Questions: 10 Must-Do (Mean, Median, Mode) | CBSE 2026-27",
+      "description": "CBSE Class 10 Maths Chapter 13 solved: the empirical relation, overlapping means, a weighted average, monsoon rainfall and test-score case studies, a missing frequency, leaf lengths with gaps and daily wages, each with a shortcut and the common trap.",
+      "thumbnailUrl": "https://i.ytimg.com/vi/P0wTpyeOs-A/hqdefault.jpg",
+      "uploadDate": "2026-12-01",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/P0wTpyeOs-A",
+      "contentUrl": "https://www.youtube.com/watch?v=P0wTpyeOs-A"
+     }
     }
    ]
   },
