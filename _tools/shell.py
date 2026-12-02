@@ -89,6 +89,9 @@ article.post h3{font:800 1.15rem/1.3 var(--display);margin:1.4em 0 .4em;color:va
 article.post p,article.post ul,article.post ol{margin:0 0 1em}article.post li{margin-bottom:.35em}
 article.post blockquote{margin:0 0 1.2em;padding:14px 18px;border-left:6px solid var(--yellow);background:#fffbea;border-radius:0 12px 12px 0}
 article.post blockquote p{margin:0}
+article.post table{border-collapse:collapse;width:100%;margin:0 0 1.2em;font-size:.95em}
+article.post th,article.post td{border:1px solid #e5e7eb;padding:8px 10px;text-align:left;vertical-align:top}
+article.post thead th{background:#fffbea}
 article.post .eq{font:500 1.12rem/1.6 ui-monospace,"SF Mono",Menlo,Consolas,monospace;background:var(--board);color:var(--chalk);border-radius:12px;padding:14px 18px;overflow-x:auto;white-space:nowrap;border:6px solid var(--wood)}
 article.post .eq .ar{color:var(--chalk-y)}
 article.post strong{color:var(--deep)}

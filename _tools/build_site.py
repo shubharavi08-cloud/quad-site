@@ -55,11 +55,27 @@ def inline(s):
     return re.sub(r"\[([^\]]+)\]\(([^)\s]+)\)", link, s)
 
 
+def table_html(rows):
+    cells = [[c.strip() for c in r.strip().strip("|").split("|")] for r in rows]
+    if len(cells) > 1 and all(re.fullmatch(r":?-{2,}:?", c) for c in cells[1]):
+        head, body = cells[0], cells[2:]
+    else:
+        head, body = None, cells
+    h = '<div style="overflow-x:auto;max-width:100%"><table>'
+    if head:
+        h += "<thead><tr>" + "".join(f"<th>{inline(c)}</th>" for c in head) + "</tr></thead>"
+    h += "<tbody>" + "".join("<tr>" + "".join(f"<td>{inline(c)}</td>" for c in r) + "</tr>" for r in body) + "</tbody></table></div>"
+    return h
+
+
 def md(text):
-    out, para, lst, quote = [], [], None, []
+    out, para, lst, quote, tbl = [], [], None, [], []
 
     def flush():
-        nonlocal para, lst, quote
+        nonlocal para, lst, quote, tbl
+        if tbl:
+            out.append(table_html(tbl))
+            tbl = []
         if para:
             out.append("<p>" + inline(" ".join(para)) + "</p>")
             para = []
@@ -75,6 +91,10 @@ def md(text):
         line = raw.rstrip()
         if not line.strip():
             flush(); continue
+        if line.lstrip().startswith("|") and line.rstrip().endswith("|"):
+            if para or lst or quote: flush()
+            tbl.append(line); continue
+        if tbl: flush()
         m = re.match(r"^(#{2,3})\s+(.*)", line)
         if m:
             flush(); n = len(m.group(1)); out.append(f"<h{n}>{inline(m.group(2))}</h{n}>"); continue
