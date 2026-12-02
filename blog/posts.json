@@ -1,6 +1,12 @@
 {
  "posts": [
   {
+   "title": "Magnetic Effects of Electric Current Class 10: 7 Must-Do Board Questions, Solved (CBSE Science Chapter 12, Hand Rules and Solenoid)",
+   "url": "https://quadacademy.org/blog/magnetic-effects-of-electric-current-board-questions/",
+   "date": "2026-12-02",
+   "description": "CBSE Class 10 Science Chapter 12 solved: compass needles, Fleming's left-hand rule, the electromagnet, the solenoid field, a rod in a horseshoe magnet, field lines and the thumb rule, and the live, neutral and earth wires."
+  },
+  {
    "title": "Statistics Class 10: 10 Must-Do Board Questions, Solved (CBSE Maths Chapter 13, Mean, Median, Mode)",
    "url": "https://quadacademy.org/blog/statistics-board-questions/",
    "date": "2026-12-01",
@@ -167,6 +173,12 @@
      "blogPost": [
       {
        "@type": "BlogPosting",
+       "headline": "Magnetic Effects of Electric Current Class 10: 7 Must-Do Board Questions, Solved (CBSE Science Chapter 12, Hand Rules and Solenoid)",
+       "url": "https://quadacademy.org/blog/magnetic-effects-of-electric-current-board-questions/",
+       "datePublished": "2026-12-02"
+      },
+      {
+       "@type": "BlogPosting",
        "headline": "Statistics Class 10: 10 Must-Do Board Questions, Solved (CBSE Maths Chapter 13, Mean, Median, Mode)",
        "url": "https://quadacademy.org/blog/statistics-board-questions/",
        "datePublished": "2026-12-01"
@@ -316,6 +328,47 @@
        "datePublished": "2026-11-06"
       }
      ]
+    }
+   ]
+  },
+  {
+   "path": "blog/magnetic-effects-of-electric-current-board-questions/index.html",
+   "priority": 0.6,
+   "jsonld": [
+    {
+     "@type": "BlogPosting",
+     "headline": "Magnetic Effects of Electric Current Class 10: 7 Must-Do Board Questions, Solved (CBSE Science Chapter 12, Hand Rules and Solenoid)",
+     "description": "CBSE Class 10 Science Chapter 12 solved: compass needles, Fleming's left-hand rule, the electromagnet, the solenoid field, a rod in a horseshoe magnet, field lines and the thumb rule, and the live, neutral and earth wires.",
+     "url": "https://quadacademy.org/blog/magnetic-effects-of-electric-current-board-questions/",
+     "mainEntityOfPage": "https://quadacademy.org/blog/magnetic-effects-of-electric-current-board-questions/",
+     "datePublished": "2026-12-02",
+     "dateModified": "2026-12-02",
+     "inLanguage": "en-IN",
+     "wordCount": 1599,
+     "author": {
+      "@type": "Organization",
+      "name": "Team QUAD",
+      "@id": "https://quadacademy.org/#org"
+     },
+     "publisher": {
+      "@id": "https://quadacademy.org/#org"
+     },
+     "educationalLevel": "Class 10",
+     "keywords": "Science, Chapter 12, Magnetic Effects of Electric Current, magnetic field lines, compass needle, right-hand thumb rule, Fleming's left-hand rule, solenoid, electromagnet, earthing, fuse, domestic circuits, CBSE board questions",
+     "image": "https://i.ytimg.com/vi/TPnqHZyJxH8/hqdefault.jpg",
+     "isPartOf": {
+      "@type": "Blog",
+      "url": "https://quadacademy.org/blog/"
+     },
+     "video": {
+      "@type": "VideoObject",
+      "name": "Magnetic Effects of Current Class 10 Important Questions: 7 must-do + hand rules",
+      "description": "CBSE Class 10 Science Chapter 12 solved: compass needles, Fleming's left-hand rule, the electromagnet, the solenoid field, a rod in a horseshoe magnet, field lines and the thumb rule, and the live, neutral and earth wires.",
+      "thumbnailUrl": "https://i.ytimg.com/vi/TPnqHZyJxH8/hqdefault.jpg",
+      "uploadDate": "2026-12-02",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/TPnqHZyJxH8",
+      "contentUrl": "https://www.youtube.com/watch?v=TPnqHZyJxH8"
+     }
     }
    ]
   },
