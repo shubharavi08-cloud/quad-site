@@ -52,3 +52,4 @@ Firebase project: quad-academy-by-osh (Google account quadacademy4@gmail.com), F
 - ws-07..12 BUILT & TESTED 4 Dec.
 - ws-13..19 BUILT & TESTED 4 Dec.
 - ws-20..26 BUILT & TESTED 4 Dec — all 26 worksheets done.
+- Lesson videos (YouTube OSH channel) added to L1, L2, L5, L22 — 4 Dec.

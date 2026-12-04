@@ -63,3 +63,23 @@ if have:
     tiles = ''.join(f'<a class="les" href="worksheets/ws-{n:02d}.html"><span class="no">{n}</span><span class="t">{L[n][0]}</span><span class="st">Print →</span></a>' for n in have)
     h = h.replace('</main>', f'<section id="ws"><h2>📝 Printable worksheets</h2><div class="list">{tiles}</div></section></main>', 1)
 idx.write_text(h)
+
+# lesson videos (YouTube, click-to-play), idempotent — source: _tools/academy/videos.json
+import json
+VJ = pathlib.Path('/home/claude/quad-site/_tools/academy/videos.json')
+if VJ.exists():
+    vids = json.loads(VJ.read_text())
+    for n in range(1, 27):
+        p = pathlib.Path(OUT) / ('lesson-%02d.html' % n)
+        if not p.exists(): continue
+        h = re.sub(r'<div class="vids">.*?</div><!--/vids-->', '', p.read_text(), flags=re.S)
+        v = vids.get(str(n))
+        if v:
+            cards = ''.join('<button class="vcard" data-id="%s" onclick="this.outerHTML=\'<iframe src=&quot;https://www.youtube-nocookie.com/embed/%s?autoplay=1&amp;rel=0&quot; allow=&quot;autoplay; encrypted-media; fullscreen&quot; allowfullscreen loading=&quot;lazy&quot;></iframe>\'"><img src="https://i.ytimg.com/vi/%s/hqdefault.jpg" alt="" loading="lazy"><span class="play">▶</span><span class="vt">%s</span></button>' % (i, i, i, t) for i, t in v)
+            block = ('<div class="vids"><h2 class="sec">🎬 Watch the lesson (%d videos)</h2><style>.vids .vg{display:grid;gap:12px;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));margin:8px 0 18px}'
+                     '.vcard{position:relative;border:0;padding:0;border-radius:14px;overflow:hidden;background:#000;cursor:pointer;text-align:left}.vcard img{width:100%%;display:block;aspect-ratio:16/9;object-fit:cover;opacity:.9}'
+                     '.vcard .play{position:absolute;top:35%%;left:50%%;transform:translate(-50%%,-50%%);background:#e0332f;color:#fff;border-radius:12px;padding:6px 16px;font-size:22px}'
+                     '.vcard .vt{display:block;background:#123;color:#fff;padding:8px 10px;font:600 17px/1.3 Rubik,sans-serif}.vids iframe{width:100%%;aspect-ratio:16/9;border:0;border-radius:14px}</style>'
+                     '<div class="vg">%s</div></div><!--/vids-->') % (len(v), cards)
+            h = h.replace('<section class="pane on" id="p0">', '<section class="pane on" id="p0">' + block, 1)
+        p.write_text(h)
