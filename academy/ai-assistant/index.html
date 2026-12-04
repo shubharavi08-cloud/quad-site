@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NIOS AI Assistant Course · Video lessons, Coding Lab, mock tests · QUAD Academy by OSH</title>
+<meta name="description" content="Prepare for the NIOS AI Assistant certificate course: 46 video lessons on Python, NumPy, pandas, charts and machine learning, 166 Coding Lab tasks, quizzes, a project guide and timed mock tests. English. ₹999 for 12 months.">
+<link rel="canonical" href="https://quadacademy.org/academy/ai-assistant/">
+<meta property="og:title" content="NIOS AI Assistant Course · QUAD Academy by OSH">
+<meta property="og:description" content="46 video lessons, 166 Coding Lab tasks, quizzes and mock tests for the NIOS AI Assistant course.">
+<meta property="og:image" content="https://quadacademy.org/academy/ai-assistant/img/poster.jpg">
+<meta property="og:type" content="website">
+<link rel="icon" href="../icon-192.png">
+<link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;600;800;900&family=Gochi+Hand&display=swap" rel="stylesheet">
+<script src="/hits.js" defer></script>
+<style>
+:root{--ink:#0f3b40;--ink2:#4b6468;--cream:#f7f2e7;--line:#e3d9c4;--teal:#139fb3;--deep:#0f5258;--gold:#ffd21f;--coral:#ff6b4f;--purple:#6c45a8;--green:#2f9b5c}
+*{box-sizing:border-box}
+body{margin:0;background:var(--cream);color:var(--ink);font:18px/1.55 Rubik,system-ui,sans-serif}
+a{color:var(--teal)}
+.top{display:flex;gap:10px;align-items:center;padding:8px 14px;background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}
+.top img{height:38px;border-radius:8px}.top b{font-size:18px}.top small{display:block;font-size:13px;color:var(--ink2)}.top .sp{flex:1}
+.btn{display:inline-flex;align-items:center;gap:6px;border:0;border-radius:12px;padding:10px 16px;font:700 17px Rubik;cursor:pointer;text-decoration:none;background:var(--gold);color:var(--ink);box-shadow:0 3px 0 #c9a400}
+.btn.teal{background:var(--teal);color:#fff;box-shadow:0 3px 0 #0d7584}.btn.ghost{background:#fff;color:var(--ink);box-shadow:0 0 0 1.5px var(--line) inset}
+.btn.sm{padding:7px 12px;font-size:15px}
+.btn[disabled]{opacity:.7;cursor:default}
+.hero{background:radial-gradient(120% 120% at 90% 0%,#7d55c2 0%,#3b2470 45%,#1d1240 100%);color:#fff;position:relative;overflow:hidden}
+.hero .in{max-width:1080px;margin:0 auto;padding:34px 18px 30px;display:grid;grid-template-columns:1.4fr .8fr;gap:18px;align-items:center}
+.hero .k{font-family:"Gochi Hand",cursive;color:var(--gold);font-size:23px}
+.hero h1{margin:4px 0 6px;font:900 clamp(34px,6vw,56px)/1.05 Rubik}
+.hero h1 span{color:var(--gold)}
+.hero p{margin:0 0 14px;font-size:20px;opacity:.95;max-width:560px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 18px}
+.chip{background:#ffffff1f;border:1px solid #ffffff33;border-radius:999px;padding:5px 12px;font-size:16px;font-weight:600}
+.hero .robo{width:100%;max-width:300px;justify-self:center;filter:drop-shadow(0 18px 28px #0007)}
+.cta{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.cta .price{font:800 26px Rubik}.cta .price small{font:500 15px Rubik;opacity:.85}
+.stars{position:absolute;inset:0;pointer-events:none;background-image:radial-gradient(#fff6 1px,transparent 1.5px);background-size:44px 44px;opacity:.35}
+@media(max-width:760px){.hero .in{grid-template-columns:1fr}.hero .robo{max-width:140px;order:-1}}
+main{max-width:1080px;margin:0 auto;padding:6px 16px 40px}
+h2{font:800 clamp(24px,3.4vw,30px) Rubik;margin:34px 0 12px}
+h2 small{display:block;font:500 17px Rubik;color:var(--ink2);margin-top:2px}
+.card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:16px 18px;box-shadow:0 4px 14px #0f3b400d}
+.video{border-radius:18px;overflow:hidden;background:#000;box-shadow:0 10px 30px #1d124040;aspect-ratio:16/9}
+.video video{width:100%;height:100%;display:block}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:14px}
+.stat{background:#fff;border:1px solid var(--line);border-radius:16px;padding:12px;text-align:center}
+.stat b{display:block;font:900 30px Rubik;color:var(--purple)}.stat span{font-size:15px;color:var(--ink2);font-weight:600}
+@media(max-width:620px){.stats{grid-template-columns:repeat(2,1fr)}}
+.tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:12px}
+.tile{border-radius:18px;padding:16px;color:#fff;position:relative;min-height:150px;box-shadow:0 6px 16px #0f3b4018}
+.tile .ic{font-size:36px;line-height:1}.tile h3{margin:8px 0 4px;font:800 20px Rubik}.tile p{margin:0;font-size:16px;opacity:.95}
+.who{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:12px}
+.who div{background:#fff;border:1px solid var(--line);border-left:6px solid var(--teal);border-radius:16px;padding:14px;font-size:17px}
+.who b{display:block;font-size:19px}
+.unit{background:#fff;border:1px solid var(--line);border-radius:16px;margin:10px 0;overflow:hidden}
+.unit summary{list-style:none;display:flex;gap:12px;align-items:center;padding:12px 16px;cursor:pointer;border-left:7px solid var(--c)}
+.unit summary::-webkit-details-marker{display:none}
+.unit .ui{font-size:28px}.unit .ut{flex:1;font-weight:800;font-size:19px}.unit .uc{font-size:15px;font-weight:700;color:var(--c);background:color-mix(in srgb,var(--c) 12%,#fff);border-radius:999px;padding:3px 10px}
+.unit summary::after{content:"▾";font-size:20px;color:var(--ink2);transition:.2s}.unit[open] summary::after{transform:rotate(180deg)}
+.unit ol{margin:0;padding:4px 16px 14px 16px;list-style:none;display:grid;gap:6px}
+.unit li{display:flex;gap:10px;align-items:baseline;font-size:17px}
+.unit .ln{flex:none;min-width:42px;font-weight:800;color:var(--c)}
+.bn{font-style:normal;font-size:13px;font-weight:700;background:#fff4c2;color:#7a5a00;border-radius:999px;padding:1px 8px;margin-left:6px;white-space:nowrap}
+.gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:12px}
+.gal figure{margin:0;background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden}
+.gal img{width:100%;display:block;aspect-ratio:16/9;object-fit:cover}
+.gal figcaption{padding:8px 12px;font-size:16px;font-weight:600}
+table{width:100%;border-collapse:collapse;background:#fff;border-radius:16px;overflow:hidden;border:1px solid var(--line)}
+th,td{padding:10px 12px;text-align:left;border-bottom:1px solid var(--line);font-size:17px;vertical-align:top}
+th{background:#efe8fb;color:var(--purple);font-size:16px}
+td small{color:var(--ink2);font-size:15px}
+.small{font-size:15px;color:var(--ink2)}
+.steps{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:12px;counter-reset:s}
+.steps div{background:#fff;border:1px solid var(--line);border-radius:16px;padding:14px 14px 14px 58px;position:relative;counter-increment:s;font-size:17px}
+.steps div::before{content:counter(s);position:absolute;left:14px;top:14px;width:32px;height:32px;border-radius:50%;background:var(--purple);color:#fff;font-weight:800;display:grid;place-items:center}
+.steps b{display:block;font-size:19px}
+.pricebox{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+@media(max-width:720px){.pricebox{grid-template-columns:1fr}}
+.plan{border-radius:20px;padding:20px;background:#fff;border:2px solid var(--purple);box-shadow:0 10px 28px #6c45a822}
+.plan .big{font:900 44px Rubik;color:var(--purple)}.plan .big small{font:600 17px Rubik;color:var(--ink2)}
+.plan ul{padding-left:0;list-style:none;margin:10px 0 16px}.plan li{padding:4px 0;font-size:17px}
+.prem{border-radius:20px;padding:20px;color:#fff;background:linear-gradient(135deg,#0f5258,#139fb3)}
+.prem h3{margin:0 0 6px;font:800 23px Rubik}.prem p{margin:0 0 12px;font-size:17px}
+.faq details{background:#fff;border:1px solid var(--line);border-radius:14px;margin:8px 0;padding:0 16px}
+.faq summary{cursor:pointer;font-weight:700;padding:12px 0;font-size:18px}
+.faq p{margin:0 0 14px;font-size:17px}
+.note{font-size:15px;color:var(--ink2);background:#fff;border:1px dashed var(--line);border-radius:14px;padding:12px 14px;margin-top:22px}
+.toast{position:fixed;left:50%;bottom:22px;transform:translateX(-50%);background:var(--ink);color:#fff;padding:11px 18px;border-radius:12px;font-weight:600;font-size:16px;z-index:20;display:none;max-width:90vw}
+.sticky{position:fixed;left:0;right:0;bottom:0;background:#fff;border-top:1px solid var(--line);padding:8px 14px;display:none;align-items:center;gap:10px;z-index:6;box-shadow:0 -4px 14px #0f3b4014}
+.sticky b{font-size:18px}.sticky .sp{flex:1}
+@media(max-width:720px){.sticky{display:flex}body{padding-bottom:64px}}
+footer{text-align:center;color:var(--ink2);font-size:15px;padding:26px 12px 40px}
+</style>
+</head>
+<body>
+<header class="top">
+  <a href="../"><img src="../../quad_logo.jpg" alt="QUAD Academy logo"></a>
+  <div><b>QUAD Academy</b><small>by OurSchoolHouse</small></div>
+  <div class="sp"></div>
+  <a class="btn ghost sm" href="../">All courses</a>
+</header>
+
+<section class="hero">
+  <div class="stars"></div>
+  <div class="in">
+    <div>
+      <div class="k">New NIOS vocational course · NSQF Level 3</div>
+      <h1>AI <span>Assistant</span></h1>
+      <p>Learn Python, data and AI from zero, step by step, and get ready for the NIOS AI Assistant exam. No coding experience needed.</p>
+      <div class="chips"><span class="chip">🎬 46 video lessons</span><span class="chip">💻 166 Coding Lab tasks</span><span class="chip">📝 Timed mock tests</span><span class="chip">🇮🇳 Indian examples</span></div>
+      <div class="cta">
+        <button class="btn" data-wait>🔔 Pre-register free</button>
+        <a class="btn ghost" href="#trailer">▶ Watch the trailer</a>
+        <div class="price">₹999 <small>for 12 months</small></div>
+      </div>
+    </div>
+    <img class="robo" src="img/robo.png" alt="QUAD's robot buddy, the helper in every lesson">
+  </div>
+</section>
+
+<main>
+  <h2 id="trailer">See a minute of the course<small>Real clips from the lessons: code, machine learning, quizzes, charts and a bonus on AI in India.</small></h2>
+  <div class="video"><video src="trailer.mp4" poster="img/poster.jpg" controls playsinline preload="none"></video></div>
+  <div class="stats">
+    <div class="stat"><b>46</b><span>video lessons</span></div>
+    <div class="stat"><b>4+ hrs</b><span>of teaching video</span></div>
+    <div class="stat"><b>366</b><span>quiz questions</span></div>
+    <div class="stat"><b>337</b><span>coding tasks to try</span></div>
+  </div>
+
+  <h2>Who is this for?</h2>
+  <div class="who">
+    <div><b>NIOS AI Assistant learners</b>You have registered (or plan to) for the NIOS AI Assistant course and want clear lessons and exam practice.</div>
+    <div><b>Complete beginners</b>Never written code? Lesson 1.0 sets up your coding desk, and every lesson goes one small step at a time.</div>
+    <div><b>Class 10 pass and above</b>Students, homeschoolers and adults who want a first, practical start in Python and AI.</div>
+    <div><b>Anyone curious about AI</b>Learn what AI is, how to prompt it well, and how to use it safely and honestly.</div>
+  </div>
+
+  <h2>What you get</h2>
+  <div class="tiles">
+    <div class="tile" style="background:linear-gradient(135deg,#6c45a8,#8f6ad1)"><div class="ic">🎬</div><h3>46 video lessons</h3><p>A friendly teacher and a robot buddy explain every topic on screen, with captions.</p></div>
+    <div class="tile" style="background:linear-gradient(135deg,#139fb3,#3cc4d6)"><div class="ic">💻</div><h3>OSH Coding Lab</h3><p>Code on the left, result on the right, right in your browser. 166 auto-checked tasks.</p></div>
+    <div class="tile" style="background:linear-gradient(135deg,#2f9b5c,#55c07f)"><div class="ic">✅</div><h3>Quizzes and exercises</h3><p>366 quiz questions and 273 exercises with answers, so you know you've got it.</p></div>
+    <div class="tile" style="background:linear-gradient(135deg,#ff6b4f,#ff9475)"><div class="ic">📝</div><h3>Timed mock tests</h3><p>Paper 1 and Paper 2 mocks, plus a full practical exam mock, step by step.</p></div>
+    <div class="tile" style="background:linear-gradient(135deg,#9a6f00,#c89a1e)"><div class="ic">🚀</div><h3>Project guide</h3><p>Plan, build and present your own data project, with a worked example.</p></div>
+    <div class="tile" style="background:linear-gradient(135deg,#c0392b,#e0604f)"><div class="ic">💼</div><h3>Employability skills</h3><p>Goals, workplace English, money, digital safety, starting a business and getting hired.</p></div>
+    <div class="tile" style="background:linear-gradient(135deg,#0f5258,#1b7f88)"><div class="ic">⭐</div><h3>Latest in AI (bonus)</h3><p>How chatbots work, AI in India and new tools, clearly marked as out of syllabus.</p></div>
+    <div class="tile" style="background:linear-gradient(135deg,#3b2470,#6c45a8)"><div class="ic">📱</div><h3>Any device</h3><p>Phone or computer. A computer is best for coding practice.</p></div>
+  </div>
+
+  <h2>Full course plan<small>Follows the official AI Assistant qualification (NIELIT, NSQF Level 3). Tap a unit to see its lessons.</small></h2>
+  <details class="unit" style="--c:#6c45a8"><summary><span class="ui">🤖</span><span class="ut">Unit 0 · Meet AI</span><span class="uc">3 lessons</span></summary><ol><li><span class="ln">0.1</span>What AI is, and what it is not</li><li><span class="ln">0.2</span>Talking to AI: prompts that work</li><li><span class="ln">0.3</span>Using AI safely: checking answers, privacy, honesty</li></ol></details>
+<details class="unit" style="--c:#139fb3"><summary><span class="ui">🐍</span><span class="ut">Unit 1 · Programming with Python</span><span class="uc">12 lessons</span></summary><ol><li><span class="ln">1.0</span>Set up your coding desk</li><li><span class="ln">1.1</span>Your first program and variables</li><li><span class="ln">1.2</span>Data types and operators</li><li><span class="ln">1.3</span>Decisions with if and else</li><li><span class="ln">1.4</span>Loops</li><li><span class="ln">1.5</span>Functions</li><li><span class="ln">1.6</span>Strings: playing with text</li><li><span class="ln">1.7</span>Lists and tuples</li><li><span class="ln">1.8</span>Dictionaries and sets</li><li><span class="ln">1.9</span>Modules and packages</li><li><span class="ln">1.10</span>Files and errors</li><li><span class="ln">1.11</span>Lambda, map, filter and Unit 1 revision</li></ol></details>
+<details class="unit" style="--c:#2f9b5c"><summary><span class="ui">🔢</span><span class="ut">Unit 2 · Data science with Python</span><span class="uc">7 lessons</span></summary><ol><li><span class="ln">2.1</span>What data science is</li><li><span class="ln">2.2</span>NumPy arrays</li><li><span class="ln">2.3</span>Analysis with NumPy</li><li><span class="ln">2.4</span>Cleaning data: missing values and outliers</li><li><span class="ln">2.5</span>Cleaning data: scaling and encoding</li><li><span class="ln">2.6</span>Images are arrays</li><li><span class="ln">2.7</span>Unit 2 revision</li></ol></details>
+<details class="unit" style="--c:#ff6b4f"><summary><span class="ui">📊</span><span class="ut">Unit 3 · Data analysis and charts</span><span class="uc">7 lessons</span></summary><ol><li><span class="ln">3.1</span>Series and DataFrames</li><li><span class="ln">3.2</span>Reading and cleaning a dataset</li><li><span class="ln">3.3</span>Exploring data (EDA)</li><li><span class="ln">3.4</span>Combining tables</li><li><span class="ln">3.5</span>Charts with Matplotlib</li><li><span class="ln">3.6</span>More charts and data stories</li><li><span class="ln">3.7</span>Unit 3 revision</li></ol></details>
+<details class="unit" style="--c:#9a6f00"><summary><span class="ui">🧠</span><span class="ut">Unit 4 · Basics of machine learning</span><span class="uc">8 lessons</span></summary><ol><li><span class="ln">4.1</span>What machine learning is</li><li><span class="ln">4.2</span>The machine learning workflow</li><li><span class="ln">4.3</span>Regression: predicting numbers</li><li><span class="ln">4.4</span>Classification: predicting groups</li><li><span class="ln">4.5</span>Clustering: finding groups</li><li><span class="ln">4.6</span>How chatbots work <em class=bn>⭐ Bonus</em></li><li><span class="ln">4.7</span>AI in India <em class=bn>⭐ Bonus</em></li><li><span class="ln">4.8</span>Unit 4 revision</li></ol></details>
+<details class="unit" style="--c:#c0392b"><summary><span class="ui">💼</span><span class="ut">Unit 5 · Employability skills</span><span class="uc">4 lessons</span></summary><ol><li><span class="ln">5.1</span>Career goals and being a professional</li><li><span class="ln">5.2</span>Communication and basic English at work</li><li><span class="ln">5.3</span>Money, law and digital skills</li><li><span class="ln">5.4</span>Start something and get hired</li></ol></details>
+<details class="unit" style="--c:#0f5258"><summary><span class="ui">🚀</span><span class="ut">Unit 6 · Final project</span><span class="uc">1 lessons</span></summary><ol><li><span class="ln">6.1</span>Your project: plan, build, present</li></ol></details>
+<details class="unit" style="--c:#6c45a8"><summary><span class="ui">📝</span><span class="ut">Exam preparation</span><span class="uc">4 lessons</span></summary><ol><li><span class="ln">E.1</span>Exam guide: Paper 1 (Python, NumPy)</li><li><span class="ln">E.2</span>Exam guide: Paper 2 (data analysis and ML)</li><li><span class="ln">E.3</span>Practical exam mock</li><li><span class="ln">E.4</span>Mock tests and exam-day tips</li></ol></details>
+
+  <h2>A peek inside</h2>
+  <div class="gal">
+    <figure><img src="img/g_code.jpg" alt="Lesson 1.1: your first Python program" loading="lazy"><figcaption>Lesson 1.1 · Your first program</figcaption></figure>
+    <figure><img src="img/g_lab.jpg" alt="The OSH Coding Lab showing code and a bar chart" loading="lazy"><figcaption>OSH Coding Lab · code and see the result</figcaption></figure>
+    <figure><img src="img/g_ml.jpg" alt="Lesson 4.4: classification" loading="lazy"><figcaption>Lesson 4.4 · Machine learning, step by step</figcaption></figure>
+    <figure><img src="img/g_chart.jpg" alt="Practical exam mock: bar chart" loading="lazy"><figcaption>Lesson E.3 · Practical exam mock</figcaption></figure>
+    <figure><img src="img/g_trap.jpg" alt="Exam guide: spot the trap" loading="lazy"><figcaption>Lesson E.2 · Spot the exam traps</figcaption></figure>
+    <figure><img src="img/g_bonus.jpg" alt="Bonus lesson: AI in India" loading="lazy"><figcaption>Lesson 4.7 · Bonus: AI in India</figcaption></figure>
+  </div>
+
+  <h2>The NIOS exam, at a glance<small>From the official qualification file for the Artificial Intelligence Assistant course.</small></h2>
+  <table><thead><tr><th>Part</th><th>Time</th><th>Marks</th></tr></thead><tbody><tr><td><b>Theory Paper 1</b><br><small>Python programming + data science with NumPy</small></td><td>90 min</td><td>100</td></tr><tr><td><b>Theory Paper 2</b><br><small>Data analysis, charts + machine learning</small></td><td>90 min</td><td>100</td></tr><tr><td><b>Practical</b><br><small>Writing and running Python on all 4 core topics</small></td><td>180 min</td><td>90</td></tr><tr><td><b>Employability skills</b><br><small>Work skills, communication, money, digital skills</small></td><td>—</td><td>30</td></tr><tr><td><b>Project / OJT</b><br><small>30 hours of project or job training</small></td><td>—</td><td>30</td></tr></tbody></table>
+  <p class="small">Total 350 marks; you need at least 50% to pass. NIOS announces the final exam scheme, so always check <a href="https://www.nios.ac.in" target="_blank" rel="noopener">nios.ac.in</a> before your exam.</p>
+
+  <h2>How it works</h2>
+  <div class="steps">
+    <div><b>Sign in</b>Use your own email account. Your course is linked to it.</div>
+    <div><b>Pay ₹999 in the app</b>Pay with the same email you signed in with. One payment, one learner.</div>
+    <div><b>Study for 12 months</b>Every lesson, lab task and mock test opens straight away, on phone or computer.</div>
+  </div>
+
+  <h2>Price</h2>
+  <div class="pricebox">
+    <div class="plan">
+      <div class="big">₹999 <small>for 12 months</small></div>
+      <ul>
+        <li>🎬 All 46 video lessons</li>
+        <li>💻 OSH Coding Lab with 166 tasks</li>
+        <li>✅ Quizzes, exercises and answers</li>
+        <li>📝 Paper 1, Paper 2 and practical mocks</li>
+        <li>🏅 OSH course-completion certificate</li>
+      </ul>
+      <button class="btn teal" data-wait>🔔 Pre-register free</button>
+      <p class="small" style="margin:10px 0 0">Enrolment opens soon. Pre-register and we'll email you the moment it opens.</p>
+    </div>
+    <div class="prem">
+      <h3>🌟 Want a personal mentor?</h3>
+      <p>OSH Premier adds one-to-one sessions, daily planning and weekly tests, for every subject. Course fees paid in the last 60 days count towards Premier.</p>
+      <a class="btn" href="https://ourschoolhouse.in" target="_blank" rel="noopener">Know more</a>
+    </div>
+  </div>
+
+  <h2>Questions</h2>
+  <div class="faq">
+    <details><summary>Is this the official NIOS course?</summary><p>No. This is a preparation course by QUAD Academy by OurSchoolHouse. To get the NIOS certificate, register for the AI Assistant course on <a href="https://voc.nios.ac.in" target="_blank" rel="noopener">voc.nios.ac.in</a> and pass the NIOS exam. Our course helps you learn and practise; it also includes a step-by-step guide to NIOS registration.</p></details>
+    <details><summary>I have never coded. Can I do this?</summary><p>Yes. Lesson 1.0 shows you how to set up, and every lesson starts from zero. You type small bits of code in the Coding Lab and press Run. Errors are normal, and the lessons show you how to read them.</p></details>
+    <details><summary>Do I need a laptop?</summary><p>You can watch the lessons and do the quizzes on a phone. For coding practice a computer is easier, and the NIOS practical exam is done on a computer.</p></details>
+    <details><summary>What language is it in?</summary><p>English, with simple words and Indian examples. The NIOS exam for this course is in English.</p></details>
+    <details><summary>How long can I use it?</summary><p>12 months from the day you pay. You can renew after that.</p></details>
+    <details><summary>Can I share my login?</summary><p>No. The course is linked to the email you sign in and pay with: one payment is for one learner.</p></details>
+    <details><summary>What are the ⭐ Bonus parts?</summary><p>Short extras about the latest in AI, such as how chatbots work and AI in India. They are clearly marked as out of syllabus and are never in the quizzes or mock tests.</p></details>
+  </div>
+
+  <div class="note">QUAD Academy by OSH helps you prepare for NIOS. Your official NIOS certificate comes from NIOS after you register with NIOS and pass its exam. Our own certificate shows you completed our course. Exam details are from the official qualification file; NIOS may update them.</div>
+  <p style="text-align:center;margin-top:24px"><a class="btn ghost" href="../">📚 See all QUAD Academy courses</a></p>
+</main>
+
+<div class="sticky"><b>₹999</b><span class="small">12 months</span><div class="sp"></div><button class="btn sm" data-wait>🔔 Pre-register</button></div>
+<footer>© QUAD Academy by OurSchoolHouse · <a href="../">quadacademy.org/academy</a> · <a href="https://ourschoolhouse.in">ourschoolhouse.in</a></footer>
+<div class="toast" id="toast"></div>
+
+<script type="module">
+import { initializeApp } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-app.js";
+import { getAuth, GoogleAuthProvider, signInWithPopup } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-auth.js";
+import { getFirestore, doc, setDoc, serverTimestamp } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore.js";
+import { firebaseConfig } from "../firebase-config.js";
+const app = initializeApp(firebaseConfig), auth = getAuth(app), db = getFirestore(app);
+const toast = m => { const t=document.getElementById('toast'); t.textContent=m; t.style.display='block'; clearTimeout(t._h); t._h=setTimeout(()=>t.style.display='none',3600); };
+const COURSE = "nios-ai-assistant";
+document.addEventListener('click', async e => {
+  const b = e.target.closest('[data-wait]'); if (!b) return;
+  try{
+    const u = auth.currentUser || (await signInWithPopup(auth, new GoogleAuthProvider())).user;
+    await setDoc(doc(db,'waitlist', u.uid + '_' + COURSE), { uid:u.uid, email:u.email, name:u.displayName||'', course:COURSE, at:serverTimestamp() });
+    document.querySelectorAll('[data-wait]').forEach(x=>{ x.textContent='✓ You are on the list'; x.disabled=true; });
+    toast("Done! We'll email " + u.email + " when enrolment opens.");
+  }catch(err){ console.error(err); toast('Could not save. Please try again.'); }
+});
+</script>
+</body>
+</html>

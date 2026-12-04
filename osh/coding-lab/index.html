@@ -539,7 +539,7 @@ async function run(checkIt){if(running)return null;if(!py){$('#out').innerHTML='
 $('#runBtn').onclick=()=>run(false);$('#chkBtn').onclick=()=>run(true);
 
 // start where the learner left off (or ?unit=3 in the link)
-const hl=(location.hash.match(/^#L(\d)\.(\d)$/)||null);const q=new URLSearchParams(location.search).get('unit')||(hl?hl[1]:(location.hash.match(/^#(?:unit)?(free|\d)$/)||[])[1]);const last=hl?null:load('last',null);
+const hl=(location.hash.match(/^#L(\d|E)\.(\d+)$/)||null);const q=new URLSearchParams(location.search).get('unit')||(hl?(hl[1]==='E'?'6':hl[1]):(location.hash.match(/^#(?:unit)?(free|\d)$/)||[])[1]);const last=hl?null:load('last',null);
 const u0=q||(last?last[0]:'1');$('#unitSel').value=UNITS.some(u=>u[0]===u0)?u0:'1';fillTasks($('#unitSel').value);
 if(hl){const t=TASKS.find(x=>x.lesson===hl[1]+'.'+hl[2]);if(t){$('#taskSel').value=t.id;pick(t)}}
 if(!q&&last&&last[1]){const t=TASKS.find(x=>x.id===last[1]);if(t&&t.unit===$('#unitSel').value){$('#taskSel').value=t.id;pick(t)}}

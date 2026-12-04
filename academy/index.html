@@ -148,10 +148,11 @@ function card(c){
       <p>${c.blurb}</p>
       <div class="meta">${c.langs.map(l=>`<span class="tag">${l}</span>`).join('')}</div>
       <div class="row">
-        ${c.price ? `<div class="price">${rupees(c.price)} <small>one time</small></div>` : `<div class="status">Coming soon</div>`}
+        ${c.price ? `<div class="price">${rupees(c.price)} <small>${c.page?'for 12 months':'one time'}</small></div>` : `<div class="status">Coming soon</div>`}
         <div style="flex:1"></div>${action}
       </div>
       ${c.status==='soon' ? '<div class="status">Opening soon</div>' : ''}
+      ${c.page ? `<a class="btn ghost" href="${c.page}" style="margin-top:8px">See the course ›</a>` : ''}
     </div>`;
   return el;
 }
