@@ -83,3 +83,43 @@ if VJ.exists():
                      '<div class="vg">%s</div></div><!--/vids-->') % (len(v), cards)
             h = h.replace('<section class="pane on" id="p0">', '<section class="pane on" id="p0">' + block, 1)
         p.write_text(h)
+
+# practice pane: hide answers until submit + auto/self marking (idempotent: only transforms untouched panes)
+import html as _html
+PCSS = ('<style>.pq{margin:6px 0 16px}.pq textarea{width:100%;min-height:64px;font:18px/1.4 Rubik,sans-serif;padding:8px;border:2px solid #cfd8dc;border-radius:10px;box-sizing:border-box}'
+        '.pq button{font:600 16px Rubik,sans-serif;border:0;border-radius:18px;padding:6px 14px;margin:6px 6px 0 0;cursor:pointer}.pq .psub{background:#139fb3;color:#fff}.pq .py{background:#2e8b57;color:#fff}.pq .pn{background:#b5462b;color:#fff}'
+        '.pq .pres{font-size:17px;margin-top:6px}.pq .ok{color:#2e8b57;font-weight:700}.pq .no{color:#b5462b;font-weight:700}.pq .pans{background:#eef8f3;border-left:5px solid #2e8b57;padding:8px 10px;border-radius:8px;margin-top:6px;font-size:17px}'
+        '.pscore{position:sticky;top:0;z-index:5;background:#fff8e1;border:2px solid #f2b705;border-radius:12px;padding:8px 12px;margin:8px 0;font:600 18px Rubik,sans-serif}.pscore .preset{background:#123;color:#fff;border:0;border-radius:14px;padding:3px 10px;margin-left:6px;font-size:14px}</style>')
+def _box(ans_html):
+    plain = _html.unescape(re.sub(r'<[^>]+>', '', ans_html)).strip()
+    return ('<div class="pq" data-ans="%s"><textarea placeholder="Write your final answer here"></textarea><button class="psub">Submit</button>'
+            '<div class="pres"></div><div class="pans" hidden><b>Answer:</b> %s</div></div>') % (_html.escape(plain, quote=True), ans_html.strip())
+for n in range(1, 27):
+    p = pathlib.Path(OUT) / ('lesson-%02d.html' % n)
+    if not p.exists(): continue
+    h = p.read_text()
+    m = re.search(r'(<section class="pane" id="p4">)(.*?)(</section>)', h, re.S)
+    if not m or 'class="pq"' in m.group(2): continue
+    s = m.group(2)
+    # format A: per-question answer table
+    s, ka = re.subn(r'<table>\s*<colgroup>\s*<col style="width: 6%" />\s*<col style="width: 93%" />\s*</colgroup>\s*<tbody>\s*<tr class="odd">\s*<td><strong>✓</strong></td>\s*<td><strong>Answer:</strong>(.*?)</td>\s*</tr>\s*</tbody>\s*</table>',
+                    lambda mm: _box(mm.group(1)), s, flags=re.S)
+    s = re.sub(r'(?:<p>\s*(?:&nbsp;| | )?\s*</p>\s*){2,}', '', s)   # drop empty workout lines on screen
+    # format B: <ol> questions + one "Answers:" paragraph
+    kb = 0
+    mb = re.search(r'<ol type="1">(.*?)</ol>\s*<p><strong>(?:Answers:|Check values:)</strong>(.*?)</p>', s, re.S)
+    if mb:
+        txt = ' ' + mb.group(2); amap = {}; pos = 0; k = 1
+        while True:   # sequential "1) … 2) …" so that "(2, 1)" inside an answer is never read as a number
+            st = txt.find(' %d) ' % k, pos)
+            if st < 0: break
+            nx = txt.find(' %d) ' % (k + 1), st + 3)
+            amap[k] = txt[st + len(' %d) ' % k): nx if nx > 0 else len(txt)].strip(); pos = st + 1; k += 1
+        items = re.findall(r'<li>(.*?)</li>', mb.group(1), re.S)
+        lis = ''.join('<li>%s%s</li>' % (q, _box(amap.get(k + 1, '')) if amap.get(k + 1) else '') for k, q in enumerate(items))
+        kb = len(items)
+        s = s[:mb.start()] + '<ol type="1">' + lis + '</ol>' + s[mb.end():]
+    if ka or kb:
+        s = PCSS + s + '<script src="assets/practice.js" defer></script>'
+        h = h[:m.start()] + m.group(1) + s + m.group(3) + h[m.end():]
+        p.write_text(h)
