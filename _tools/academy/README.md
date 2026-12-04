@@ -1,0 +1,27 @@
+# QUAD Academy by OSH — NIOS Maths 211 build (for any Claude session)
+
+Live preview (hidden, noindex, not linked): https://quadacademy.org/academy/ and /academy/maths-211/
+Firebase project: quad-academy-by-osh (Google account quadacademy4@gmail.com), Firestore asia-south1, Google sign-in on.
+
+## Source material (owner shubharavi08@gmail.com Drive)
+- g211.tgz (id 1jnGdMh7QJmTmwhuhI5TsuEtBix3i4afn): OSH lesson .docx files, OSH numbering (NOT official numbering)
+- Lesson 6 docx id 1pIxD3X-1bYicqv-Qb8WymYeqFdajaKUS; Lesson 14 Quadrilaterals docx id 1nZJK9ceHrO8uY8TH0lVCsTyUaMHGE0t2
+- "OSH NIOS Maths 211 - The Complete Guide.pdf" id 1xR6JRO9qRR5ibLGyZ6gjhmtW2a_LGoqb (official 26-lesson order, past-paper analysis 2022–2026)
+- Build: put docx files in /home/claude/src/g211/211/, run `python3 build_all.py` (maps OSH files to official NIOS lesson numbers).
+
+## Official NIOS 211 = 26 lessons (nios.ac.in bifurcation). Mapping lives in build_all.py.
+
+## QC findings 4 Dec 2026 (fix before sale)
+1. Missing lessons to WRITE from official NIOS book + Complete Guide: 12 Concurrent Lines, 16 Angles in a Circle & Cyclic Quadrilateral, 17 Secants, Tangents, 18 Constructions, 23 Trig Ratios of Special Angles. (OSH "Circles" file partly covers 16/17.)
+2. Off-syllabus OSH files (keep only as optional "Extra practice", never as course lessons): Lesson22 TrigIdentities (compound/double angles = NIOS 311), Lesson23 TrigApplications (advanced heights & distances), Lesson25 FactorTheorem.
+3. Wrong answer keys: L7 AP Q9 key says B, correct is A (22). Lessons 19, 20, 21 keys need manual check (checker flags). L2 key reasoning text is messy ("x=5? No: ...").
+4. Garbled minus signs (U+2222 "∢") in source; builder converts to "−".
+5. Geometry lessons (10, 11, 13, 14, 15, 20) have NO diagrams — must add accurate figures.
+6. Lesson 24 Data Representation: sections 5–14 merged/thin — expand.
+7. Terminal exercises: verify EVERY NIOS terminal exercise question is solved in Section 6, against the official lesson PDF on nios.ac.in.
+
+## Product rules (Shubha, 4 Dec 2026)
+- Cover every terminal exercise; extra solved-problem videos; printable worksheets per lesson.
+- Maths Lab: after a learner completes a topic, they get ONE free lab practice access for that topic; more access is a paid extra.
+- Price ₹999 per subject, Pass Pack ₹3,999; course must not cheapen OSH Premier (60-day fee credit to Premier).
+- Large readable text, rich colourful design. Never ship a first draft; quality first.
