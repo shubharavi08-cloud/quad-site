@@ -907,50 +907,45 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 </tr>
 </tbody>
 </table>
-</section><section class="pane" id="p3"><h2 class="sec">Terminal Exercise — Complete Solutions</h2>
-<p><strong>T.E. Q1. AB and CD bisect each other at O. Prove: (a) ΔAOC ≅ ΔBOD (b) AC ∥ BD</strong></p>
-<p><strong>(a) In ΔAOC and ΔBOD:</strong></p>
+</section><section class="pane" id="p3"><h2 class="sec">NIOS Terminal Exercise — Every Question Solved</h2><p><strong>All 9 questions of the official NIOS Terminal Exercise (Lesson 11), with complete proofs.</strong> These are all “prove that” questions, and the NIOS book gives no answer key for them. Each proof below names the congruence rule it uses.</p>
+<p>Congruence rules: - <strong>SAS:</strong> two sides and the angle between them - <strong>ASA / AAS:</strong> two angles and a side - <strong>SSS:</strong> three sides - <strong>RHS:</strong> right angle, hypotenuse and one side - <strong>CPCT:</strong> once two triangles are congruent, their corresponding parts are equal</p>
+<h3 id="q1.-ab-and-cd-bisect-each-other-at-o-fig.-11.50.-prove-that-ca-bd.">Q1. AB and CD bisect each other at O (Fig. 11.50). Prove that CA = BD.</h3>
+<p>In ΔAOC and ΔBOD: - OA = OB (O is the midpoint of AB) - OC = OD (O is the midpoint of CD) - ∠AOC = ∠BOD (vertically opposite angles) - So ΔAOC ≅ ΔBOD (<strong>SAS</strong>), and <strong>CA = BD</strong> (CPCT).</p>
+<h3 id="q2.-in-δabc-the-median-ad-is-perpendicular-to-bc.-prove-that-the-triangle-is-isosceles.">Q2. In ΔABC, the median AD is perpendicular to BC. Prove that the triangle is isosceles.</h3>
+<p>In ΔABD and ΔACD: - BD = DC (AD is a median) - ∠ADB = ∠ADC = 90° (AD ⊥ BC) - AD = AD (common side) - So ΔABD ≅ ΔACD (<strong>SAS</strong>), and AB = AC (CPCT). <strong>ΔABC is isosceles.</strong></p>
+<h3 id="q3.-in-fig.-11.51-bc-ce-ab-de-b-60-and-d-90.-prove-that-δabc-δcde.">Q3. In Fig. 11.51, BC = CE, AB = DE, ∠B = 60° and ∠D = 90°. Prove that ΔABC ≅ ΔCDE.</h3>
 <blockquote>
-<p>AO = BO (AB bisected at O, given)</p>
-<p>CO = DO (CD bisected at O, given)</p>
-<p>∠AOC = ∠BOD (vertically opposite angles)</p>
-<p>∴ ΔAOC ≅ ΔBOD (by SAS) ✔</p>
+<p><strong>Note:</strong> the text prints “∠ACE = 30°”, but in the figure the 30° is marked at C beside side BC, which is ∠ACB. The proof below uses ∠ACB = 30°, as the figure shows.</p>
 </blockquote>
-<p><strong>(b) From (a): ∠OAC = ∠OBD (CPCT)</strong></p>
-<blockquote>
-<p>These are alternate interior angles for AC and BD with transversal AB.</p>
-<p>Since alternate interior angles are equal ⇒ AC ∥ BD ✔</p>
-</blockquote>
-<p><strong>T.E. Q2. Prove that the medians to the equal sides of an isosceles triangle are equal.</strong></p>
-<p><strong>Given: ΔABC with AB=AC. D is midpoint of AC, E is midpoint of AB. Prove BD=CE.</strong></p>
-<blockquote>
-<p>In ΔABD and ΔACE:</p>
-<p>AB = AC (given, isosceles)</p>
-<p>∠A = ∠A (common angle)</p>
-<p>AD = AE (halves of equal sides: D midpoint of AC, E midpoint of AB, AC=AB ⇒ AC/2=AB/2)</p>
-<p>∴ ΔABD ≅ ΔACE (by SAS)</p>
-<p>∴ BD = CE (CPCT) ✔</p>
-</blockquote>
-<p><strong>T.E. Q3. In ΔPQR, ∠Q = ∠R. S is any point on QR. Prove PS bisects ∠QPR only if S is the midpoint of QR.</strong></p>
-<p><strong>Solution sketch:</strong></p>
-<blockquote>
-<p>If ∠Q = ∠R, then PQ=PR (isosceles, converse).</p>
-<p>If PS bisects ∠QPR: ∠QPS = ∠RPS.</p>
-<p>In ΔPQS and ΔPRS: PQ=PR, ∠QPS=∠RPS, PS=PS.</p>
-<p>By SAS: ΔPQS ≅ ΔPRS ⇒ QS = RS (CPCT).</p>
-<p>So S is the midpoint of QR. ✔</p>
-<p>The converse is also true: if S is midpoint, by SSS the triangles are congruent and angles are equal.</p>
-</blockquote>
-<p><strong>T.E. Q4. In ΔABC and ΔDEF, AB=DE, ∠A=∠D, AC=DF. Prove BC=EF.</strong></p>
-<p><strong>Solution:</strong></p>
-<blockquote>
-<p>In ΔABC and ΔDEF:</p>
-<p>AB = DE (given)</p>
-<p>∠A = ∠D (given)</p>
-<p>AC = DF (given)</p>
-<p>∴ ΔABC ≅ ΔDEF (by SAS)</p>
-<p>∴ BC = EF (CPCT) ✔</p>
-</blockquote>
+<ul>
+<li>In ΔABC: ∠BAC = 180° − 60° − 30° = 90°. So both triangles are right-angled: at A and at D.</li>
+<li>Hypotenuse BC = hypotenuse CE (given)</li>
+<li>Side AB = side DE (given)</li>
+<li>So ΔABC ≅ ΔEDC (<strong>RHS</strong>), with A ↔︎ D, B ↔︎ E and C ↔︎ C. <strong>Proved.</strong></li>
+</ul>
+<h3 id="q4.-in-fig.-11.52-ab-pq-bc-qr-and-altitude-ad-altitude-ps.-prove-that-δabc-δpqr.">Q4. In Fig. 11.52, AB = PQ, BC = QR and altitude AD = altitude PS. Prove that ΔABC ≅ ΔPQR.</h3>
+<p>Step 1. In right triangles ΔABD and ΔPQS: - Hypotenuse AB = PQ and side AD = PS - So ΔABD ≅ ΔPQS (<strong>RHS</strong>), and ∠B = ∠Q (CPCT).</p>
+<p>Step 2. In ΔABC and ΔPQR: - AB = PQ, ∠B = ∠Q and BC = QR - So <strong>ΔABC ≅ ΔPQR (SAS)</strong>.</p>
+<h3 id="q5.-in-a-right-triangle-one-acute-angle-is-30.-prove-that-the-hypotenuse-is-twice-the-side-opposite-the-30-angle.">Q5. In a right triangle, one acute angle is 30°. Prove that the hypotenuse is twice the side opposite the 30° angle.</h3>
+<p>Let ΔABC have ∠B = 90° and ∠C = 30°, so ∠A = 60°. The side opposite 30° is AB.</p>
+<ul>
+<li>Extend AB to D so that BD = AB. Join CD.</li>
+<li>In ΔABC and ΔDBC: AB = DB, ∠ABC = ∠DBC = 90°, and BC is common. So ΔABC ≅ ΔDBC (<strong>SAS</strong>).</li>
+<li>From this, AC = DC and ∠D = ∠A = 60° (CPCT).</li>
+<li>In ΔACD, ∠A = ∠D = 60°, so ∠ACD = 60°. The triangle is equilateral.</li>
+<li>So AC = AD = AB + BD = 2AB. <strong>The hypotenuse is twice the side opposite 30°. Proved.</strong></li>
+</ul>
+<h3 id="q6.-ab-and-cd-intersect-at-o-where-o-is-the-midpoint-of-ab-and-ac-db.-prove-that-o-is-also-the-midpoint-of-cd.">Q6. AB and CD intersect at O, where O is the midpoint of AB and AC ∥ DB. Prove that O is also the midpoint of CD.</h3>
+<p>In ΔAOC and ΔBOD: - OA = OB (given) - ∠AOC = ∠BOD (vertically opposite angles) - ∠OAC = ∠OBD (alternate angles, since AC ∥ DB) - So ΔAOC ≅ ΔBOD (<strong>ASA</strong>), and OC = OD (CPCT). <strong>O is the midpoint of CD.</strong></p>
+<h3 id="q7.-in-quadrilateral-abcd-ab-is-the-longest-side-and-dc-the-shortest.-prove-that-c-a-and-d-b.">Q7. In quadrilateral ABCD, AB is the longest side and DC the shortest. Prove that ∠C &gt; ∠A and ∠D &gt; ∠B.</h3>
+<p>Rule used: in a triangle, the longer side has the larger angle opposite it.</p>
+<p>To show ∠C &gt; ∠A, join AC. - In ΔABC, AB &gt; BC, so ∠BCA &gt; ∠BAC …(1) - In ΔACD, AD &gt; DC, so ∠DCA &gt; ∠DAC …(2) - Add (1) and (2): ∠BCA + ∠DCA &gt; ∠BAC + ∠DAC. That is, <strong>∠C &gt; ∠A</strong>.</p>
+<p>To show ∠D &gt; ∠B, join BD. - In ΔABD, AB &gt; AD, so ∠ADB &gt; ∠ABD …(3) - In ΔBCD, BC &gt; DC, so ∠BDC &gt; ∠DBC …(4) - Add (3) and (4): <strong>∠D &gt; ∠B</strong>. Proved.</p>
+<h3 id="q8.-abc-is-isosceles-with-ab-ac-and-ad-is-the-altitude-to-bc.-prove-that-bd-dc.">Q8. ABC is isosceles with AB = AC, and AD is the altitude to BC. Prove that BD = DC.</h3>
+<p>In right triangles ΔABD and ΔACD: - Hypotenuse AB = AC (given) - AD = AD (common side) - ∠ADB = ∠ADC = 90° - So ΔABD ≅ ΔACD (<strong>RHS</strong>), and <strong>BD = DC</strong> (CPCT).</p>
+<h3 id="q9.-prove-that-the-medians-to-the-equal-sides-of-an-isosceles-triangle-are-equal.">Q9. Prove that the medians to the equal sides of an isosceles triangle are equal.</h3>
+<p>Let AB = AC. Let D be the midpoint of AB and E the midpoint of AC. The medians are CD and BE.</p>
+<p>In ΔDBC and ΔECB: - BD = ½AB = ½AC = CE - ∠DBC = ∠ECB (the angles opposite the equal sides AB and AC are equal) - BC = CB (common side) - So ΔDBC ≅ ΔECB (<strong>SAS</strong>), and <strong>CD = BE</strong> (CPCT). Proved.</p>
 <h2 class="sec">Intext Exercises — Nios Textbook Solutions</h2>
 <p><strong>Check Your Progress 11.1 — Identifying Congruence Criteria</strong></p>
 <p><strong>Q1. State the criterion (SSS/SAS/ASA/AAS/RHS) for each:</strong></p>
@@ -1492,6 +1487,50 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 </tr>
 </tbody>
 </table>
+<h2 class="sec">Extra Solved Questions</h2>
+<p><strong>T.E. Q1. AB and CD bisect each other at O. Prove: (a) ΔAOC ≅ ΔBOD (b) AC ∥ BD</strong></p>
+<p><strong>(a) In ΔAOC and ΔBOD:</strong></p>
+<blockquote>
+<p>AO = BO (AB bisected at O, given)</p>
+<p>CO = DO (CD bisected at O, given)</p>
+<p>∠AOC = ∠BOD (vertically opposite angles)</p>
+<p>∴ ΔAOC ≅ ΔBOD (by SAS) ✔</p>
+</blockquote>
+<p><strong>(b) From (a): ∠OAC = ∠OBD (CPCT)</strong></p>
+<blockquote>
+<p>These are alternate interior angles for AC and BD with transversal AB.</p>
+<p>Since alternate interior angles are equal ⇒ AC ∥ BD ✔</p>
+</blockquote>
+<p><strong>T.E. Q2. Prove that the medians to the equal sides of an isosceles triangle are equal.</strong></p>
+<p><strong>Given: ΔABC with AB=AC. D is midpoint of AC, E is midpoint of AB. Prove BD=CE.</strong></p>
+<blockquote>
+<p>In ΔABD and ΔACE:</p>
+<p>AB = AC (given, isosceles)</p>
+<p>∠A = ∠A (common angle)</p>
+<p>AD = AE (halves of equal sides: D midpoint of AC, E midpoint of AB, AC=AB ⇒ AC/2=AB/2)</p>
+<p>∴ ΔABD ≅ ΔACE (by SAS)</p>
+<p>∴ BD = CE (CPCT) ✔</p>
+</blockquote>
+<p><strong>T.E. Q3. In ΔPQR, ∠Q = ∠R. S is any point on QR. Prove PS bisects ∠QPR only if S is the midpoint of QR.</strong></p>
+<p><strong>Solution sketch:</strong></p>
+<blockquote>
+<p>If ∠Q = ∠R, then PQ=PR (isosceles, converse).</p>
+<p>If PS bisects ∠QPR: ∠QPS = ∠RPS.</p>
+<p>In ΔPQS and ΔPRS: PQ=PR, ∠QPS=∠RPS, PS=PS.</p>
+<p>By SAS: ΔPQS ≅ ΔPRS ⇒ QS = RS (CPCT).</p>
+<p>So S is the midpoint of QR. ✔</p>
+<p>The converse is also true: if S is midpoint, by SSS the triangles are congruent and angles are equal.</p>
+</blockquote>
+<p><strong>T.E. Q4. In ΔABC and ΔDEF, AB=DE, ∠A=∠D, AC=DF. Prove BC=EF.</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>In ΔABC and ΔDEF:</p>
+<p>AB = DE (given)</p>
+<p>∠A = ∠D (given)</p>
+<p>AC = DF (given)</p>
+<p>∴ ΔABC ≅ ΔDEF (by SAS)</p>
+<p>∴ BC = EF (CPCT) ✔</p>
+</blockquote>
 <h2 class="sec">Short Answer</h2>
 <p><strong>A. 1-Mark Questions</strong></p>
 <ol start="38" type="1">
