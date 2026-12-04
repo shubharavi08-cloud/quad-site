@@ -11,35 +11,45 @@
   "module": "Module 1 · Algebra",
   "status": "built",
   "quiz": 10,
-  "issues": []
+  "issues": [
+   "terminal exercise NOT yet matched to official NIOS"
+  ]
  },
  "3": {
   "title": "Algebraic Expressions and Polynomials",
   "module": "Module 1 · Algebra",
   "status": "built",
   "quiz": 10,
-  "issues": []
+  "issues": [
+   "terminal exercise NOT yet matched to official NIOS"
+  ]
  },
  "4": {
   "title": "Special Products and Factorisation",
   "module": "Module 1 · Algebra",
   "status": "built",
   "quiz": 10,
-  "issues": []
+  "issues": [
+   "terminal exercise NOT yet matched to official NIOS"
+  ]
  },
  "5": {
   "title": "Linear Equations",
   "module": "Module 1 · Algebra",
   "status": "built",
   "quiz": 10,
-  "issues": []
+  "issues": [
+   "terminal exercise NOT yet matched to official NIOS"
+  ]
  },
  "6": {
   "title": "Quadratic Equations",
   "module": "Module 1 · Algebra",
   "status": "built",
   "quiz": 10,
-  "issues": []
+  "issues": [
+   "terminal exercise NOT yet matched to official NIOS"
+  ]
  },
  "7": {
   "title": "Arithmetic Progressions",
@@ -53,28 +63,36 @@
   "module": "Module 2 · Commercial Mathematics",
   "status": "built",
   "quiz": 10,
-  "issues": []
+  "issues": [
+   "terminal exercise NOT yet matched to official NIOS"
+  ]
  },
  "9": {
   "title": "Instalment Buying",
   "module": "Module 2 · Commercial Mathematics",
   "status": "built",
   "quiz": 10,
-  "issues": []
+  "issues": [
+   "terminal exercise NOT yet matched to official NIOS"
+  ]
  },
  "10": {
   "title": "Lines and Angles",
   "module": "Module 3 · Geometry",
   "status": "built",
   "quiz": 10,
-  "issues": []
+  "issues": [
+   "terminal exercise NOT yet matched to official NIOS"
+  ]
  },
  "11": {
   "title": "Congruence of Triangles",
   "module": "Module 3 · Geometry",
   "status": "built",
   "quiz": 10,
-  "issues": []
+  "issues": [
+   "terminal exercise NOT yet matched to official NIOS"
+  ]
  },
  "12": {
   "title": "Concurrent Lines",
@@ -86,21 +104,27 @@
   "module": "Module 3 · Geometry",
   "status": "built",
   "quiz": 10,
-  "issues": []
+  "issues": [
+   "terminal exercise NOT yet matched to official NIOS"
+  ]
  },
  "14": {
   "title": "Similarity of Triangles",
   "module": "Module 3 · Geometry",
   "status": "built",
   "quiz": 10,
-  "issues": []
+  "issues": [
+   "terminal exercise NOT yet matched to official NIOS"
+  ]
  },
  "15": {
   "title": "Circles",
   "module": "Module 3 · Geometry",
   "status": "built",
   "quiz": 10,
-  "issues": []
+  "issues": [
+   "terminal exercise NOT yet matched to official NIOS"
+  ]
  },
  "16": {
   "title": "Angles in a Circle and Cyclic Quadrilateral",
@@ -123,7 +147,8 @@
   "status": "built",
   "quiz": 10,
   "issues": [
-   "Q9: key 'A — y=(4+2' does not match option text '3'"
+   "Q9: key 'A — y=(4+2' does not match option text '3'",
+   "terminal exercise NOT yet matched to official NIOS"
   ]
  },
  "20": {
@@ -136,7 +161,8 @@
    "Q3: key 'B — 120/360' does not match option text '12π'",
    "Q4: key 'B — π(100-64' does not match option text '36π'",
    "Q7: key 'A — 1/4' does not match option text '22'",
-   "Q8: key 'A — 22/7' does not match option text '77'"
+   "Q8: key 'A — 22/7' does not match option text '77'",
+   "terminal exercise NOT yet matched to official NIOS"
   ]
  },
  "21": {
@@ -145,7 +171,8 @@
   "status": "built",
   "quiz": 10,
   "issues": [
-   "Q10: key 'B — r² becomes 4r²' does not match option text '4×'"
+   "Q10: key 'B — r² becomes 4r²' does not match option text '4×'",
+   "terminal exercise NOT yet matched to official NIOS"
   ]
  },
  "22": {
@@ -153,7 +180,9 @@
   "module": "Module 5 · Trigonometry",
   "status": "built",
   "quiz": 10,
-  "issues": []
+  "issues": [
+   "terminal exercise NOT yet matched to official NIOS"
+  ]
  },
  "23": {
   "title": "Trigonometric Ratios of Some Special Angles",
@@ -166,7 +195,8 @@
   "status": "built",
   "quiz": 0,
   "issues": [
-   "missing sections [5, 6, 7, 8, 9, 10, 11, 12, 13, 14]"
+   "missing sections [5, 6, 7, 8, 9, 10, 11, 12, 13, 14]",
+   "terminal exercise NOT yet matched to official NIOS"
   ]
  },
  "25": {
@@ -174,13 +204,17 @@
   "module": "Module 6 · Statistics",
   "status": "built",
   "quiz": 10,
-  "issues": []
+  "issues": [
+   "terminal exercise NOT yet matched to official NIOS"
+  ]
  },
  "26": {
   "title": "Introduction to Probability",
   "module": "Module 6 · Statistics",
   "status": "built",
   "quiz": 10,
-  "issues": []
+  "issues": [
+   "terminal exercise NOT yet matched to official NIOS"
+  ]
  }
 }

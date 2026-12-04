@@ -18,8 +18,8 @@ TABS = [  # (tab label, emoji, section numbers)
   ("Start here", "🌟", [0]),
   ("Learn", "📘", [1, 2, 3]),
   ("Examples", "✍️", [4]),
-  ("Textbook answers", "📗", [5, 6]),
-  ("Practice", "🏋️", [7, 9, 10]),
+  ("NIOS exercises", "📗", [6, 5]),
+  ("Practice", "🏋️", [7, 16, 9, 10]),
   ("Quiz", "🎯", ["quiz"]),
   ("Revise", "⚡", [11, 12]),
   ("Tests", "📝", [13, 14]),
@@ -75,6 +75,13 @@ def build(docx, lesson_no, title, module, out_dir):
     issues = [i for i in issues if not any(i.startswith(f'Q{q}:') for q in fx)]
     missing = [n for n in range(1, 15) if n not in parts]
     if missing: issues.append(f"missing sections {missing}")
+    term = pathlib.Path('/home/claude/quad-site/_tools/academy/terminal') / f'lesson-{lesson_no:02d}.md'
+    if term.exists():  # official NIOS terminal exercise, fully solved, replaces old Section 6
+        old6 = parts.get(6)
+        parts[6] = ("NIOS Terminal Exercise — Every Question Solved", subprocess.run(["pandoc", str(term), "-t", "html5", "--wrap=none"], capture_output=True, text=True, check=True).stdout)
+        if old6: parts[16] = ("Extra Solved Questions", old6[1])
+    else:
+        issues.append("terminal exercise NOT yet matched to official NIOS")
     tabs = []
     for label, em, nums in TABS:
         if nums == ["quiz"]:

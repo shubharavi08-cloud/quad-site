@@ -31,3 +31,9 @@ Firebase project: quad-academy-by-osh (Google account quadacademy4@gmail.com), F
 - Checked correct: L1, L3, L8, L9, L10, L11, L15, L19, L20, L21, L22, L25, L26 (checker flags on 19/20/21 are false positives).
 - Still to verify against official NIOS syllabus: L3 quiz includes remainder/factor theorem; L19 includes slope/area of triangle; L25 empirical mode relation.
 - L24 has no quiz yet (source thin).
+
+## Terminal exercises (session 3, 4 Dec)
+- FINDING: OSH "Section 6 Terminal Exercise" questions are NOT the NIOS terminal exercises (L7: 6 OSH questions vs 15 official). Every lesson needs the official ones solved.
+- Method: official chapter PDFs https://nios.ac.in/media/documents/SecMathcour/Eng/Chapter-N.pdf. nios.ac.in is blocked for shell/WebFetch; open in the built-in browser, load pdf.js from cdn.jsdelivr.net, render pages to canvas and READ AS IMAGES (pdf text scrambles fractions). TE page numbers: L1 p30–33 (answers p36–37), L2 TE@31 ANS@36, L3 TE@20 ANS@24, L4 TE@33 ANS@39, L5 TE@27 ANS@30, L6 TE@12 ANS@13.
+- Solutions go in _tools/academy/terminal/lesson-NN.md; builder puts them first in the "NIOS exercises" tab and moves old OSH Section 6 into Practice as "Extra Solved Questions".
+- DONE: L1 (15 Q), L7 (15 Q). NIOS misprints noted for learners: L7 Q13 (−112 not −12), L1 Q8 key repeats S / omits P.
