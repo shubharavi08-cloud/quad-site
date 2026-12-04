@@ -75,7 +75,7 @@ if VJ.exists():
         h = re.sub(r'<div class="vids">.*?</div><!--/vids-->', '', p.read_text(), flags=re.S)
         v = vids.get(str(n))
         if v:
-            cards = ''.join('<a class="vcard" href="https://www.youtube.com/watch?v=%s" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/%s/hqdefault.jpg" alt="" loading="lazy"><span class="play">▶</span><span class="vt">%s</span></a>' % (i, i, t) for i, t in v)
+            cards = ''.join('<button class="vcard" onclick="this.outerHTML=\'<iframe src=&quot;https://www.youtube-nocookie.com/embed/%s?autoplay=1&amp;rel=0&amp;modestbranding=1&amp;playsinline=1&quot; allow=&quot;autoplay; encrypted-media; fullscreen; picture-in-picture&quot; allowfullscreen></iframe>\'"><img src="https://i.ytimg.com/vi/%s/hqdefault.jpg" alt="" loading="lazy"><span class="play">▶</span><span class="vt">%s</span></button>' % (i, i, t) for i, t in v)
             block = ('<div class="vids"><h2 class="sec">🎬 Watch the lesson (%d videos)</h2><style>.vids .vg{display:grid;gap:12px;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));margin:8px 0 18px}'
                      '.vcard{display:block;text-decoration:none;position:relative;border:0;padding:0;border-radius:14px;overflow:hidden;background:#000;cursor:pointer;text-align:left}.vcard img{width:100%%;display:block;aspect-ratio:16/9;object-fit:cover;opacity:.9}'
                      '.vcard .play{position:absolute;top:35%%;left:50%%;transform:translate(-50%%,-50%%);background:#e0332f;color:#fff;border-radius:12px;padding:6px 16px;font-size:22px}'
