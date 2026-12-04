@@ -86,9 +86,7 @@
   "module": "Module 3 · Geometry",
   "status": "built",
   "quiz": 10,
-  "issues": [
-   "terminal exercise NOT yet matched to official NIOS"
-  ]
+  "issues": []
  },
  "14": {
   "title": "Similarity of Triangles",
