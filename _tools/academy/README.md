@@ -45,3 +45,4 @@ Firebase project: quad-academy-by-osh (Google account quadacademy4@gmail.com), F
 - L12 Concurrent Lines WRITTEN 4 Dec from official NIOS Chapter-12 (source: _tools/academy/written/l12/lesson12.md + figs.py → docx in /home/claude/src/g211/211/). All numbers checked; 5 accurate diagrams; phone render tested. build_all.py now also updates the course index.
 - L24 sections 5–14 WRITTEN 4 Dec (official intext CYP 24.1–24.5 solved; NIOS key errors: CYP24.2 Q5 counts 230–250=6, 270–290=1, total 28; CYP24.3 Q2 146 not 140). Pie chart/ogive marked extra. Source _tools/academy/written/l24/.
 - L16 Angles in a Circle WRITTEN 4 Dec (official CYP 16.1–16.2 + TE solved; NIOS key correct). Source _tools/academy/written/l16/.
+- L17 Secants & Tangents WRITTEN 4 Dec. NIOS issues: CYP17.2 Q1 4.3→4.5; TE Q4 figure 30° vs lengths; TE Q6 misprint ∠ABC→∠BAC.

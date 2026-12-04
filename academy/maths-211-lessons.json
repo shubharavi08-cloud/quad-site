@@ -114,7 +114,9 @@
  "17": {
   "title": "Secants, Tangents and their Properties",
   "module": "Module 3 · Geometry",
-  "status": "to write"
+  "status": "built",
+  "quiz": 10,
+  "issues": []
  },
  "18": {
   "title": "Constructions",

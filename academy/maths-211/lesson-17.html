@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Lesson 17: Secants, Tangents and their Properties · NIOS Maths 211 · QUAD Academy</title>
+<meta name="theme-color" content="#0f3b40">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;700;800;900&family=Gochi+Hand&display=swap" rel="stylesheet">
+<style>
+:root{--wall:#f7f2e7;--ink:#0f3b40;--ink2:#4d6466;--yellow:#ffd21f;--teal:#139fb3;--coral:#ff6b4f;--green:#2f9b5c;--board:#14231d;--line:#e3d9c4}
+*{box-sizing:border-box}
+body{margin:0;background:var(--wall);color:var(--ink);font:18px/1.6 Rubik,system-ui,sans-serif}
+.top{display:flex;align-items:center;gap:10px;padding:8px 14px;background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:6}
+.top img{height:36px;border-radius:8px}.top a{text-decoration:none;color:var(--ink);font-weight:700;font-size:16px}
+.top .sp{flex:1}.prog{font-size:14px;font-weight:700;color:var(--green)}
+.hero{background:radial-gradient(120% 90% at 85% 0%,#1f4a3c,var(--board) 65%);color:#f4efe2;padding:22px 16px 20px}
+.hero .k{font-family:"Gochi Hand",cursive;color:var(--yellow);font-size:21px}
+.hero h1{margin:2px 0 6px;font:900 clamp(26px,5.5vw,40px)/1.1 Rubik}
+.hero .m{font-size:16px;opacity:.85}
+.tabs{display:flex;gap:6px;overflow-x:auto;padding:10px 12px;background:#fff;border-bottom:1px solid var(--line);position:sticky;top:53px;z-index:5;scrollbar-width:none}
+.tab{flex:none;border:1.5px solid var(--line);background:#fff;border-radius:99px;padding:7px 14px;font:700 16px Rubik;color:var(--ink);cursor:pointer}
+.tab.on{background:var(--yellow);border-color:#e0b800}
+main{max-width:860px;margin:0 auto;padding:14px 14px 90px}
+.pane{display:none}.pane.on{display:block}
+h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;border-left:6px solid var(--teal);border-radius:8px}
+.pane p{margin:10px 0}
+.pane table{width:100%;border-collapse:collapse;margin:12px 0;background:#fff;border-radius:12px;overflow:hidden;display:block;overflow-x:auto;font-size:17px}
+.pane td,.pane th{border:1px solid var(--line);padding:8px 10px;vertical-align:top}
+.pane th,.pane thead td{background:#eaf6f8;font-weight:700}
+.pane table:has(td:only-child) td{background:#fffbe6;border-color:#f0d97a}
+.pane img{max-width:100%;height:auto}
+.pane strong{color:#0a2e33}
+.qcard{background:#fff;border:1px solid var(--line);border-radius:16px;padding:14px;margin:12px 0;box-shadow:0 4px 12px #0f3b400f}
+.qcard .qn{font-size:14px;font-weight:700;color:var(--teal)}
+.qcard .qt{font-size:19px;font-weight:600;margin:4px 0 10px}
+.opt{display:block;width:100%;text-align:left;border:1.5px solid var(--line);background:#fff;border-radius:12px;padding:10px 12px;margin:6px 0;font:500 18px Rubik;color:var(--ink);cursor:pointer}
+.opt b{display:inline-block;width:28px;color:var(--teal)}
+.opt.right{background:#e6f6ec;border-color:var(--green)}.opt.wrong{background:#ffecea;border-color:var(--coral)}
+.why{display:none;font-size:16px;background:#f3f8f6;border-radius:10px;padding:8px 12px;margin-top:8px}
+.score{position:sticky;bottom:10px;background:var(--ink);color:#fff;border-radius:14px;padding:10px 16px;font-weight:700;font-size:18px;display:flex;gap:10px;align-items:center;justify-content:space-between}
+.btn{border:0;border-radius:10px;padding:8px 14px;font:700 16px Rubik;cursor:pointer;background:var(--yellow);color:#2a1d05}
+.done{margin:26px 0;text-align:center}
+</style>
+</head>
+<body>
+<header class="top">
+  <img src="../../../quad_logo.jpg" alt="QUAD"><a href="./">← Maths 211</a>
+  <div class="sp"></div><span class="prog" id="prog"></span>
+</header>
+<section class="hero">
+  <div class="k">NIOS Maths 211 · Lesson 17</div>
+  <h1>Secants, Tangents and their Properties</h1>
+  <div class="m">Module 3 · Geometry</div>
+</section>
+<nav class="tabs"><button class="tab on" data-t="0">🌟 Start here</button><button class="tab" data-t="1">📘 Learn</button><button class="tab" data-t="2">✍️ Examples</button><button class="tab" data-t="3">📗 NIOS exercises</button><button class="tab" data-t="4">🏋️ Practice</button><button class="tab" data-t="5">🎯 Quiz</button><button class="tab" data-t="6">⚡ Revise</button><button class="tab" data-t="7">📝 Tests</button></nav>
+<main>
+<section class="pane on" id="p0"><h2 class="sec">Before you begin</h2><p>NIOS Secondary Course</p>
+<p><strong>MATHEMATICS (211)</strong></p>
+<p><strong>Study Guide &amp; Practice Workbook</strong></p>
+<p><strong>LESSON 17 · SECANTS, TANGENTS AND THEIR PROPERTIES</strong> — Module III · Geometry</p>
+<p><strong>🌟 BEFORE YOU BEGIN — A Gentle Guide for Homeschool Learners</strong></p>
+<p>Roll a bicycle wheel on a flat road. The road touches the wheel at just one point, and at that point the spoke straight down is at exactly 90° to the road. The road is a <strong>tangent</strong>. A line that cuts right through the wheel is a <strong>secant</strong>. This lesson gives five neat facts about these lines. Each one turns into a quick calculation.</p>
+<p><strong>Words in this lesson</strong></p>
+<table>
+<colgroup>
+<col style="width: 50%" />
+<col style="width: 50%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th><strong>Word</strong></th>
+<th><strong>Meaning</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Secant</td>
+<td>A line that cuts a circle at <strong>two</strong> points</td>
+</tr>
+<tr class="even">
+<td>Tangent</td>
+<td>A line that touches a circle at exactly <strong>one</strong> point</td>
+</tr>
+<tr class="odd">
+<td>Point of contact</td>
+<td>The point where a tangent touches the circle</td>
+</tr>
+<tr class="even">
+<td>Length of a tangent</td>
+<td>The distance from an outside point P to the point of contact T</td>
+</tr>
+<tr class="odd">
+<td>Alternate segment</td>
+<td>For a tangent and a chord at P, the segment on the <em>other</em> side of the chord</td>
+</tr>
+</tbody>
+</table>
+</section><section class="pane" id="p1"><h2 class="sec">Lesson Overview</h2>
+<p><strong>What you will learn</strong></p>
+<ul>
+<li>The difference between a secant and a tangent; a tangent is the limiting position of a secant.</li>
+<li>A tangent is perpendicular to the radius at the point of contact.</li>
+<li>The two tangents from an outside point are equal.</li>
+<li>For chords meeting at P (inside or outside the circle): <strong>PA × PB = PC × PD</strong>.</li>
+<li>For a secant PAB and a tangent PT: <strong>PA × PB = PT²</strong>.</li>
+<li><strong>Alternate segment theorem</strong>, and its converse.</li>
+</ul>
+<h2 class="sec">Key Concepts Summary</h2>
+<table>
+<colgroup>
+<col style="width: 50%" />
+<col style="width: 50%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th><strong>Result</strong></th>
+<th><strong>Formula / statement</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Tangent ⊥ radius</td>
+<td>OT ⊥ PT at the point of contact T</td>
+</tr>
+<tr class="even">
+<td>Equal tangents</td>
+<td>PT = PT′ from the same outside point P; OP bisects ∠TPT′</td>
+</tr>
+<tr class="odd">
+<td>Number of tangents</td>
+<td>From an outside point: 2. From a point on the circle: 1. From an inside point: 0</td>
+</tr>
+<tr class="even">
+<td>Intersecting chords</td>
+<td>PA × PB = PC × PD (P inside or outside)</td>
+</tr>
+<tr class="odd">
+<td>Secant–tangent</td>
+<td>PA × PB = PT²</td>
+</tr>
+<tr class="even">
+<td>Alternate segment</td>
+<td>∠(tangent, chord) = the angle in the alternate segment</td>
+</tr>
+<tr class="odd">
+<td>Converse</td>
+<td>If a line through the end of a chord makes such equal angles, the line is a tangent</td>
+</tr>
+<tr class="even">
+<td>Useful</td>
+<td>Tangent length PT = √(OP² − r²)</td>
+</tr>
+</tbody>
+</table>
+<h2 class="sec">Concept Explanation (Step-By-Step)</h2>
+<p><strong>3.1 Secant and tangent</strong></p>
+<p>A secant cuts the circle at two points A and B. Turn the secant slowly about A: B slides along the circle towards A. When B reaches A, the two points coincide and the secant has become a <strong>tangent</strong>.</p>
+<p><strong>3.2 Tangent is perpendicular to the radius; two tangents are equal</strong></p>
+<p><img src="img/l17/rId20.png" style="width:4.94in;height:4.17333in" alt="Tangent is perpendicular to the radius, and the two tangents from P are equal" /></p>
+<p>Tangent is perpendicular to the radius, and the two tangents from P are equal</p>
+<ul>
+<li>∠OTP = 90°, so in right ΔOTP: <strong>PT² = OP² − r²</strong>.</li>
+<li>ΔOTP ≅ ΔOT′P (RHS: OT = OT′, OP is common, and both have a right angle). So <strong>PT = PT′</strong>, and ∠TPO = ∠T′PO.</li>
+</ul>
+<p><strong>3.3 Chords that meet inside the circle</strong></p>
+<p><img src="img/l17/rId23.png" style="width:3.96667in;height:4.09333in" alt="Chords meeting inside: PA×PB = PC×PD" /></p>
+<p>Chords meeting inside: PA×PB = PC×PD</p>
+<p>ΔPAC ~ ΔPDB (vertically opposite angles, and angles in the same segment). So PA/PD = PC/PB, which gives <strong>PA × PB = PC × PD</strong>.</p>
+<p><strong>3.4 Secants meeting outside, and the secant–tangent result</strong></p>
+<p><img src="img/l17/rId26.png" style="width:4.94in;height:3.94in" alt="Secant and tangent from P: PA×PB = PT²" /></p>
+<p>Secant and tangent from P: PA×PB = PT²</p>
+<p>When the chords BA and DC are extended to meet at an outside point P, it is still true that <strong>PA × PB = PC × PD</strong>. When one secant becomes a tangent, C and D both become T, so <strong>PA × PB = PT²</strong>.</p>
+<p><strong>3.5 Alternate segment theorem</strong></p>
+<p><img src="img/l17/rId29.png" style="width:4.34667in;height:4.24667in" alt="Alternate segment theorem" /></p>
+<p>Alternate segment theorem</p>
+<p>XY touches the circle at P, and PQ is a chord. The angle between the tangent and the chord, ∠QPY, equals ∠PRQ, the angle in the <strong>alternate segment</strong>. In the same way, ∠QPX equals the angle in the other segment.</p>
+</section><section class="pane" id="p2"><h2 class="sec">Worked Examples (12 Fully Solved)</h2>
+<p><strong>Example 1.</strong> OP = 5 cm and the radius is 3 cm. Find the tangent length PT.</p>
+<blockquote>
+<p>PT = √(25 − 9) = <strong>4 cm</strong>.</p>
+</blockquote>
+<p><strong>Example 2.</strong> OP = 13 cm and PT = 12 cm. Find the radius.</p>
+<blockquote>
+<p>r = √(169 − 144) = <strong>5 cm</strong>.</p>
+</blockquote>
+<p><strong>Example 3.</strong> Chords AB and CD meet at P inside, with PA = 3, PB = 8 and PC = 4. Find PD.</p>
+<blockquote>
+<p>3 × 8 = 4 × PD → PD = <strong>6 cm</strong>.</p>
+</blockquote>
+<p><strong>Example 4.</strong> Chords BA and DC meet at P outside, with PA = 4, PB = 10 and CD = 3. Let PC = x.</p>
+<blockquote>
+<p>PD = x + 3, so 4 × 10 = x(x + 3) → x² + 3x − 40 = 0 → (x + 8)(x − 5) = 0 → <strong>PC = 5 cm</strong>.</p>
+</blockquote>
+<p><strong>Example 5.</strong> A secant PAB has PA = 4 cm and AB = 5 cm. Find the tangent PT.</p>
+<blockquote>
+<p>PB = 9, so PT² = 4 × 9 = 36 → <strong>PT = 6 cm</strong>.</p>
+</blockquote>
+<p><strong>Example 6.</strong> PT = 8 cm and PA = 4 cm on a secant PAB. Find AB.</p>
+<blockquote>
+<p>PB = 64/4 = 16 cm → AB = 16 − 4 = <strong>12 cm</strong>.</p>
+</blockquote>
+<p><strong>Example 7.</strong> The tangent at P makes ∠QPY = 65° with chord PQ. Find the angle PQ makes at R on the major arc.</p>
+<blockquote>
+<p>∠PRQ = ∠QPY = <strong>65°</strong> (alternate segment).</p>
+</blockquote>
+<p><strong>Example 8.</strong> XY touches the circle at A, AB is a diameter and ∠BAP = 40° (P on the circle). Find ∠BPY and ∠APX, where Y is on the side of B.</p>
+<blockquote>
+<p>∠BPY = ∠BAP = 40° (alternate segment). ∠APB = 90° (semicircle). Angles on the line at P: ∠APX = 180° − 40° − 90° = <strong>50°</strong>.</p>
+</blockquote>
+<p><strong>Example 9.</strong> The incircle of ΔPQR touches PQ at X, QR at Y and RP at Z. PX = 2.5 cm, RZ = 3.5 cm and the perimeter is 18 cm. Find QY.</p>
+<blockquote>
+<p>Equal tangents: PZ = 2.5, RY = 3.5, QX = QY = y. Perimeter = 2(2.5 + 3.5 + y) = 18 → <strong>y = 3 cm</strong>.</p>
+</blockquote>
+<p><strong>Example 10.</strong> Two tangents from P make ∠TPT′ = 70°. Find ∠TOT′.</p>
+<blockquote>
+<p>In quadrilateral OTPT′, two angles are 90°. So ∠TOT′ = 360° − 180° − 70° = <strong>110°</strong>.</p>
+</blockquote>
+<p><strong>Example 11.</strong> ABC is isosceles (AB = AC) and XY touches the circumcircle at A. Show that XY ∥ BC.</p>
+<blockquote>
+<p>∠B = ∠C (equal sides). By the alternate segment theorem, ∠YAC = ∠B. So ∠YAC = ∠C. These are alternate angles, so <strong>XY ∥ BC</strong>.</p>
+</blockquote>
+<p><strong>Example 12.</strong> The tangent PT = 2√7 cm and OP = 8 cm. Find the radius.</p>
+<blockquote>
+<p>r² = 64 − 28 = 36 → <strong>r = 6 cm</strong>.</p>
+</blockquote>
+</section><section class="pane" id="p3"><h2 class="sec">NIOS Terminal Exercise — Every Question Solved</h2><p><strong>All 10 questions of the official NIOS Terminal Exercise (Lesson 17), solved step by step.</strong> Every answer was checked by calculation. Two questions have problems in the book, and both are marked: in Q4 the figure doesn’t match the lengths given, and Q6 has a misprint.</p>
+<h3 id="q1.-differentiate-between-a-secant-and-a-tangent-with-a-figure.">Q1. Differentiate between a secant and a tangent, with a figure.</h3>
+<ul>
+<li>A <strong>secant</strong> cuts the circle at <strong>two</strong> points (line AB in the lesson diagram).</li>
+<li>A <strong>tangent</strong> touches the circle at exactly <strong>one</strong> point, and it is perpendicular to the radius there (PT in the diagram).</li>
+<li>A tangent is the limiting position of a secant when its two points come together.</li>
+</ul>
+<h3 id="q2.-show-with-an-activity-that-a-tangent-is-perpendicular-to-the-radius-at-the-point-of-contact.">Q2. Show, with an activity, that a tangent is perpendicular to the radius at the point of contact.</h3>
+<ul>
+<li>Draw a circle with centre O and a tangent XY touching it at P. Join OP.</li>
+<li>Measure ∠OPX and ∠OPY with a protractor: both are <strong>90°</strong>.</li>
+<li>Repeat at other points and on other circles: the result is always the same.</li>
+<li>(Reason: OP is the shortest distance from O to XY, because every other point of XY lies outside the circle. The shortest distance from a point to a line is the perpendicular.)</li>
+</ul>
+<h3 id="q3.-in-fig.-17.28-ac-bc-ab-is-a-diameter-and-xy-touches-the-circle-at-b.-find-x-y-and-z.">Q3. In Fig. 17.28, AC = BC, AB is a diameter and XY touches the circle at B. Find ∠x, ∠y and ∠z.</h3>
+<ul>
+<li>∠ACB = 90° (angle in a semicircle). AC = BC, so ∠CAB = ∠CBA = 45° → <strong>∠x = 45°</strong>.</li>
+<li>The tangent is ⊥ the diameter AB, so ∠ABY = 90° → ∠y = 90° − 45° = <strong>45°</strong> (this also equals ∠CAB, by the alternate segment theorem).</li>
+<li>∠z = ∠BDC = ∠BAC (angles in the same segment) = <strong>45°</strong>.</li>
+</ul>
+<h3 id="q4.-ot-7-cm-and-op-25-cm.-find-pt.-pt-is-another-tangent-find-pt-and-pot.">Q4. OT = 7 cm and OP = 25 cm. Find PT. PT′ is another tangent; find PT′ and ∠POT′.</h3>
+<ul>
+<li>PT = √(25² − 7²) = √576 = <strong>24 cm</strong>, and PT′ = PT = <strong>24 cm</strong> (tangents from the same point).</li>
+<li><strong>Using the 30° marked at P in Fig. 17.29:</strong> ∠OPT′ = 30°, so ∠POT′ = 90° − 30° = <strong>60°</strong> (this is the NIOS answer).</li>
+</ul>
+<blockquote>
+<p><strong>Note:</strong> the figure doesn’t match the lengths given. With OT = 7 and OP = 25, ∠OPT = sin⁻¹(7/25) ≈ 16.3°, which makes ∠POT′ ≈ 73.7°. The NIOS answer of 60° uses the 30° drawn in the figure.</p>
+</blockquote>
+<h3 id="q5.-in-fig.-17.30-the-perimeter-of-δabc-is-27-cm-pa-4-cm-and-qb-5-cm.-find-qc.">Q5. In Fig. 17.30, the perimeter of ΔABC is 27 cm, PA = 4 cm and QB = 5 cm. Find QC.</h3>
+<ul>
+<li>Equal tangents: AR = AP = 4, BP = BQ = 5, CQ = CR = x</li>
+<li>2(4 + 5 + x) = 27 → 18 + 2x = 27 → <strong>QC = 4.5 cm</strong></li>
+</ul>
+<h3 id="q6.-in-fig.-17.30-find-boc.">Q6. In Fig. 17.30, find ∠BOC.</h3>
+<blockquote>
+<p><strong>Note (misprint):</strong> the book says “∠ABC = 70°”, but ∠BOC can’t be found from ∠ABC alone. The NIOS answer (125°) comes from <strong>∠BAC = 70°</strong>, which is used below.</p>
+</blockquote>
+<ul>
+<li>O is the incentre, so OB and OC bisect ∠B and ∠C.</li>
+<li>∠OBC + ∠OCB = ½(∠B + ∠C) = ½(180° − 70°) = 55°</li>
+<li>∠BOC = 180° − 55° = <strong>125°</strong></li>
+</ul>
+<h3 id="q7.-chords-meet-inside-at-p-pa-x-3-pb-x-3-pd-3-and-pc-5⅓-cm.-find-x.">Q7. Chords meet inside at P: PA = (x + 3), PB = (x − 3), PD = 3 and PC = 5⅓ cm. Find x.</h3>
+<ul>
+<li>PA × PB = PC × PD → (x + 3)(x − 3) = (16/3) × 3 = 16</li>
+<li>x² − 9 = 16 → x² = 25 → <strong>x = 5</strong> (length can’t be negative)</li>
+</ul>
+<h3 id="q8.-chords-ba-and-dc-meet-outside-at-p-pa-4-pb-9-pc-x-and-pd-4x.-find-x.">Q8. Chords BA and DC meet outside at P: PA = 4, PB = 9, PC = x and PD = 4x. Find x.</h3>
+<ul>
+<li>4 × 9 = x × 4x → 4x² = 36 → <strong>x = 3</strong></li>
+</ul>
+<h3 id="q9.-pab-is-a-secant-and-pt-a-tangent-with-pt-x-pa-4-cm-and-ab-5-cm.-find-x.">Q9. PAB is a secant and PT a tangent, with PT = x, PA = 4 cm and AB = 5 cm. Find x.</h3>
+<ul>
+<li>PB = PA + AB = 9 → x² = PA × PB = 36 → <strong>x = 6 cm</strong></li>
+</ul>
+<h3 id="q10.-o-is-the-centre-xy-touches-the-circle-at-p-and-pbq-40.-find-i-qpy-ii-poq-iii-opq.">Q10. O is the centre, XY touches the circle at P and ∠PBQ = 40°. Find (i) ∠QPY (ii) ∠POQ (iii) ∠OPQ.</h3>
+<ul>
+<li><ol type="i">
+<li>∠QPY = ∠PBQ (alternate segment) = <strong>40°</strong></li>
+</ol></li>
+<li><ol start="2" type="i">
+<li>∠POQ = 2∠PBQ = <strong>80°</strong></li>
+</ol></li>
+<li><ol start="3" type="i">
+<li>OP = OQ, so ∠OPQ = (180° − 80°)/2 = <strong>50°</strong> (check: 90° − 40° = 50° ✓)</li>
+</ol></li>
+</ul>
+<h2 class="sec">Intext Exercises — Nios Textbook Solutions</h2>
+<p><strong>Check Your Progress 17.1</strong></p>
+<p><strong>Q1.</strong> (i) <strong>perpendicular</strong> (ii) <strong>equal</strong> (iii) <strong>points of intersection</strong> (iv) <strong>two</strong> (v) <strong>no</strong></p>
+<p><strong>Q2. In Fig. 17.11, ∠POY = 40°. Find ∠OYP and ∠OYT.</strong></p>
+<blockquote>
+<p>OP ⊥ XY, so ∠OYP = 180° − 90° − 40° = <strong>50°</strong>. OY bisects the angle between the two tangents from Y, so ∠OYT = ∠OYP = <strong>50°</strong>.</p>
+</blockquote>
+<p><strong>Q3. The incircle of ΔPQR: PX = 2.5, RZ = 3.5, perimeter = 18. Find QY.</strong></p>
+<blockquote>
+<p>As in Example 9, <strong>QY = 3 cm</strong>.</p>
+</blockquote>
+<p><strong>Q4. An experiment to show that the tangents from a point are equal.</strong></p>
+<blockquote>
+<p>Draw a circle, mark a point P outside it, and draw the two tangents PT and PT′ (using a ruler touching the circle). Measure PT and PT′: they are equal. Repeat with other points and circles.</p>
+</blockquote>
+<p><strong>Check Your Progress 17.2</strong></p>
+<p><strong>Q1. Fig. 17.19 (chords inside): PA = 3, PB = 6, PD = 4. Find PC.</strong></p>
+<blockquote>
+<p>3 × 6 = PC × 4 → PC = 18/4 = <strong>4.5 cm</strong>.</p>
+<p><strong>Note:</strong> the NIOS key prints 4.3 cm. It should be <strong>4.5 cm</strong> (18 ÷ 4 = 4.5).</p>
+</blockquote>
+<p><strong>Q2. PA = 4, PB = x + 3, PD = 3, PC = x + 5. Find x.</strong></p>
+<blockquote>
+<p>4(x + 3) = 3(x + 5) → 4x + 12 = 3x + 15 → <strong>x = 3</strong>.</p>
+</blockquote>
+<p><strong>Q3. Fig. 17.20 (outside): PA = 4, PB = 10, PC = 5. Find PD.</strong></p>
+<blockquote>
+<p>4 × 10 = 5 × PD → <strong>PD = 8 cm</strong>.</p>
+</blockquote>
+<p><strong>Q4. PC = 4, PD = x + 5, PA = 5, PB = x + 2. Find x.</strong></p>
+<blockquote>
+<p>4(x + 5) = 5(x + 2) → 4x + 20 = 5x + 10 → <strong>x = 10</strong>.</p>
+</blockquote>
+<p><strong>Q5. PT = 2√7 and OP = 8. Find the radius.</strong></p>
+<blockquote>
+<p>r² = 64 − 28 = 36 → <strong>r = 6 cm</strong>. (The NIOS key prints this answer as “4. 6 cm”; it belongs to Q5.)</p>
+</blockquote>
+<p><strong>Check Your Progress 17.3</strong></p>
+<p><strong>Q1.</strong> See Section 3.5 and its diagram.</p>
+<p><strong>Q2. Fig. 17.26: XY touches at P and ∠OQP = 40°. Find a (the angle between the tangent and chord PQ) and b (the angle at R).</strong></p>
+<blockquote>
+<p>OP = OQ, so ∠OPQ = 40° and ∠POQ = 100°. b = ½ × 100° = <strong>50°</strong>. a = 90° − ∠OPQ = <strong>50°</strong> (equal to b by the alternate segment theorem).</p>
+</blockquote>
+<p><strong>Q3. Fig. 17.27: PT is a tangent, ∠PAT = 40°, ∠ATB = 60° and TM bisects ∠ATB. Show that PM = PT.</strong></p>
+<blockquote>
+<p>∠PTB = ∠TAB = 40° (alternate segment). ∠MTB = 30° (bisector). So ∠PTM = 40° + 30° = 70°. In ΔATM, the exterior angle ∠PMT = ∠TAM + ∠ATM = 40° + 30° = 70°. So ∠PTM = ∠PMT, and therefore <strong>PM = PT</strong> (sides opposite equal angles).</p>
+</blockquote>
+</section><section class="pane" id="p4"><h2 class="sec">Practice Exercises</h2>
+<ol type="1">
+<li>OP = 10 cm and r = 6 cm. Find PT.</li>
+<li>PT = 15 cm and r = 8 cm. Find OP.</li>
+<li>Chords meet inside at P: PA = 6, PB = 4, PC = 3. Find PD.</li>
+<li>A secant PAB has PA = 5 and PB = 20. Find the tangent PT.</li>
+<li>Tangents from P make an angle of 50°. Find the angle between the two radii to the points of contact.</li>
+<li>The tangent at A makes 72° with chord AB. Find the angle AB makes at any point on the major arc.</li>
+<li>A circle is inscribed in a quadrilateral ABCD. Show that AB + CD = BC + DA.</li>
+</ol>
+<p><strong>Answers:</strong> 1) 8 cm 2) 17 cm 3) 8 cm 4) 10 cm 5) 130° 6) 72° 7) The four tangent lengths from each vertex are equal in pairs; add them.</p>
+<h2 class="sec">Extra Solved Questions</h2>
+<p>(See the NIOS exercises tab.)</p>
+<h2 class="sec">Short Answer</h2>
+<p><strong>Q1. Prove that the tangents from an outside point are equal.</strong></p>
+<blockquote>
+<p>In ΔOTP and ΔOT′P: OT = OT′ (radii), OP is common, and ∠OTP = ∠OT′P = 90°. So they are congruent (RHS), and PT = PT′.</p>
+</blockquote>
+<p><strong>Q2. Find the tangent length from a point 26 cm from the centre of a circle of radius 10 cm.</strong></p>
+<blockquote>
+<p>√(676 − 100) = <strong>24 cm</strong>.</p>
+</blockquote>
+<h2 class="sec">Long Answer (5 Marks Each)</h2>
+<p><strong>Q1. A circle is inscribed in ΔABC, touching AB at P, BC at Q and CA at R. Its perimeter is 27 cm, PA = 4 cm and QB = 5 cm. Find QC.</strong></p>
+<blockquote>
+<p>AR = AP = 4, BP = BQ = 5, CQ = CR = c. So 2(4 + 5 + c) = 27 → <strong>c = 4.5 cm</strong>.</p>
+</blockquote>
+<p><strong>Q2. Prove that PA × PB = PC × PD for chords meeting at P inside a circle.</strong></p>
+<blockquote>
+<p>Join AC and BD. In ΔPAC and ΔPDB: ∠APC = ∠DPB (vertically opposite) and ∠CAP = ∠BDP (angles in the same segment, on arc BC). So the triangles are similar (AA). Then PA/PD = PC/PB, which gives PA × PB = PC × PD.</p>
+</blockquote>
+</section><section class="pane" id="p5"><div id="quiz"></div></section><section class="pane" id="p6"><h2 class="sec">Common Mistakes</h2>
+<table>
+<colgroup>
+<col style="width: 50%" />
+<col style="width: 50%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th><strong>Mistake</strong></th>
+<th><strong>Correct idea</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Using PA × AB instead of PA × PB</td>
+<td>Both lengths are measured <strong>from P</strong></td>
+</tr>
+<tr class="even">
+<td>PT = OP − r</td>
+<td>PT = √(OP² − r²) (Pythagoras)</td>
+</tr>
+<tr class="odd">
+<td>Taking the angle in the wrong segment</td>
+<td>Use the segment on the <strong>other</strong> side of the chord</td>
+</tr>
+<tr class="even">
+<td>Forgetting the 90° at the point of contact</td>
+<td>Always mark OT ⊥ tangent first</td>
+</tr>
+</tbody>
+</table>
+<h2 class="sec">Quick Revision Sheet</h2>
+<ul>
+<li>Tangent ⊥ radius; PT² = OP² − r².</li>
+<li>The two tangents from P are equal.</li>
+<li>Chords (inside or outside): PA × PB = PC × PD.</li>
+<li>Secant and tangent: PA × PB = PT².</li>
+<li>Angle between the tangent and a chord = the angle in the alternate segment.</li>
+</ul>
+</section><section class="pane" id="p7"><h2 class="sec">Unit Test — Lesson 17</h2>
+<p>Time: 40 minutes · Marks: 25</p>
+<ol type="1">
+<li>Define a tangent. (1)</li>
+<li>OP = 25 cm and r = 7 cm. Find PT. (2)</li>
+<li>Chords meet inside: PA = (x + 3), PB = (x − 3), PD = 3, PC = 16/3. Find x. (3)</li>
+<li>Secants meet outside: PA = 4, PB = 9, PC = x and PD = 4x. Find x. (3)</li>
+<li>PA = 4 and AB = 5 on secant PAB. Find the tangent PT. (2)</li>
+<li>Prove that the tangent is perpendicular to the radius (using an activity). (4)</li>
+<li>Prove that PM = PT in Check Your Progress 17.3, Q3. (5)</li>
+<li>XY is a tangent at P and ∠PBQ = 40°. Find ∠QPY, ∠POQ and ∠OPQ. (5)</li>
+</ol>
+<p><strong>Answers:</strong> 2) 24 cm 3) x = 5 4) x = 3 5) 6 cm 7) see Section 5 8) 40°, 80°, 50°</p>
+<h2 class="sec">Full Exam Practice Paper</h2>
+<p>Time: 1 hour · Marks: 40</p>
+<ol type="1">
+<li>How many tangents can be drawn from a point on the circle? (1)</li>
+<li>Fill in: a tangent is the limiting position of a ___. (1)</li>
+<li>PT = 12 cm and OP = 13 cm. Find the radius. (2)</li>
+<li>Chords meet inside: PA = 5, PB = 8, PC = 4. Find PD. (2)</li>
+<li>A secant has PA = 2 and AB = 6. Find PT. (2)</li>
+<li>The tangents from P make 60°. Find ∠TOT′. (2)</li>
+<li>Prove that the two tangents from an outside point are equal. (5)</li>
+<li>Prove the alternate segment theorem for the case where the chord is a diameter. (5)</li>
+<li>A circle is inscribed in quadrilateral ABCD. Prove that AB + CD = AD + BC. (5)</li>
+</ol>
+<p><strong>Answers:</strong> 1) one 2) secant 3) 5 cm 4) 10 cm 5) PB = 8, so PT = 4 cm 6) 120° 7) see Section 9 Q1 8) if PQ is a diameter, ∠QPY = 90° and the angle in a semicircle is 90° 9) Let the tangent lengths from A, B, C, D be a, b, c, d. AB + CD = (a + b) + (c + d) = (a + d) + (b + c) = AD + BC.</p>
+</section>
+<div class="done"><button class="btn" id="mark">✅ Mark this lesson as done</button></div>
+</main>
+<script>
+const QUIZ = [{"q": "A line meeting a circle at exactly one point is a:", "o": {"A": "secant", "B": "chord", "C": "tangent", "D": "diameter"}, "a": "C", "w": "Exactly one common point."}, {"q": "The angle between a tangent and the radius at the point of contact is:", "o": {"A": "45°", "B": "60°", "C": "90°", "D": "180°"}, "a": "C", "w": "Tangent ⊥ radius."}, {"q": "The number of tangents from a point inside a circle is:", "o": {"A": "0", "B": "1", "C": "2", "D": "infinitely many"}, "a": "A", "w": "Every line through an inside point cuts the circle twice."}, {"q": "OP = 17 cm and r = 8 cm. The tangent PT is:", "o": {"A": "9 cm", "B": "12 cm", "C": "15 cm", "D": "25 cm"}, "a": "C", "w": "√(289 − 64) = 15."}, {"q": "Chords meet inside at P with PA = 2, PB = 9 and PC = 3. PD is:", "o": {"A": "4 cm", "B": "6 cm", "C": "7 cm", "D": "13.5 cm"}, "a": "B", "w": "2 × 9 = 3 × PD."}, {"q": "A secant has PA = 3 and PB = 12. The tangent PT is:", "o": {"A": "4 cm", "B": "6 cm", "C": "9 cm", "D": "36 cm"}, "a": "B", "w": "PT² = 36."}, {"q": "Tangents from P make an angle of 80°. The angle at the centre between the radii is:", "o": {"A": "80°", "B": "90°", "C": "100°", "D": "110°"}, "a": "C", "w": "360° − 90° − 90° − 80°."}, {"q": "A tangent makes 55° with a chord through its point of contact. The angle in the alternate segment is:", "o": {"A": "35°", "B": "55°", "C": "110°", "D": "125°"}, "a": "B", "w": "Alternate segment theorem."}, {"q": "From an outside point, the two tangents are:", "o": {"A": "perpendicular", "B": "parallel", "C": "equal", "D": "unequal"}, "a": "C", "w": "PT = PT′."}, {"q": "A secant becomes a tangent when its two points of intersection:", "o": {"A": "move apart", "B": "coincide", "C": "lie on a diameter", "D": "are 90° apart"}, "a": "B", "w": "That is the limiting position."}];
+const LESSON = 17;
+document.querySelectorAll('.tab').forEach(t => t.onclick = () => {
+  document.querySelectorAll('.tab,.pane').forEach(e => e.classList.remove('on'));
+  t.classList.add('on'); document.getElementById('p' + t.dataset.t).classList.add('on');
+  window.scrollTo({top: 0, behavior: 'smooth'});
+});
+// Quiz
+const qbox = document.getElementById('quiz'); let right = 0, answered = 0;
+if (qbox && QUIZ.length) {
+  qbox.innerHTML = '<p>Tap the answer you think is right. You will see the correct answer and why.</p>' + QUIZ.map((q, i) => `
+    <div class="qcard" data-i="${i}"><div class="qn">Question ${i + 1} of ${QUIZ.length}</div><div class="qt">${q.q}</div>
+    ${Object.entries(q.o).map(([k, v]) => `<button class="opt" data-k="${k}"><b>${k}</b>${v}</button>`).join('')}
+    <div class="why"><b>Answer ${q.a}.</b> ${q.w}</div></div>`).join('') +
+    '<div class="score"><span id="sc">Score: 0 / ' + QUIZ.length + '</span><button class="btn" id="again">Try again</button></div>';
+  qbox.addEventListener('click', e => {
+    const o = e.target.closest('.opt'); if (!o) return; const card = o.closest('.qcard'); if (card.dataset.done) return;
+    const q = QUIZ[card.dataset.i]; card.dataset.done = 1; answered++;
+    card.querySelectorAll('.opt').forEach(b => { if (b.dataset.k === q.a) b.classList.add('right'); });
+    if (o.dataset.k === q.a) right++; else o.classList.add('wrong');
+    card.querySelector('.why').style.display = 'block';
+    document.getElementById('sc').textContent = `Score: ${right} / ${QUIZ.length}`;
+    if (answered === QUIZ.length) try { localStorage.setItem('qa211-quiz-' + LESSON, right + '/' + QUIZ.length); } catch (_) {}
+  });
+  qbox.addEventListener('click', e => { if (e.target.id === 'again') location.reload(); });
+}
+// Progress (saved on this device; account sync comes with paid enrolment)
+const key = 'qa211-done-' + LESSON;
+const showDone = () => { let d = false; try { d = localStorage.getItem(key) === '1'; } catch (_) {} document.getElementById('prog').textContent = d ? '✓ Done' : ''; document.getElementById('mark').textContent = d ? '✓ Lesson done' : '✅ Mark this lesson as done'; };
+document.getElementById('mark').onclick = () => { try { localStorage.setItem(key, '1'); } catch (_) {} showDone(); };
+showDone();
+</script>
+</body>
+</html>
