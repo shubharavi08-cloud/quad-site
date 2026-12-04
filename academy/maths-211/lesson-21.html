@@ -43,7 +43,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 .btn{border:0;border-radius:10px;padding:8px 14px;font:700 16px Rubik;cursor:pointer;background:var(--yellow);color:#2a1d05}
 .done{margin:26px 0;text-align:center}
 </style>
-</head>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css"><script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script><script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" onload="renderMathInElement(document.body,{delimiters:[{left:'\\(',right:'\\)',display:false}],throwOnError:false,ignoredTags:['script','style','textarea','noscript']})"></script><style>.katex{font-size:1.12em}</style></head>
 <body>
 <header class="top">
   <img src="../../../quad_logo.jpg" alt="QUAD"><a href="./">← Maths 211</a> <a href="worksheets/ws-21.html" style="margin-left:10px;background:#f2b705;color:#123;padding:3px 10px;border-radius:14px;text-decoration:none;font-weight:700">📝 Worksheet</a>
@@ -120,7 +120,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <tr class="even">
 <td><strong>Volume</strong></td>
 <td>Amount of 3D space a solid occupies</td>
-<td>Measured in cubic units: cm³, m³</td>
+<td>Measured in cubic units: cm³, \(m^{3}\)</td>
 </tr>
 <tr class="odd">
 <td><strong>Cuboid</strong></td>
@@ -155,20 +155,20 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <tr class="odd">
 <td><strong>Slant height (l)</strong></td>
 <td>The distance along the slant side of a cone</td>
-<td>l = √(h²+r²) by Pythagoras</td>
+<td>l = \(\sqrt{h^{2}+r^{2}}\) by Pythagoras</td>
 </tr>
 <tr class="even">
 <td><strong>Diagonal of cuboid</strong></td>
-<td>d = √(l²+b²+h²)</td>
+<td>d = \(\sqrt{l^{2}+b^{2}+h^{2}}\)</td>
 <td>3D version of Pythagoras</td>
 </tr>
 </tbody>
 </table>
 <p><strong>PART B · What You Should Already Know — Checklist</strong></p>
 <p>Tick what you are comfortable with. Unticked boxes are just your learning plan — not a reason to stop!</p>
-<p>☐ I know area of rectangle = l × b and area of circle = πr² (Lesson 15)</p>
-<p>☐ I know Pythagoras theorem: a²+b²=c² (Lesson 12)</p>
-<p>☐ I know π≈22/7 and when to use each approximation</p>
+<p>☐ I know area of rectangle = l × b and area of circle = π\(r^{2}\) (Lesson 15)</p>
+<p>☐ I know Pythagoras theorem: \(a^{2}\)+\(b^{2}\)=\(c^{2}\) (Lesson 12)</p>
+<p>☐ I know π≈\(\dfrac{22}{7}\) and when to use each approximation</p>
 <p>☐ I can compute squares, cubes, and square roots</p>
 <p>☐ I understand the difference between area (2D) and volume (3D)</p>
 <p>☐ I completed Lessons 13–16 (geometry and mensuration)</p>
@@ -218,7 +218,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 </colgroup>
 <tbody>
 <tr class="odd">
-<td><strong>l = √(h²+r²)</strong></td>
+<td><strong>l = \(\sqrt{h^{2}+r^{2}}\)</strong></td>
 <td>Say: Slant height of cone: square root of height-squared plus radius-squared</td>
 </tr>
 </tbody>
@@ -230,7 +230,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 </colgroup>
 <tbody>
 <tr class="odd">
-<td><strong>πr²h</strong></td>
+<td><strong>π\(r^{2}\)h</strong></td>
 <td>Say: Volume of cylinder: pi times radius squared times height</td>
 </tr>
 </tbody>
@@ -242,7 +242,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 </colgroup>
 <tbody>
 <tr class="odd">
-<td><strong>(1/3)πr²h</strong></td>
+<td><strong>(\(\dfrac{1}{3}\))π\(r^{2}\)h</strong></td>
 <td>Say: Volume of cone: one-third of cylinder with same base and height</td>
 </tr>
 </tbody>
@@ -254,7 +254,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 </colgroup>
 <tbody>
 <tr class="odd">
-<td><strong>(4/3)πr³</strong></td>
+<td><strong>(\(\dfrac{4}{3}\))π\(r^{3}\)</strong></td>
 <td>Say: Volume of sphere: four-thirds pi r cubed</td>
 </tr>
 </tbody>
@@ -266,7 +266,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 </colgroup>
 <tbody>
 <tr class="odd">
-<td><strong>4πr²</strong></td>
+<td><strong>4π\(r^{2}\)</strong></td>
 <td>Say: Total surface area of sphere: four pi r squared</td>
 </tr>
 </tbody>
@@ -338,33 +338,33 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 </tr>
 <tr class="even">
 <td>Cube (side a)</td>
-<td>4a²</td>
-<td>6a²</td>
-<td>a³</td>
+<td>\(4a^{2}\)</td>
+<td>\(6a^{2}\)</td>
+<td>\(a^{3}\)</td>
 </tr>
 <tr class="odd">
 <td>Cylinder (r,h)</td>
 <td>2πrh</td>
 <td>2πr(h+r)</td>
-<td>tπr²h</td>
+<td>tπ\(r^{2}\)h</td>
 </tr>
 <tr class="even">
 <td>Cone (r,h,l)</td>
-<td>l=√(h²+r²); CSA=πrl</td>
+<td>l=\(\sqrt{h^{2}+r^{2}}\); CSA=πrl</td>
 <td>tπr(l+r)</td>
-<td>⅓πr²h</td>
+<td>⅓π\(r^{2}\)h</td>
 </tr>
 <tr class="odd">
 <td>Sphere (r)</td>
-<td>4πr² (whole)</td>
-<td>4πr²</td>
-<td>(4/3)πr³</td>
+<td>4π\(r^{2}\) (whole)</td>
+<td>4π\(r^{2}\)</td>
+<td>(\(\dfrac{4}{3}\))π\(r^{3}\)</td>
 </tr>
 <tr class="even">
 <td>Hemisphere (r)</td>
-<td>2πr² (curved)</td>
-<td>3πr² (curved+base)</td>
-<td>(2/3)πr³</td>
+<td>2π\(r^{2}\) (curved)</td>
+<td>3π\(r^{2}\) (curved+base)</td>
+<td>(\(\dfrac{2}{3}\))π\(r^{3}\)</td>
 </tr>
 </tbody>
 </table>
@@ -378,13 +378,13 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 </tr>
 <tr class="even">
 <td><p>CUBOID: LSA=2h(l+b) | TSA=2(lb+bh+hl) | Vol=lbh</p>
-<p>CUBE: LSA=4a² | TSA=6a² | Vol=a³</p>
-<p>CYLINDER: CSA=2πrh | TSA=2πr(h+r) | Vol=πr²h</p>
-<p>CONE: l=√(h²+r²) | CSA=πrl | TSA=πr(l+r) | Vol=(1/3)πr²h</p>
-<p>SPHERE: SA=4πr² | Vol=(4/3)πr³</p>
-<p>HEMISPHERE: Curved SA=2πr² | TSA=3πr² | Vol=(2/3)πr³</p>
-<p>DIAGONAL of cuboid: d=√(l²+b²+h²)</p>
-<p>KEY: π=22/7 when r is multiple of 7; use 3.14 otherwise</p></td>
+<p>CUBE: LSA=\(4a^{2}\) | TSA=\(6a^{2}\) | Vol=\(a^{3}\)</p>
+<p>CYLINDER: CSA=2πrh | TSA=2πr(h+r) | Vol=π\(r^{2}\)h</p>
+<p>CONE: l=\(\sqrt{h^{2}+r^{2}}\) | CSA=πrl | TSA=πr(l+r) | Vol=(\(\dfrac{1}{3}\))π\(r^{2}\)h</p>
+<p>SPHERE: SA=4π\(r^{2}\) | Vol=(\(\dfrac{4}{3}\))π\(r^{3}\)</p>
+<p>HEMISPHERE: Curved SA=2π\(r^{2}\) | TSA=3π\(r^{2}\) | Vol=(\(\dfrac{2}{3}\))π\(r^{3}\)</p>
+<p>DIAGONAL of cuboid: d=\(\sqrt{l^{2}+b^{2}+h^{2}}\)</p>
+<p>KEY: π=\(\dfrac{22}{7}\) when r is multiple of 7; use 3.14 otherwise</p></td>
 </tr>
 </tbody>
 </table>
@@ -398,10 +398,10 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 </tr>
 <tr class="even">
 <td><p>MEMORY AID FOR CONE vs CYLINDER vs SPHERE:</p>
-<p>Cylinder vol = πr²h</p>
-<p>Cone vol = (1/3) × Cylinder = πr²h/3</p>
-<p>Sphere vol = (4/3)πr³</p>
-<p>A cone fits exactly 1/3 of a cylinder with the same base and height.</p>
+<p>Cylinder vol = π\(r^{2}\)h</p>
+<p>Cone vol = (\(\dfrac{1}{3}\)) × Cylinder = π\(r^{2}\)h/3</p>
+<p>Sphere vol = (\(\dfrac{4}{3}\))π\(r^{3}\)</p>
+<p>A cone fits exactly \(\dfrac{1}{3}\) of a cylinder with the same base and height.</p>
 <p>Three cones of water fill one cylinder!</p></td>
 </tr>
 </tbody>
@@ -422,9 +422,9 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <p>LSA = area of 4 side faces only = 2h(l+b)</p>
 <p>Vol = l × b × h</p>
 <p>CUBE: l=b=h=a (all edges equal)</p>
-<p>TSA = 6a² (six identical square faces)</p>
-<p>LSA = 4a² (four side faces)</p>
-<p>Vol = a³</p></td>
+<p>TSA = \(6a^{2}\) (six identical square faces)</p>
+<p>LSA = \(4a^{2}\) (four side faces)</p>
+<p>Vol = \(a^{3}\)</p></td>
 </tr>
 </tbody>
 </table>
@@ -432,8 +432,8 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <p>A cylinder is like a stack of circles. Unrolling its curved surface gives a rectangle of width=circumference=2πr and height=h.</p>
 <blockquote>
 <p>CSA = 2πr × h = 2πrh</p>
-<p>TSA = CSA + 2 circles = 2πrh + 2πr² = 2πr(h+r)</p>
-<p>Vol = area of base × height = πr²h</p>
+<p>TSA = CSA + 2 circles = 2πrh + 2π\(r^{2}\) = 2πr(h+r)</p>
+<p>Vol = area of base × height = π\(r^{2}\)h</p>
 </blockquote>
 <p><strong>3.3 Cone</strong></p>
 <table>
@@ -445,26 +445,26 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <td><strong>SLANT HEIGHT IS THE KEY</strong></td>
 </tr>
 <tr class="even">
-<td><p>GIVEN r and h: find l first using Pythagoras: l = √(h²+r²)</p>
-<p>GIVEN r and l: find h: h = √(l²−r²)</p>
+<td><p>GIVEN r and h: find l first using Pythagoras: l = \(\sqrt{h^{2}+r^{2}}\)</p>
+<p>GIVEN r and l: find h: h = \(\sqrt{l^{2}−r^{2}}\)</p>
 <p>Then:</p>
 <p>CSA = πrl (curved part only)</p>
-<p>TSA = πrl + πr² = πr(l+r) (curved + circular base)</p>
-<p>Vol = (1/3)πr²h (NOTE: uses h, not l)</p></td>
+<p>TSA = πrl + π\(r^{2}\) = πr(l+r) (curved + circular base)</p>
+<p>Vol = (\(\dfrac{1}{3}\))π\(r^{2}\)h (NOTE: uses h, not l)</p></td>
 </tr>
 </tbody>
 </table>
 <p><strong>3.4 Sphere and Hemisphere</strong></p>
 <p>A sphere has NO flat face; its entire surface is curved.</p>
 <blockquote>
-<p>SA = 4πr²; Vol = (4/3)πr³</p>
+<p>SA = 4π\(r^{2}\); Vol = (\(\dfrac{4}{3}\))π\(r^{3}\)</p>
 </blockquote>
 <p>A hemisphere is half a sphere — one flat circular face + one curved dome.</p>
 <blockquote>
-<p>Curved SA = 2πr² (half the sphere)</p>
-<p>Flat face (base) = πr²</p>
-<p>TSA = 2πr² + πr² = 3πr²</p>
-<p>Vol = (2/3)πr³ (half sphere volume)</p>
+<p>Curved SA = 2π\(r^{2}\) (half the sphere)</p>
+<p>Flat face (base) = π\(r^{2}\)</p>
+<p>TSA = 2π\(r^{2}\) + π\(r^{2}\) = 3π\(r^{2}\)</p>
+<p>Vol = (\(\dfrac{2}{3}\))π\(r^{3}\) (half sphere volume)</p>
 </blockquote>
 <p><strong>3.5 Combined Solids</strong></p>
 <p>When two solids are joined, add surfaces carefully:</p>
@@ -480,8 +480,8 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <td><p>For a solid placed ON TOP of another: subtract the joining face from TSA of each.</p>
 <p>Example: Cone on top of cylinder — bottom of cone coincides with top of cylinder.</p>
 <p>TSA = CSA of cone + base of cone is not exposed + CSA of cylinder + base of cylinder</p>
-<p>= πrl + 2πrh + πr² (top circle is shared/hidden)</p>
-<p>Volume = (1/3)πr²h₁ + πr²h₂ (simply add)</p></td>
+<p>= πrl + 2πrh + π\(r^{2}\) (top circle is shared/hidden)</p>
+<p>Volume = (\(\dfrac{1}{3}\))π\(r^{2}\)\(h_{1}\) + π\(r^{2}\)\(h_{2}\) (simply add)</p></td>
 </tr>
 </tbody>
 </table>
@@ -531,10 +531,10 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <td><p><strong>Problem: A cube has TSA=294 cm². Find its side and volume.</strong></p>
 <p><strong>Solution:</strong></p>
 <blockquote>
-<p>TSA = 6a² = 294</p>
-<p>a² = 49</p>
+<p>TSA = \(6a^{2}\) = 294</p>
+<p>\(a^{2}\) = 49</p>
 <p>a = 7 cm</p>
-<p>Vol = a³ = 7³ = 343 cm³</p>
+<p>Vol = \(a^{3}\) = \(7^{3}\) = 343 cm³</p>
 <p>✔ Side=7cm; Volume=343cm³</p>
 </blockquote></td>
 </tr>
@@ -549,13 +549,13 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <td><strong>Basic 3</strong></td>
 </tr>
 <tr class="even">
-<td><p><strong>Problem: Cylinder: r=7cm, h=10cm. Find CSA, TSA, and volume. (π=22/7)</strong></p>
+<td><p><strong>Problem: Cylinder: r=7cm, h=10cm. Find CSA, TSA, and volume. (π=\(\dfrac{22}{7}\))</strong></p>
 <p><strong>Solution:</strong></p>
 <blockquote>
-<p>CSA = 2πrh = 2×(22/7)×7×10 = 2×22×10 = 440 cm²</p>
-<p>TSA = 2πr(h+r) = 2×(22/7)×7×(10+7) = 2×22×17 = 748 cm²</p>
-<p>Vol = πr²h = (22/7)×49×10 = 22×70 = 1540 cm³</p>
-<p>✔ TSA = CSA + 2 bases = 440 + 2×(22/7)×49 = 440+308=748 ✔</p>
+<p>CSA = 2πrh = 2×(\(\dfrac{22}{7}\))×7×10 = 2×22×10 = 440 cm²</p>
+<p>TSA = 2πr(h+r) = 2×(\(\dfrac{22}{7}\))×7×(10+7) = 2×22×17 = 748 cm²</p>
+<p>Vol = π\(r^{2}\)h = (\(\dfrac{22}{7}\))×49×10 = 22×70 = 1540 cm³</p>
+<p>✔ TSA = CSA + 2 bases = 440 + 2×(\(\dfrac{22}{7}\))×49 = 440+308=748 ✔</p>
 </blockquote></td>
 </tr>
 </tbody>
@@ -569,14 +569,14 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <td><strong>Standard 4</strong></td>
 </tr>
 <tr class="even">
-<td><p><strong>Problem: Cone: r=7cm, l=25cm. Find height, CSA, TSA, and volume. (π=22/7)</strong></p>
+<td><p><strong>Problem: Cone: r=7cm, l=25cm. Find height, CSA, TSA, and volume. (π=\(\dfrac{22}{7}\))</strong></p>
 <p><strong>Solution:</strong></p>
 <blockquote>
-<p>h = √(l²−r²) = √(625−49) = √576 = 24 cm</p>
-<p>CSA = πrl = (22/7)×7×25 = 22×25 = 550 cm²</p>
-<p>TSA = πr(l+r) = (22/7)×7×(25+7) = 22×32 = 704 cm²</p>
-<p>Vol = (1/3)πr²h = (1/3)×(22/7)×49×24 = (1/3)×1848 ... wait</p>
-<p>Vol = (1/3)×(22/7)×49×24 = (22×49×24)/(7×3) = (22×7×24)/3 = 3696/3 = 1232 cm³</p>
+<p>h = \(\sqrt{l^{2}−r^{2}}\) = \(\sqrt{625−49}\) = \(\sqrt{576}\) = 24 cm</p>
+<p>CSA = πrl = (\(\dfrac{22}{7}\))×7×25 = 22×25 = 550 cm²</p>
+<p>TSA = πr(l+r) = (\(\dfrac{22}{7}\))×7×(25+7) = 22×32 = 704 cm²</p>
+<p>Vol = (\(\dfrac{1}{3}\))π\(r^{2}\)h = (\(\dfrac{1}{3}\))×(\(\dfrac{22}{7}\))×49×24 = (\(\dfrac{1}{3}\))×1848 ... wait</p>
+<p>Vol = (\(\dfrac{1}{3}\))×(\(\dfrac{22}{7}\))×49×24 = \(\dfrac{22\times 49\times 24}{7\times 3}\) = \(\dfrac{22\times 7\times 24}{3}\) = \(\dfrac{3696}{3}\) = 1232 cm³</p>
 <p>✔ h=24cm; CSA=550cm²; TSA=704cm²; Vol=1232cm³</p>
 </blockquote></td>
 </tr>
@@ -591,14 +591,14 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <td><strong>Standard 5</strong></td>
 </tr>
 <tr class="even">
-<td><p><strong>Problem: Sphere: r=7cm. Find surface area and volume. (π=22/7)</strong></p>
+<td><p><strong>Problem: Sphere: r=7cm. Find surface area and volume. (π=\(\dfrac{22}{7}\))</strong></p>
 <p><strong>Solution:</strong></p>
 <blockquote>
-<p>SA = 4πr² = 4×(22/7)×49 = 4×22×7 = 616 cm²</p>
-<p>Vol = (4/3)πr³ = (4/3)×(22/7)×343</p>
-<p>= (4×22×343)/(3×7)</p>
-<p>= (4×22×49)/3</p>
-<p>= 4312/3 ≈ 1437.33 cm³</p>
+<p>SA = 4π\(r^{2}\) = 4×(\(\dfrac{22}{7}\))×49 = 4×22×7 = 616 cm²</p>
+<p>Vol = (\(\dfrac{4}{3}\))π\(r^{3}\) = (\(\dfrac{4}{3}\))×(\(\dfrac{22}{7}\))×343</p>
+<p>= \(\dfrac{4\times 22\times 343}{3\times 7}\)</p>
+<p>= \(\dfrac{4\times 22\times 49}{3}\)</p>
+<p>= \(\dfrac{4312}{3}\) ≈ 1437.33 cm³</p>
 <p>✔ SA=616cm²; Vol≈1437cm³</p>
 </blockquote></td>
 </tr>
@@ -613,13 +613,13 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <td><strong>Standard 6</strong></td>
 </tr>
 <tr class="even">
-<td><p><strong>Problem: Hemisphere: r=14cm. Find curved SA, TSA, and volume. (π=22/7)</strong></p>
+<td><p><strong>Problem: Hemisphere: r=14cm. Find curved SA, TSA, and volume. (π=\(\dfrac{22}{7}\))</strong></p>
 <p><strong>Solution:</strong></p>
 <blockquote>
-<p>Curved SA = 2πr² = 2×(22/7)×196 = 1232 cm²</p>
-<p>TSA = 3πr² = 3×(22/7)×196 = 1848 cm²</p>
-<p>Vol = (2/3)πr³ = (2/3)×(22/7)×2744</p>
-<p>= (2×22×2744)/(3×7) = (2×22×392)/3 = 17248/3 ≈ 5749.3 cm³</p>
+<p>Curved SA = 2π\(r^{2}\) = 2×(\(\dfrac{22}{7}\))×196 = 1232 cm²</p>
+<p>TSA = 3π\(r^{2}\) = 3×(\(\dfrac{22}{7}\))×196 = 1848 cm²</p>
+<p>Vol = (\(\dfrac{2}{3}\))π\(r^{3}\) = (\(\dfrac{2}{3}\))×(\(\dfrac{22}{7}\))×2744</p>
+<p>= \(\dfrac{2\times 22\times 2744}{3\times 7}\) = \(\dfrac{2\times 22\times 392}{3}\) = \(\dfrac{17248}{3}\) ≈ 5749.3 cm³</p>
 <p>✔ Curved SA=1232cm²; TSA=1848cm²; Vol≈5749cm³</p>
 </blockquote></td>
 </tr>
@@ -634,12 +634,12 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <td><strong>Standard 7</strong></td>
 </tr>
 <tr class="even">
-<td><p><strong>Problem: A cylindrical well has diameter=3.5m and depth=10m. Find cost of plastering inside at ₹40/m². (π=22/7)</strong></p>
+<td><p><strong>Problem: A cylindrical well has diameter=3.5m and depth=10m. Find cost of plastering inside at ₹\(\dfrac{40}{m^{2}}\). (π=\(\dfrac{22}{7}\))</strong></p>
 <p><strong>Solution:</strong></p>
 <blockquote>
 <p>r = 1.75m, h = 10m</p>
-<p>CSA (inside of well) = 2πrh = 2×(22/7)×1.75×10</p>
-<p>= 2×(22/7)×(7/4)×10 = 2×22×10/4 = 110 m²</p>
+<p>CSA (inside of well) = 2πrh = 2×(\(\dfrac{22}{7}\))×1.75×10</p>
+<p>= 2×(\(\dfrac{22}{7}\))×(\(\dfrac{7}{4}\))×10 = 2×22×\(\dfrac{10}{4}\) = 110 \(m^{2}\)</p>
 <p>Cost = 110 × 40 = ₹4,400</p>
 <p>✔ Cost = ₹4,400</p>
 </blockquote></td>
@@ -658,11 +658,11 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <td><p><strong>Problem: A metallic solid sphere of radius 4.2cm is melted and recast into small spheres of radius 0.6cm. How many small spheres are formed?</strong></p>
 <p><strong>Solution:</strong></p>
 <blockquote>
-<p>Vol of large sphere = (4/3)π×(4.2)³ = (4/3)π×74.088</p>
-<p>Vol of small sphere = (4/3)π×(0.6)³ = (4/3)π×0.216</p>
-<p>Number = Vol(large)/Vol(small) = 74.088/0.216 = 343</p>
+<p>Vol of large sphere = (\(\dfrac{4}{3}\))π×(4.2)³ = (\(\dfrac{4}{3}\))π×74.088</p>
+<p>Vol of small sphere = (\(\dfrac{4}{3}\))π×(0.6)³ = (\(\dfrac{4}{3}\))π×0.216</p>
+<p>Number = Vol\(\dfrac{large}{V}\)ol(small) = \(\dfrac{74.088}{0.216}\) = 343</p>
 <p>✔ 343 small spheres are formed</p>
-<p>Quick check: (4.2/0.6)³ = 7³ = 343 ✔ (ratio of radii cubed)</p>
+<p>Quick check: (\(\dfrac{4.2}{0.6}\))³ = \(7^{3}\) = 343 ✔ (ratio of radii cubed)</p>
 </blockquote></td>
 </tr>
 </tbody>
@@ -676,19 +676,19 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <td><strong>Exam-Level 9</strong></td>
 </tr>
 <tr class="even">
-<td><p><strong>Problem: A cone is placed on top of a cylinder, both of radius 7cm. Cylinder height=10cm, cone height=6cm. Find total surface area and volume. (π=22/7)</strong></p>
+<td><p><strong>Problem: A cone is placed on top of a cylinder, both of radius 7cm. Cylinder height=10cm, cone height=6cm. Find total surface area and volume. (π=\(\dfrac{22}{7}\))</strong></p>
 <p><strong>Solution:</strong></p>
 <blockquote>
-<p>Slant height of cone: l=√(36+49)=√85≈9.22cm</p>
+<p>Slant height of cone: l=\(\sqrt{36+49}\)=\(\sqrt{85}\)≈9.22cm</p>
 <p>Total surface = CSA of cone + CSA of cylinder + base of cylinder</p>
 <p>(The top circle of cylinder is hidden under cone base)</p>
-<p>= πrl + 2πrh + πr²</p>
-<p>= (22/7)×7×9.22 + 2×(22/7)×7×10 + (22/7)×49</p>
+<p>= πrl + 2πrh + π\(r^{2}\)</p>
+<p>= (\(\dfrac{22}{7}\))×7×9.22 + 2×(\(\dfrac{22}{7}\))×7×10 + (\(\dfrac{22}{7}\))×49</p>
 <p>= 22×9.22 + 440 + 154</p>
 <p>= 202.84 + 440 + 154 = 796.84 cm²</p>
 <p>Volume = Vol of cone + Vol of cylinder</p>
-<p>= (1/3)πr²×6 + πr²×10</p>
-<p>= (1/3)×(22/7)×49×6 + (22/7)×49×10</p>
+<p>= (\(\dfrac{1}{3}\))π\(r^{2}\)×6 + π\(r^{2}\)×10</p>
+<p>= (\(\dfrac{1}{3}\))×(\(\dfrac{22}{7}\))×49×6 + (\(\dfrac{22}{7}\))×49×10</p>
 <p>= 308 + 1540 = 1848 cm³</p>
 <p>✔ SA≈797cm²; Vol=1848cm³</p>
 </blockquote></td>
@@ -704,16 +704,16 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <td><strong>Exam-Level 10</strong></td>
 </tr>
 <tr class="even">
-<td><p><strong>Problem: The volume of a cone is 9856 cm³olution and its diameter is 28cm. Find CSA. (π=22/7)</strong></p>
+<td><p><strong>Problem: The volume of a cone is 9856 cm³olution and its diameter is 28cm. Find CSA. (π=\(\dfrac{22}{7}\))</strong></p>
 <p><strong>Solution:</strong></p>
 <blockquote>
-<p>r=14cm. Vol=(1/3)πr²h=9856</p>
-<p>(1/3)×(22/7)×196×h=9856</p>
-<p>(1/3)×616×h=9856</p>
-<p>616h/3=9856</p>
-<p>h=9856×3/616=29568/616=48cm</p>
-<p>l=√(h²+r²)=√(2304+196)=√2500=50cm</p>
-<p>CSA=πrl=(22/7)×14×50=2200 cm²</p>
+<p>r=14cm. Vol=(\(\dfrac{1}{3}\))π\(r^{2}\)h=9856</p>
+<p>(\(\dfrac{1}{3}\))×(\(\dfrac{22}{7}\))×196×h=9856</p>
+<p>(\(\dfrac{1}{3}\))×616×h=9856</p>
+<p>\(\dfrac{616h}{3}\)=9856</p>
+<p>h=9856×\(\dfrac{3}{616}\)=\(\dfrac{29568}{616}\)=48cm</p>
+<p>l=\(\sqrt{h^{2}+r^{2}}\)=\(\sqrt{2304+196}\)=\(\sqrt{2500}\)=50cm</p>
+<p>CSA=πrl=(\(\dfrac{22}{7}\))×14×50=2200 cm²</p>
 <p>✔ h=48cm; l=50cm; CSA=2200cm²</p>
 </blockquote></td>
 </tr>
@@ -732,12 +732,12 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <p><strong>Solution:</strong></p>
 <blockquote>
 <p>Let radius=r; height of cylinder=2r.</p>
-<p>Vol(sphere)/Vol(cylinder) = [(4/3)πr³]/[πr²×2r]</p>
-<p>= (4/3)πr³ / 2πr³</p>
-<p>= (4/3)/2 = 2/3</p>
-<p>SA(sphere)/SA(cylinder) = 4πr²/[2πr(2r+r)]</p>
-<p>= 4πr²/[2πr×3r]</p>
-<p>= 4πr²/6πr² = 2/3</p>
+<p>Vol\(\dfrac{sphere}{V}\)ol(cylinder) = [(\(\dfrac{4}{3}\))π\(r^{3}\)]/[π\(r^{2}\)×2r]</p>
+<p>= (\(\dfrac{4}{3}\))π\(r^{3}\) / 2π\(r^{3}\)</p>
+<p>= \(\dfrac{ 0 }{2}\) = \(\dfrac{2}{3}\)</p>
+<p>SA\(\dfrac{sphere}{S}\)A(cylinder) = 4π\(r^{2}\)/[2πr(2r+r)]</p>
+<p>= 4π\(r^{2}\)/[2πr×3r]</p>
+<p>= 4π\(r^{2}\)/6π\(r^{2}\) = \(\dfrac{2}{3}\)</p>
 <p>✔ Volume ratio = Surface area ratio = 2:3</p>
 </blockquote></td>
 </tr>
@@ -755,89 +755,89 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <td><p><strong>Problem: A cylindrical bucket of height 32cm and base radius 18cm is filled with sand. The sand is poured onto a conical heap of base radius 24cm. Find the height of the conical heap.</strong></p>
 <p><strong>Solution:</strong></p>
 <blockquote>
-<p>Vol of cylinder = π×18²×32 = 10368π cm³</p>
-<p>Vol of cone = (1/3)π×24²×h</p>
+<p>Vol of cylinder = π×\(18^{2}\)×32 = 10368π cm³</p>
+<p>Vol of cone = (\(\dfrac{1}{3}\))π×\(24^{2}\)×h</p>
 <p>Setting equal (sand is conserved):</p>
-<p>(1/3)π×576×h = 10368π</p>
+<p>(\(\dfrac{1}{3}\))π×576×h = 10368π</p>
 <p>192h = 10368</p>
-<p>h = 10368/192 = 54 cm</p>
+<p>h = \(\dfrac{10368}{192}\) = 54 cm</p>
 <p>✔ Height of conical heap = 54 cm</p>
-<p>Verify: (1/3)π×576×54 = 192×54π = 10368π ✔</p>
+<p>Verify: (\(\dfrac{1}{3}\))π×576×54 = 192×54π = 10368π ✔</p>
 </blockquote></td>
 </tr>
 </tbody>
 </table>
-</section><section class="pane" id="p3"><h2 class="sec">NIOS Terminal Exercise — Every Question Solved</h2><p><strong>All 20 questions of the official NIOS Terminal Exercise (Lesson 21), solved step by step.</strong> Every answer was checked by calculation. Use π = 22/7 unless the question says 3.14.</p>
+</section><section class="pane" id="p3"><h2 class="sec">NIOS Terminal Exercise — Every Question Solved</h2><p><strong>All 20 questions of the official NIOS Terminal Exercise (Lesson 21), solved step by step.</strong> Every answer was checked by calculation. Use π = \(\dfrac{22}{7}\) unless the question says 3.14.</p>
 <p>The NIOS answer key does not match the question in four places (Q5, Q9, Q12 and Q18). Each one is marked below.</p>
-<p>Formulas used: - Cuboid: surface area = 2(lb + bh + hl), volume = lbh, diagonal = √(l² + b² + h²) - Cube of side a: surface area = 6a², volume = a³, diagonal = a√3 - Cylinder: curved surface = 2πrh, volume = πr²h - Cone: curved surface = πrl, total surface = πrl + πr², volume = ⅓πr²h, slant height l = √(r² + h²) - Sphere: surface = 4πr², volume = (4/3)πr³ - Hemisphere: curved surface = 2πr², total surface = 3πr², volume = (2/3)πr³</p>
+<p>Formulas used: - Cuboid: surface area = 2(lb + bh + hl), volume = lbh, diagonal = \(\sqrt{l^{2} + b^{2} + h^{2}}\) - Cube of side a: surface area = \(6a^{2}\), volume = \(a^{3}\), diagonal = a\(\sqrt{3}\) - Cylinder: curved surface = 2πrh, volume = π\(r^{2}\)h - Cone: curved surface = πrl, total surface = πrl + π\(r^{2}\), volume = ⅓π\(r^{2}\)h, slant height l = \(\sqrt{r^{2} + h^{2}}\) - Sphere: surface = 4π\(r^{2}\), volume = (\(\dfrac{4}{3}\))π\(r^{3}\) - Hemisphere: curved surface = 2π\(r^{2}\), total surface = 3π\(r^{2}\), volume = (\(\dfrac{2}{3}\))π\(r^{3}\)</p>
 <h3 id="q1.-fill-in-the-blanks.">Q1. Fill in the blanks.</h3>
 <ul>
 <li><ol type="i">
 <li>Surface area of a cuboid = <strong>2(lb + bh + hl)</strong></li>
 </ol></li>
 <li><ol start="2" type="i">
-<li>Diagonal of a cuboid = <strong>√(l² + b² + h²)</strong></li>
+<li>Diagonal of a cuboid = <strong>\(\sqrt{l^{2} + b^{2} + h^{2}}\)</strong></li>
 </ol></li>
 <li><ol start="3" type="i">
-<li>Volume of a cube of side a = <strong>a³</strong></li>
+<li>Volume of a cube of side a = <strong>\(a^{3}\)</strong></li>
 </ol></li>
 <li><ol start="4" type="i">
-<li>Surface area of a cylinder open at one end = <strong>2πrh + πr²</strong></li>
+<li>Surface area of a cylinder open at one end = <strong>2πrh + π\(r^{2}\)</strong></li>
 </ol></li>
 <li><ol start="22" type="a">
-<li>Volume of a cylinder = <strong>πr²h</strong></li>
+<li>Volume of a cylinder = <strong>π\(r^{2}\)h</strong></li>
 </ol></li>
 <li><ol start="6" type="i">
 <li>Curved surface area of a cone = <strong>πrl</strong>, where r and l are the <strong>radius</strong> and the <strong>slant height</strong></li>
 </ol></li>
 <li><ol start="7" type="i">
-<li>Surface area of a sphere = <strong>4πr²</strong></li>
+<li>Surface area of a sphere = <strong>4π\(r^{2}\)</strong></li>
 </ol></li>
 <li><ol start="8" type="i">
-<li>Volume of a hemisphere = <strong>(2/3)πr³</strong></li>
+<li>Volume of a hemisphere = <strong>(\(\dfrac{2}{3}\))π\(r^{3}\)</strong></li>
 </ol></li>
 </ul>
 <h3 id="q2.-choose-the-correct-option.">Q2. Choose the correct option.</h3>
 <ul>
 <li><ol type="i">
-<li>Cube volume = 63 × 56 × 21 = 74088 = 42³ → edge = <strong>42 cm (D)</strong></li>
+<li>Cube volume = 63 × 56 × 21 = 74088 = \(42^{3}\) → edge = <strong>42 cm (D)</strong></li>
 </ol></li>
 <li><ol start="2" type="i">
-<li>Volume depends on r³, so doubling r multiplies it by 2³ = <strong>8 times (D)</strong></li>
+<li>Volume depends on \(r^{3}\), so doubling r multiplies it by \(2^{3}\) = <strong>8 times (D)</strong></li>
 </ol></li>
 <li><ol start="3" type="i">
-<li>Cylinder volume πr²h = 3 × (⅓πr²h) → <strong>3 times the cone (D)</strong></li>
+<li>Cylinder volume π\(r^{2}\)h = 3 × (⅓π\(r^{2}\)h) → <strong>3 times the cone (D)</strong></li>
 </ol></li>
 </ul>
 <h3 id="q3.-a-cube-has-surface-area-96-cm².-find-its-volume.">Q3. A cube has surface area 96 cm². Find its volume.</h3>
 <ul>
-<li>6a² = 96 → a = 4 cm → V = <strong>64 cm³</strong></li>
+<li>\(6a^{2}\) = 96 → a = 4 cm → V = <strong>64 cm³</strong></li>
 </ul>
 <h3 id="q4.-find-the-surface-area-and-volume-of-a-cuboid-3-m-2.5-m-1.5-m.">Q4. Find the surface area and volume of a cuboid 3 m × 2.5 m × 1.5 m.</h3>
 <ul>
-<li>Surface area = 2(7.5 + 3.75 + 4.5) = <strong>31.5 m²</strong></li>
-<li>Volume = <strong>11.25 m³</strong></li>
+<li>Surface area = 2(7.5 + 3.75 + 4.5) = <strong>31.5 \(m^{2}\)</strong></li>
+<li>Volume = <strong>11.25 \(m^{3}\)</strong></li>
 </ul>
 <h3 id="q5.-find-the-surface-area-and-volume-of-a-cube-of-edge-1.6-cm.">Q5. Find the surface area and volume of a cube of edge 1.6 cm.</h3>
 <ul>
-<li><p>Surface area = 6 × 1.6² = 6 × 2.56 = <strong>15.36 cm²</strong></p></li>
-<li><p>Volume = 1.6³ = <strong>4.096 cm³</strong></p>
+<li><p>Surface area = 6 × \(1.6^{2}\) = 6 × 2.56 = <strong>15.36 cm²</strong></p></li>
+<li><p>Volume = \(1.6^{3}\) = <strong>4.096 cm³</strong></p>
 <blockquote>
-<p><strong>Note:</strong> the NIOS key prints 11.76 cm² and 3.136 cm³. Those values don’t come from an edge of 1.6 cm (11.76 = 6 × 1.4², for example). For the question as printed, the answers are <strong>15.36 cm² and 4.096 cm³</strong>.</p>
+<p><strong>Note:</strong> the NIOS key prints 11.76 cm² and 3.136 cm³. Those values don’t come from an edge of 1.6 cm (11.76 = 6 × \(1.4^{2}\), for example). For the question as printed, the answers are <strong>15.36 cm² and 4.096 cm³</strong>.</p>
 </blockquote></li>
 </ul>
 <h3 id="q6.-find-the-diagonal-of-a-6-8-10-cm-cuboid.">Q6. Find the diagonal of a 6 × 8 × 10 cm cuboid.</h3>
 <ul>
-<li>√(36 + 64 + 100) = √200 = <strong>10√2 cm</strong></li>
+<li>\(\sqrt{36 + 64 + 100}\) = \(\sqrt{200}\) = <strong>\(10\sqrt{2}\) cm</strong></li>
 </ul>
 <h3 id="q7.-find-the-diagonal-of-a-cube-of-edge-8-cm.">Q7. Find the diagonal of a cube of edge 8 cm.</h3>
 <ul>
-<li><strong>8√3 cm</strong></li>
+<li><strong>\(8\sqrt{3}\) cm</strong></li>
 </ul>
-<h3 id="q8.-the-three-adjacent-faces-of-a-cuboid-have-areas-a-b-and-c-and-its-volume-is-v.-prove-that-v²-abc.">Q8. The three adjacent faces of a cuboid have areas A, B and C, and its volume is V. Prove that V² = ABC.</h3>
+<h3 id="q8.-the-three-adjacent-faces-of-a-cuboid-have-areas-a-b-and-c-and-its-volume-is-v.-prove-that-v²-abc.">Q8. The three adjacent faces of a cuboid have areas A, B and C, and its volume is V. Prove that \(V^{2}\) = ABC.</h3>
 <ul>
 <li>A = lb, B = bh, C = hl</li>
-<li>ABC = (lb)(bh)(hl) = l²b²h² = (lbh)² = <strong>V²</strong>. Proved.</li>
+<li>ABC = (lb)(bh)(hl) = \(l^{2}\)\(b^{2}\)\(h^{2}\) = (lbh)² = <strong>\(V^{2}\)</strong>. Proved.</li>
 </ul>
 <h3 id="q9.-a-hollow-pipe-open-at-both-ends-is-10-cm-long-with-external-diameter-10-cm-π-3.14.-find-its-total-surface-area.">Q9. A hollow pipe open at both ends is 10 cm long, with external diameter 10 cm (π = 3.14). Find its total surface area.</h3>
 <blockquote>
@@ -846,60 +846,60 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <ul>
 <li>Outer radius R = 5 and inner radius r = 4. Height h = 10.</li>
 <li>Total surface = outer curved + inner curved + two ring-shaped ends</li>
-<li>= 2πRh + 2πrh + 2π(R² − r²) = 2 × 3.14 × (50 + 40 + 9) = <strong>621.72 cm²</strong></li>
+<li>= 2πRh + 2πrh + 2π(\(R^{2}\) − \(r^{2}\)) = 2 × 3.14 × (50 + 40 + 9) = <strong>621.72 cm²</strong></li>
 </ul>
 <h3 id="q10.-a-cone-has-volume-12936-cm³-and-base-radius-21-cm.-find-its-slant-height-and-total-surface-area.">Q10. A cone has volume 12936 cm³ and base radius 21 cm. Find its slant height and total surface area.</h3>
 <ul>
-<li>⅓ × (22/7) × 441 × h = 12936 → 462h = 12936 → h = 28 cm</li>
-<li>l = √(28² + 21²) = √1225 = <strong>35 cm</strong></li>
-<li>Total surface = πrl + πr² = (22/7) × 21 × (35 + 21) = <strong>3696 cm²</strong></li>
+<li>⅓ × (\(\dfrac{22}{7}\)) × 441 × h = 12936 → 462h = 12936 → h = 28 cm</li>
+<li>l = \(\sqrt{28^{2} + 21^{2}}\) = \(\sqrt{1225}\) = <strong>35 cm</strong></li>
+<li>Total surface = πrl + π\(r^{2}\) = (\(\dfrac{22}{7}\)) × 21 × (35 + 21) = <strong>3696 cm²</strong></li>
 </ul>
 <h3 id="q11.-a-well-of-radius-5.6-m-and-depth-20-m-is-dug-in-a-150-m-70-m-field.-the-earth-is-spread-on-the-rest-of-the-field.-find-the-rise-in-height.">Q11. A well of radius 5.6 m and depth 20 m is dug in a 150 m × 70 m field. The earth is spread on the rest of the field. Find the rise in height.</h3>
 <ul>
-<li>Earth dug out = (22/7) × 5.6² × 20 = 1971.2 m³</li>
-<li>Remaining area = 10500 − (22/7) × 5.6² = 10500 − 98.56 = 10401.44 m²</li>
+<li>Earth dug out = (\(\dfrac{22}{7}\)) × \(5.6^{2}\) × 20 = 1971.2 \(m^{3}\)</li>
+<li>Remaining area = 10500 − (\(\dfrac{22}{7}\)) × \(5.6^{2}\) = 10500 − 98.56 = 10401.44 \(m^{2}\)</li>
 <li>Rise = 1971.2 ÷ 10401.44 ≈ 0.1895 m = <strong>18.95 cm</strong></li>
 </ul>
-<h3 id="q12.-a-sphere-has-volume-606.375-m³.-find-its-radius-and-surface-area.">Q12. A sphere has volume 606.375 m³. Find its radius and surface area.</h3>
+<h3 id="q12.-a-sphere-has-volume-606.375-m³.-find-its-radius-and-surface-area.">Q12. A sphere has volume 606.375 \(m^{3}\). Find its radius and surface area.</h3>
 <ul>
-<li><p>(4/3) × (22/7) × r³ = 606.375 → r³ = 144.703… = (21/4)³ → <strong>r = 5.25 m</strong></p></li>
-<li><p>Surface area = 4 × (22/7) × 5.25² = <strong>346.5 m²</strong></p>
+<li><p>(\(\dfrac{4}{3}\)) × (\(\dfrac{22}{7}\)) × \(r^{3}\) = 606.375 → \(r^{3}\) = 144.703… = (\(\dfrac{21}{4}\))³ → <strong>r = 5.25 m</strong></p></li>
+<li><p>Surface area = 4 × (\(\dfrac{22}{7}\)) × \(5.25^{2}\) = <strong>346.5 \(m^{2}\)</strong></p>
 <blockquote>
-<p><strong>Note:</strong> the NIOS key prints “21 m, 5544 m²”. A sphere of radius 21 m has volume 38,808 m³, not 606.375 m³. For the question as printed, the answers are <strong>r = 5.25 m and surface area 346.5 m²</strong>.</p>
+<p><strong>Note:</strong> the NIOS key prints “21 m, 5544 \(m^{2}\)”. A sphere of radius 21 m has volume 38,808 \(m^{3}\), not 606.375 \(m^{3}\). For the question as printed, the answers are <strong>r = 5.25 m and surface area 346.5 \(m^{2}\)</strong>.</p>
 </blockquote></li>
 </ul>
-<h3 id="q13.-a-room-is-12-m-4-m-3-m-with-two-2-m-1-m-windows-and-a-2.5-m-2-m-door.-find-the-cost-of-papering-the-walls-at-30-per-m².">Q13. A room is 12 m × 4 m × 3 m, with two 2 m × 1 m windows and a 2.5 m × 2 m door. Find the cost of papering the walls at ₹30 per m².</h3>
+<h3 id="q13.-a-room-is-12-m-4-m-3-m-with-two-2-m-1-m-windows-and-a-2.5-m-2-m-door.-find-the-cost-of-papering-the-walls-at-30-per-m².">Q13. A room is 12 m × 4 m × 3 m, with two 2 m × 1 m windows and a 2.5 m × 2 m door. Find the cost of papering the walls at ₹30 per \(m^{2}\).</h3>
 <ul>
-<li>Wall area = 2(12 + 4) × 3 = 96 m². Take away the openings: 2 × 2 + 5 = 9 m².</li>
-<li>Area to paper = 87 m² → cost = <strong>₹2610</strong></li>
+<li>Wall area = 2(12 + 4) × 3 = 96 \(m^{2}\). Take away the openings: 2 × 2 + 5 = 9 \(m^{2}\).</li>
+<li>Area to paper = 87 \(m^{2}\) → cost = <strong>₹2610</strong></li>
 </ul>
 <h3 id="q14.-1-cm³-of-gold-is-drawn-into-a-wire-of-diameter-0.2-mm-π-3.14.-find-the-wires-length.">Q14. 1 cm³ of gold is drawn into a wire of diameter 0.2 mm (π = 3.14). Find the wire’s length.</h3>
 <ul>
-<li>Radius = 0.01 cm. πr²L = 1 → L = 1 ÷ (3.14 × 0.0001) = 3184.7 cm ≈ <strong>31.84 m</strong></li>
+<li>Radius = 0.01 cm. π\(r^{2}\)L = 1 → L = 1 ÷ (3.14 × 0.0001) = 3184.7 cm ≈ <strong>31.84 m</strong></li>
 </ul>
 <h3 id="q15.-the-radius-of-a-sphere-is-tripled.-find-the-ratio-of-the-original-sphere-to-the-new-one.">Q15. The radius of a sphere is tripled. Find the ratio of the original sphere to the new one.</h3>
 <ul>
 <li><ol type="i">
-<li>Volume: 1³ : 3³ = <strong>1 : 27</strong></li>
+<li>Volume: \(1^{3}\) : \(3^{3}\) = <strong>1 : 27</strong></li>
 </ol></li>
 <li><ol start="2" type="i">
-<li>Surface area: 1² : 3² = <strong>1 : 9</strong></li>
+<li>Surface area: \(1^{2}\) : \(3^{2}\) = <strong>1 : 9</strong></li>
 </ol></li>
 </ul>
 <h3 id="q16.-a-cone-a-cylinder-and-a-hemisphere-have-the-same-base-and-the-same-height-so-h-r.-find-the-ratio-of-their-volumes.">Q16. A cone, a cylinder and a hemisphere have the same base and the same height (so h = r). Find the ratio of their volumes.</h3>
 <ul>
-<li>⅓πr³ : πr³ : ⅔πr³ = <strong>1 : 3 : 2</strong></li>
+<li>⅓π\(r^{3}\) : π\(r^{3}\) : ⅔π\(r^{3}\) = <strong>1 : 3 : 2</strong></li>
 </ul>
 <h3 id="q17.-a-cone-has-slant-height-25-cm-and-radius-7-cm.">Q17. A cone has slant height 25 cm and radius 7 cm.</h3>
 <ul>
 <li><ol type="i">
-<li>Curved surface = (22/7) × 7 × 25 = <strong>550 cm²</strong></li>
+<li>Curved surface = (\(\dfrac{22}{7}\)) × 7 × 25 = <strong>550 cm²</strong></li>
 </ol></li>
 <li><ol start="2" type="i">
 <li>Total surface = 550 + 154 = <strong>704 cm²</strong></li>
 </ol></li>
 <li><ol start="3" type="i">
-<li>h = √(625 − 49) = 24 → volume = ⅓ × 154 × 24 = <strong>1232 cm³</strong></li>
+<li>h = \(\sqrt{625 − 49}\) = 24 → volume = ⅓ × 154 × 24 = <strong>1232 cm³</strong></li>
 </ol></li>
 </ul>
 <h3 id="q18.-four-5-cm-cubes-are-joined-end-to-end-in-a-row.-find-the-surface-area-and-volume-of-the-cuboid-formed.">Q18. Four 5 cm cubes are joined end to end in a row. Find the surface area and volume of the cuboid formed.</h3>
@@ -914,7 +914,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <h3 id="q19.-two-cylinders-have-radii-in-the-ratio-3-2-and-heights-in-the-ratio-7-4.">Q19. Two cylinders have radii in the ratio 3 : 2 and heights in the ratio 7 : 4.</h3>
 <ul>
 <li><ol type="i">
-<li>Volumes: (3² × 7) : (2² × 4) = <strong>63 : 16</strong></li>
+<li>Volumes: (\(3^{2}\) × 7) : (\(2^{2}\) × 4) = <strong>63 : 16</strong></li>
 </ol></li>
 <li><ol start="2" type="i">
 <li>Curved surfaces: (3 × 7) : (2 × 4) = <strong>21 : 8</strong></li>
@@ -923,19 +923,19 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <h3 id="q20.-true-or-false">Q20. True or false?</h3>
 <ul>
 <li><ol type="i">
-<li><strong>True:</strong> the surface area of a cube is 6a².</li>
+<li><strong>True:</strong> the surface area of a cube is \(6a^{2}\).</li>
 </ol></li>
 <li><ol start="2" type="i">
-<li><strong>False:</strong> the total surface of a cone is πrl + πr², not πrl.</li>
+<li><strong>False:</strong> the total surface of a cone is πrl + π\(r^{2}\), not πrl.</li>
 </ol></li>
 <li><ol start="3" type="i">
-<li><strong>False:</strong> with h = r, the hemisphere’s volume (⅔πr³) is <strong>twice</strong> the cone’s (⅓πr³), not three times.</li>
+<li><strong>False:</strong> with h = r, the hemisphere’s volume (⅔π\(r^{3}\)) is <strong>twice</strong> the cone’s (⅓π\(r^{3}\)), not three times.</li>
 </ol></li>
 <li><ol start="4" type="i">
-<li><strong>True:</strong> the longest rod in a room is its diagonal, √(l² + b² + h²).</li>
+<li><strong>True:</strong> the longest rod in a room is its diagonal, \(\sqrt{l^{2} + b^{2} + h^{2}}\).</li>
 </ol></li>
 <li><ol start="22" type="a">
-<li><strong>False:</strong> the total surface of a hemisphere is 3πr². (2πr² is only its curved surface.)</li>
+<li><strong>False:</strong> the total surface of a hemisphere is 3π\(r^{2}\). (2π\(r^{2}\) is only its curved surface.)</li>
 </ol></li>
 </ul>
 <h2 class="sec">Intext Exercises</h2>
@@ -953,9 +953,9 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 </tr>
 </tbody>
 </table>
-<p><strong>Q2. Cylinder: r=3.5cm, h=10cm. CSA and Vol. (π=22/7)</strong></p>
+<p><strong>Q2. Cylinder: r=3.5cm, h=10cm. CSA and Vol. (π=\(\dfrac{22}{7}\))</strong></p>
 <blockquote>
-<p>CSA=2×(22/7)×3.5×10=220 cm². Vol=(22/7)×12.25×10=385 cm³</p>
+<p>CSA=2×(\(\dfrac{22}{7}\))×3.5×10=220 cm². Vol=(\(\dfrac{22}{7}\))×12.25×10=385 cm³</p>
 </blockquote>
 <table>
 <colgroup>
@@ -969,7 +969,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 </table>
 <p><strong>Q3. Cone: r=6cm, h=8cm. Find l, CSA, Vol. (π=3.14)</strong></p>
 <blockquote>
-<p>l=√(64+36)=10cm. CSA=3.14×6×10=188.4cm². Vol=(1/3)×3.14×36×8=301.44cm³</p>
+<p>l=\(\sqrt{64+36}\)=10cm. CSA=3.14×6×10=188.4cm². Vol=(\(\dfrac{1}{3}\))×3.14×36×8=301.44cm³</p>
 </blockquote>
 <table>
 <colgroup>
@@ -981,9 +981,9 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 </tr>
 </tbody>
 </table>
-<p><strong>Q4. Sphere: r=21cm. SA and Vol. (π=22/7)</strong></p>
+<p><strong>Q4. Sphere: r=21cm. SA and Vol. (π=\(\dfrac{22}{7}\))</strong></p>
 <blockquote>
-<p>SA=4×(22/7)×441=5544cm². Vol=(4/3)×(22/7)×9261=38808cm³</p>
+<p>SA=4×(\(\dfrac{22}{7}\))×441=5544cm². Vol=(\(\dfrac{4}{3}\))×(\(\dfrac{22}{7}\))×9261=38808cm³</p>
 </blockquote>
 <table>
 <colgroup>
@@ -1005,7 +1005,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <td><strong>Instructions</strong></td>
 </tr>
 <tr class="even">
-<td>State formula. Identify dimensions. Use π=22/7 for multiples of 7, else 3.14. State units.</td>
+<td>State formula. Identify dimensions. Use π=\(\dfrac{22}{7}\) for multiples of 7, else 3.14. State units.</td>
 </tr>
 </tbody>
 </table>
@@ -1033,7 +1033,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 </tr>
 </tbody>
 </table>
-<div class="pq" data-ans="a=8cm (8³=512). TSA=6×64=384cm²."><textarea placeholder="Write your final answer here"></textarea><button class="psub">Submit</button><div class="pres"></div><div class="pans" hidden><b>Answer:</b> a=8cm (8³=512). TSA=6×64=384cm².</div></div>
+<div class="pq" data-ans="a=8cm (8³=512). TSA=6×64=384cm²."><textarea placeholder="Write your final answer here"></textarea><button class="psub">Submit</button><div class="pres"></div><div class="pans" hidden><b>Answer:</b> a=8cm (\(8^{3}\)=512). TSA=6×64=384cm².</div></div>
 <p><strong>B. Cylinder</strong></p>
 <table>
 <colgroup>
@@ -1042,11 +1042,11 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <tbody>
 <tr class="odd">
 <td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
-<p>Q3. Cylinder r=14cm, h=20cm. CSA,TSA,Vol. (π=22/7)</p></td>
+<p>Q3. Cylinder r=14cm, h=20cm. CSA,TSA,Vol. (π=\(\dfrac{22}{7}\))</p></td>
 </tr>
 </tbody>
 </table>
-<div class="pq" data-ans="CSA=2(22/7)(14)(20)=1760cm². TSA=2(22/7)(14)(34)=2992cm². Vol=(22/7)(196)(20)=12320cm³."><textarea placeholder="Write your final answer here"></textarea><button class="psub">Submit</button><div class="pres"></div><div class="pans" hidden><b>Answer:</b> CSA=2(22/7)(14)(20)=1760cm². TSA=2(22/7)(14)(34)=2992cm². Vol=(22/7)(196)(20)=12320cm³.</div></div>
+<div class="pq" data-ans="CSA=2(22/7)(14)(20)=1760cm². TSA=2(22/7)(14)(34)=2992cm². Vol=(22/7)(196)(20)=12320cm³."><textarea placeholder="Write your final answer here"></textarea><button class="psub">Submit</button><div class="pres"></div><div class="pans" hidden><b>Answer:</b> CSA=2(\(\dfrac{22}{7}\))(14)(20)=1760cm². TSA=2(\(\dfrac{22}{7}\))(14)(34)=2992cm². Vol=(\(\dfrac{22}{7}\))(196)(20)=12320cm³.</div></div>
 <table>
 <colgroup>
 <col style="width: 100%" />
@@ -1054,11 +1054,11 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <tbody>
 <tr class="odd">
 <td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
-<p>Q4. Volume of cylinder=1540cm³, h=10cm. Find r. (π=22/7)</p></td>
+<p>Q4. Volume of cylinder=1540cm³, h=10cm. Find r. (π=\(\dfrac{22}{7}\))</p></td>
 </tr>
 </tbody>
 </table>
-<div class="pq" data-ans="(22/7)r²×10=1540 ⇒ r²=49 ⇒ r=7cm."><textarea placeholder="Write your final answer here"></textarea><button class="psub">Submit</button><div class="pres"></div><div class="pans" hidden><b>Answer:</b> (22/7)r²×10=1540 ⇒ r²=49 ⇒ r=7cm.</div></div>
+<div class="pq" data-ans="(22/7)r²×10=1540 ⇒ r²=49 ⇒ r=7cm."><textarea placeholder="Write your final answer here"></textarea><button class="psub">Submit</button><div class="pres"></div><div class="pans" hidden><b>Answer:</b> (\(\dfrac{22}{7}\))\(r^{2}\)×10=1540 ⇒ \(r^{2}\)=49 ⇒ r=7cm.</div></div>
 <p><strong>C. Cone</strong></p>
 <table>
 <colgroup>
@@ -1071,7 +1071,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 </tr>
 </tbody>
 </table>
-<div class="pq" data-ans="l=√(144+25)=13cm. CSA=3.14×5×13=204.1cm². Vol=(1/3)×3.14×25×12=314cm³."><textarea placeholder="Write your final answer here"></textarea><button class="psub">Submit</button><div class="pres"></div><div class="pans" hidden><b>Answer:</b> l=√(144+25)=13cm. CSA=3.14×5×13=204.1cm². Vol=(1/3)×3.14×25×12=314cm³.</div></div>
+<div class="pq" data-ans="l=√(144+25)=13cm. CSA=3.14×5×13=204.1cm². Vol=(1/3)×3.14×25×12=314cm³."><textarea placeholder="Write your final answer here"></textarea><button class="psub">Submit</button><div class="pres"></div><div class="pans" hidden><b>Answer:</b> l=\(\sqrt{144+25}\)=13cm. CSA=3.14×5×13=204.1cm². Vol=(\(\dfrac{1}{3}\))×3.14×25×12=314cm³.</div></div>
 <table>
 <colgroup>
 <col style="width: 100%" />
@@ -1079,11 +1079,11 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <tbody>
 <tr class="odd">
 <td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
-<p>Q6. CSA of cone=550cm², r=7cm. Find l and h. (π=22/7)</p></td>
+<p>Q6. CSA of cone=550cm², r=7cm. Find l and h. (π=\(\dfrac{22}{7}\))</p></td>
 </tr>
 </tbody>
 </table>
-<div class="pq" data-ans="(22/7)×7×l=550 ⇒ 22l=550 ⇒ l=25cm. h=√(625−49)=24cm."><textarea placeholder="Write your final answer here"></textarea><button class="psub">Submit</button><div class="pres"></div><div class="pans" hidden><b>Answer:</b> (22/7)×7×l=550 ⇒ 22l=550 ⇒ l=25cm. h=√(625−49)=24cm.</div></div>
+<div class="pq" data-ans="(22/7)×7×l=550 ⇒ 22l=550 ⇒ l=25cm. h=√(625−49)=24cm."><textarea placeholder="Write your final answer here"></textarea><button class="psub">Submit</button><div class="pres"></div><div class="pans" hidden><b>Answer:</b> (\(\dfrac{22}{7}\))×7×l=550 ⇒ 22l=550 ⇒ l=25cm. h=\(\sqrt{625−49}\)=24cm.</div></div>
 <p><strong>D. Sphere and Hemisphere</strong></p>
 <table>
 <colgroup>
@@ -1092,11 +1092,11 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <tbody>
 <tr class="odd">
 <td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
-<p>Q7. Sphere r=10.5cm. SA and Vol. (π=22/7)</p></td>
+<p>Q7. Sphere r=10.5cm. SA and Vol. (π=\(\dfrac{22}{7}\))</p></td>
 </tr>
 </tbody>
 </table>
-<div class="pq" data-ans="SA=4×(22/7)×110.25=1386cm². Vol=(4/3)×(22/7)×1157.625=4851cm³."><textarea placeholder="Write your final answer here"></textarea><button class="psub">Submit</button><div class="pres"></div><div class="pans" hidden><b>Answer:</b> SA=4×(22/7)×110.25=1386cm². Vol=(4/3)×(22/7)×1157.625=4851cm³.</div></div>
+<div class="pq" data-ans="SA=4×(22/7)×110.25=1386cm². Vol=(4/3)×(22/7)×1157.625=4851cm³."><textarea placeholder="Write your final answer here"></textarea><button class="psub">Submit</button><div class="pres"></div><div class="pans" hidden><b>Answer:</b> SA=4×(\(\dfrac{22}{7}\))×110.25=1386cm². Vol=(\(\dfrac{4}{3}\))×(\(\dfrac{22}{7}\))×1157.625=4851cm³.</div></div>
 <table>
 <colgroup>
 <col style="width: 100%" />
@@ -1104,11 +1104,11 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <tbody>
 <tr class="odd">
 <td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
-<p>Q8. Hemisphere r=7cm. TSA and Vol. (π=22/7)</p></td>
+<p>Q8. Hemisphere r=7cm. TSA and Vol. (π=\(\dfrac{22}{7}\))</p></td>
 </tr>
 </tbody>
 </table>
-<div class="pq" data-ans="TSA=3(22/7)(49)=462cm². Vol=(2/3)(22/7)(343)=718.67cm³."><textarea placeholder="Write your final answer here"></textarea><button class="psub">Submit</button><div class="pres"></div><div class="pans" hidden><b>Answer:</b> TSA=3(22/7)(49)=462cm². Vol=(2/3)(22/7)(343)=718.67cm³.</div></div>
+<div class="pq" data-ans="TSA=3(22/7)(49)=462cm². Vol=(2/3)(22/7)(343)=718.67cm³."><textarea placeholder="Write your final answer here"></textarea><button class="psub">Submit</button><div class="pres"></div><div class="pans" hidden><b>Answer:</b> TSA=3(\(\dfrac{22}{7}\))(49)=462cm². Vol=(\(\dfrac{2}{3}\))(\(\dfrac{22}{7}\))(343)=718.67cm³.</div></div>
 <p><strong>E. Combined Solids</strong></p>
 <table>
 <colgroup>
@@ -1117,11 +1117,11 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <tbody>
 <tr class="odd">
 <td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
-<p>Q9. An ice cream cone: cone h=12cm, r=3.5cm topped with hemisphere of same r. TSA and Vol. (π=22/7)</p></td>
+<p>Q9. An ice cream cone: cone h=12cm, r=3.5cm topped with hemisphere of same r. TSA and Vol. (π=\(\dfrac{22}{7}\))</p></td>
 </tr>
 </tbody>
 </table>
-<div class="pq" data-ans="Cone l=√(144+12.25)=12.5cm. CSA cone=(22/7)×3.5×12.5=137.5cm². Hemi curved=2(22/7)(12.25)=77cm². TSA=137.5+77=214.5cm². Vol cone=(1/3)(22/7)(12.25)(12)=154cm³. Vol hemi=(2/3)(22/7)(42.875)=89.83cm³. Total≈243.8cm³."><textarea placeholder="Write your final answer here"></textarea><button class="psub">Submit</button><div class="pres"></div><div class="pans" hidden><b>Answer:</b> Cone l=√(144+12.25)=12.5cm. CSA cone=(22/7)×3.5×12.5=137.5cm². Hemi curved=2(22/7)(12.25)=77cm². TSA=137.5+77=214.5cm². Vol cone=(1/3)(22/7)(12.25)(12)=154cm³. Vol hemi=(2/3)(22/7)(42.875)=89.83cm³. Total≈243.8cm³.</div></div>
+<div class="pq" data-ans="Cone l=√(144+12.25)=12.5cm. CSA cone=(22/7)×3.5×12.5=137.5cm². Hemi curved=2(22/7)(12.25)=77cm². TSA=137.5+77=214.5cm². Vol cone=(1/3)(22/7)(12.25)(12)=154cm³. Vol hemi=(2/3)(22/7)(42.875)=89.83cm³. Total≈243.8cm³."><textarea placeholder="Write your final answer here"></textarea><button class="psub">Submit</button><div class="pres"></div><div class="pans" hidden><b>Answer:</b> Cone l=\(\sqrt{144+12.25}\)=12.5cm. CSA cone=(\(\dfrac{22}{7}\))×3.5×12.5=137.5cm². Hemi curved=2(\(\dfrac{22}{7}\))(12.25)=77cm². TSA=137.5+77=214.5cm². Vol cone=(\(\dfrac{1}{3}\))(\(\dfrac{22}{7}\))(12.25)(12)=154cm³. Vol hemi=(\(\dfrac{2}{3}\))(\(\dfrac{22}{7}\))(42.875)=89.83cm³. Total≈243.8cm³.</div></div>
 <table>
 <colgroup>
 <col style="width: 100%" />
@@ -1133,7 +1133,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 </tr>
 </tbody>
 </table>
-<div class="pq" data-ans="Vol sphere=(4/3)π×27=36π. Vol cylinder=π×36×h=36π. h=1cm."><textarea placeholder="Write your final answer here"></textarea><button class="psub">Submit</button><div class="pres"></div><div class="pans" hidden><b>Answer:</b> Vol sphere=(4/3)π×27=36π. Vol cylinder=π×36×h=36π. h=1cm.</div></div>
+<div class="pq" data-ans="Vol sphere=(4/3)π×27=36π. Vol cylinder=π×36×h=36π. h=1cm."><textarea placeholder="Write your final answer here"></textarea><button class="psub">Submit</button><div class="pres"></div><div class="pans" hidden><b>Answer:</b> Vol sphere=(\(\dfrac{4}{3}\))π×27=36π. Vol cylinder=π×36×h=36π. h=1cm.</div></div>
 <p><strong>F. HOTS</strong></p>
 <table>
 <colgroup>
@@ -1142,11 +1142,11 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <tbody>
 <tr class="odd">
 <td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
-<p>Q11. Water flows through a cylindrical pipe (inner r=0.5cm) at 3m/s. Find volume of water delivered in 1 minute. (π=3.14)</p></td>
+<p>Q11. Water flows through a cylindrical pipe (inner r=0.5cm) at \(\dfrac{3m}{s}\). Find volume of water delivered in 1 minute. (π=3.14)</p></td>
 </tr>
 </tbody>
 </table>
-<div class="pq" data-ans="Length in 1min=3×60=180m=18000cm. Vol=πr²×length=3.14×0.25×18000=14130cm³=14.13 litres."><textarea placeholder="Write your final answer here"></textarea><button class="psub">Submit</button><div class="pres"></div><div class="pans" hidden><b>Answer:</b> Length in 1min=3×60=180m=18000cm. Vol=πr²×length=3.14×0.25×18000=14130cm³=14.13 litres.</div></div>
+<div class="pq" data-ans="Length in 1min=3×60=180m=18000cm. Vol=πr²×length=3.14×0.25×18000=14130cm³=14.13 litres."><textarea placeholder="Write your final answer here"></textarea><button class="psub">Submit</button><div class="pres"></div><div class="pans" hidden><b>Answer:</b> Length in 1min=3×60=180m=18000cm. Vol=π\(r^{2}\)×length=3.14×0.25×18000=14130cm³=14.13 litres.</div></div>
 <table>
 <colgroup>
 <col style="width: 100%" />
@@ -1158,11 +1158,11 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 </tr>
 </tbody>
 </table>
-<div class="pq" data-ans="Vol spheres=(4/3)π(1+27)=(4/3)π×28=112π/3. Vol cone=(1/3)π×16×h=16πh/3. So 112π/3=16πh/3 ⇒ h=7cm."><textarea placeholder="Write your final answer here"></textarea><button class="psub">Submit</button><div class="pres"></div><div class="pans" hidden><b>Answer:</b> Vol spheres=(4/3)π(1+27)=(4/3)π×28=112π/3. Vol cone=(1/3)π×16×h=16πh/3. So 112π/3=16πh/3 ⇒ h=7cm.</div></div>
+<div class="pq" data-ans="Vol spheres=(4/3)π(1+27)=(4/3)π×28=112π/3. Vol cone=(1/3)π×16×h=16πh/3. So 112π/3=16πh/3 ⇒ h=7cm."><textarea placeholder="Write your final answer here"></textarea><button class="psub">Submit</button><div class="pres"></div><div class="pans" hidden><b>Answer:</b> Vol spheres=(\(\dfrac{4}{3}\))π(1+27)=(\(\dfrac{4}{3}\))π×28=112π/3. Vol cone=(\(\dfrac{1}{3}\))π×16×h=16πh/3. So 112π/3=16πh/3 ⇒ h=7cm.</div></div>
 <h2 class="sec">Extra Solved Questions</h2>
-<p><strong>T.E. Q1. A hollow cylindrical pipe: outer r=6cm, inner r=4cm, length=14cm. Find volume of metal. (π=22/7)</strong></p>
+<p><strong>T.E. Q1. A hollow cylindrical pipe: outer r=6cm, inner r=4cm, length=14cm. Find volume of metal. (π=\(\dfrac{22}{7}\))</strong></p>
 <blockquote>
-<p>Vol = π(R²−r²)h = (22/7)(36−16)×14 = (22/7)×20×14 = 880 cm³</p>
+<p>Vol = π(\(R^{2}\)−\(r^{2}\))h = (\(\dfrac{22}{7}\))(36−16)×14 = (\(\dfrac{22}{7}\))×20×14 = 880 cm³</p>
 </blockquote>
 <table>
 <colgroup>
@@ -1174,19 +1174,19 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 </tr>
 </tbody>
 </table>
-<p><strong>T.E. Q2. A solid is in the form of a cylinder topped with hemisphere, both r=7cm, cylinder h=13cm. Find TSA and Vol. (π=22/7)</strong></p>
+<p><strong>T.E. Q2. A solid is in the form of a cylinder topped with hemisphere, both r=7cm, cylinder h=13cm. Find TSA and Vol. (π=\(\dfrac{22}{7}\))</strong></p>
 <p><strong>TSA:</strong></p>
 <blockquote>
 <p>= CSA of cylinder + curved SA of hemisphere + base of cylinder</p>
-<p>= 2πrh + 2πr² + πr² = 2πr(h+r) + πr² ... actually:</p>
-<p>= 2πrh (cylinder CSA) + 2πr² (hemisphere) + πr² (bottom base)</p>
-<p>= 2(22/7)(7)(13) + 2(22/7)(49) + (22/7)(49)</p>
+<p>= 2πrh + 2π\(r^{2}\) + π\(r^{2}\) = 2πr(h+r) + π\(r^{2}\) ... actually:</p>
+<p>= 2πrh (cylinder CSA) + 2π\(r^{2}\) (hemisphere) + π\(r^{2}\) (bottom base)</p>
+<p>= 2(\(\dfrac{22}{7}\))(7)(13) + 2(\(\dfrac{22}{7}\))(49) + (\(\dfrac{22}{7}\))(49)</p>
 <p>= 572 + 308 + 154 = 1034 cm²</p>
 </blockquote>
 <p><strong>Volume:</strong></p>
 <blockquote>
-<p>= πr²h + (2/3)πr³ = (22/7)×49×13 + (2/3)×(22/7)×343</p>
-<p>= 2002 + 2156/3 = 2002+718.67 = 2720.67 cm³</p>
+<p>= π\(r^{2}\)h + (\(\dfrac{2}{3}\))π\(r^{3}\) = (\(\dfrac{22}{7}\))×49×13 + (\(\dfrac{2}{3}\))×(\(\dfrac{22}{7}\))×343</p>
+<p>= 2002 + \(\dfrac{2156}{3}\) = 2002+718.67 = 2720.67 cm³</p>
 </blockquote>
 <table>
 <colgroup>
@@ -1201,8 +1201,8 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <p><strong>T.E. Q3. The surface areas of two spheres are in ratio 16:9. Find ratio of their volumes.</strong></p>
 <p><strong>Solution:</strong></p>
 <blockquote>
-<p>SA ratio: 4πr₁² / 4πr₂² = 16/9 ⇒ (r₁/r₂)² = 16/9 ⇒ r₁/r₂ = 4/3</p>
-<p>Vol ratio = (r₁/r₂)³ = (4/3)³ = 64/27</p>
+<p>SA ratio: 4π\(r_{1}^{2}\) / 4π\(r_{2}^{2}\) = \(\dfrac{16}{9}\) ⇒ (\(r_{1}\)/\(r_{2}\))² = \(\dfrac{16}{9}\) ⇒ \(r_{1}\)/\(r_{2}\) = \(\dfrac{4}{3}\)</p>
+<p>Vol ratio = (\(r_{1}\)/\(r_{2}\))³ = (\(\dfrac{4}{3}\))³ = \(\dfrac{64}{27}\)</p>
 </blockquote>
 <table>
 <colgroup>
@@ -1216,7 +1216,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 </table>
 <h2 class="sec">Short Answer</h2>
 <ol start="35" type="1">
-<li><p>A cone has height=15cm and slant height=17cm. Find radius and CSA. (π=22/7)</p></li>
+<li><p>A cone has height=15cm and slant height=17cm. Find radius and CSA. (π=\(\dfrac{22}{7}\))</p></li>
 </ol>
 <table>
 <colgroup>
@@ -1227,12 +1227,12 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <td><strong>Answer:</strong></td>
 </tr>
 <tr class="even">
-<td>r=√(l²−h²)=√(289−225)=√64=8cm. CSA=πrl=(22/7)×8×17=427.43cm².</td>
+<td>r=\(\sqrt{l^{2}−h^{2}}\)=\(\sqrt{289−225}\)=\(\sqrt{64}\)=8cm. CSA=πrl=(\(\dfrac{22}{7}\))×8×17=427.43cm².</td>
 </tr>
 </tbody>
 </table>
 <ol start="36" type="1">
-<li><p>Find volume of sphere if SA=154cm². (π=22/7)</p></li>
+<li><p>Find volume of sphere if SA=154cm². (π=\(\dfrac{22}{7}\))</p></li>
 </ol>
 <table>
 <colgroup>
@@ -1243,7 +1243,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <td><strong>Answer:</strong></td>
 </tr>
 <tr class="even">
-<td>4πr²=154 ⇒ 4(22/7)r²=154 ⇒ r²=154×7/88=12.25 ⇒ r=3.5cm. Vol=(4/3)(22/7)(42.875)=179.67cm³.</td>
+<td>4π\(r^{2}\)=154 ⇒ 4(\(\dfrac{22}{7}\))\(r^{2}\)=154 ⇒ \(r^{2}\)=154×\(\dfrac{7}{88}\)=12.25 ⇒ r=3.5cm. Vol=(\(\dfrac{4}{3}\))(\(\dfrac{22}{7}\))(42.875)=179.67cm³.</td>
 </tr>
 </tbody>
 </table>
@@ -1259,19 +1259,19 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <td><strong>Answer:</strong></td>
 </tr>
 <tr class="even">
-<td>Vol cone: Vol cylinder = (1/3)πr²h : πr²h = 1:3.</td>
+<td>Vol cone: Vol cylinder = (\(\dfrac{1}{3}\))π\(r^{2}\)h : π\(r^{2}\)h = 1:3.</td>
 </tr>
 </tbody>
 </table>
 <h2 class="sec">Long Answer</h2>
-<p><strong>Q1. (5 marks) A toy is shaped like a right circular cone mounted on a hemisphere, both of radius 3.5cm. Total height of toy=12.5cm. Find TSA. (π=22/7)</strong></p>
+<p><strong>Q1. (5 marks) A toy is shaped like a right circular cone mounted on a hemisphere, both of radius 3.5cm. Total height of toy=12.5cm. Find TSA. (π=\(\dfrac{22}{7}\))</strong></p>
 <p><strong>Solution:</strong></p>
 <blockquote>
 <p>Cone height = total height − hemisphere radius = 12.5−3.5 = 9cm</p>
-<p>l = √(9²+3.5²) = √(81+12.25) = √93.25 ≈ 9.657cm</p>
+<p>l = \(\sqrt{9^{2}+3.5^{2}}\) = \(\sqrt{81+12.25}\) = \(\sqrt{93.25}\) ≈ 9.657cm</p>
 <p>TSA = CSA of cone + curved SA of hemisphere</p>
-<p>= πrl + 2πr²</p>
-<p>= (22/7)×3.5×9.657 + 2×(22/7)×12.25</p>
+<p>= πrl + 2π\(r^{2}\)</p>
+<p>= (\(\dfrac{22}{7}\))×3.5×9.657 + 2×(\(\dfrac{22}{7}\))×12.25</p>
 <p>= 106.23 + 77 = 183.23 cm² ≈ 183 cm²</p>
 </blockquote>
 <table>
@@ -1284,14 +1284,14 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 </tr>
 </tbody>
 </table>
-<p><strong>Q2. (5 marks) A metallic solid cylinder (r=9cm, h=40cm) is melted and recast into 12 solid spheres. Find radius of each sphere. (π=22/7)</strong></p>
+<p><strong>Q2. (5 marks) A metallic solid cylinder (r=9cm, h=40cm) is melted and recast into 12 solid spheres. Find radius of each sphere. (π=\(\dfrac{22}{7}\))</strong></p>
 <p><strong>Solution:</strong></p>
 <blockquote>
-<p>Vol of cylinder = πr²h = (22/7)×81×40 = 10165.7 cm³</p>
-<p>Vol of each sphere = 10165.7/12 = 847.14 cm³</p>
-<p>(4/3)πr³ = 847.14 ⇒ r³ = 847.14×3/(4×22/7) = 847.14×21/88 = 202.07</p>
+<p>Vol of cylinder = π\(r^{2}\)h = (\(\dfrac{22}{7}\))×81×40 = 10165.7 cm³</p>
+<p>Vol of each sphere = \(\dfrac{10165.7}{12}\) = 847.14 cm³</p>
+<p>(\(\dfrac{4}{3}\))π\(r^{3}\) = 847.14 ⇒ \(r^{3}\) = 847.14×\(\dfrac{3}{4\times  1 }\) = 847.14×\(\dfrac{21}{88}\) = 202.07</p>
 <p>r = ∛202.07 ≈ 5.87 cm</p>
-<p>Clean version: if r_cyl=9, h=40: Vol=π×81×40=3240π. Each sphere: (4/3)πr³=3240π/12=270π. r³=270×3/4=202.5. r≈5.87cm.</p>
+<p>Clean version: if r_cyl=9, h=40: Vol=π×81×40=3240π. Each sphere: (\(\dfrac{4}{3}\))π\(r^{3}\)=3240π/12=270π. \(r^{3}\)=270×\(\dfrac{3}{4}\)=202.5. r≈5.87cm.</p>
 </blockquote>
 <table>
 <colgroup>
@@ -1316,7 +1316,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <p>Cylinder r=14cm ⇒ CSA=2π×14×h (correct, if 14 IS the radius)</p></td>
 <td><p><strong>✓ CORRECT</strong></p>
 <p>If 14cm is the DIAMETER, r=7cm. Always halve diameter to get radius.</p>
-<p>Why: Always identify r or d first. If given d, write r=d/2 before starting any formula.</p></td>
+<p>Why: Always identify r or d first. If given d, write r=\(\dfrac{d}{2}\) before starting any formula.</p></td>
 </tr>
 </tbody>
 </table>
@@ -1331,8 +1331,8 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <td><p><strong>✗ WRONG</strong></p>
 <p>CSA of cone = πr×h (using height instead of slant height)</p></td>
 <td><p><strong>✓ CORRECT</strong></p>
-<p>CSA = πr×l. Find l=√(h²+r²) first.</p>
-<p>Why: ALWAYS find slant height l first. Write l=√(h²+r²) before writing CSA=πrl.</p></td>
+<p>CSA = πr×l. Find l=\(\sqrt{h^{2}+r^{2}}\) first.</p>
+<p>Why: ALWAYS find slant height l first. Write l=\(\sqrt{h^{2}+r^{2}}\) before writing CSA=πrl.</p></td>
 </tr>
 </tbody>
 </table>
@@ -1345,14 +1345,14 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <tbody>
 <tr class="odd">
 <td><p><strong>✗ WRONG</strong></p>
-<p>Vol of cone = (1/3)πr²l</p></td>
+<p>Vol of cone = (\(\dfrac{1}{3}\))π\(r^{2}\)l</p></td>
 <td><p><strong>✓ CORRECT</strong></p>
-<p>Vol of cone = (1/3)πr²h. Volume uses HEIGHT (h), not slant height (l).</p>
+<p>Vol of cone = (\(\dfrac{1}{3}\))π\(r^{2}\)h. Volume uses HEIGHT (h), not slant height (l).</p>
 <p>Why: CSA uses l (slant); Vol uses h (perpendicular height). Different formulas!</p></td>
 </tr>
 </tbody>
 </table>
-<p><strong>Mistake 4: Hemisphere TSA = 2πr² (forgetting base)</strong></p>
+<p><strong>Mistake 4: Hemisphere TSA = 2π\(r^{2}\) (forgetting base)</strong></p>
 <table>
 <colgroup>
 <col style="width: 48%" />
@@ -1361,10 +1361,10 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <tbody>
 <tr class="odd">
 <td><p><strong>✗ WRONG</strong></p>
-<p>TSA of hemisphere = 2πr² (curved only)</p></td>
+<p>TSA of hemisphere = 2π\(r^{2}\) (curved only)</p></td>
 <td><p><strong>✓ CORRECT</strong></p>
-<p>TSA = 2πr² + πr² = 3πr². Include the flat circular base.</p>
-<p>Why: TSA includes ALL faces. Hemisphere has curved surface (2πr²) PLUS flat circle (πr²).</p></td>
+<p>TSA = 2π\(r^{2}\) + π\(r^{2}\) = 3π\(r^{2}\). Include the flat circular base.</p>
+<p>Why: TSA includes ALL faces. Hemisphere has curved surface (2π\(r^{2}\)) PLUS flat circle (π\(r^{2}\)).</p></td>
 </tr>
 </tbody>
 </table>
@@ -1384,7 +1384,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 </tr>
 </tbody>
 </table>
-<p><strong>Mistake 6: Sphere vol = (4/3)πr² (missing the cube)</strong></p>
+<p><strong>Mistake 6: Sphere vol = (\(\dfrac{4}{3}\))π\(r^{2}\) (missing the cube)</strong></p>
 <table>
 <colgroup>
 <col style="width: 48%" />
@@ -1393,10 +1393,10 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <tbody>
 <tr class="odd">
 <td><p><strong>✗ WRONG</strong></p>
-<p>Vol = (4/3)πr²</p></td>
+<p>Vol = (\(\dfrac{4}{3}\))π\(r^{2}\)</p></td>
 <td><p><strong>✓ CORRECT</strong></p>
-<p>Vol of sphere = (4/3)πr³. r is CUBED.</p>
-<p>Why: SA = 4πr² (r squared). Vol = (4/3)πr³ (r cubed). Both use r but different powers.</p></td>
+<p>Vol of sphere = (\(\dfrac{4}{3}\))π\(r^{3}\). r is CUBED.</p>
+<p>Why: SA = 4π\(r^{2}\) (r squared). Vol = (\(\dfrac{4}{3}\))π\(r^{3}\) (r cubed). Both use r but different powers.</p></td>
 </tr>
 </tbody>
 </table>
@@ -1441,33 +1441,33 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 </tr>
 <tr class="even">
 <td>Cube</td>
-<td>4a²</td>
-<td>6a²</td>
-<td>a³</td>
+<td>\(4a^{2}\)</td>
+<td>\(6a^{2}\)</td>
+<td>\(a^{3}\)</td>
 </tr>
 <tr class="odd">
 <td>Cylinder</td>
 <td>2πrh</td>
 <td>2πr(h+r)</td>
-<td>tπr²h</td>
+<td>tπ\(r^{2}\)h</td>
 </tr>
 <tr class="even">
-<td>Cone (l=√(h²+r²))</td>
+<td>Cone (l=\(\sqrt{h^{2}+r^{2}}\))</td>
 <td>CSA=πrl</td>
 <td>tπr(l+r)</td>
-<td>(1/3)πr²h</td>
+<td>(\(\dfrac{1}{3}\))π\(r^{2}\)h</td>
 </tr>
 <tr class="odd">
 <td>Sphere</td>
-<td>4πr²</td>
+<td>4π\(r^{2}\)</td>
 <td>same</td>
-<td>(4/3)πr³</td>
+<td>(\(\dfrac{4}{3}\))π\(r^{3}\)</td>
 </tr>
 <tr class="even">
 <td>Hemisphere</td>
-<td>2πr² (curved)</td>
-<td>3πr²</td>
-<td>(2/3)πr³</td>
+<td>2π\(r^{2}\) (curved)</td>
+<td>3π\(r^{2}\)</td>
+<td>(\(\dfrac{2}{3}\))π\(r^{3}\)</td>
 </tr>
 </tbody>
 </table>
@@ -1480,18 +1480,18 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <td><strong>📐 FORMULA BOX</strong></td>
 </tr>
 <tr class="even">
-<td><p>MEMORY: Cone vol = (1/3) cylinder vol | Hemisphere vol = (1/2) sphere vol</p>
-<p>Sphere SA = 4 × πr² | Cone CSA uses l (slant) | Cone Vol uses h (height)</p></td>
+<td><p>MEMORY: Cone vol = (\(\dfrac{1}{3}\)) cylinder vol | Hemisphere vol = (\(\dfrac{1}{2}\)) sphere vol</p>
+<p>Sphere SA = 4 × π\(r^{2}\) | Cone CSA uses l (slant) | Cone Vol uses h (height)</p></td>
 </tr>
 </tbody>
 </table>
 <p><strong>Fast Practice</strong></p>
 <ol start="38" type="1">
 <li><p>Cube side 5cm. TSA? [150cm²]</p></li>
-<li><p>Cylinder r=7,h=5. Vol? [(22/7)×49×5=770cm³]</p></li>
-<li><p>Cone r=3,h=4. l? [5cm]; CSA? [(22/7)×3×5≈47.14cm²]</p></li>
+<li><p>Cylinder r=7,h=5. Vol? [(\(\dfrac{22}{7}\))×49×5=770cm³]</p></li>
+<li><p>Cone r=3,h=4. l? [5cm]; CSA? [(\(\dfrac{22}{7}\))×3×5≈47.14cm²]</p></li>
 <li><p>Sphere r=7. SA? [616cm²]</p></li>
-<li><p>If cone vol=cylinder vol (same r): h(cone)/h(cyl)=? [3:1]</p></li>
+<li><p>If cone vol=cylinder vol (same r): h\(\dfrac{cone}{h}\)(cyl)=? [3:1]</p></li>
 </ol>
 </section><section class="pane" id="p7"><h2 class="sec">Unit Test — Lesson 17</h2>
 <table>
@@ -1512,25 +1512,25 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <ol start="43" type="1">
 <li><p>TSA of cube side 6: (A)144 (B)216 (C)36 (D)72</p></li>
 <li><p>l of cone h=8,r=6: (A)10 (B)14 (C)100 (D)28</p></li>
-<li><p>SA of sphere r=14 (π=22/7): (A)616 (B)308 (C)2464 (D)1232</p></li>
-<li><p>Vol of cone: (A)(1/3)πr²h (B)πr²h (C)(4/3)πr³ (D)(2/3)πr³</p></li>
-<li><p>CSA of cylinder=2πrh. If r=7,h=5 (π=22/7): (A)110 (B)220 (C)330 (D)440</p></li>
+<li><p>SA of sphere r=14 (π=\(\dfrac{22}{7}\)): (A)616 (B)308 (C)2464 (D)1232</p></li>
+<li><p>Vol of cone: (A)(\(\dfrac{1}{3}\))π\(r^{2}\)h (B)π\(r^{2}\)h (C)(\(\dfrac{4}{3}\))π\(r^{3}\) (D)(\(\dfrac{2}{3}\))π\(r^{3}\)</p></li>
+<li><p>CSA of cylinder=2πrh. If r=7,h=5 (π=\(\dfrac{22}{7}\)): (A)110 (B)220 (C)330 (D)440</p></li>
 </ol>
 <p><strong>A2. Fill in Blanks:</strong></p>
 <ol start="48" type="1">
 <li><p>TSA of cuboid = 2(___ ).</p></li>
-<li><p>Cone slant height l = √(___ ).</p></li>
+<li><p>Cone slant height l = \(\sqrt{\underline{\hspace{1.2em}} }\).</p></li>
 <li><p>Vol of sphere = ___.</p></li>
-<li><p>TSA of hemisphere = ___ πr².</p></li>
+<li><p>TSA of hemisphere = ___ π\(r^{2}\).</p></li>
 <li><p>Vol of cylinder: if r doubled, h same, vol becomes ___ times.</p></li>
 </ol>
 <p><strong>A3. True/False:</strong></p>
 <ol start="53" type="1">
-<li><p>Hemisphere TSA = 3πr². [T/F]</p></li>
+<li><p>Hemisphere TSA = 3π\(r^{2}\). [T/F]</p></li>
 <li><p>Cone vol uses slant height. [T/F]</p></li>
-<li><p>SA of sphere = 4πr². [T/F]</p></li>
+<li><p>SA of sphere = 4π\(r^{2}\). [T/F]</p></li>
 <li><p>CSA of cylinder includes the two circular bases. [T/F]</p></li>
-<li><p>Vol of cone = (1/3) × vol of cylinder with same r,h. [T/F]</p></li>
+<li><p>Vol of cone = (\(\dfrac{1}{3}\)) × vol of cylinder with same r,h. [T/F]</p></li>
 </ol>
 <p><strong>Section B [10 Marks]</strong></p>
 <p><strong>B1 (2): Cuboid l=12,b=10,h=5. Find TSA and Vol.</strong></p>
@@ -1562,7 +1562,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 </tr>
 </tbody>
 </table>
-<p><strong>B2 (2): Cylinder r=3.5,h=12 (π=22/7). CSA and Vol.</strong></p>
+<p><strong>B2 (2): Cylinder r=3.5,h=12 (π=\(\dfrac{22}{7}\)). CSA and Vol.</strong></p>
 <table>
 <colgroup>
 <col style="width: 100%" />
@@ -1587,7 +1587,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <tbody>
 <tr class="odd">
 <td><strong>✓</strong></td>
-<td><strong>Answer:</strong> CSA=2(22/7)(3.5)(12)=264cm². Vol=(22/7)(12.25)(12)=462cm³.</td>
+<td><strong>Answer:</strong> CSA=2(\(\dfrac{22}{7}\))(3.5)(12)=264cm². Vol=(\(\dfrac{22}{7}\))(12.25)(12)=462cm³.</td>
 </tr>
 </tbody>
 </table>
@@ -1616,11 +1616,11 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <tbody>
 <tr class="odd">
 <td><strong>✓</strong></td>
-<td><strong>Answer:</strong> h=√(100−36)=8cm. CSA=3.14×6×10=188.4cm². Vol=(1/3)(3.14)(36)(8)=301.44cm³.</td>
+<td><strong>Answer:</strong> h=\(\sqrt{100−36}\)=8cm. CSA=3.14×6×10=188.4cm². Vol=(\(\dfrac{1}{3}\))(3.14)(36)(8)=301.44cm³.</td>
 </tr>
 </tbody>
 </table>
-<p><strong>B4 (2): Sphere r=7 (π=22/7). SA and Vol.</strong></p>
+<p><strong>B4 (2): Sphere r=7 (π=\(\dfrac{22}{7}\)). SA and Vol.</strong></p>
 <table>
 <colgroup>
 <col style="width: 100%" />
@@ -1644,11 +1644,11 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <tbody>
 <tr class="odd">
 <td><strong>✓</strong></td>
-<td><strong>Answer:</strong> SA=616cm². Vol=(4/3)(22/7)(343)=1437.33cm³.</td>
+<td><strong>Answer:</strong> SA=616cm². Vol=(\(\dfrac{4}{3}\))(\(\dfrac{22}{7}\))(343)=1437.33cm³.</td>
 </tr>
 </tbody>
 </table>
-<p><strong>B5 (2): Hemisphere r=14 (π=22/7). TSA and Vol.</strong></p>
+<p><strong>B5 (2): Hemisphere r=14 (π=\(\dfrac{22}{7}\)). TSA and Vol.</strong></p>
 <table>
 <colgroup>
 <col style="width: 100%" />
@@ -1673,7 +1673,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <tbody>
 <tr class="odd">
 <td><strong>✓</strong></td>
-<td><strong>Answer:</strong> TSA=3(22/7)(196)=1848cm². Vol=(2/3)(22/7)(2744)=5749.33cm³.</td>
+<td><strong>Answer:</strong> TSA=3(\(\dfrac{22}{7}\))(196)=1848cm². Vol=(\(\dfrac{2}{3}\))(\(\dfrac{22}{7}\))(2744)=5749.33cm³.</td>
 </tr>
 </tbody>
 </table>
@@ -1708,7 +1708,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <tbody>
 <tr class="odd">
 <td><strong>✓</strong></td>
-<td><strong>Answer:</strong> Cone h=4cm (3–4–5 triple). CSA cone=π×3×5=15π. Curved SA hemi=2π×9=18π. TSA=33π≈103.67cm². Vol cone=(1/3)π(9)(4)=12π. Vol hemi=(2/3)π(27)=18π. Total=30π≈94.25cm³.</td>
+<td><strong>Answer:</strong> Cone h=4cm (3–4–5 triple). CSA cone=π×3×5=15π. Curved SA hemi=2π×9=18π. TSA=33π≈103.67cm². Vol cone=(\(\dfrac{1}{3}\))π(9)(4)=12π. Vol hemi=(\(\dfrac{2}{3}\))π(27)=18π. Total=30π≈94.25cm³.</td>
 </tr>
 </tbody>
 </table>
@@ -1738,7 +1738,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <tbody>
 <tr class="odd">
 <td><strong>✓</strong></td>
-<td><strong>Answer:</strong> Vol=27×(4/3)π(1)=36π. (4/3)πR³=36π ⇒ R³=27 ⇒ R=3cm.</td>
+<td><strong>Answer:</strong> Vol=27×(\(\dfrac{4}{3}\))π(1)=36π. (\(\dfrac{4}{3}\))π\(R^{3}\)=36π ⇒ \(R^{3}\)=27 ⇒ R=3cm.</td>
 </tr>
 </tbody>
 </table>
@@ -1768,7 +1768,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <tbody>
 <tr class="odd">
 <td><strong>✓</strong></td>
-<td><strong>Answer:</strong> π(18)²(32)=(1/3)π(24)²h. 10368=192h. h=54cm.</td>
+<td><strong>Answer:</strong> π(18)²(32)=(\(\dfrac{1}{3}\))π(24)²h. 10368=192h. h=54cm.</td>
 </tr>
 </tbody>
 </table>
@@ -1781,8 +1781,8 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <td><strong>Section A Answers</strong></td>
 </tr>
 <tr class="even">
-<td><p>A1: B(216) | A(10) | C(2464=4(22/7)(196)) | A | B(220)</p>
-<p>A2: lb+bh+hl | h²+r² | (4/3)πr³ | 3 | 4×</p>
+<td><p>A1: B(216) | A(10) | C(2464=4(\(\dfrac{22}{7}\))(196)) | A | B(220)</p>
+<p>A2: lb+bh+hl | \(h^{2}\)+\(r^{2}\) | (\(\dfrac{4}{3}\))π\(r^{3}\) | 3 | 4×</p>
 <p>A3: T | F(uses h) | T | F(CSA=sides only) | T</p></td>
 </tr>
 </tbody>
@@ -1805,22 +1805,22 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <ol start="58" type="1">
 <li><p>Vol of cube side 4cm: (A)64 (B)96 (C)48 (D)24</p></li>
 <li><p>Cone r=5,h=12. l=: (A)13 (B)17 (C)15 (D)14</p></li>
-<li><p>SA sphere=4πr². If r=7 (π=22/7): (A)154 (B)308 (C)616 (D)1232</p></li>
-<li><p>Hemisphere curved SA: (A)πr² (B)2πr² (C)3πr² (D)4πr²</p></li>
+<li><p>SA sphere=4π\(r^{2}\). If r=7 (π=\(\dfrac{22}{7}\)): (A)154 (B)308 (C)616 (D)1232</p></li>
+<li><p>Hemisphere curved SA: (A)π\(r^{2}\) (B)2π\(r^{2}\) (C)3π\(r^{2}\) (D)4π\(r^{2}\)</p></li>
 <li><p>Vol of cone vs hemisphere (same r): (A)1:2 (B)h:(2r) (C)2:3 (D)1:3</p></li>
 <li><p>TSA of cuboid = 2(___ + ___ + ___).</p></li>
-<li><p>Cone vol = (1/3) × ___.</p></li>
-<li><p>Slant height l = √(h² + ___).</p></li>
+<li><p>Cone vol = (\(\dfrac{1}{3}\)) × ___.</p></li>
+<li><p>Slant height l = \(\sqrt{h^{2} + \underline{\hspace{1.2em}}}\).</p></li>
 <li><p>SA sphere doubled means r increased by factor ___.</p></li>
 <li><p>Hemisphere TSA includes ___ and ___ surface.</p></li>
 <li><p>Cone CSA = πrl where l is the slant height. [T/F]</p></li>
-<li><p>Sphere SA = 4πr². [T/F]</p></li>
-<li><p>Vol cone = (1/3) vol cylinder same base and height. [T/F]</p></li>
-<li><p>Hemisphere vol = (1/3)πr³. [T/F]</p></li>
+<li><p>Sphere SA = 4π\(r^{2}\). [T/F]</p></li>
+<li><p>Vol cone = (\(\dfrac{1}{3}\)) vol cylinder same base and height. [T/F]</p></li>
+<li><p>Hemisphere vol = (\(\dfrac{1}{3}\))π\(r^{3}\). [T/F]</p></li>
 <li><p>If two spheres have r in ratio 1:3, vol ratio = 1:27. [T/F]</p></li>
 </ol>
 <p><strong>Part II [15 Marks]</strong></p>
-<p><strong>Q6 (3): Cylinder r=7,h=20 (π=22/7). CSA,TSA,Vol.</strong></p>
+<p><strong>Q6 (3): Cylinder r=7,h=20 (π=\(\dfrac{22}{7}\)). CSA,TSA,Vol.</strong></p>
 <table>
 <colgroup>
 <col style="width: 100%" />
@@ -1846,11 +1846,11 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <tbody>
 <tr class="odd">
 <td><strong>✓</strong></td>
-<td><strong>Answer:</strong> CSA=2(22/7)(7)(20)=880cm². TSA=2(22/7)(7)(27)=1188cm². Vol=(22/7)(49)(20)=3080cm³.</td>
+<td><strong>Answer:</strong> CSA=2(\(\dfrac{22}{7}\))(7)(20)=880cm². TSA=2(\(\dfrac{22}{7}\))(7)(27)=1188cm². Vol=(\(\dfrac{22}{7}\))(49)(20)=3080cm³.</td>
 </tr>
 </tbody>
 </table>
-<p><strong>Q7 (3): Cone CSA=550cm², r=7cm. Find l, h, Vol. (π=22/7)</strong></p>
+<p><strong>Q7 (3): Cone CSA=550cm², r=7cm. Find l, h, Vol. (π=\(\dfrac{22}{7}\))</strong></p>
 <table>
 <colgroup>
 <col style="width: 100%" />
@@ -1875,7 +1875,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <tbody>
 <tr class="odd">
 <td><strong>✓</strong></td>
-<td><strong>Answer:</strong> (22/7)(7)l=550 ⇒ 22l=550 ⇒ l=25. h=√(625−49)=24cm. Vol=(1/3)(22/7)(49)(24)=1232cm³.</td>
+<td><strong>Answer:</strong> (\(\dfrac{22}{7}\))(7)l=550 ⇒ 22l=550 ⇒ l=25. h=\(\sqrt{625−49}\)=24cm. Vol=(\(\dfrac{1}{3}\))(\(\dfrac{22}{7}\))(49)(24)=1232cm³.</td>
 </tr>
 </tbody>
 </table>
@@ -1904,11 +1904,11 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <tbody>
 <tr class="odd">
 <td><strong>✓</strong></td>
-<td><strong>Answer:</strong> Vol=(4/3)π(8+27)=140π/3. (4/3)πr³=140π/3 ⇒ r³=35 ⇒ r=∛35≈3.27cm.</td>
+<td><strong>Answer:</strong> Vol=(\(\dfrac{4}{3}\))π(8+27)=140π/3. (\(\dfrac{4}{3}\))π\(r^{3}\)=140π/3 ⇒ \(r^{3}\)=35 ⇒ r=∛35≈3.27cm.</td>
 </tr>
 </tbody>
 </table>
-<p><strong>Q9 (3): Hemisphere bowl r=10.5cm. Find vol of water it holds. (π=22/7)</strong></p>
+<p><strong>Q9 (3): Hemisphere bowl r=10.5cm. Find vol of water it holds. (π=\(\dfrac{22}{7}\))</strong></p>
 <table>
 <colgroup>
 <col style="width: 100%" />
@@ -1932,11 +1932,11 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <tbody>
 <tr class="odd">
 <td><strong>✓</strong></td>
-<td><strong>Answer:</strong> Vol=(2/3)(22/7)(1157.625)=2425.5cm³≈2.43 litres.</td>
+<td><strong>Answer:</strong> Vol=(\(\dfrac{2}{3}\))(\(\dfrac{22}{7}\))(1157.625)=2425.5cm³≈2.43 litres.</td>
 </tr>
 </tbody>
 </table>
-<p><strong>Q10 (3): Tin can (cylinder, r=3.5cm, h=10cm) with cone lid (r=3.5cm, l=5cm). Find total SA. (π=22/7)</strong></p>
+<p><strong>Q10 (3): Tin can (cylinder, r=3.5cm, h=10cm) with cone lid (r=3.5cm, l=5cm). Find total SA. (π=\(\dfrac{22}{7}\))</strong></p>
 <table>
 <colgroup>
 <col style="width: 100%" />
@@ -1962,12 +1962,12 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <tbody>
 <tr class="odd">
 <td><strong>✓</strong></td>
-<td><strong>Answer:</strong> Cylinder CSA=2(22/7)(3.5)(10)=220. Cylinder base=πr²=(22/7)(12.25)=38.5. Cone CSA=πrl=(22/7)(3.5)(5)=55. No top circle for cylinder (cone fits there). Total=220+38.5+55=313.5cm².</td>
+<td><strong>Answer:</strong> Cylinder CSA=2(\(\dfrac{22}{7}\))(3.5)(10)=220. Cylinder base=π\(r^{2}\)=(\(\dfrac{22}{7}\))(12.25)=38.5. Cone CSA=πrl=(\(\dfrac{22}{7}\))(3.5)(5)=55. No top circle for cylinder (cone fits there). Total=220+38.5+55=313.5cm².</td>
 </tr>
 </tbody>
 </table>
 <p><strong>Part III [20 Marks]</strong></p>
-<p><strong>Q11 (5): Water flows at 5m/s through pipe inner r=2cm into a tank (l=10m,b=5m). How long to fill to depth 2m?</strong></p>
+<p><strong>Q11 (5): Water flows at \(\dfrac{5m}{s}\) through pipe inner r=2cm into a tank (l=10m,b=5m). How long to fill to depth 2m?</strong></p>
 <table>
 <colgroup>
 <col style="width: 100%" />
@@ -1995,7 +1995,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <tbody>
 <tr class="odd">
 <td><strong>✓</strong></td>
-<td><strong>Answer:</strong> Vol tank=10×5×2=100m³=100×100³=100000000cm³. Vol pipe/s=π(4)(500cm/s)=2000πcm³/s. Time=10^8/(2000π)≈15915s≈4.4hrs. Or: tank=100m³; pipe Q=π(0.02)²×5=0.00628m³/s; t=100/0.00628≈15924s.</td>
+<td><strong>Answer:</strong> Vol tank=10×5×2=\(100m^{3}\)=100×\(100^{3}\)=100000000cm³. Vol pipe/s=π(4)(500cm/s)=2000πcm³/s. Time=10^\(\dfrac{8}{2000\pi }\)≈15915s≈4.4hrs. Or: tank=\(100m^{3}\); pipe Q=π(0.02)²×5=\(0.00628m^{3}\)/s; t=\(\dfrac{100}{0.00628}\)≈15924s.</td>
 </tr>
 </tbody>
 </table>
@@ -2029,11 +2029,11 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <tbody>
 <tr class="odd">
 <td><strong>✓</strong></td>
-<td><strong>Answer:</strong> Cone l=√(81+64)=√145≈12.04cm. CSA cone=3.14×8×12.04=302.4cm². Curved SA hemi=2×3.14×64=401.9cm². TSA=302.4+401.9=704.3cm². Vol cone=(1/3)(3.14)(64)(9)=602.9cm³. Vol hemi=(2/3)(3.14)(512)=1072.6cm³. Total=1675.5cm³.</td>
+<td><strong>Answer:</strong> Cone l=\(\sqrt{81+64}\)=\(\sqrt{145}\)≈12.04cm. CSA cone=3.14×8×12.04=302.4cm². Curved SA hemi=2×3.14×64=401.9cm². TSA=302.4+401.9=704.3cm². Vol cone=(\(\dfrac{1}{3}\))(3.14)(64)(9)=602.9cm³. Vol hemi=(\(\dfrac{2}{3}\))(3.14)(512)=1072.6cm³. Total=1675.5cm³.</td>
 </tr>
 </tbody>
 </table>
-<p><strong>Q13 (5): From a solid cylinder r=7,h=14 a conical cavity r=7,h=7 is carved. Find remaining vol and TSA. (π=22/7)</strong></p>
+<p><strong>Q13 (5): From a solid cylinder r=7,h=14 a conical cavity r=7,h=7 is carved. Find remaining vol and TSA. (π=\(\dfrac{22}{7}\))</strong></p>
 <table>
 <colgroup>
 <col style="width: 100%" />
@@ -2063,11 +2063,11 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <tbody>
 <tr class="odd">
 <td><strong>✓</strong></td>
-<td><strong>Answer:</strong> Vol cyl=π(49)(14)=2156cm³. Vol cone=(1/3)π(49)(7)=358.67cm³. Remaining vol=1797.33cm³. TSA: two cyl bases + cyl CSA + cone CSA − top circle (replaced by cone). Cone CSA=πrl=π(7)(√(49+49))=π(7)(7√2)=49√2π. TSA=2π(49)+2π(7)(14)+49√2π=(98+196+49√2)π≈(294+69.3)(22/7)≈(363.3)(3.14)≈1141cm².</td>
+<td><strong>Answer:</strong> Vol cyl=π(49)(14)=2156cm³. Vol cone=(\(\dfrac{1}{3}\))π(49)(7)=358.67cm³. Remaining vol=1797.33cm³. TSA: two cyl bases + cyl CSA + cone CSA − top circle (replaced by cone). Cone CSA=πrl=π(7)(\(\sqrt{49+49}\))=π(7)(\(7\sqrt{2}\))=\(49\sqrt{2}\)π. TSA=2π(49)+2π(7)(14)+\(49\sqrt{2}\)π=(98+196+\(49\sqrt{2}\))π≈(294+69.3)(\(\dfrac{22}{7}\))≈(363.3)(3.14)≈1141cm².</td>
 </tr>
 </tbody>
 </table>
-<p><strong>Q14 (5): Prove that the volume of a sphere is (4/3)πr³ by showing that a sphere of r can be packed exactly into a cylinder of r and h=2r with remaining volume = 1/3 of cylinder vol.</strong></p>
+<p><strong>Q14 (5): Prove that the volume of a sphere is (\(\dfrac{4}{3}\))π\(r^{3}\) by showing that a sphere of r can be packed exactly into a cylinder of r and h=2r with remaining volume = \(\dfrac{1}{3}\) of cylinder vol.</strong></p>
 <table>
 <colgroup>
 <col style="width: 100%" />
@@ -2095,7 +2095,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <tbody>
 <tr class="odd">
 <td><strong>✓</strong></td>
-<td><strong>Answer:</strong> Vol cylinder=πr²(2r)=2πr³. Vol sphere=(4/3)πr³. Remaining=(2−4/3)πr³=(2/3)πr³. Fraction=(2/3)πr³/2πr³=1/3. YES, remaining space = 1/3 of cylinder. (Archimedes’ discovery: sphere:cylinder=2:3 in volume.)</td>
+<td><strong>Answer:</strong> Vol cylinder=π\(r^{2}\)(2r)=2π\(r^{3}\). Vol sphere=(\(\dfrac{4}{3}\))π\(r^{3}\). Remaining=(2−\(\dfrac{4}{3}\))π\(r^{3}\)=(\(\dfrac{2}{3}\))π\(r^{3}\). Fraction=(\(\dfrac{2}{3}\))π\(r^{3}\)/2π\(r^{3}\)=\(\dfrac{1}{3}\). YES, remaining space = \(\dfrac{1}{3}\) of cylinder. (Archimedes’ discovery: sphere:cylinder=2:3 in volume.)</td>
 </tr>
 </tbody>
 </table>
@@ -2108,9 +2108,9 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <td><strong>Part I Answers</strong></td>
 </tr>
 <tr class="even">
-<td><p>MCQ: A(64) | A(13) | C(616) | B | B(h:2r — compare (1/3)πr²h:(2/3)πr³=h:2r)</p>
-<p>FIB: lb,bh,hl | πr²h | r² | √2 | curved, flat circular</p>
-<p>T/F: T | T | T | F((2/3)πr³) | T</p></td>
+<td><p>MCQ: A(64) | A(13) | C(616) | B | B(h:2r — compare (\(\dfrac{1}{3}\))π\(r^{2}\)h:(\(\dfrac{2}{3}\))π\(r^{3}\)=h:2r)</p>
+<p>FIB: lb,bh,hl | π\(r^{2}\)h | \(r^{2}\) | \(\sqrt{2}\) | curved, flat circular</p>
+<p>T/F: T | T | T | F((\(\dfrac{2}{3}\))π\(r^{3}\)) | T</p></td>
 </tr>
 </tbody>
 </table>

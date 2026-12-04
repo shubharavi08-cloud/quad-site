@@ -43,7 +43,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 .btn{border:0;border-radius:10px;padding:8px 14px;font:700 16px Rubik;cursor:pointer;background:var(--yellow);color:#2a1d05}
 .done{margin:26px 0;text-align:center}
 </style>
-</head>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css"><script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script><script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" onload="renderMathInElement(document.body,{delimiters:[{left:'\\(',right:'\\)',display:false}],throwOnError:false,ignoredTags:['script','style','textarea','noscript']})"></script><style>.katex{font-size:1.12em}</style></head>
 <body>
 <header class="top">
   <img src="../../../quad_logo.jpg" alt="QUAD"><a href="./">← Maths 211</a> <a href="worksheets/ws-11.html" style="margin-left:10px;background:#f2b705;color:#123;padding:3px 10px;border-radius:14px;text-decoration:none;font-weight:700">📝 Worksheet</a>
@@ -818,15 +818,15 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <p>In ΔABC: ∠A+∠B+∠C = 180°</p>
 <p>∠B+∠C = 140°</p>
 <p>I is intersection of bisectors of ∠B and ∠C:</p>
-<p>∠IBC = ∠B/2 and ∠ICB = ∠C/2</p>
+<p>∠IBC = ∠\(\dfrac{B}{2}\) and ∠ICB = ∠\(\dfrac{C}{2}\)</p>
 <p>In ΔBIC:</p>
 <p>∠BIC + ∠IBC + ∠ICB = 180°</p>
-<p>∠BIC + ∠B/2 + ∠C/2 = 180°</p>
-<p>∠BIC + (∠B+∠C)/2 = 180°</p>
+<p>∠BIC + ∠\(\dfrac{B}{2}\) + ∠\(\dfrac{C}{2}\) = 180°</p>
+<p>∠BIC + \(\dfrac{∠B+∠C}{2}\) = 180°</p>
 <p>∠BIC + 70° = 180°</p>
 <p>∠BIC = 110°</p>
-<p>✔ ∠BIC = 110° [General formula: ∠BIC = 90° + ∠A/2]</p>
-<p>Check: 90+40/2 = 90+20 = 110° ✔</p>
+<p>✔ ∠BIC = 110° [General formula: ∠BIC = 90° + ∠\(\dfrac{A}{2}\)]</p>
+<p>Check: 90+\(\dfrac{40}{2}\) = 90+20 = 110° ✔</p>
 </blockquote></td>
 </tr>
 </tbody>
@@ -1137,7 +1137,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 </tr>
 </tbody>
 </table>
-<div class="pq" data-ans="∠B=∠C (isosceles). ∠B=(180−40)/2=70°. ∠B=∠C=70°. Check: 40+70+70=180 ✔"><textarea placeholder="Write your final answer here"></textarea><button class="psub">Submit</button><div class="pres"></div><div class="pans" hidden><b>Answer:</b> ∠B=∠C (isosceles). ∠B=(180−40)/2=70°. ∠B=∠C=70°. Check: 40+70+70=180 ✔</div></div>
+<div class="pq" data-ans="∠B=∠C (isosceles). ∠B=(180−40)/2=70°. ∠B=∠C=70°. Check: 40+70+70=180 ✔"><textarea placeholder="Write your final answer here"></textarea><button class="psub">Submit</button><div class="pres"></div><div class="pans" hidden><b>Answer:</b> ∠B=∠C (isosceles). ∠B=\(\dfrac{180-40}{2}\)=70°. ∠B=∠C=70°. Check: 40+70+70=180 ✔</div></div>
 <p><strong>C. Complete Proofs</strong></p>
 <table>
 <colgroup>
@@ -1427,8 +1427,8 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <p>∠QAP = ∠RAP (since ∠BAC bisects... no, it doesn't unless P is on bisector)</p>
 <p>Correct: In ΔBPQ and ΔPCR: ∠B=∠C, ∠Q=∠R=90°, so ΔBPQ ~ ΔCPR (AA). For congruence: need BP=CP. But P is ANY point, so we use RHS differently.</p>
 <p>In right ΔAPQ and ΔAPR: ∠AQP=∠ARP=90°, AP=AP (hyp), ∠A is common.</p>
-<p>By AAS (∠AQP=∠ARP, ∠QAP=∠RAP since ∠A=∠A/2+∠A/2? No.</p>
-<p>Simplest: ∠PAB=∠PAC if P is on bisector. Otherwise use area: PQ=2Area(ΔABP)/AB, PR=2Area(ΔACP)/AC, Area(ΔABP)+Area(ΔACP)=Area(ΔABC). Since AB=AC... if BP=CP then areas are equal and PQ=PR.</p>
+<p>By AAS (∠AQP=∠ARP, ∠QAP=∠RAP since ∠A=∠\(\dfrac{A}{2}\)+∠\(\dfrac{A}{2}\)? No.</p>
+<p>Simplest: ∠PAB=∠PAC if P is on bisector. Otherwise use area: PQ=2Area\(\dfrac{ΔABP}{A}\)B, PR=2Area\(\dfrac{ΔACP}{A}\)C, Area(ΔABP)+Area(ΔACP)=Area(ΔABC). Since AB=AC... if BP=CP then areas are equal and PQ=PR.</p>
 <p>CLEANER: In rt ΔAPQ: sin∠PAQ=PQ/AP. In rt ΔAPR: sin∠PAR=PR/AP. If ∠PAQ=∠PAR (AP bisects ∠A), then PQ=PR. ✔</p>
 <p>BUT P is any point. So we need: from ∠B=∠C, using right triangles.</p>
 <p>ΔBPQ: PQ=BP sin∠B. ΔCPR: PR=CP sin∠C. Since ∠B=∠C, PQ/BP=PR/CP. So PQ=PR only if BP=CP. If P is ANY point, the result holds only if we use:</p>
@@ -1627,7 +1627,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <p><strong>Fast Practice</strong></p>
 <ol start="44" type="1">
 <li><p>Name the criterion: AB=DE, ∠B=∠E, BC=EF. [SAS]</p></li>
-<li><p>In ΔPQR, PQ=PR, ∠P=80°. Find ∠Q. [(180-80)/2=50°]</p></li>
+<li><p>In ΔPQR, PQ=PR, ∠P=80°. Find ∠Q. [\(\dfrac{180-80}{2}\)=50°]</p></li>
 <li><p>If ΔABC ≅ ΔXYZ, which side equals BC? [YZ]</p></li>
 <li><p>Can SSA prove congruence? [No — invalid]</p></li>
 <li><p>RHS criterion needs: right angle + ___ + one side. [hypotenuse]</p></li>

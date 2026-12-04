@@ -43,7 +43,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 .btn{border:0;border-radius:10px;padding:8px 14px;font:700 16px Rubik;cursor:pointer;background:var(--yellow);color:#2a1d05}
 .done{margin:26px 0;text-align:center}
 </style>
-</head>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css"><script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script><script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" onload="renderMathInElement(document.body,{delimiters:[{left:'\\(',right:'\\)',display:false}],throwOnError:false,ignoredTags:['script','style','textarea','noscript']})"></script><style>.katex{font-size:1.12em}</style></head>
 <body>
 <header class="top">
   <img src="../../../quad_logo.jpg" alt="QUAD"><a href="./">← Maths 211</a> <a href="worksheets/ws-19.html" style="margin-left:10px;background:#f2b705;color:#123;padding:3px 10px;border-radius:14px;text-decoration:none;font-weight:700">📝 Worksheet</a>
@@ -134,40 +134,40 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 </tr>
 <tr class="odd">
 <td><strong>Distance formula</strong></td>
-<td>d=√[(x₂−x₁)²+(y₂−y₁)²]</td>
+<td>d=√[(\(x_{2}\)−\(x_{1}\))²+(\(y_{2}\)−\(y_{1}\))²]</td>
 <td>From Pythagoras; the straight-line distance between two points</td>
 </tr>
 <tr class="even">
 <td><strong>Midpoint formula</strong></td>
-<td>M=((x₁+x₂)/2,(y₁+y₂)/2)</td>
+<td>M=(\(\dfrac{x_{1}+x_{2}}{2}\),\(\dfrac{y_{1}+y_{2}}{2}\))</td>
 <td>The average of the two x-coords and two y-coords</td>
 </tr>
 <tr class="odd">
 <td><strong>Section formula</strong></td>
 <td>Divides segment in ratio m:n</td>
-<td>P=((mx₂+nx₁)/(m+n),(my₂+ny₁)/(m+n))</td>
+<td>P=(\(\dfrac{mx_{2}+nx_{1}}{m+n}\),\(\dfrac{my_{2}+ny_{1}}{m+n}\))</td>
 </tr>
 <tr class="even">
 <td><strong>Slope (m)</strong></td>
 <td>Measure of steepness of a line</td>
-<td>m=(y₂−y₁)/(x₂−x₁) = rise/run</td>
+<td>m=\(\dfrac{y_{2}-y_{1}}{x_{2}-x_{1}}\) = rise/run</td>
 </tr>
 <tr class="odd">
 <td><strong>Centroid</strong></td>
 <td>The point where the three medians of a triangle meet</td>
-<td>G=((x₁+x₂+x₃)/3,(y₁+y₂+y₃)/3)</td>
+<td>G=(\(\dfrac{x_{1}+x_{2}+x_{3}}{3}\),\(\dfrac{y_{1}+y_{2}+y_{3}}{3}\))</td>
 </tr>
 <tr class="even">
 <td><strong>Area of triangle</strong></td>
 <td>Area using vertex coordinates</td>
-<td>A=½|x₁(y₂−y₃)+x₂(y₃−y₁)+x₃(y₁−y₂)|</td>
+<td>A=½|\(x_{1}\)(\(y_{2}\)−\(y_{3}\))+\(x_{2}\)(\(y_{3}\)−\(y_{1}\))+\(x_{3}\)(\(y_{1}\)−\(y_{2}\))|</td>
 </tr>
 </tbody>
 </table>
 <p><strong>PART B · What You Should Already Know — Checklist</strong></p>
 <p>Tick what you are comfortable with. Unticked boxes are just your learning plan — not a reason to stop!</p>
 <p>☐ I know what a number line is and how to plot points on it</p>
-<p>☐ I know Pythagoras theorem: a²+b²=c² (Lesson 12)</p>
+<p>☐ I know Pythagoras theorem: \(a^{2}\)+\(b^{2}\)=\(c^{2}\) (Lesson 12)</p>
 <p>☐ I can work with fractions and negative numbers</p>
 <p>☐ I can solve simple linear equations (Lesson 5)</p>
 <p>☐ I understand the concept of ratio and proportion</p>
@@ -206,7 +206,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 </colgroup>
 <tbody>
 <tr class="odd">
-<td><strong>d=√[(x₂−x₁)²+(y₂−y₁)²]</strong></td>
+<td><strong>d=√[(\(x_{2}\)−\(x_{1}\))²+(\(y_{2}\)−\(y_{1}\))²]</strong></td>
 <td>Say: Distance formula: square the differences, add, take square root</td>
 </tr>
 </tbody>
@@ -218,7 +218,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 </colgroup>
 <tbody>
 <tr class="odd">
-<td><strong>M=((x₁+x₂)/2,(y₁+y₂)/2)</strong></td>
+<td><strong>M=(\(\dfrac{x_{1}+x_{2}}{2}\),\(\dfrac{y_{1}+y_{2}}{2}\))</strong></td>
 <td>Say: Midpoint: average the x-coords and average the y-coords</td>
 </tr>
 </tbody>
@@ -230,7 +230,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 </colgroup>
 <tbody>
 <tr class="odd">
-<td><strong>P=((mx₂+nx₁)/(m+n),(my₂+ny₁)/(m+n))</strong></td>
+<td><strong>P=(\(\dfrac{mx_{2}+nx_{1}}{m+n}\),\(\dfrac{my_{2}+ny_{1}}{m+n}\))</strong></td>
 <td>Say: Section formula: weighted average based on ratio m:n</td>
 </tr>
 </tbody>
@@ -242,7 +242,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 </colgroup>
 <tbody>
 <tr class="odd">
-<td><strong>G=((x₁+x₂+x₃)/3,(y₁+y₂+y₃)/3)</strong></td>
+<td><strong>G=(\(\dfrac{x_{1}+x_{2}+x_{3}}{3}\),\(\dfrac{y_{1}+y_{2}+y_{3}}{3}\))</strong></td>
 <td>Say: Centroid: simple average of all three vertex coordinates</td>
 </tr>
 </tbody>
@@ -254,7 +254,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 </colgroup>
 <tbody>
 <tr class="odd">
-<td><strong>A=½|x₁(y₂−y₃)+x₂(y₃−y₁)+x₃(y₁−y₂)|</strong></td>
+<td><strong>A=½|\(x_{1}\)(\(y_{2}\)−\(y_{3}\))+\(x_{2}\)(\(y_{3}\)−\(y_{1}\))+\(x_{3}\)(\(y_{1}\)−\(y_{2}\))|</strong></td>
 <td>Say: Area formula: substitute coordinates, take half the absolute value</td>
 </tr>
 </tbody>
@@ -321,27 +321,27 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <tbody>
 <tr class="odd">
 <td>Distance</td>
-<td>d = √[(x₂−x₁)² + (y₂−y₁)²]</td>
+<td>d = √[(\(x_{2}\)−\(x_{1}\))² + (\(y_{2}\)−\(y_{1}\))²]</td>
 <td>Length between two points</td>
 </tr>
 <tr class="even">
 <td>Midpoint</td>
-<td>M = ((x₁+x₂)/2, (y₁+y₂)/2)</td>
+<td>M = (\(\dfrac{x_{1}+x_{2}}{2}\), \(\dfrac{y_{1}+y_{2}}{2}\))</td>
 <td>Centre of a segment</td>
 </tr>
 <tr class="odd">
 <td>Section (internal)</td>
-<td>P = ((mx₂+nx₁)/(m+n), (my₂+ny₁)/(m+n))</td>
+<td>P = (\(\dfrac{mx_{2}+nx_{1}}{m+n}\), \(\dfrac{my_{2}+ny_{1}}{m+n}\))</td>
 <td>Divides AB in ratio m:n</td>
 </tr>
 <tr class="even">
 <td>Centroid</td>
-<td>G = ((x₁+x₂+x₃)/3, (y₁+y₂+y₃)/3)</td>
+<td>G = (\(\dfrac{x_{1}+x_{2}+x_{3}}{3}\), \(\dfrac{y_{1}+y_{2}+y_{3}}{3}\))</td>
 <td>Where medians of Δ meet</td>
 </tr>
 <tr class="odd">
 <td>Area of Δ</td>
-<td>A = ½|x₁(y₂−y₃)+x₂(y₃−y₁)+x₃(y₁−y₂)|</td>
+<td>A = ½|\(x_{1}\)(\(y_{2}\)−\(y_{3}\))+\(x_{2}\)(\(y_{3}\)−\(y_{1}\))+\(x_{3}\)(\(y_{1}\)−\(y_{2}\))|</td>
 <td>Given three vertices</td>
 </tr>
 <tr class="even">
@@ -351,7 +351,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 </tr>
 <tr class="odd">
 <td>Slope</td>
-<td>m = (y₂−y₁)/(x₂−x₁)</td>
+<td>m = \(\dfrac{y_{2}-y_{1}}{x_{2}-x_{1}}\)</td>
 <td>Steepness of the line</td>
 </tr>
 </tbody>
@@ -366,24 +366,24 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 </tr>
 <tr class="even">
 <td><p>DISTANCE FORMULA:</p>
-<p>d = √[(x₂−x₁)² + (y₂−y₁)²]</p>
-<p>From origin: d = √[x² + y²]</p>
+<p>d = √[(\(x_{2}\)−\(x_{1}\))² + (\(y_{2}\)−\(y_{1}\))²]</p>
+<p>From origin: d = √[\(x^{2}\) + \(y^{2}\)]</p>
 <p>MIDPOINT FORMULA:</p>
-<p>M = ( (x₁+x₂)/2, (y₁+y₂)/2 )</p>
+<p>M = ( \(\dfrac{x_{1}+x_{2}}{2}\), \(\dfrac{y_{1}+y_{2}}{2}\) )</p>
 <p>SECTION FORMULA (internal division, ratio m:n):</p>
-<p>P = ( (mx₂+nx₁)/(m+n), (my₂+ny₁)/(m+n) )</p>
-<p>Note: m is the ratio-part near the SECOND point (x₂)</p>
-<p>CENTROID of Δ with vertices (x₁,y₁), (x₂,y₂), (x₃,y₃):</p>
-<p>G = ( (x₁+x₂+x₃)/3, (y₁+y₂+y₃)/3 )</p>
+<p>P = ( \(\dfrac{mx_{2}+nx_{1}}{m+n}\), \(\dfrac{my_{2}+ny_{1}}{m+n}\) )</p>
+<p>Note: m is the ratio-part near the SECOND point (\(x_{2}\))</p>
+<p>CENTROID of Δ with vertices (\(x_{1}\),\(y_{1}\)), (\(x_{2}\),\(y_{2}\)), (\(x_{3}\),\(y_{3}\)):</p>
+<p>G = ( \(\dfrac{x_{1}+x_{2}+x_{3}}{3}\), \(\dfrac{y_{1}+y_{2}+y_{3}}{3}\) )</p>
 <p>AREA OF Δ:</p>
-<p>A = ½ |x₁(y₂−y₃) + x₂(y₃−y₁) + x₃(y₁−y₂)|</p>
+<p>A = ½ |\(x_{1}\)(\(y_{2}\)−\(y_{3}\)) + \(x_{2}\)(\(y_{3}\)−\(y_{1}\)) + \(x_{3}\)(\(y_{1}\)−\(y_{2}\))|</p>
 <p>If A = 0, the three points are COLLINEAR.</p>
 <p>SLOPE:</p>
-<p>m = (y₂−y₁) / (x₂−x₁)</p>
+<p>m = \(\dfrac{y_{2}-y_{1}}{x_{2}-x_{1}}\)</p>
 <p>Horizontal line: m = 0</p>
 <p>Vertical line: m is undefined</p>
 <p>Parallel lines: equal slopes</p>
-<p>Perpendicular lines: m₁ × m₂ = −1</p></td>
+<p>Perpendicular lines: \(m_{1}\) × \(m_{2}\) = −1</p></td>
 </tr>
 </tbody>
 </table>
@@ -398,10 +398,10 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <td><strong>DERIVATION</strong></td>
 </tr>
 <tr class="even">
-<td><p>Given two points A(x₁,y₁) and B(x₂,y₂).</p>
-<p>Draw a right-angled triangle: horizontal side = |x₂−x₁|, vertical side = |y₂−y₁|.</p>
-<p>By Pythagoras: AB² = (x₂−x₁)² + (y₂−y₁)²</p>
-<p>Therefore: AB = √[(x₂−x₁)² + (y₂−y₁)²] ✔</p></td>
+<td><p>Given two points A(\(x_{1}\),\(y_{1}\)) and B(\(x_{2}\),\(y_{2}\)).</p>
+<p>Draw a right-angled triangle: horizontal side = |\(x_{2}\)−\(x_{1}\)|, vertical side = |\(y_{2}\)−\(y_{1}\)|.</p>
+<p>By Pythagoras: AB² = (\(x_{2}\)−\(x_{1}\))² + (\(y_{2}\)−\(y_{1}\))²</p>
+<p>Therefore: AB = √[(\(x_{2}\)−\(x_{1}\))² + (\(y_{2}\)−\(y_{1}\))²] ✔</p></td>
 </tr>
 </tbody>
 </table>
@@ -409,15 +409,15 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <blockquote>
 <p>d = √[(4−1)² + (6−2)²]</p>
 <p>= √[9 + 16]</p>
-<p>= √25 = 5 units</p>
+<p>= \(\sqrt{25}\) = 5 units</p>
 </blockquote>
 <p><strong>3.2 Midpoint Formula</strong></p>
 <p>The midpoint M of segment AB simply averages the coordinates.</p>
 <p>Example: Midpoint of A(2,4) and B(6,8).</p>
 <blockquote>
-<p>M = ((2+6)/2, (4+8)/2) = (4, 6)</p>
-<p>Verify: distance AM = √[(4−2)²+(6−4)²] = √8 = 2√2</p>
-<p>Distance MB = √[(6−4)²+(8−6)²] = √8 = 2√2. Equal ✔</p>
+<p>M = (\(\dfrac{2+6}{2}\), \(\dfrac{4+8}{2}\)) = (4, 6)</p>
+<p>Verify: distance AM = √[(4−2)²+(6−4)²] = \(\sqrt{8}\) = \(2\sqrt{2}\)</p>
+<p>Distance MB = √[(6−4)²+(8−6)²] = \(\sqrt{8}\) = \(2\sqrt{2}\). Equal ✔</p>
 </blockquote>
 <p><strong>3.3 Section Formula</strong></p>
 <table>
@@ -430,21 +430,21 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 </tr>
 <tr class="even">
 <td><p>Point P divides AB in ratio m:n (INTERNALLY).</p>
-<p>A = (x₁,y₁), B = (x₂,y₂)</p>
-<p>P = ( (m×x₂ + n×x₁)/(m+n), (m×y₂ + n×y₁)/(m+n) )</p>
+<p>A = (\(x_{1}\),\(y_{1}\)), B = (\(x_{2}\),\(y_{2}\))</p>
+<p>P = ( \(\dfrac{m\times x_{2} + n\times x_{1}}{m+n}\), \(\dfrac{m\times y_{2} + n\times y_{1}}{m+n}\) )</p>
 <p>MEMORY TIP: ‘m is nearer to B (the second point)’.</p>
-<p>The x₂ (second point’s x) is multiplied by m.</p>
-<p>The x₁ (first point’s x) is multiplied by n.</p>
-<p>SPECIAL CASE: When m=n (midpoint): P = ((x₁+x₂)/2, (y₁+y₂)/2)</p></td>
+<p>The \(x_{2}\) (second point’s x) is multiplied by m.</p>
+<p>The \(x_{1}\) (first point’s x) is multiplied by n.</p>
+<p>SPECIAL CASE: When m=n (midpoint): P = (\(\dfrac{x_{1}+x_{2}}{2}\), \(\dfrac{y_{1}+y_{2}}{2}\))</p></td>
 </tr>
 </tbody>
 </table>
 <p>Example: P divides A(1,3) and B(7,9) in ratio 2:1.</p>
 <blockquote>
-<p>x = (2×7 + 1×1)/(2+1) = (14+1)/3 = 15/3 = 5</p>
-<p>y = (2×9 + 1×3)/(2+1) = (18+3)/3 = 21/3 = 7</p>
+<p>x = \(\dfrac{2\times 7 + 1\times 1}{2+1}\) = \(\dfrac{14+1}{3}\) = \(\dfrac{15}{3}\) = 5</p>
+<p>y = \(\dfrac{2\times 9 + 1\times 3}{2+1}\) = \(\dfrac{18+3}{3}\) = \(\dfrac{21}{3}\) = 7</p>
 <p>P = (5,7)</p>
-<p>Verify: AP = √[(5−1)²+(7−3)²]=√32=4√2; PB=√[(7−5)²+(9−7)²]=√8=2√2. Ratio=4√2:2√2=2:1 ✔</p>
+<p>Verify: AP = √[(5−1)²+(7−3)²]=\(\sqrt{32}\)=\(4\sqrt{2}\); PB=√[(7−5)²+(9−7)²]=\(\sqrt{8}\)=\(2\sqrt{2}\). Ratio=\(4\sqrt{2}\):\(2\sqrt{2}\)=2:1 ✔</p>
 </blockquote>
 <p><strong>3.4 Area of a Triangle</strong></p>
 <table>
@@ -456,13 +456,13 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <td><strong>FORMULA AND SIGN TRICK</strong></td>
 </tr>
 <tr class="even">
-<td><p>For vertices A(x₁,y₁), B(x₂,y₂), C(x₃,y₃):</p>
-<p>Area = ½ |x₁(y₂−y₃) + x₂(y₃−y₁) + x₃(y₁−y₂)|</p>
+<td><p>For vertices A(\(x_{1}\),\(y_{1}\)), B(\(x_{2}\),\(y_{2}\)), C(\(x_{3}\),\(y_{3}\)):</p>
+<p>Area = ½ |\(x_{1}\)(\(y_{2}\)−\(y_{3}\)) + \(x_{2}\)(\(y_{3}\)−\(y_{1}\)) + \(x_{3}\)(\(y_{1}\)−\(y_{2}\))|</p>
 <p>THE SHOELACE METHOD (same formula, cleaner layout):</p>
-<p>Write: x₁ x₂ x₃ x₁</p>
-<p>y₁ y₂ y₃ y₁</p>
-<p>Down-right products: x₁y₂ + x₂y₃ + x₃y₁</p>
-<p>Up-right products: y₁x₂ + y₂x₃ + y₃x₁</p>
+<p>Write: \(x_{1}\) \(x_{2}\) \(x_{3}\) \(x_{1}\)</p>
+<p>\(y_{1}\) \(y_{2}\) \(y_{3}\) \(y_{1}\)</p>
+<p>Down-right products: \(x_{1}\)\(y_{2}\) + \(x_{2}\)\(y_{3}\) + \(x_{3}\)\(y_{1}\)</p>
+<p>Up-right products: \(y_{1}\)\(x_{2}\) + \(y_{2}\)\(x_{3}\) + \(y_{3}\)\(x_{1}\)</p>
 <p>Area = ½ |sum of down − sum of up|</p></td>
 </tr>
 </tbody>
@@ -486,14 +486,14 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 </blockquote>
 <p><strong>3.6 Centroid of a Triangle</strong></p>
 <p>The centroid G divides each median in ratio 2:1 from the vertex.</p>
-<p>G = ((x₁+x₂+x₃)/3, (y₁+y₂+y₃)/3)</p>
+<p>G = (\(\dfrac{x_{1}+x_{2}+x_{3}}{3}\), \(\dfrac{y_{1}+y_{2}+y_{3}}{3}\))</p>
 <p>Example: Vertices (1,2), (3,4), (5,6). Centroid = (3,4).</p>
 <blockquote>
-<p>G = ((1+3+5)/3, (2+4+6)/3) = (9/3, 12/3) = (3,4)</p>
+<p>G = (\(\dfrac{1+3+5}{3}\), \(\dfrac{2+4+6}{3}\)) = (\(\dfrac{9}{3}\), \(\dfrac{12}{3}\)) = (3,4)</p>
 <p>Note: these three points are collinear! A degenerate triangle. Centroid formula still gives a result.</p>
 </blockquote>
 <p><strong>3.7 Slope of a Line</strong></p>
-<p>Slope m = (y₂−y₁)/(x₂−x₁) = rise/run</p>
+<p>Slope m = \(\dfrac{y_{2}-y_{1}}{x_{2}-x_{1}}\) = rise/run</p>
 <table>
 <colgroup>
 <col style="width: 21%" />
@@ -556,10 +556,10 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <td><p><strong>Problem: Find the distance between P(3,4) and Q(7,1).</strong></p>
 <p><strong>Solution:</strong></p>
 <blockquote>
-<p>d = √[(x₂−x₁)² + (y₂−y₁)²]</p>
+<p>d = √[(\(x_{2}\)−\(x_{1}\))² + (\(y_{2}\)−\(y_{1}\))²]</p>
 <p>= √[(7−3)² + (1−4)²]</p>
 <p>= √[16 + 9]</p>
-<p>= √25 = 5 units</p>
+<p>= \(\sqrt{25}\) = 5 units</p>
 <p>✔ Distance PQ = 5 units</p>
 </blockquote></td>
 </tr>
@@ -577,12 +577,12 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <td><p><strong>Problem: Find the midpoint of the segment joining A(−3,5) and B(7,−1).</strong></p>
 <p><strong>Solution:</strong></p>
 <blockquote>
-<p>M = ((x₁+x₂)/2, (y₁+y₂)/2)</p>
-<p>= ((−3+7)/2, (5+(−1))/2)</p>
-<p>= (4/2, 4/2)</p>
+<p>M = (\(\dfrac{x_{1}+x_{2}}{2}\), \(\dfrac{y_{1}+y_{2}}{2}\))</p>
+<p>= (\(\dfrac{-3+7}{2}\), \(\dfrac{5+(-1)}{2}\))</p>
+<p>= (\(\dfrac{4}{2}\), \(\dfrac{4}{2}\))</p>
 <p>= (2, 2)</p>
 <p>✔ Midpoint = (2, 2)</p>
-<p>Verify: AM = √[(2+3)²+(2−5)²]=√(25+9)=√34; MB=√[(7−2)²+(−1−2)²]=√(25+9)=√34. Equal ✔</p>
+<p>Verify: AM = √[(2+3)²+(2−5)²]=\(\sqrt{25+9}\)=\(\sqrt{34}\); MB=√[(7−2)²+(−1−2)²]=\(\sqrt{25+9}\)=\(\sqrt{34}\). Equal ✔</p>
 </blockquote></td>
 </tr>
 </tbody>
@@ -600,12 +600,12 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <p><strong>Solution:</strong></p>
 <blockquote>
 <p>Section formula (m=2, n=3):</p>
-<p>x = (m×x₂ + n×x₁)/(m+n) = (2×6 + 3×1)/5 = (12+3)/5 = 15/5 = 3</p>
-<p>y = (2×8 + 3×3)/5 = (16+9)/5 = 25/5 = 5</p>
+<p>x = \(\dfrac{m\times x_{2} + n\times x_{1}}{m+n}\) = \(\dfrac{2\times 6 + 3\times 1}{5}\) = \(\dfrac{12+3}{5}\) = \(\dfrac{15}{5}\) = 3</p>
+<p>y = \(\dfrac{2\times 8 + 3\times 3}{5}\) = \(\dfrac{16+9}{5}\) = \(\dfrac{25}{5}\) = 5</p>
 <p>P = (3, 5)</p>
-<p>✔ Verify: AP=√[(3−1)²+(5−3)²]=√(4+4)=2√2</p>
-<p>PB=√[(6−3)²+(8−5)²]=√(9+9)=3√2</p>
-<p>Ratio AP:PB = 2√2:3√2 = 2:3 ✔</p>
+<p>✔ Verify: AP=√[(3−1)²+(5−3)²]=\(\sqrt{4+4}\)=\(2\sqrt{2}\)</p>
+<p>PB=√[(6−3)²+(8−5)²]=\(\sqrt{9+9}\)=\(3\sqrt{2}\)</p>
+<p>Ratio AP:PB = \(2\sqrt{2}\):\(3\sqrt{2}\) = 2:3 ✔</p>
 </blockquote></td>
 </tr>
 </tbody>
@@ -622,7 +622,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <td><p><strong>Problem: Find the area of the triangle with vertices A(2,3), B(5,7), C(8,3).</strong></p>
 <p><strong>Solution:</strong></p>
 <blockquote>
-<p>Area = ½ |x₁(y₂−y₃) + x₂(y₃−y₁) + x₃(y₁−y₂)|</p>
+<p>Area = ½ |\(x_{1}\)(\(y_{2}\)−\(y_{3}\)) + \(x_{2}\)(\(y_{3}\)−\(y_{1}\)) + \(x_{3}\)(\(y_{1}\)−\(y_{2}\))|</p>
 <p>= ½ |2(7−3) + 5(3−3) + 8(3−7)|</p>
 <p>= ½ |2(4) + 5(0) + 8(−4)|</p>
 <p>= ½ |8 + 0 −32|</p>
@@ -669,11 +669,11 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <td><p><strong>Problem: Find the centroid of triangle with vertices P(2,4), Q(6,2), R(4,8).</strong></p>
 <p><strong>Solution:</strong></p>
 <blockquote>
-<p>G = ((x₁+x₂+x₃)/3, (y₁+y₂+y₃)/3)</p>
-<p>= ((2+6+4)/3, (4+2+8)/3)</p>
-<p>= (12/3, 14/3)</p>
-<p>= (4, 14/3)</p>
-<p>✔ Centroid G = (4, 14/3) ≈ (4, 4.67)</p>
+<p>G = (\(\dfrac{x_{1}+x_{2}+x_{3}}{3}\), \(\dfrac{y_{1}+y_{2}+y_{3}}{3}\))</p>
+<p>= (\(\dfrac{2+6+4}{3}\), \(\dfrac{4+2+8}{3}\))</p>
+<p>= (\(\dfrac{12}{3}\), \(\dfrac{14}{3}\))</p>
+<p>= (4, \(\dfrac{14}{3}\))</p>
+<p>✔ Centroid G = (4, \(\dfrac{14}{3}\)) ≈ (4, 4.67)</p>
 </blockquote></td>
 </tr>
 </tbody>
@@ -687,10 +687,10 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <td><strong>Standard 7</strong></td>
 </tr>
 <tr class="even">
-<td><p><strong>Problem: A(3,∡2) and B(x,7) such that the distance AB = √82. Find x.</strong></p>
+<td><p><strong>Problem: A(3,∡2) and B(x,7) such that the distance AB = \(\sqrt{82}\). Find x.</strong></p>
 <p><strong>Solution:</strong></p>
 <blockquote>
-<p>AB = √[(x−3)² + (7+2)²] = √82</p>
+<p>AB = √[(x−3)² + (7+2)²] = \(\sqrt{82}\)</p>
 <p>(x−3)² + 81 = 82</p>
 <p>(x−3)² = 1</p>
 <p>x−3 = ±1</p>
@@ -713,12 +713,12 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <p><strong>Solution:</strong></p>
 <blockquote>
 <p>m=1, n=2. A(−2,4), B(4,−2).</p>
-<p>x = (1×4 + 2×(−2))/(1+2) = (4−4)/3 = 0/3 = 0</p>
-<p>y = (1×(−2) + 2×4)/3 = (−2+8)/3 = 6/3 = 2</p>
+<p>x = \(\dfrac{1\times 4 + 2\times (-2)}{1+2}\) = \(\dfrac{4-4}{3}\) = \(\dfrac{0}{3}\) = 0</p>
+<p>y = \(\dfrac{1\times (-2) + 2\times 4}{3}\) = \(\dfrac{-2+8}{3}\) = \(\dfrac{6}{3}\) = 2</p>
 <p>P = (0, 2)</p>
-<p>✔ Verify: AP=√[(0+2)²+(2−4)²]=√(4+4)=2√2</p>
-<p>PB=√[(4−0)²+(−2−2)²]=√(16+16)=4√2</p>
-<p>Ratio = 2√2:4√2 = 1:2 ✔</p>
+<p>✔ Verify: AP=√[(0+2)²+(2−4)²]=\(\sqrt{4+4}\)=\(2\sqrt{2}\)</p>
+<p>PB=√[(4−0)²+(−2−2)²]=\(\sqrt{16+16}\)=\(4\sqrt{2}\)</p>
+<p>Ratio = \(2\sqrt{2}\):\(4\sqrt{2}\) = 1:2 ✔</p>
 </blockquote></td>
 </tr>
 </tbody>
@@ -737,10 +737,10 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <blockquote>
 <p>In a parallelogram, diagonals bisect each other.</p>
 <p>Midpoint of AC = Midpoint of BD.</p>
-<p>Midpoint of AC = ((1+6)/2, (2+6)/2) = (3.5, 4)</p>
-<p>Let D = (x,y). Midpoint of BD = ((4+x)/2, (3+y)/2).</p>
-<p>(4+x)/2 = 3.5 ⇒ 4+x = 7 ⇒ x = 3</p>
-<p>(3+y)/2 = 4 ⇒ 3+y = 8 ⇒ y = 5</p>
+<p>Midpoint of AC = (\(\dfrac{1+6}{2}\), \(\dfrac{2+6}{2}\)) = (3.5, 4)</p>
+<p>Let D = (x,y). Midpoint of BD = (\(\dfrac{4+x}{2}\), \(\dfrac{3+y}{2}\)).</p>
+<p>\(\dfrac{4+x}{2}\) = 3.5 ⇒ 4+x = 7 ⇒ x = 3</p>
+<p>\(\dfrac{3+y}{2}\) = 4 ⇒ 3+y = 8 ⇒ y = 5</p>
 <p>D = (3, 5)</p>
 <p>✔ Verify: midpoint AC=(3.5,4)=midpoint BD=(3.5,4) ✔</p>
 </blockquote></td>
@@ -760,8 +760,8 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <p><strong>Solution:</strong></p>
 <blockquote>
 <p>Using midpoint formula:</p>
-<p>(a+c)/2 = 3 ⇒ a+c = 6 ...(i)</p>
-<p>(b+d)/2 = −1 ⇒ b+d = −2 ...(ii)</p>
+<p>\(\dfrac{a+c}{2}\) = 3 ⇒ a+c = 6 ...(i)</p>
+<p>\(\dfrac{b+d}{2}\) = −1 ⇒ b+d = −2 ...(ii)</p>
 <p>✔ The relations are: a+c = 6 and b+d = −2</p>
 </blockquote></td>
 </tr>
@@ -784,8 +784,8 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <p>= ½|−6 + 30 −24|</p>
 <p>= ½|0| = 0 ✔ Collinear.</p>
 <p>Slope using (2,1) and (5,4):</p>
-<p>m = (4−1)/(5−2) = 3/3 = 1</p>
-<p>Verify with (5,4) and (8,7): m = (7−4)/(8−5) = 3/3 = 1 ✔</p>
+<p>m = \(\dfrac{4-1}{5-2}\) = \(\dfrac{3}{3}\) = 1</p>
+<p>Verify with (5,4) and (8,7): m = \(\dfrac{7-4}{8-5}\) = \(\dfrac{3}{3}\) = 1 ✔</p>
 <p>✔ Collinear; slope = 1; equation: y−1 = 1(x−2) ⇒ y = x−1</p>
 </blockquote></td>
 </tr>
@@ -804,60 +804,60 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <p><strong>Solution:</strong></p>
 <blockquote>
 <p>(a) Distances:</p>
-<p>AB = √[(5−1)²+(1−1)²] = √16 = 4</p>
-<p>BC = √[(5−5)²+(4−1)²] = √9 = 3</p>
-<p>CD = √[(1−5)²+(4−4)²] = √16 = 4</p>
-<p>DA = √[(1−1)²+(1−4)²] = √9 = 3</p>
+<p>AB = √[(5−1)²+(1−1)²] = \(\sqrt{16}\) = 4</p>
+<p>BC = √[(5−5)²+(4−1)²] = \(\sqrt{9}\) = 3</p>
+<p>CD = √[(1−5)²+(4−4)²] = \(\sqrt{16}\) = 4</p>
+<p>DA = √[(1−1)²+(1−4)²] = \(\sqrt{9}\) = 3</p>
 <p>Perimeter = 4+3+4+3 = 14 units</p>
 <p>(b) Area using vertices (two triangles):</p>
 <p>ΔABC: A(1,1),B(5,1),C(5,4): area=½|1(1−4)+5(4−1)+5(1−1)|=½|−3+15+0|=6</p>
 <p>ΔACD: A(1,1),C(5,4),D(1,4): area=½|1(4−4)+5(4−1)+1(1−4)|=½|0+15−3|=6</p>
 <p>Total area = 6+6 = 12 sq. units</p>
 <p>(c) AB∥CD (horizontal) and BC∥AD (vertical), AB≠BC ⇒ RECTANGLE</p>
-<p>Verify: diagonals AC=√(16+9)=5; BD=√(16+9)=5. Equal ✔</p>
+<p>Verify: diagonals AC=\(\sqrt{16+9}\)=5; BD=\(\sqrt{16+9}\)=5. Equal ✔</p>
 <p>✔ Rectangle; Perimeter=14; Area=12 sq. units</p>
 </blockquote></td>
 </tr>
 </tbody>
 </table>
 </section><section class="pane" id="p3"><h2 class="sec">NIOS Terminal Exercise — Every Question Solved</h2><p><strong>All 7 questions of the official NIOS Terminal Exercise (Lesson 19), solved step by step.</strong> Every answer was checked by calculation. All of them agree with the NIOS answer key. (For Q4, NIOS gives no printed answer because it is a proof.)</p>
-<p>Formulas used: - <strong>Distance:</strong> between (x₁, y₁) and (x₂, y₂), d = √[(x₂ − x₁)² + (y₂ − y₁)²] - <strong>Section formula (internal, ratio m : n):</strong> ((mx₂ + nx₁)/(m + n), (my₂ + ny₁)/(m + n)) - <strong>Mid-point:</strong> ((x₁ + x₂)/2, (y₁ + y₂)/2) - <strong>Centroid:</strong> ((x₁ + x₂ + x₃)/3, (y₁ + y₂ + y₃)/3)</p>
+<p>Formulas used: - <strong>Distance:</strong> between (\(x_{1}\), \(y_{1}\)) and (\(x_{2}\), \(y_{2}\)), d = √[(\(x_{2}\) − \(x_{1}\))² + (\(y_{2}\) − \(y_{1}\))²] - <strong>Section formula (internal, ratio m : n):</strong> (\(\dfrac{mx_{2} + nx_{1}}{m + n}\), \(\dfrac{my_{2} + ny_{1}}{m + n}\)) - <strong>Mid-point:</strong> (\(\dfrac{x_{1} + x_{2}}{2}\), \(\dfrac{y_{1} + y_{2}}{2}\)) - <strong>Centroid:</strong> (\(\dfrac{x_{1} + x_{2} + x_{3}}{3}\), \(\dfrac{y_{1} + y_{2} + y_{3}}{3}\))</p>
 <h3 id="q1.-in-fig.-19.15-a0-2-b0-5-cx-2-and-ab-ac.-find-x.">Q1. In Fig. 19.15, A(0, 2), B(0, 5), C(x, 2) and AB = AC. Find x.</h3>
 <ul>
 <li>AB = 5 − 2 = 3. AC is horizontal, so AC = x (C is to the right of A).</li>
 <li>AC = AB → <strong>x = 3</strong></li>
 </ul>
-<h3 id="q2.-the-distance-between-2-3-and-4-x-is-13.-find-x.">Q2. The distance between (2, 3) and (4, x) is √13. Find x.</h3>
+<h3 id="q2.-the-distance-between-2-3-and-4-x-is-13.-find-x.">Q2. The distance between (2, 3) and (4, x) is \(\sqrt{13}\). Find x.</h3>
 <ul>
 <li>(4 − 2)² + (x − 3)² = 13 → (x − 3)² = 9 → x − 3 = ±3</li>
 <li><strong>x = 6 or x = 0</strong></li>
 </ul>
 <h3 id="q3.-find-the-sides-of-the-triangle-with-a3-4-b2-1-c4-6.">Q3. Find the sides of the triangle with A(3, 4), B(2, −1), C(4, −6).</h3>
 <ul>
-<li>AB = √[(2 − 3)² + (−1 − 4)²] = √(1 + 25) = <strong>√26</strong></li>
-<li>BC = √[(4 − 2)² + (−6 + 1)²] = √(4 + 25) = <strong>√29</strong></li>
-<li>CA = √[(3 − 4)² + (4 + 6)²] = √(1 + 100) = <strong>√101</strong></li>
+<li>AB = √[(2 − 3)² + (−1 − 4)²] = \(\sqrt{1 + 25}\) = <strong>\(\sqrt{26}\)</strong></li>
+<li>BC = √[(4 − 2)² + (−6 + 1)²] = \(\sqrt{4 + 25}\) = <strong>\(\sqrt{29}\)</strong></li>
+<li>CA = √[(3 − 4)² + (4 + 6)²] = \(\sqrt{1 + 100}\) = <strong>\(\sqrt{101}\)</strong></li>
 </ul>
 <h3 id="q4.-prove-that-2-2-2-1-and-5-2-form-a-right-angled-triangle.">Q4. Prove that (2, −2), (−2, 1) and (5, 2) form a right-angled triangle.</h3>
-<p>Call the points A(2, −2), B(−2, 1) and C(5, 2). - AB² = (−4)² + 3² = 25 - AC² = 3² + 4² = 25 - BC² = 7² + 1² = 50 - AB² + AC² = 25 + 25 = 50 = BC². By the converse of the Pythagoras theorem, <strong>∠A = 90°</strong>, so the triangle is right-angled. Proved. - (AB = AC as well, so it is an isosceles right triangle.)</p>
+<p>Call the points A(2, −2), B(−2, 1) and C(5, 2). - AB² = (−4)² + \(3^{2}\) = 25 - AC² = \(3^{2}\) + \(4^{2}\) = 25 - BC² = \(7^{2}\) + \(1^{2}\) = 50 - AB² + AC² = 25 + 25 = 50 = BC². By the converse of the Pythagoras theorem, <strong>∠A = 90°</strong>, so the triangle is right-angled. Proved. - (AB = AC as well, so it is an isosceles right triangle.)</p>
 <h3 id="q5.-find-the-point-dividing-the-join-of-2-1-and-3-4-internally-in-the-ratio-2-3.">Q5. Find the point dividing the join of (2, −1) and (−3, 4) internally in the ratio 2 : 3.</h3>
 <ul>
-<li>x = (2 × (−3) + 3 × 2)/5 = 0/5 = 0</li>
-<li>y = (2 × 4 + 3 × (−1))/5 = 5/5 = 1</li>
+<li>x = \(\dfrac{2 \times  (-3) + 3 \times  2}{5}\) = \(\dfrac{0}{5}\) = 0</li>
+<li>y = \(\dfrac{2 \times  4 + 3 \times  (-1)}{5}\) = \(\dfrac{5}{5}\) = 1</li>
 <li><strong>The point is (0, 1).</strong></li>
 </ul>
 <h3 id="q6.-a-diameter-has-ends-p5-7-and-q3-11.-find-the-centre.">Q6. A diameter has ends P(−5, 7) and Q(3, −11). Find the centre.</h3>
 <ul>
-<li>The centre is the mid-point: ((−5 + 3)/2, (7 − 11)/2) = <strong>(−1, −2)</strong></li>
+<li>The centre is the mid-point: (\(\dfrac{-5 + 3}{2}\), \(\dfrac{7 - 11}{2}\)) = <strong>(−1, −2)</strong></li>
 </ul>
 <h3 id="q7.-find-the-centroid-of-p2-4-q7-3-r4-5.">Q7. Find the centroid of P(−2, 4), Q(7, −3), R(4, 5).</h3>
 <ul>
-<li>((−2 + 7 + 4)/3, (4 − 3 + 5)/3) = (9/3, 6/3) = <strong>(3, 2)</strong></li>
+<li>(\(\dfrac{-2 + 7 + 4}{3}\), \(\dfrac{4 - 3 + 5}{3}\)) = (\(\dfrac{9}{3}\), \(\dfrac{6}{3}\)) = <strong>(3, 2)</strong></li>
 </ul>
 <h2 class="sec">Intext Exercises — Nios Textbook Solutions</h2>
 <p><strong>Check Your Progress 16.1 — Distance and Midpoint</strong></p>
 <p><strong>Q1. Distance: A(0,0) and B(5,12).</strong></p>
-<p><strong>Solution: d=√(25+144)=√169=13 units</strong></p>
+<p><strong>Solution: d=\(\sqrt{25+144}\)=\(\sqrt{169}\)=13 units</strong></p>
 <table>
 <colgroup>
 <col style="width: 100%" />
@@ -869,7 +869,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 </tbody>
 </table>
 <p><strong>Q2. Midpoint of A(3,−4) and B(−7,8).</strong></p>
-<p><strong>Solution: M=((3−7)/2,(4+8... wait: (−4+8)/2))=(−2,2)</strong></p>
+<p><strong>Solution: M=(\(\dfrac{3-7}{2}\),(4+8... wait: \(\dfrac{-4+8}{2}\)))=(−2,2)</strong></p>
 <table>
 <colgroup>
 <col style="width: 100%" />
@@ -881,7 +881,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 </tbody>
 </table>
 <p><strong>Q3. If M(2,5) is midpoint of AB and A(1,3), find B.</strong></p>
-<p><strong>Solution: 2=(1+x)/2 ⇒ x=3. 5=(3+y)/2 ⇒ y=7. B=(3,7).</strong></p>
+<p><strong>Solution: 2=\(\dfrac{1+x}{2}\) ⇒ x=3. 5=\(\dfrac{3+y}{2}\) ⇒ y=7. B=(3,7).</strong></p>
 <table>
 <colgroup>
 <col style="width: 100%" />
@@ -894,7 +894,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 </table>
 <p><strong>Check Your Progress 16.2 — Section Formula and Centroid</strong></p>
 <p><strong>Q1. P divides A(2,3) and B(8,9) in 1:2. Find P.</strong></p>
-<p><strong>Solution: x=(1×8+2×2)/3=(8+4)/3=4. y=(1×9+2×3)/3=(9+6)/3=5. P=(4,5).</strong></p>
+<p><strong>Solution: x=\(\dfrac{1\times 8+2\times 2}{3}\)=\(\dfrac{8+4}{3}\)=4. y=\(\dfrac{1\times 9+2\times 3}{3}\)=\(\dfrac{9+6}{3}\)=5. P=(4,5).</strong></p>
 <table>
 <colgroup>
 <col style="width: 100%" />
@@ -906,7 +906,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 </tbody>
 </table>
 <p><strong>Q2. Centroid of triangle (0,0),(6,0),(0,9).</strong></p>
-<p><strong>Solution: G=((0+6+0)/3,(0+0+9)/3)=(2,3)</strong></p>
+<p><strong>Solution: G=(\(\dfrac{0+6+0}{3}\),\(\dfrac{0+0+9}{3}\))=(2,3)</strong></p>
 <table>
 <colgroup>
 <col style="width: 100%" />
@@ -968,7 +968,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 </tr>
 </tbody>
 </table>
-<div class="pq" data-ans="d=√(64+36)=√100=10 units."><textarea placeholder="Write your final answer here"></textarea><button class="psub">Submit</button><div class="pres"></div><div class="pans" hidden><b>Answer:</b> d=√(64+36)=√100=10 units.</div></div>
+<div class="pq" data-ans="d=√(64+36)=√100=10 units."><textarea placeholder="Write your final answer here"></textarea><button class="psub">Submit</button><div class="pres"></div><div class="pans" hidden><b>Answer:</b> d=\(\sqrt{64+36}\)=\(\sqrt{100}\)=10 units.</div></div>
 <table>
 <colgroup>
 <col style="width: 100%" />
@@ -980,7 +980,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 </tr>
 </tbody>
 </table>
-<div class="pq" data-ans="d=√[(5+3)²+(−2−4)²]=√(64+36)=10 units."><textarea placeholder="Write your final answer here"></textarea><button class="psub">Submit</button><div class="pres"></div><div class="pans" hidden><b>Answer:</b> d=√[(5+3)²+(−2−4)²]=√(64+36)=10 units.</div></div>
+<div class="pq" data-ans="d=√[(5+3)²+(−2−4)²]=√(64+36)=10 units."><textarea placeholder="Write your final answer here"></textarea><button class="psub">Submit</button><div class="pres"></div><div class="pans" hidden><b>Answer:</b> d=√[(5+3)²+(−2−4)²]=\(\sqrt{64+36}\)=10 units.</div></div>
 <table>
 <colgroup>
 <col style="width: 100%" />
@@ -1017,7 +1017,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 </tr>
 </tbody>
 </table>
-<div class="pq" data-ans="x=(1×8+3×2)/4=(8+6)/4=14/4=3.5. y=(11+15)/4=26/4=6.5. P=(3.5,6.5)."><textarea placeholder="Write your final answer here"></textarea><button class="psub">Submit</button><div class="pres"></div><div class="pans" hidden><b>Answer:</b> x=(1×8+3×2)/4=(8+6)/4=14/4=3.5. y=(11+15)/4=26/4=6.5. P=(3.5,6.5).</div></div>
+<div class="pq" data-ans="x=(1×8+3×2)/4=(8+6)/4=14/4=3.5. y=(11+15)/4=26/4=6.5. P=(3.5,6.5)."><textarea placeholder="Write your final answer here"></textarea><button class="psub">Submit</button><div class="pres"></div><div class="pans" hidden><b>Answer:</b> x=\(\dfrac{1\times 8+3\times 2}{4}\)=\(\dfrac{8+6}{4}\)=\(\dfrac{14}{4}\)=3.5. y=\(\dfrac{11+15}{4}\)=\(\dfrac{26}{4}\)=6.5. P=(3.5,6.5).</div></div>
 <table>
 <colgroup>
 <col style="width: 100%" />
@@ -1029,7 +1029,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 </tr>
 </tbody>
 </table>
-<div class="pq" data-ans="x=(3×8+1×(−4))/4=(24−4)/4=5. y=(3×(−6)+1×6)/4=(−18+6)/4=−3. P=(5,−3)."><textarea placeholder="Write your final answer here"></textarea><button class="psub">Submit</button><div class="pres"></div><div class="pans" hidden><b>Answer:</b> x=(3×8+1×(−4))/4=(24−4)/4=5. y=(3×(−6)+1×6)/4=(−18+6)/4=−3. P=(5,−3).</div></div>
+<div class="pq" data-ans="x=(3×8+1×(−4))/4=(24−4)/4=5. y=(3×(−6)+1×6)/4=(−18+6)/4=−3. P=(5,−3)."><textarea placeholder="Write your final answer here"></textarea><button class="psub">Submit</button><div class="pres"></div><div class="pans" hidden><b>Answer:</b> x=\(\dfrac{3\times 8+1\times (-4)}{4}\)=\(\dfrac{24-4}{4}\)=5. y=\(\dfrac{3\times (-6)+1\times 6}{4}\)=\(\dfrac{-18+6}{4}\)=−3. P=(5,−3).</div></div>
 <table>
 <colgroup>
 <col style="width: 100%" />
@@ -1041,7 +1041,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 </tr>
 </tbody>
 </table>
-<div class="pq" data-ans="Let ratio=k:1. x: (k×1+1×3)/(k+1)=2 ⇒ k+3=2k+2 ⇒ k=1. Ratio=1:1 (midpoint). Verify y: (−6+4)/2=−1 ✔"><textarea placeholder="Write your final answer here"></textarea><button class="psub">Submit</button><div class="pres"></div><div class="pans" hidden><b>Answer:</b> Let ratio=k:1. x: (k×1+1×3)/(k+1)=2 ⇒ k+3=2k+2 ⇒ k=1. Ratio=1:1 (midpoint). Verify y: (−6+4)/2=−1 ✔</div></div>
+<div class="pq" data-ans="Let ratio=k:1. x: (k×1+1×3)/(k+1)=2 ⇒ k+3=2k+2 ⇒ k=1. Ratio=1:1 (midpoint). Verify y: (−6+4)/2=−1 ✔"><textarea placeholder="Write your final answer here"></textarea><button class="psub">Submit</button><div class="pres"></div><div class="pans" hidden><b>Answer:</b> Let ratio=k:1. x: \(\dfrac{k\times 1+1\times 3}{k+1}\)=2 ⇒ k+3=2k+2 ⇒ k=1. Ratio=1:1 (midpoint). Verify y: \(\dfrac{-6+4}{2}\)=−1 ✔</div></div>
 <p><strong>C. Centroid and Area</strong></p>
 <table>
 <colgroup>
@@ -1054,7 +1054,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 </tr>
 </tbody>
 </table>
-<div class="pq" data-ans="G=((1−2+5)/3,(4+1−2)/3)=(4/3,1)."><textarea placeholder="Write your final answer here"></textarea><button class="psub">Submit</button><div class="pres"></div><div class="pans" hidden><b>Answer:</b> G=((1−2+5)/3,(4+1−2)/3)=(4/3,1).</div></div>
+<div class="pq" data-ans="G=((1−2+5)/3,(4+1−2)/3)=(4/3,1)."><textarea placeholder="Write your final answer here"></textarea><button class="psub">Submit</button><div class="pres"></div><div class="pans" hidden><b>Answer:</b> G=(\(\dfrac{1-2+5}{3}\),\(\dfrac{4+1-2}{3}\))=(\(\dfrac{4}{3}\),1).</div></div>
 <table>
 <colgroup>
 <col style="width: 100%" />
@@ -1091,7 +1091,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 </tr>
 </tbody>
 </table>
-<div class="pq" data-ans="AB=√(1+1)=√2. BC=√(16+36)=√52. AC=√(25+25)=5√2. AB²+BC²=2+52=54≠(5√2)²=50. Not right. Try: check which pair satisfies a²+b²=c². AC²=50; AB²+BC²=54≠50. Check AB²+AC²=2+50=52=BC² ✔. So right angle at A."><textarea placeholder="Write your final answer here"></textarea><button class="psub">Submit</button><div class="pres"></div><div class="pans" hidden><b>Answer:</b> AB=√(1+1)=√2. BC=√(16+36)=√52. AC=√(25+25)=5√2. AB²+BC²=2+52=54≠(5√2)²=50. Not right. Try: check which pair satisfies a²+b²=c². AC²=50; AB²+BC²=54≠50. Check AB²+AC²=2+50=52=BC² ✔. So right angle at A.</div></div>
+<div class="pq" data-ans="AB=√(1+1)=√2. BC=√(16+36)=√52. AC=√(25+25)=5√2. AB²+BC²=2+52=54≠(5√2)²=50. Not right. Try: check which pair satisfies a²+b²=c². AC²=50; AB²+BC²=54≠50. Check AB²+AC²=2+50=52=BC² ✔. So right angle at A."><textarea placeholder="Write your final answer here"></textarea><button class="psub">Submit</button><div class="pres"></div><div class="pans" hidden><b>Answer:</b> AB=\(\sqrt{1+1}\)=\(\sqrt{2}\). BC=\(\sqrt{16+36}\)=\(\sqrt{52}\). AC=\(\sqrt{25+25}\)=\(5\sqrt{2}\). AB²+BC²=2+52=54≠(\(5\sqrt{2}\))²=50. Not right. Try: check which pair satisfies \(a^{2}\)+\(b^{2}\)=\(c^{2}\). AC²=50; AB²+BC²=54≠50. Check AB²+AC²=2+50=52=BC² ✔. So right angle at A.</div></div>
 <table>
 <colgroup>
 <col style="width: 100%" />
@@ -1103,7 +1103,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 </tr>
 </tbody>
 </table>
-<div class="pq" data-ans="Midpt AC=((1+4)/2,(1+4)/2)=(2.5,2.5). Midpt BD=((4+1)/2,(1+4)/2)=(2.5,2.5). Equal ✔ Diagonals bisect each other."><textarea placeholder="Write your final answer here"></textarea><button class="psub">Submit</button><div class="pres"></div><div class="pans" hidden><b>Answer:</b> Midpt AC=((1+4)/2,(1+4)/2)=(2.5,2.5). Midpt BD=((4+1)/2,(1+4)/2)=(2.5,2.5). Equal ✔ Diagonals bisect each other.</div></div>
+<div class="pq" data-ans="Midpt AC=((1+4)/2,(1+4)/2)=(2.5,2.5). Midpt BD=((4+1)/2,(1+4)/2)=(2.5,2.5). Equal ✔ Diagonals bisect each other."><textarea placeholder="Write your final answer here"></textarea><button class="psub">Submit</button><div class="pres"></div><div class="pans" hidden><b>Answer:</b> Midpt AC=(\(\dfrac{1+4}{2}\),\(\dfrac{1+4}{2}\))=(2.5,2.5). Midpt BD=(\(\dfrac{4+1}{2}\),\(\dfrac{1+4}{2}\))=(2.5,2.5). Equal ✔ Diagonals bisect each other.</div></div>
 <p><strong>E. HOTS</strong></p>
 <table>
 <colgroup>
@@ -1116,7 +1116,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 </tr>
 </tbody>
 </table>
-<div class="pq" data-ans="Let P=(x,0). PA=PB: (x−3)²+16=(x−5)²+4. x²−6x+9+16=x²−10x+25+4. 4x=4. x=1. P=(1,0)."><textarea placeholder="Write your final answer here"></textarea><button class="psub">Submit</button><div class="pres"></div><div class="pans" hidden><b>Answer:</b> Let P=(x,0). PA=PB: (x−3)²+16=(x−5)²+4. x²−6x+9+16=x²−10x+25+4. 4x=4. x=1. P=(1,0).</div></div>
+<div class="pq" data-ans="Let P=(x,0). PA=PB: (x−3)²+16=(x−5)²+4. x²−6x+9+16=x²−10x+25+4. 4x=4. x=1. P=(1,0)."><textarea placeholder="Write your final answer here"></textarea><button class="psub">Submit</button><div class="pres"></div><div class="pans" hidden><b>Answer:</b> Let P=(x,0). PA=PB: (x−3)²+16=(x−5)²+4. \(x^{2}\)−6x+9+16=\(x^{2}\)−10x+25+4. 4x=4. x=1. P=(1,0).</div></div>
 <table>
 <colgroup>
 <col style="width: 100%" />
@@ -1128,7 +1128,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 </tr>
 </tbody>
 </table>
-<div class="pq" data-ans="G=((0+3+x)/3,(0+4+y)/3)=(1,2) ⇒ 3+x=3 ⇒ x=0. 4+y=6 ⇒ y=2. Third vertex=(0,2)."><textarea placeholder="Write your final answer here"></textarea><button class="psub">Submit</button><div class="pres"></div><div class="pans" hidden><b>Answer:</b> G=((0+3+x)/3,(0+4+y)/3)=(1,2) ⇒ 3+x=3 ⇒ x=0. 4+y=6 ⇒ y=2. Third vertex=(0,2).</div></div>
+<div class="pq" data-ans="G=((0+3+x)/3,(0+4+y)/3)=(1,2) ⇒ 3+x=3 ⇒ x=0. 4+y=6 ⇒ y=2. Third vertex=(0,2)."><textarea placeholder="Write your final answer here"></textarea><button class="psub">Submit</button><div class="pres"></div><div class="pans" hidden><b>Answer:</b> G=(\(\dfrac{0+3+x}{3}\),\(\dfrac{0+4+y}{3}\))=(1,2) ⇒ 3+x=3 ⇒ x=0. 4+y=6 ⇒ y=2. Third vertex=(0,2).</div></div>
 <table>
 <colgroup>
 <col style="width: 100%" />
@@ -1140,17 +1140,17 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 </tr>
 </tbody>
 </table>
-<div class="pq" data-ans="Area=½|1(4−6)+3(6−2)+5(2−4)|=½|−2+12−10|=0. Collinear. Ratio PQ:QR: PQ=√8=2√2; QR=√8=2√2. Ratio=1:1."><textarea placeholder="Write your final answer here"></textarea><button class="psub">Submit</button><div class="pres"></div><div class="pans" hidden><b>Answer:</b> Area=½|1(4−6)+3(6−2)+5(2−4)|=½|−2+12−10|=0. Collinear. Ratio PQ:QR: PQ=√8=2√2; QR=√8=2√2. Ratio=1:1.</div></div>
+<div class="pq" data-ans="Area=½|1(4−6)+3(6−2)+5(2−4)|=½|−2+12−10|=0. Collinear. Ratio PQ:QR: PQ=√8=2√2; QR=√8=2√2. Ratio=1:1."><textarea placeholder="Write your final answer here"></textarea><button class="psub">Submit</button><div class="pres"></div><div class="pans" hidden><b>Answer:</b> Area=½|1(4−6)+3(6−2)+5(2−4)|=½|−2+12−10|=0. Collinear. Ratio PQ:QR: PQ=\(\sqrt{8}\)=\(2\sqrt{2}\); QR=\(\sqrt{8}\)=\(2\sqrt{2}\). Ratio=1:1.</div></div>
 <h2 class="sec">Extra Solved Questions</h2>
 <p><strong>T.E. Q1. Find if (1,3),(4,6),(7,9) are collinear.</strong></p>
 <p><strong>Solution:</strong></p>
 <blockquote>
 <p>Area=½|1(6−9)+4(9−3)+7(3−6)|=½|−3+24−21|=½|0|=0. Collinear ✔</p>
 </blockquote>
-<p><strong>T.E. Q2. P divides A(−3,2) and B(6,−4) externally in ratio 2:1. [Extension: external division P=((mx₂−nx₁)/(m−n), (my₂−ny₁)/(m−n))]</strong></p>
+<p><strong>T.E. Q2. P divides A(−3,2) and B(6,−4) externally in ratio 2:1. [Extension: external division P=(\(\dfrac{mx_{2}-nx_{1}}{m-n}\), \(\dfrac{my_{2}-ny_{1}}{m-n}\))]</strong></p>
 <p><strong>Solution:</strong></p>
 <blockquote>
-<p>x=(2×6−1×(−3))/(2−1)=(12+3)/1=15. y=(2×(−4)−1×2)/1=(−8−2)=−10. P=(15,−10).</p>
+<p>x=\(\dfrac{2\times 6-1\times (-3)}{2-1}\)=\(\dfrac{12+3}{1}\)=15. y=\(\dfrac{2\times (-4)-1\times 2}{1}\)=(−8−2)=−10. P=(15,−10).</p>
 </blockquote>
 <table>
 <colgroup>
@@ -1163,14 +1163,14 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 </tbody>
 </table>
 <p><strong>T.E. Q3. The three vertices of a triangle are (4,−3),(−5,2),(3,5). Find centroid.</strong></p>
-<p><strong>Solution: G=((4−5+3)/3,(−3+2+5)/3)=(2/3,4/3)</strong></p>
+<p><strong>Solution: G=(\(\dfrac{4-5+3}{3}\),\(\dfrac{-3+2+5}{3}\))=(\(\dfrac{2}{3}\),\(\dfrac{4}{3}\))</strong></p>
 <table>
 <colgroup>
 <col style="width: 100%" />
 </colgroup>
 <tbody>
 <tr class="odd">
-<td><strong>✓ Answer: Centroid = (2/3, 4/3)</strong></td>
+<td><strong>✓ Answer: Centroid = (\(\dfrac{2}{3}\), \(\dfrac{4}{3}\))</strong></td>
 </tr>
 </tbody>
 </table>
@@ -1205,7 +1205,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <td><strong>Answer:</strong></td>
 </tr>
 <tr class="even">
-<td>d = √[(x₂−x₁)² + (y₂−y₁)²], where (x₁,y₁) and (x₂,y₂) are the two points.</td>
+<td>d = √[(\(x_{2}\)−\(x_{1}\))² + (\(y_{2}\)−\(y_{1}\))²], where (\(x_{1}\),\(y_{1}\)) and (\(x_{2}\),\(y_{2}\)) are the two points.</td>
 </tr>
 </tbody>
 </table>
@@ -1237,7 +1237,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <td><strong>Answer:</strong></td>
 </tr>
 <tr class="even">
-<td>x=(2×10+3×0)/5=4; y=(2×15+3×0)/5=6. P=(4,6).</td>
+<td>x=\(\dfrac{2\times 10+3\times 0}{5}\)=4; y=\(\dfrac{2\times 15+3\times 0}{5}\)=6. P=(4,6).</td>
 </tr>
 </tbody>
 </table>
@@ -1246,9 +1246,9 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <p><strong>Solution:</strong></p>
 <blockquote>
 <p>(a) AB=a, BC=a, CD=a, DA=a. All equal ✔</p>
-<p>(b) AC=√(a²+a²)=a√2; BD=√(a²+a²)=a√2. Equal ✔</p>
-<p>(c) Midpt AC=(a/2,a/2); Midpt BD=(a/2,a/2). Same ⇒ bisect each other ✔</p>
-<p>Slope AC=a/a=1; Slope BD=(a−0)/(0−a)=−1. Product=1×(−1)=−1 ⇒ perpendicular ✔</p>
+<p>(b) AC=\(\sqrt{a^{2}+a^{2}}\)=a\(\sqrt{2}\); BD=\(\sqrt{a^{2}+a^{2}}\)=a\(\sqrt{2}\). Equal ✔</p>
+<p>(c) Midpt AC=(\(\dfrac{a}{2}\),\(\dfrac{a}{2}\)); Midpt BD=(\(\dfrac{a}{2}\),\(\dfrac{a}{2}\)). Same ⇒ bisect each other ✔</p>
+<p>Slope AC=\(\dfrac{a}{a}\)=1; Slope BD=\(\dfrac{a-0}{0-a}\)=−1. Product=1×(−1)=−1 ⇒ perpendicular ✔</p>
 </blockquote>
 <table>
 <colgroup>
@@ -1264,7 +1264,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <p><strong>Solution:</strong></p>
 <blockquote>
 <p>Area=½|(−1)(0−5)+4(5−0)+2(0−0)|=½|5+20+0|=½×25=12.5 sq.units</p>
-<p>G=((−1+4+2)/3,(0+0+5)/3)=(5/3,5/3)</p>
+<p>G=(\(\dfrac{-1+4+2}{3}\),\(\dfrac{0+0+5}{3}\))=(\(\dfrac{5}{3}\),\(\dfrac{5}{3}\))</p>
 </blockquote>
 <table>
 <colgroup>
@@ -1272,12 +1272,12 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 </colgroup>
 <tbody>
 <tr class="odd">
-<td><strong>✓ Answer: Area=12.5 sq.units; Centroid=(5/3,5/3)</strong></td>
+<td><strong>✓ Answer: Area=12.5 sq.units; Centroid=(\(\dfrac{5}{3}\),\(\dfrac{5}{3}\))</strong></td>
 </tr>
 </tbody>
 </table>
 <script src="assets/practice.js" defer></script></section><section class="pane" id="p5"><div id="quiz"></div></section><section class="pane" id="p6"><h2 class="sec">Common Mistakes</h2>
-<p><strong>Mistake 1: Wrong order in distance formula: (x₂−x₁) vs (x₁−x₂)</strong></p>
+<p><strong>Mistake 1: Wrong order in distance formula: (\(x_{2}\)−\(x_{1}\)) vs (\(x_{1}\)−\(x_{2}\))</strong></p>
 <table>
 <colgroup>
 <col style="width: 48%" />
@@ -1286,9 +1286,9 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <tbody>
 <tr class="odd">
 <td><p><strong>✗ WRONG</strong></p>
-<p>d=√[(x₁−x₂)²+(y₁−y₂)²] wrong sign ⇒ different answer</p></td>
+<p>d=√[(\(x_{1}\)−\(x_{2}\))²+(\(y_{1}\)−\(y_{2}\))²] wrong sign ⇒ different answer</p></td>
 <td><p><strong>✓ CORRECT</strong></p>
-<p>Since we SQUARE the differences, order does not matter: (x₂−x₁)²=(x₁−x₂)².</p>
+<p>Since we SQUARE the differences, order does not matter: (\(x_{2}\)−\(x_{1}\))²=(\(x_{1}\)−\(x_{2}\))².</p>
 <p>Why: Both orders give the same result because the square removes the negative sign.</p></td>
 </tr>
 </tbody>
@@ -1304,8 +1304,8 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <td><p><strong>✗ WRONG</strong></p>
 <p>Midpoint of (2,4) and (6,8) = (8,12)</p></td>
 <td><p><strong>✓ CORRECT</strong></p>
-<p>Midpoint = (8/2,12/2) = (4,6). Must DIVIDE by 2.</p>
-<p>Why: Average the coordinates: add then DIVIDE by 2. (x₁+x₂)/2, not x₁+x₂.</p></td>
+<p>Midpoint = (\(\dfrac{8}{2}\),\(\dfrac{12}{2}\)) = (4,6). Must DIVIDE by 2.</p>
+<p>Why: Average the coordinates: add then DIVIDE by 2. \(\dfrac{x_{1}+x_{2}}{2}\), not \(x_{1}\)+\(x_{2}\).</p></td>
 </tr>
 </tbody>
 </table>
@@ -1318,10 +1318,10 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <tbody>
 <tr class="odd">
 <td><p><strong>✗ WRONG</strong></p>
-<p>P divides AB 2:3: x=(2x₁+3x₂)/5 (m multiplied first point)</p></td>
+<p>P divides AB 2:3: x=\(\dfrac{2x_{1}+3x_{2}}{5}\) (m multiplied first point)</p></td>
 <td><p><strong>✓ CORRECT</strong></p>
-<p>x=(mx₂+nx₁)/(m+n). m multiplies the SECOND point (x₂), n multiplies the FIRST (x₁).</p>
-<p>Why: Memory: m is NEAR the second point. Alternatively: P=(2B+3A)/5 when ratio is 2:3.</p></td>
+<p>x=\(\dfrac{mx_{2}+nx_{1}}{m+n}\). m multiplies the SECOND point (\(x_{2}\)), n multiplies the FIRST (\(x_{1}\)).</p>
+<p>Why: Memory: m is NEAR the second point. Alternatively: P=\(\dfrac{2B+3A}{5}\) when ratio is 2:3.</p></td>
 </tr>
 </tbody>
 </table>
@@ -1350,9 +1350,9 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <tbody>
 <tr class="odd">
 <td><p><strong>✗ WRONG</strong></p>
-<p>G=((x₁+x₂+x₃)/2, ...)</p></td>
+<p>G=(\(\dfrac{x_{1}+x_{2}+x_{3}}{2}\), ...)</p></td>
 <td><p><strong>✓ CORRECT</strong></p>
-<p>Centroid: G=((x₁+x₂+x₃)/3, (y₁+y₂+y₃)/3). THREE vertices; divide by 3.</p>
+<p>Centroid: G=(\(\dfrac{x_{1}+x_{2}+x_{3}}{3}\), \(\dfrac{y_{1}+y_{2}+y_{3}}{3}\)). THREE vertices; divide by 3.</p>
 <p>Why: Centroid is the average of THREE vertices. Sum the three coordinates and divide by 3.</p></td>
 </tr>
 </tbody>
@@ -1384,7 +1384,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <td><p><strong>✗ WRONG</strong></p>
 <p>Vertical line x=3 has slope = 0</p></td>
 <td><p><strong>✓ CORRECT</strong></p>
-<p>Vertical line has UNDEFINED slope (division by zero: rise/run = any/(0)=undefined). HORIZONTAL line has slope 0.</p>
+<p>Vertical line has UNDEFINED slope (division by zero: rise/run = an\(\dfrac{y}{0}\)=undefined). HORIZONTAL line has slope 0.</p>
 <p>Why: Horizontal: slope=0 (no rise). Vertical: slope=undefined (no run). These are opposite!</p></td>
 </tr>
 </tbody>
@@ -1407,27 +1407,27 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <tr class="odd">
 <td>1</td>
 <td>Distance</td>
-<td>d=√[(x₂−x₁)²+(y₂−y₁)²]</td>
+<td>d=√[(\(x_{2}\)−\(x_{1}\))²+(\(y_{2}\)−\(y_{1}\))²]</td>
 </tr>
 <tr class="even">
 <td>2</td>
 <td>Midpoint</td>
-<td>M=((x₁+x₂)/2,(y₁+y₂)/2)</td>
+<td>M=(\(\dfrac{x_{1}+x_{2}}{2}\),\(\dfrac{y_{1}+y_{2}}{2}\))</td>
 </tr>
 <tr class="odd">
 <td>3</td>
 <td>Section (m:n)</td>
-<td>P=((mx₂+nx₁)/(m+n),(my₂+ny₁)/(m+n))</td>
+<td>P=(\(\dfrac{mx_{2}+nx_{1}}{m+n}\),\(\dfrac{my_{2}+ny_{1}}{m+n}\))</td>
 </tr>
 <tr class="even">
 <td>4</td>
 <td>Centroid</td>
-<td>G=((x₁+x₂+x₃)/3,(y₁+y₂+y₃)/3)</td>
+<td>G=(\(\dfrac{x_{1}+x_{2}+x_{3}}{3}\),\(\dfrac{y_{1}+y_{2}+y_{3}}{3}\))</td>
 </tr>
 <tr class="odd">
 <td>5</td>
 <td>Area of Δ</td>
-<td>A=½|x₁(y₂−y₃)+x₂(y₃−y₁)+x₃(y₁−y₂)|</td>
+<td>A=½|\(x_{1}\)(\(y_{2}\)−\(y_{3}\))+\(x_{2}\)(\(y_{3}\)−\(y_{1}\))+\(x_{3}\)(\(y_{1}\)−\(y_{2}\))|</td>
 </tr>
 <tr class="even">
 <td>6</td>
@@ -1437,7 +1437,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <tr class="odd">
 <td>7</td>
 <td>Slope</td>
-<td>m=(y₂−y₁)/(x₂−x₁)</td>
+<td>m=\(\dfrac{y_{2}-y_{1}}{x_{2}-x_{1}}\)</td>
 </tr>
 </tbody>
 </table>
@@ -1450,9 +1450,9 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <td><strong>📐 FORMULA BOX</strong></td>
 </tr>
 <tr class="even">
-<td><p>d=√[(x₂-x₁)²+(y₂-y₁)²] | M=((x₁+x₂)/2,(y₁+y₂)/2)</p>
-<p>Section: P=((mx₂+nx₁)/(m+n),(my₂+ny₁)/(m+n)) | Centroid: (sum/3,sum/3)</p>
-<p>Area=½|x₁(y₂-y₃)+x₂(y₃-y₁)+x₃(y₁-y₂)| | Collinear: Area=0</p></td>
+<td><p>d=√[(\(x_{2}\)-\(x_{1}\))²+(\(y_{2}\)-\(y_{1}\))²] | M=(\(\dfrac{x_{1}+x_{2}}{2}\),\(\dfrac{y_{1}+y_{2}}{2}\))</p>
+<p>Section: P=(\(\dfrac{mx_{2}+nx_{1}}{m+n}\),\(\dfrac{my_{2}+ny_{1}}{m+n}\)) | Centroid: (sum/3,sum/3)</p>
+<p>Area=½|\(x_{1}\)(\(y_{2}\)-\(y_{3}\))+\(x_{2}\)(\(y_{3}\)-\(y_{1}\))+\(x_{3}\)(\(y_{1}\)-\(y_{2}\))| | Collinear: Area=0</p></td>
 </tr>
 </tbody>
 </table>
@@ -1489,9 +1489,9 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 </ol>
 <p><strong>A2. Fill in Blanks:</strong></p>
 <ol start="50" type="1">
-<li><p>Distance formula: d=√[___+___(y₂−y₁)²].</p></li>
+<li><p>Distance formula: d=√[___+___(\(y_{2}\)−\(y_{1}\))²].</p></li>
 <li><p>Midpoint: x-coordinate = ___.</p></li>
-<li><p>Centroid: G=(___, (y₁+y₂+y₃)/3).</p></li>
+<li><p>Centroid: G=(___, \(\dfrac{y_{1}+y_{2}+y_{3}}{3}\)).</p></li>
 <li><p>Slope of horizontal line = ___.</p></li>
 <li><p>Three collinear points form a triangle with area = ___.</p></li>
 </ol>
@@ -1528,7 +1528,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <tbody>
 <tr class="odd">
 <td><strong>✓</strong></td>
-<td><strong>Answer:</strong> d=√[(7−3)²+(3+4)²]=√(16+49)=√65 units.</td>
+<td><strong>Answer:</strong> d=√[(7−3)²+(3+4)²]=\(\sqrt{16+49}\)=\(\sqrt{65}\) units.</td>
 </tr>
 </tbody>
 </table>
@@ -1557,7 +1557,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <tbody>
 <tr class="odd">
 <td><strong>✓</strong></td>
-<td><strong>Answer:</strong> x=(2×7+1×1)/3=(14+1)/3=5. y=(2×8+1×2)/3=(16+2)/3=6. P=(5,6).</td>
+<td><strong>Answer:</strong> x=\(\dfrac{2\times 7+1\times 1}{3}\)=\(\dfrac{14+1}{3}\)=5. y=\(\dfrac{2\times 8+1\times 2}{3}\)=\(\dfrac{16+2}{3}\)=6. P=(5,6).</td>
 </tr>
 </tbody>
 </table>
@@ -1612,7 +1612,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <tbody>
 <tr class="odd">
 <td><strong>✓</strong></td>
-<td><strong>Answer:</strong> G=((4+0+2)/3,(0+6+3)/3)=(2,3).</td>
+<td><strong>Answer:</strong> G=(\(\dfrac{4+0+2}{3}\),\(\dfrac{0+6+3}{3}\))=(2,3).</td>
 </tr>
 </tbody>
 </table>
@@ -1674,7 +1674,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <tbody>
 <tr class="odd">
 <td><strong>✓</strong></td>
-<td><strong>Answer:</strong> Let rectangle OABC: O(0,0),A(a,0),B(a,b),C(0,b). Diagonal OB=√(a²+b²). Diagonal AC=√[(a−0)²+(0−b)²]=√(a²+b²). Equal ✔</td>
+<td><strong>Answer:</strong> Let rectangle OABC: O(0,0),A(a,0),B(a,b),C(0,b). Diagonal OB=\(\sqrt{a^{2}+b^{2}}\). Diagonal AC=√[(a−0)²+(0−b)²]=\(\sqrt{a^{2}+b^{2}}\). Equal ✔</td>
 </tr>
 </tbody>
 </table>
@@ -1706,7 +1706,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <tbody>
 <tr class="odd">
 <td><strong>✓</strong></td>
-<td><strong>Answer:</strong> Midpt AC=((1+6)/2,(2+6)/2)=(3.5,4). Midpt BD=(3.5,4). D=(x,y): (4+x)/2=3.5 ⇒ x=3. (3+y)/2=4 ⇒ y=5. D=(3,5).</td>
+<td><strong>Answer:</strong> Midpt AC=(\(\dfrac{1+6}{2}\),\(\dfrac{2+6}{2}\))=(3.5,4). Midpt BD=(3.5,4). D=(x,y): \(\dfrac{4+x}{2}\)=3.5 ⇒ x=3. \(\dfrac{3+y}{2}\)=4 ⇒ y=5. D=(3,5).</td>
 </tr>
 </tbody>
 </table>
@@ -1742,7 +1742,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <tbody>
 <tr class="odd">
 <td><strong>✓</strong></td>
-<td><strong>Answer:</strong> M=midpt BC=((6+4)/2,(2+8)/2)=(5,5). AM=√[(5−2)²+(5−4)²]=√(9+1)=√10. G=centroid=((2+6+4)/3,(4+2+8)/3)=(4,14/3). G divides AM in 2:1 from A. Verify: using section (2:1): x=(2×5+1×2)/3=12/3=4 ✔; y=(2×5+1×4)/3=(10+4)/3=14/3 ✔</td>
+<td><strong>Answer:</strong> M=midpt BC=(\(\dfrac{6+4}{2}\),\(\dfrac{2+8}{2}\))=(5,5). AM=√[(5−2)²+(5−4)²]=\(\sqrt{9+1}\)=\(\sqrt{10}\). G=centroid=(\(\dfrac{2+6+4}{3}\),\(\dfrac{4+2+8}{3}\))=(4,\(\dfrac{14}{3}\)). G divides AM in 2:1 from A. Verify: using section (2:1): x=\(\dfrac{2\times 5+1\times 2}{3}\)=\(\dfrac{12}{3}\)=4 ✔; y=\(\dfrac{2\times 5+1\times 4}{3}\)=\(\dfrac{10+4}{3}\)=\(\dfrac{14}{3}\) ✔</td>
 </tr>
 </tbody>
 </table>
@@ -1756,7 +1756,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 </tr>
 <tr class="even">
 <td><p>A1: B(10) | B(5,7) | B | B(12) | C(0)</p>
-<p>A2: (x₂−x₁)² | (x₁+x₂)/2 | (x₁+x₂+x₃)/3 | 0 | 0</p>
+<p>A2: (\(x_{2}\)−\(x_{1}\))² | \(\dfrac{x_{1}+x_{2}}{2}\) | \(\dfrac{x_{1}+x_{2}+x_{3}}{3}\) | 0 | 0</p>
 <p>A3: T | T | T | T | F(multiplies second)</p></td>
 </tr>
 </tbody>
@@ -1848,7 +1848,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <tbody>
 <tr class="odd">
 <td><strong>✓</strong></td>
-<td><strong>Answer:</strong> x=(2×5+1×2)/3=(10+2)/3=4. y=(2×6+1×(−3))/3=(12−3)/3=3. P=(4,3).</td>
+<td><strong>Answer:</strong> x=\(\dfrac{2\times 5+1\times 2}{3}\)=\(\dfrac{10+2}{3}\)=4. y=\(\dfrac{2\times 6+1\times (-3)}{3}\)=\(\dfrac{12-3}{3}\)=3. P=(4,3).</td>
 </tr>
 </tbody>
 </table>
@@ -1906,7 +1906,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <tbody>
 <tr class="odd">
 <td><strong>✓</strong></td>
-<td><strong>Answer:</strong> G=((−2+4+2)/3,(3−1+5)/3)=(4/3,7/3). Area=½|(−2)(−1−5)+4(5−3)+2(3−(−1))|=½|12+8+8|=14 sq.units.</td>
+<td><strong>Answer:</strong> G=(\(\dfrac{-2+4+2}{3}\),\(\dfrac{3-1+5}{3}\))=(\(\dfrac{4}{3}\),\(\dfrac{7}{3}\)). Area=½|(−2)(−1−5)+4(5−3)+2(3−(−1))|=½|12+8+8|=14 sq.units.</td>
 </tr>
 </tbody>
 </table>
@@ -1935,7 +1935,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <tbody>
 <tr class="odd">
 <td><strong>✓</strong></td>
-<td><strong>Answer:</strong> P=(x,0). PA=PB: (x−2)²+0=(x−0)²+9 ⇒ x²−4x+4=x²+9 ⇒ −4x=5 ⇒ x=−5/4. P=(−5/4,0).</td>
+<td><strong>Answer:</strong> P=(x,0). PA=PB: (x−2)²+0=(x−0)²+9 ⇒ \(x^{2}\)−4x+4=\(x^{2}\)+9 ⇒ −4x=5 ⇒ x=\(\dfrac{-5}{4}\). P=(\(\dfrac{-5}{4}\),0).</td>
 </tr>
 </tbody>
 </table>
@@ -1968,7 +1968,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <tbody>
 <tr class="odd">
 <td><strong>✓</strong></td>
-<td><strong>Answer:</strong> AB=√(9+16)=5. BC=√(9+16)=5. AC=√(36+0)=6. AB=BC ⇒ isosceles. Area=½|0(0−4)+3(4−4)+6(4−0)|=½|0+0+24|=12 sq.units.</td>
+<td><strong>Answer:</strong> AB=\(\sqrt{9+16}\)=5. BC=\(\sqrt{9+16}\)=5. AC=\(\sqrt{36+0}\)=6. AB=BC ⇒ isosceles. Area=½|0(0−4)+3(4−4)+6(4−0)|=½|0+0+24|=12 sq.units.</td>
 </tr>
 </tbody>
 </table>
@@ -2002,7 +2002,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <tbody>
 <tr class="odd">
 <td><strong>✓</strong></td>
-<td><strong>Answer:</strong> Sides: AB=BC=CD=DA=3. Diagonals: AC=BD=3√2. Diagonal slopes: AC: (4−1)/(4−1)=1; BD: (1−4)/(4−1)=−1. Product=−1 (perpendicular) ✔. Midpt AC=(2.5,2.5)=Midpt BD ✔. All 4 properties of square satisfied.</td>
+<td><strong>Answer:</strong> Sides: AB=BC=CD=DA=3. Diagonals: AC=BD=\(3\sqrt{2}\). Diagonal slopes: AC: \(\dfrac{4-1}{4-1}\)=1; BD: \(\dfrac{1-4}{4-1}\)=−1. Product=−1 (perpendicular) ✔. Midpt AC=(2.5,2.5)=Midpt BD ✔. All 4 properties of square satisfied.</td>
 </tr>
 </tbody>
 </table>
@@ -2036,7 +2036,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <tbody>
 <tr class="odd">
 <td><strong>✓</strong></td>
-<td><strong>Answer:</strong> Let quad ABCD: A(x₁,y₁),B(x₂,y₂),C(x₃,y₃),D(x₄,y₄). Midpts: P=midAB=((x₁+x₂)/2,(y₁+y₂)/2); Q=midBC; R=midCD; S=midDA. Midpt PR=((x₁+x₂+x₃+x₄)/4,(y₁+y₂+y₃+y₄)/4)=Midpt QS. Since diagonals of PQRS bisect each other ⇒ PQRS is a parallelogram. ✔</td>
+<td><strong>Answer:</strong> Let quad ABCD: A(\(x_{1}\),\(y_{1}\)),B(\(x_{2}\),\(y_{2}\)),C(\(x_{3}\),\(y_{3}\)),D(\(x_{4}\),\(y_{4}\)). Midpts: P=midAB=(\(\dfrac{x_{1}+x_{2}}{2}\),\(\dfrac{y_{1}+y_{2}}{2}\)); Q=midBC; R=midCD; S=midDA. Midpt PR=(\(\dfrac{x_{1}+x_{2}+x_{3}+x_{4}}{4}\),\(\dfrac{y_{1}+y_{2}+y_{3}+y_{4}}{4}\))=Midpt QS. Since diagonals of PQRS bisect each other ⇒ PQRS is a parallelogram. ✔</td>
 </tr>
 </tbody>
 </table>
@@ -2083,8 +2083,8 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <td><strong>Part I Answers</strong></td>
 </tr>
 <tr class="even">
-<td><p>MCQ: B(25: 7²+24²=625=25²) | C(5,5) | A(3,4) | A(6) | D(undefined)</p>
-<p>FIB: √(a²+b²) | (my₂+ny₁)/(m+n) | (2,3) | 0 | m=(6−2)/(3−1)=2</p>
+<td><p>MCQ: B(25: \(7^{2}\)+\(24^{2}\)=625=\(25^{2}\)) | C(5,5) | A(3,4) | A(6) | D(undefined)</p>
+<p>FIB: \(\sqrt{a^{2}+b^{2}}\) | \(\dfrac{my_{2}+ny_{1}}{m+n}\) | (2,3) | 0 | m=\(\dfrac{6-2}{3-1}\)=2</p>
 <p>T/F: T | T | T | F(0, not undefined) | T</p></td>
 </tr>
 </tbody>

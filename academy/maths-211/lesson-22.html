@@ -43,7 +43,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 .btn{border:0;border-radius:10px;padding:8px 14px;font:700 16px Rubik;cursor:pointer;background:var(--yellow);color:#2a1d05}
 .done{margin:26px 0;text-align:center}
 </style>
-</head>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css"><script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script><script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" onload="renderMathInElement(document.body,{delimiters:[{left:'\\(',right:'\\)',display:false}],throwOnError:false,ignoredTags:['script','style','textarea','noscript']})"></script><style>.katex{font-size:1.12em}</style></head>
 <body>
 <header class="top">
   <img src="../../../quad_logo.jpg" alt="QUAD"><a href="./">← Maths 211</a> <a href="worksheets/ws-22.html" style="margin-left:10px;background:#f2b705;color:#123;padding:3px 10px;border-radius:14px;text-decoration:none;font-weight:700">📝 Worksheet</a>
@@ -56,7 +56,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 </section>
 <nav class="tabs"><button class="tab on" data-t="0">🌟 Start here</button><button class="tab" data-t="1">📘 Learn</button><button class="tab" data-t="2">✍️ Examples</button><button class="tab" data-t="3">📗 NIOS exercises</button><button class="tab" data-t="4">🏋️ Practice</button><button class="tab" data-t="5">🎯 Quiz</button><button class="tab" data-t="6">⚡ Revise</button><button class="tab" data-t="7">📝 Tests</button></nav>
 <main>
-<section class="pane on" id="p0"><div class="vids"><h2 class="sec">🎬 Watch the lesson (3 videos)</h2><style>.vids .vg{display:grid;gap:12px;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));margin:8px 0 18px}.vcard{display:block;text-decoration:none;position:relative;border:0;padding:0;border-radius:14px;overflow:hidden;background:#000;cursor:pointer;text-align:left}.vcard img{width:100%;display:block;aspect-ratio:16/9;object-fit:cover;opacity:.9}.vcard .play{position:absolute;top:35%;left:50%;transform:translate(-50%,-50%);background:#e0332f;color:#fff;border-radius:12px;padding:6px 16px;font-size:22px}.vcard .vt{display:block;background:#123;color:#fff;padding:8px 10px;font:600 17px/1.3 Rubik,sans-serif}.vids iframe{width:100%;aspect-ratio:16/9;border:0;border-radius:14px}</style><div class="vg"><button class="vcard" onclick="this.outerHTML='<iframe src=&quot;https://www.youtube-nocookie.com/embed/iQy_R5JxnEs?autoplay=1&amp;rel=0&amp;modestbranding=1&amp;playsinline=1&quot; allow=&quot;autoplay; encrypted-media; fullscreen; picture-in-picture&quot; allowfullscreen></iframe>'"><img src="https://i.ytimg.com/vi/iQy_R5JxnEs/hqdefault.jpg" alt="" loading="lazy"><span class="play">▶</span><span class="vt">Part 1: Why sin²θ + cos²θ = 1</span></button><button class="vcard" onclick="this.outerHTML='<iframe src=&quot;https://www.youtube-nocookie.com/embed/fRRKN6P5KiM?autoplay=1&amp;rel=0&amp;modestbranding=1&amp;playsinline=1&quot; allow=&quot;autoplay; encrypted-media; fullscreen; picture-in-picture&quot; allowfullscreen></iframe>'"><img src="https://i.ytimg.com/vi/fRRKN6P5KiM/hqdefault.jpg" alt="" loading="lazy"><span class="play">▶</span><span class="vt">Part 2: 5 identity proofs for your exam</span></button><button class="vcard" onclick="this.outerHTML='<iframe src=&quot;https://www.youtube-nocookie.com/embed/a-vJmfDdLSE?autoplay=1&amp;rel=0&amp;modestbranding=1&amp;playsinline=1&quot; allow=&quot;autoplay; encrypted-media; fullscreen; picture-in-picture&quot; allowfullscreen></iframe>'"><img src="https://i.ytimg.com/vi/a-vJmfDdLSE/hqdefault.jpg" alt="" loading="lazy"><span class="play">▶</span><span class="vt">Part 3: All six ratios from one</span></button></div></div><!--/vids--><h2 class="sec">Before you begin</h2><p>NIOS Secondary Course</p>
+<section class="pane on" id="p0"><div class="vids"><h2 class="sec">🎬 Watch the lesson (3 videos)</h2><style>.vids .vg{display:grid;gap:12px;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));margin:8px 0 18px}.vcard{display:block;text-decoration:none;position:relative;border:0;padding:0;border-radius:14px;overflow:hidden;background:#000;cursor:pointer;text-align:left}.vcard img{width:100%;display:block;aspect-ratio:16/9;object-fit:cover;opacity:.9}.vcard .play{position:absolute;top:35%;left:50%;transform:translate(-50%,-50%);background:#e0332f;color:#fff;border-radius:12px;padding:6px 16px;font-size:22px}.vcard .vt{display:block;background:#123;color:#fff;padding:8px 10px;font:600 17px/1.3 Rubik,sans-serif}.vids iframe{width:100%;aspect-ratio:16/9;border:0;border-radius:14px}</style><div class="vg"><button class="vcard" onclick="this.outerHTML='<iframe src=&quot;https://www.youtube-nocookie.com/embed/iQy_R5JxnEs?autoplay=1&amp;rel=0&amp;modestbranding=1&amp;playsinline=1&quot; allow=&quot;autoplay; encrypted-media; fullscreen; picture-in-picture&quot; allowfullscreen></iframe>'"><img src="https://i.ytimg.com/vi/iQy_R5JxnEs/hqdefault.jpg" alt="" loading="lazy"><span class="play">▶</span><span class="vt">Part 1: Why \(\sin ^{2}\theta \) + \(\cos ^{2}\theta \) = 1</span></button><button class="vcard" onclick="this.outerHTML='<iframe src=&quot;https://www.youtube-nocookie.com/embed/fRRKN6P5KiM?autoplay=1&amp;rel=0&amp;modestbranding=1&amp;playsinline=1&quot; allow=&quot;autoplay; encrypted-media; fullscreen; picture-in-picture&quot; allowfullscreen></iframe>'"><img src="https://i.ytimg.com/vi/fRRKN6P5KiM/hqdefault.jpg" alt="" loading="lazy"><span class="play">▶</span><span class="vt">Part 2: 5 identity proofs for your exam</span></button><button class="vcard" onclick="this.outerHTML='<iframe src=&quot;https://www.youtube-nocookie.com/embed/a-vJmfDdLSE?autoplay=1&amp;rel=0&amp;modestbranding=1&amp;playsinline=1&quot; allow=&quot;autoplay; encrypted-media; fullscreen; picture-in-picture&quot; allowfullscreen></iframe>'"><img src="https://i.ytimg.com/vi/a-vJmfDdLSE/hqdefault.jpg" alt="" loading="lazy"><span class="play">▶</span><span class="vt">Part 3: All six ratios from one</span></button></div></div><!--/vids--><h2 class="sec">Before you begin</h2><p>NIOS Secondary Course</p>
 <p><strong>MATHEMATICS (211)</strong></p>
 <p><strong>Study Guide &amp; Practice Workbook</strong></p>
 <table>
@@ -155,7 +155,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <tr class="odd">
 <td><strong>Trigonometric identity</strong></td>
 <td>An equation true for ALL values of θ</td>
-<td>sin²θ+cos²θ=1 always</td>
+<td>\(\sin ^{2}\theta \)+\(\cos ^{2}\theta \)=1 always</td>
 </tr>
 <tr class="even">
 <td><strong>Angle of elevation</strong></td>
@@ -166,7 +166,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 </table>
 <p><strong>PART B · What You Should Already Know — Checklist</strong></p>
 <p>Tick what you are comfortable with. Unticked boxes are just your learning plan — not a reason to stop!</p>
-<p>☐ I know Pythagoras theorem: a²+b²=c² (Lesson 12)</p>
+<p>☐ I know Pythagoras theorem: \(a^{2}\)+\(b^{2}\)=\(c^{2}\) (Lesson 12)</p>
 <p>☐ I know what a right-angled triangle is and can identify its sides</p>
 <p>☐ I can work with fractions and simplify ratios</p>
 <p>☐ I know the Pythagorean triples: 3–4–5, 5–12–13</p>
@@ -230,7 +230,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 </colgroup>
 <tbody>
 <tr class="odd">
-<td><strong>sin²θ</strong></td>
+<td><strong>\(\sin ^{2}\theta \)</strong></td>
 <td>Say: sin squared theta = (sinθ)²; sinθ squared</td>
 </tr>
 </tbody>
@@ -242,7 +242,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 </colgroup>
 <tbody>
 <tr class="odd">
-<td><strong>sin²θ+cos²θ=1</strong></td>
+<td><strong>\(\sin ^{2}\theta \)+\(\cos ^{2}\theta \)=1</strong></td>
 <td>Say: Fundamental identity: always true for any angle</td>
 </tr>
 </tbody>
@@ -366,30 +366,30 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 </tr>
 <tr class="even">
 <td>30°</td>
-<td>1/2</td>
-<td>√3/2</td>
-<td>1/√3</td>
+<td>\(\dfrac{1}{2}\)</td>
+<td>√\(\dfrac{3}{2}\)</td>
+<td>\(\dfrac{1}{\sqrt{3}}\)</td>
 <td>2</td>
-<td>2/√3</td>
-<td>√3</td>
+<td>\(\dfrac{2}{\sqrt{3}}\)</td>
+<td>\(\sqrt{3}\)</td>
 </tr>
 <tr class="odd">
 <td>45°</td>
-<td>1/√2</td>
-<td>1/√2</td>
+<td>\(\dfrac{1}{\sqrt{2}}\)</td>
+<td>\(\dfrac{1}{\sqrt{2}}\)</td>
 <td>1</td>
-<td>√2</td>
-<td>√2</td>
+<td>\(\sqrt{2}\)</td>
+<td>\(\sqrt{2}\)</td>
 <td>1</td>
 </tr>
 <tr class="even">
 <td>60°</td>
-<td>√3/2</td>
-<td>1/2</td>
-<td>√3</td>
-<td>2/√3</td>
+<td>√\(\dfrac{3}{2}\)</td>
+<td>\(\dfrac{1}{2}\)</td>
+<td>\(\sqrt{3}\)</td>
+<td>\(\dfrac{2}{\sqrt{3}}\)</td>
 <td>2</td>
-<td>1/√3</td>
+<td>\(\dfrac{1}{\sqrt{3}}\)</td>
 </tr>
 <tr class="odd">
 <td>90°</td>
@@ -412,8 +412,8 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 </tr>
 <tr class="even">
 <td><p>HOW TO REMEMBER THE TABLE:</p>
-<p>sin values (0° to 90°): √0/2, √1/2, √2/2, √3/2, √4/2</p>
-<p>= 0, 1/2, 1/√2, √3/2, 1</p>
+<p>sin values (0° to 90°): √\(\dfrac{0}{2}\), √\(\dfrac{1}{2}\), √\(\dfrac{2}{2}\), √\(\dfrac{3}{2}\), √\(\dfrac{4}{2}\)</p>
+<p>= 0, \(\dfrac{1}{2}\), \(\dfrac{1}{\sqrt{2}}\), √\(\dfrac{3}{2}\), 1</p>
 <p>cos values: reverse of sin (cosθ = sin(90−θ))</p>
 <p>tan = sin/cos. At 90°: tan is undefined (cos90°=0, division by zero)</p></td>
 </tr>
@@ -429,14 +429,14 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <td><strong>📐 FORMULA BOX</strong></td>
 </tr>
 <tr class="even">
-<td><p>IDENTITY 1: sin²θ + cos²θ = 1</p>
-<p>Also: sin²θ = 1 − cos²θ and cos²θ = 1 − sin²θ</p>
-<p>IDENTITY 2: 1 + tan²θ = sec²θ</p>
-<p>Also: tan²θ = sec²θ − 1 and sec²θ − tan²θ = 1</p>
-<p>IDENTITY 3: 1 + cot²θ = cosec²θ</p>
-<p>Also: cot²θ = cosec²θ − 1 and cosec²θ − cot²θ = 1</p>
-<p>MEMORY TIP: Identity 2 = divide Identity 1 by cos²θ</p>
-<p>Identity 3 = divide Identity 1 by sin²θ</p>
+<td><p>IDENTITY 1: \(\sin ^{2}\theta \) + \(\cos ^{2}\theta \) = 1</p>
+<p>Also: \(\sin ^{2}\theta \) = 1 − \(\cos ^{2}\theta \) and \(\cos ^{2}\theta \) = 1 − \(\sin ^{2}\theta \)</p>
+<p>IDENTITY 2: 1 + \(\tan ^{2}\theta \) = \(\sec ^{2}\theta \)</p>
+<p>Also: \(\tan ^{2}\theta \) = \(\sec ^{2}\theta \) − 1 and \(\sec ^{2}\theta \) − \(\tan ^{2}\theta \) = 1</p>
+<p>IDENTITY 3: 1 + \(\cot ^{2}\theta \) = \(\cos ec^{2}\theta \)</p>
+<p>Also: \(\cot ^{2}\theta \) = \(\cos ec^{2}\theta \) − 1 and \(\cos ec^{2}\theta \) − \(\cot ^{2}\theta \) = 1</p>
+<p>MEMORY TIP: Identity 2 = divide Identity 1 by \(\cos ^{2}\theta \)</p>
+<p>Identity 3 = divide Identity 1 by \(\sin ^{2}\theta \)</p>
 <p>SIGNS (for acute angles): all six ratios are POSITIVE</p></td>
 </tr>
 </tbody>
@@ -467,17 +467,17 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 </table>
 <p><strong>3.2 Deriving Exact Values</strong></p>
 <p><strong>For 45° — use an isosceles right triangle:</strong></p>
-<p>Let the two legs = 1 each. Hypotenuse = √2.</p>
+<p>Let the two legs = 1 each. Hypotenuse = \(\sqrt{2}\).</p>
 <blockquote>
-<p>sin 45° = 1/√2 = √2/2</p>
-<p>cos 45° = 1/√2 = √2/2</p>
-<p>tan 45° = 1/1 = 1</p>
+<p>sin 45° = \(\dfrac{1}{\sqrt{2}}\) = √\(\dfrac{2}{2}\)</p>
+<p>cos 45° = \(\dfrac{1}{\sqrt{2}}\) = √\(\dfrac{2}{2}\)</p>
+<p>tan 45° = \(\dfrac{1}{1}\) = 1</p>
 </blockquote>
 <p><strong>For 30° and 60° — use equilateral triangle (side 2):</strong></p>
-<p>Drop altitude: splits into two 30–60–90 triangles. Half-base=1, hyp=2, altitude=√3.</p>
+<p>Drop altitude: splits into two 30–60–90 triangles. Half-base=1, hyp=2, altitude=\(\sqrt{3}\).</p>
 <blockquote>
-<p>sin 30° = 1/2 | cos 30° = √3/2 | tan 30° = 1/√3</p>
-<p>sin 60° = √3/2 | cos 60° = 1/2 | tan 60° = √3</p>
+<p>sin 30° = \(\dfrac{1}{2}\) | cos 30° = √\(\dfrac{3}{2}\) | tan 30° = \(\dfrac{1}{\sqrt{3}}\)</p>
+<p>sin 60° = √\(\dfrac{3}{2}\) | cos 60° = \(\dfrac{1}{2}\) | tan 60° = \(\sqrt{3}\)</p>
 </blockquote>
 <p><strong>3.3 Proving the Fundamental Identities</strong></p>
 <table>
@@ -486,19 +486,19 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 </colgroup>
 <tbody>
 <tr class="odd">
-<td><strong>PROOF OF sin²θ + cos²θ = 1</strong></td>
+<td><strong>PROOF OF \(\sin ^{2}\theta \) + \(\cos ^{2}\theta \) = 1</strong></td>
 </tr>
 <tr class="even">
 <td><p>In right triangle ABC (right angle at C):</p>
 <p>AB² = AC² + BC² (Pythagoras)</p>
 <p>Divide both sides by AB²:</p>
 <p>1 = (AC/AB)² + (BC/AB)²</p>
-<p>1 = cos²θ + sin²θ</p>
-<p>∴ sin²θ + cos²θ = 1 ✔</p>
-<p>PROOF OF 1 + tan²θ = sec²θ:</p>
-<p>Divide sin²θ+cos²θ=1 by cos²θ:</p>
-<p>sin²θ/cos²θ + 1 = 1/cos²θ</p>
-<p>tan²θ + 1 = sec²θ ✔</p></td>
+<p>1 = \(\cos ^{2}\theta \) + \(\sin ^{2}\theta \)</p>
+<p>∴ \(\sin ^{2}\theta \) + \(\cos ^{2}\theta \) = 1 ✔</p>
+<p>PROOF OF 1 + \(\tan ^{2}\theta \) = \(\sec ^{2}\theta \):</p>
+<p>Divide \(\sin ^{2}\theta \)+\(\cos ^{2}\theta \)=1 by \(\cos ^{2}\theta \):</p>
+<p>\(\sin ^{2}\theta \)/\(\cos ^{2}\theta \) + 1 = 1/\(\cos ^{2}\theta \)</p>
+<p>\(\tan ^{2}\theta \) + 1 = \(\sec ^{2}\theta \) ✔</p></td>
 </tr>
 </tbody>
 </table>
@@ -553,14 +553,14 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <td><strong>Basic 1</strong></td>
 </tr>
 <tr class="even">
-<td><p><strong>Problem: In a right triangle, if sin A = 3/5, find cos A, tan A, and cosec A.</strong></p>
+<td><p><strong>Problem: In a right triangle, if sin A = \(\dfrac{3}{5}\), find cos A, tan A, and cosec A.</strong></p>
 <p><strong>Solution:</strong></p>
 <blockquote>
-<p>sin A = Opp/Hyp = 3/5 ⇒ Opp = 3, Hyp = 5</p>
-<p>By Pythagoras: Adj = √(25−9) = √16 = 4</p>
-<p>cos A = Adj/Hyp = 4/5</p>
-<p>tan A = Opp/Adj = 3/4</p>
-<p>cosec A = 1/sin A = 5/3</p>
+<p>sin A = Opp/Hyp = \(\dfrac{3}{5}\) ⇒ Opp = 3, Hyp = 5</p>
+<p>By Pythagoras: Adj = \(\sqrt{25−9}\) = \(\sqrt{16}\) = 4</p>
+<p>cos A = Adj/Hyp = \(\dfrac{4}{5}\)</p>
+<p>tan A = Opp/Adj = \(\dfrac{3}{4}\)</p>
+<p>cosec A = 1/sin A = \(\dfrac{5}{3}\)</p>
 <p>✔ All found from sin A alone using Pythagoras.</p>
 </blockquote></td>
 </tr>
@@ -578,10 +578,10 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <td><p><strong>Problem: Evaluate: sin 30° × cos 60° + cos 30° × sin 60°</strong></p>
 <p><strong>Solution:</strong></p>
 <blockquote>
-<p>sin 30° = 1/2, cos 60° = 1/2, cos 30° = √3/2, sin 60° = √3/2</p>
-<p>= (1/2)(1/2) + (√3/2)(√3/2)</p>
-<p>= 1/4 + 3/4</p>
-<p>= 4/4 = 1</p>
+<p>sin 30° = \(\dfrac{1}{2}\), cos 60° = \(\dfrac{1}{2}\), cos 30° = √\(\dfrac{3}{2}\), sin 60° = √\(\dfrac{3}{2}\)</p>
+<p>= (\(\dfrac{1}{2}\))(\(\dfrac{1}{2}\)) + (√\(\dfrac{3}{2}\))(√\(\dfrac{3}{2}\))</p>
+<p>= \(\dfrac{1}{4}\) + \(\dfrac{3}{4}\)</p>
+<p>= \(\dfrac{4}{4}\) = 1</p>
 <p>✔ This is the identity: sin(A+B) = sinAcosB+cosAsinB; here A=B=30°,A+B=60°? No.</p>
 <p>Actually sin30cos60+cos30sin60 = sin(30+60) = sin90° = 1 ✔</p>
 </blockquote></td>
@@ -597,17 +597,17 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <td><strong>Basic 3</strong></td>
 </tr>
 <tr class="even">
-<td><p><strong>Problem: Prove: tan² 60° + 2×tan 45° − sec² 30° = 1</strong></p>
+<td><p><strong>Problem: Prove: \(\tan ^{2} 60^{\circ}\) + 2×tan 45° − \(\sec ^{2} 30^{\circ}\) = 1</strong></p>
 <p><strong>Solution:</strong></p>
 <blockquote>
-<p>tan 60° = √3 ⇒ tan² 60° = 3</p>
+<p>tan 60° = \(\sqrt{3}\) ⇒ \(\tan ^{2} 60^{\circ}\) = 3</p>
 <p>tan 45° = 1 ⇒ 2 tan 45° = 2</p>
-<p>sec 30° = 2/√3 ⇒ sec² 30° = 4/3</p>
-<p>LHS = 3 + 2 − 4/3 = 5 − 4/3 = 15/3 − 4/3 = 11/3 ≠ 1</p>
+<p>sec 30° = \(\dfrac{2}{\sqrt{3}}\) ⇒ \(\sec ^{2} 30^{\circ}\) = \(\dfrac{4}{3}\)</p>
+<p>LHS = 3 + 2 − \(\dfrac{4}{3}\) = 5 − \(\dfrac{4}{3}\) = \(\dfrac{15}{3}\) − \(\dfrac{4}{3}\) = \(\dfrac{11}{3}\) ≠ 1</p>
 <p>Correction: evaluate as given.</p>
-<p>LHS = 3 + 2 − 4/3 = 11/3.</p>
-<p>Note: The problem does not give 1 as the answer. LHS = 11/3.</p>
-<p>✔ LHS = tan² 60° + 2 tan 45° − sec² 30° = 3+2−4/3 = 11/3</p>
+<p>LHS = 3 + 2 − \(\dfrac{4}{3}\) = \(\dfrac{11}{3}\).</p>
+<p>Note: The problem does not give 1 as the answer. LHS = \(\dfrac{11}{3}\).</p>
+<p>✔ LHS = \(\tan ^{2} 60^{\circ}\) + 2 tan 45° − \(\sec ^{2} 30^{\circ}\) = 3+2−\(\dfrac{4}{3}\) = \(\dfrac{11}{3}\)</p>
 </blockquote></td>
 </tr>
 </tbody>
@@ -621,14 +621,14 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <td><strong>Standard 4</strong></td>
 </tr>
 <tr class="even">
-<td><p><strong>Problem: If cos θ = 5/13, find all other trigonometric ratios.</strong></p>
+<td><p><strong>Problem: If cos θ = \(\dfrac{5}{13}\), find all other trigonometric ratios.</strong></p>
 <p><strong>Solution:</strong></p>
 <blockquote>
-<p>cos θ = Adj/Hyp = 5/13 ⇒ Adj=5, Hyp=13</p>
-<p>Opp = √(169−25) = √144 = 12</p>
-<p>sin θ = 12/13 tan θ = 12/5</p>
-<p>cosec θ = 13/12 sec θ = 13/5 cot θ = 5/12</p>
-<p>✔ Verify: sin²+cos² = 144/169+25/169 = 169/169 = 1 ✔</p>
+<p>cos θ = Adj/Hyp = \(\dfrac{5}{13}\) ⇒ Adj=5, Hyp=13</p>
+<p>Opp = \(\sqrt{169−25}\) = \(\sqrt{144}\) = 12</p>
+<p>sin θ = \(\dfrac{12}{13}\) tan θ = \(\dfrac{12}{5}\)</p>
+<p>cosec θ = \(\dfrac{13}{12}\) sec θ = \(\dfrac{13}{5}\) cot θ = \(\dfrac{5}{12}\)</p>
+<p>✔ Verify: sin²+cos² = \(\dfrac{144}{169}\)+\(\dfrac{25}{169}\) = \(\dfrac{169}{169}\) = 1 ✔</p>
 </blockquote></td>
 </tr>
 </tbody>
@@ -642,11 +642,11 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <td><strong>Standard 5</strong></td>
 </tr>
 <tr class="even">
-<td><p><strong>Problem: Prove that (1−sin²θ)/cos²θ = 1.</strong></p>
+<td><p><strong>Problem: Prove that \(\dfrac{1-\sin ^{2}\theta }{c}\)os²θ = 1.</strong></p>
 <p><strong>Solution:</strong></p>
 <blockquote>
-<p>LHS = (1−sin²θ)/cos²θ</p>
-<p>= cos²θ/cos²θ [using identity 1: 1−sin²θ=cos²θ]</p>
+<p>LHS = \(\dfrac{1-\sin ^{2}\theta }{c}\)os²θ</p>
+<p>= \(\cos ^{2}\theta \)/\(\cos ^{2}\theta \) [using identity 1: 1−\(\sin ^{2}\theta \)=\(\cos ^{2}\theta \)]</p>
 <p>= 1</p>
 <p>= RHS ✔</p>
 </blockquote></td>
@@ -667,7 +667,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <blockquote>
 <p>Using complementary angle: sin(90−A) = cos A and cos(90−A) = sin A.</p>
 <p>= sin A × sin A + cos A × cos A</p>
-<p>= sin²A + cos²A</p>
+<p>= \(\sin ^{2}A\) + \(\cos ^{2}A\)</p>
 <p>= 1 ✔</p>
 </blockquote></td>
 </tr>
@@ -686,11 +686,11 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <p><strong>Solution:</strong></p>
 <blockquote>
 <p>Let d = distance from base.</p>
-<p>tan 30° = height / d = 100/d</p>
-<p>1/√3 = 100/d</p>
-<p>d = 100√3 m ≈ 173.2m</p>
-<p>✔ Distance = 100√3 ≈ 173.2m</p>
-<p>Verify: tan30° = 100/(100√3) = 1/√3 ✔</p>
+<p>tan 30° = height / d = \(\dfrac{100}{d}\)</p>
+<p>\(\dfrac{1}{\sqrt{3}}\) = \(\dfrac{100}{d}\)</p>
+<p>d = \(100\sqrt{3}\) m ≈ 173.2m</p>
+<p>✔ Distance = \(100\sqrt{3}\) ≈ 173.2m</p>
+<p>Verify: tan30° = \(\dfrac{100}{100\sqrt{3}}\) = \(\dfrac{1}{\sqrt{3}}\) ✔</p>
 </blockquote></td>
 </tr>
 </tbody>
@@ -709,9 +709,9 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <blockquote>
 <p>Angle of depression from top = 60° = angle of elevation from boat (alternate angles).</p>
 <p>tan 60° = height / distance</p>
-<p>√3 = 80/d</p>
-<p>d = 80/√3 = 80√3/3 ≈ 46.19m</p>
-<p>✔ Distance = 80/√3 = 80√3/3 ≈ 46.19m</p>
+<p>\(\sqrt{3}\) = \(\dfrac{80}{d}\)</p>
+<p>d = \(\dfrac{80}{\sqrt{3}}\) = 80√\(\dfrac{3}{3}\) ≈ 46.19m</p>
+<p>✔ Distance = \(\dfrac{80}{\sqrt{3}}\) = 80√\(\dfrac{3}{3}\) ≈ 46.19m</p>
 </blockquote></td>
 </tr>
 </tbody>
@@ -728,8 +728,8 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <td><p><strong>Problem: Prove: (sinθ + cosθ)² + (sinθ − cosθ)² = 2.</strong></p>
 <p><strong>Solution:</strong></p>
 <blockquote>
-<p>LHS = sin²θ + 2sinθcosθ + cos²θ + sin²θ − 2sinθcosθ + cos²θ</p>
-<p>= (sin²θ + cos²θ) + (sin²θ + cos²θ)</p>
+<p>LHS = \(\sin ^{2}\theta \) + 2sinθcosθ + \(\cos ^{2}\theta \) + \(\sin ^{2}\theta \) − 2sinθcosθ + \(\cos ^{2}\theta \)</p>
+<p>= (\(\sin ^{2}\theta \) + \(\cos ^{2}\theta \)) + (\(\sin ^{2}\theta \) + \(\cos ^{2}\theta \))</p>
 <p>= 1 + 1</p>
 <p>= 2 = RHS ✔</p>
 </blockquote></td>
@@ -748,14 +748,14 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <td><p><strong>Problem: A man on the top of a building 20m tall observes a car at angle of depression 45°. The car moves towards the building and the angle changes to 60°. Find distance the car moved.</strong></p>
 <p><strong>Solution:</strong></p>
 <blockquote>
-<p>Initial distance: tan45° = 20/d₁ ⇒ d₁ = 20m</p>
-<p>Final distance: tan60° = 20/d₂ ⇒ d₂ = 20/√3 m</p>
-<p>Distance car moved = d₁ − d₂ = 20 − 20/√3</p>
-<p>= 20(1 − 1/√3)</p>
-<p>= 20(√3 − 1)/√3</p>
-<p>= 20(√3−1)/√3 × √3/√3 = 20√3(√3−1)/3</p>
-<p>= 20(3−√3)/3 m ≈ 20(3−1.732)/3 ≈ 20×1.268/3 ≈ 8.45m</p>
-<p>✔ Car moved ≈ 8.45m (exact: 20(√3−1)/√3 m)</p>
+<p>Initial distance: tan45° = 20/\(d_{1}\) ⇒ \(d_{1}\) = 20m</p>
+<p>Final distance: tan60° = 20/\(d_{2}\) ⇒ \(d_{2}\) = \(\dfrac{20}{\sqrt{3}}\) m</p>
+<p>Distance car moved = \(d_{1}\) − \(d_{2}\) = 20 − \(\dfrac{20}{\sqrt{3}}\)</p>
+<p>= 20(1 − \(\dfrac{1}{\sqrt{3}}\))</p>
+<p>= 20\(\dfrac{\sqrt{3} - 1}{\sqrt{3}}\)</p>
+<p>= 20\(\dfrac{\sqrt{3}-1}{\sqrt{3}}\) × \(\dfrac{\sqrt{3}}{\sqrt{3}}\) = \(20\sqrt{3}\)\(\dfrac{\sqrt{3}-1}{3}\)</p>
+<p>= 20\(\dfrac{3-\sqrt{3}}{3}\) m ≈ 20\(\dfrac{3-1.732}{3}\) ≈ 20×\(\dfrac{1.268}{3}\) ≈ 8.45m</p>
+<p>✔ Car moved ≈ 8.45m (exact: 20\(\dfrac{\sqrt{3}-1}{\sqrt{3}}\) m)</p>
 </blockquote></td>
 </tr>
 </tbody>
@@ -769,15 +769,15 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <td><strong>Exam-Level 11</strong></td>
 </tr>
 <tr class="even">
-<td><p><strong>Problem: Prove: sec²θ + cosec²θ = sec²θ × cosec²θ.</strong></p>
+<td><p><strong>Problem: Prove: \(\sec ^{2}\theta \) + \(\cos ec^{2}\theta \) = \(\sec ^{2}\theta \) × \(\cos ec^{2}\theta \).</strong></p>
 <p><strong>Solution:</strong></p>
 <blockquote>
-<p>LHS = sec²θ + cosec²θ</p>
-<p>= 1/cos²θ + 1/sin²θ</p>
-<p>= (sin²θ + cos²θ)/(sin²θ cos²θ)</p>
-<p>= 1/(sin²θ cos²θ)</p>
-<p>= (1/cos²θ) × (1/sin²θ)</p>
-<p>= sec²θ × cosec²θ</p>
+<p>LHS = \(\sec ^{2}\theta \) + \(\cos ec^{2}\theta \)</p>
+<p>= 1/\(\cos ^{2}\theta \) + 1/\(\sin ^{2}\theta \)</p>
+<p>= \(\dfrac{\sin ^{2}\theta  + \cos ^{2}\theta }{\sin ^{2}\theta  \cos ^{2}\theta }\)</p>
+<p>= \(\dfrac{1}{\sin ^{2}\theta  \cos ^{2}\theta }\)</p>
+<p>= (1/\(\cos ^{2}\theta \)) × (1/\(\sin ^{2}\theta \))</p>
+<p>= \(\sec ^{2}\theta \) × \(\cos ec^{2}\theta \)</p>
 <p>= RHS ✔</p>
 </blockquote></td>
 </tr>
@@ -801,7 +801,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <p>Horizontal leg = 12m</p>
 <p>Vertical leg = 5m (height difference)</p>
 <p>Hypotenuse = distance between tops</p>
-<p>Distance = √(12² + 5²) = √(144+25) = √169 = 13m</p>
+<p>Distance = \(\sqrt{12^{2} + 5^{2}}\) = \(\sqrt{144+25}\) = \(\sqrt{169}\) = 13m</p>
 <p>✔ Distance between tops = 13m</p>
 </blockquote></td>
 </tr>
@@ -811,120 +811,120 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <blockquote>
 <p><strong>Q9 is not a true identity as printed in the book.</strong> It is marked below.</p>
 </blockquote>
-<p>Basic facts used: - sin²θ + cos²θ = 1, 1 + tan²θ = sec²θ, 1 + cot²θ = cosec²θ - tan θ = sin θ/cos θ, cot θ = cos θ/sin θ, sec θ = 1/cos θ, cosec θ = 1/sin θ - sin(90° − A) = cos A, cos(90° − A) = sin A, tan(90° − A) = cot A, sec(90° − A) = cosec A</p>
-<h3 id="q1.-sin-a-45.-find-cos-a-and-tan-a.">Q1. sin A = 4/5. Find cos A and tan A.</h3>
+<p>Basic facts used: - \(\sin ^{2}\theta \) + \(\cos ^{2}\theta \) = 1, 1 + \(\tan ^{2}\theta \) = \(\sec ^{2}\theta \), 1 + \(\cot ^{2}\theta \) = \(\cos ec^{2}\theta \) - tan θ = sin θ/cos θ, cot θ = cos θ/sin θ, sec θ = 1/cos θ, cosec θ = 1/sin θ - sin(90° − A) = cos A, cos(90° − A) = sin A, tan(90° − A) = cot A, sec(90° − A) = cosec A</p>
+<h3 id="q1.-sin-a-45.-find-cos-a-and-tan-a.">Q1. sin A = \(\dfrac{4}{5}\). Find cos A and tan A.</h3>
 <ul>
-<li>Draw a right triangle with opposite side = 4 and hypotenuse = 5. Then the adjacent side = √(25 − 16) = 3.</li>
-<li><strong>cos A = 3/5, tan A = 4/3</strong></li>
+<li>Draw a right triangle with opposite side = 4 and hypotenuse = 5. Then the adjacent side = \(\sqrt{25 − 16}\) = 3.</li>
+<li><strong>cos A = \(\dfrac{3}{5}\), tan A = \(\dfrac{4}{3}\)</strong></li>
 </ul>
-<h3 id="q2.-tan-a-2021.-find-cosec-a-and-sec-a.">Q2. tan A = 20/21. Find cosec A and sec A.</h3>
+<h3 id="q2.-tan-a-2021.-find-cosec-a-and-sec-a.">Q2. tan A = \(\dfrac{20}{21}\). Find cosec A and sec A.</h3>
 <ul>
-<li>Opposite = 20 and adjacent = 21, so the hypotenuse = √(400 + 441) = 29.</li>
-<li><strong>cosec A = 29/20, sec A = 29/21</strong></li>
+<li>Opposite = 20 and adjacent = 21, so the hypotenuse = \(\sqrt{400 + 441}\) = 29.</li>
+<li><strong>cosec A = \(\dfrac{29}{20}\), sec A = \(\dfrac{29}{21}\)</strong></li>
 </ul>
-<h3 id="q3.-cot-θ-34.-find-sin-θ-cos-θ.">Q3. cot θ = 3/4. Find sin θ + cos θ.</h3>
+<h3 id="q3.-cot-θ-34.-find-sin-θ-cos-θ.">Q3. cot θ = \(\dfrac{3}{4}\). Find sin θ + cos θ.</h3>
 <ul>
-<li>Adjacent = 3 and opposite = 4, so the hypotenuse = 5. sin θ = 4/5 and cos θ = 3/5.</li>
-<li>sin θ + cos θ = <strong>7/5</strong></li>
+<li>Adjacent = 3 and opposite = 4, so the hypotenuse = 5. sin θ = \(\dfrac{4}{5}\) and cos θ = \(\dfrac{3}{5}\).</li>
+<li>sin θ + cos θ = <strong>\(\dfrac{7}{5}\)</strong></li>
 </ul>
-<h3 id="q4.-sec-θ-mn.-find-sin-θ-and-tan-θ.">Q4. sec θ = m/n. Find sin θ and tan θ.</h3>
+<h3 id="q4.-sec-θ-mn.-find-sin-θ-and-tan-θ.">Q4. sec θ = \(\dfrac{m}{n}\). Find sin θ and tan θ.</h3>
 <ul>
-<li>Hypotenuse = m and adjacent = n, so the opposite side = √(m² − n²).</li>
-<li><strong>sin θ = √(m² − n²)/m, tan θ = √(m² − n²)/n</strong></li>
+<li>Hypotenuse = m and adjacent = n, so the opposite side = \(\sqrt{m^{2} − n^{2}}\).</li>
+<li><strong>sin θ = √\(\dfrac{m^{2} - n^{2}}{m}\), tan θ = √\(\dfrac{m^{2} - n^{2}}{n}\)</strong></li>
 </ul>
-<h3 id="q5.-cos-θ-35.-find-sin-θ-tan-θ-12tan²θ.">Q5. cos θ = 3/5. Find (sin θ tan θ − 1)/(2tan²θ).</h3>
+<h3 id="q5.-cos-θ-35.-find-sin-θ-tan-θ-12tan²θ.">Q5. cos θ = \(\dfrac{3}{5}\). Find \(\dfrac{\sin  \theta  \tan  \theta  - 1}{2\tan ^{2}\theta }\).</h3>
 <ul>
-<li>sin θ = 4/5 and tan θ = 4/3</li>
-<li>Numerator = (4/5)(4/3) − 1 = 16/15 − 1 = 1/15. Denominator = 2 × 16/9 = 32/9</li>
-<li>Value = (1/15) × (9/32) = <strong>3/160</strong></li>
+<li>sin θ = \(\dfrac{4}{5}\) and tan θ = \(\dfrac{4}{3}\)</li>
+<li>Numerator = (\(\dfrac{4}{5}\))(\(\dfrac{4}{3}\)) − 1 = \(\dfrac{16}{15}\) − 1 = \(\dfrac{1}{15}\). Denominator = 2 × \(\dfrac{16}{9}\) = \(\dfrac{32}{9}\)</li>
+<li>Value = (\(\dfrac{1}{15}\)) × (\(\dfrac{9}{32}\)) = <strong>\(\dfrac{3}{160}\)</strong></li>
 </ul>
-<h3 id="q6.-sec-θ-54.-find-tan-θ1-tan-θ.">Q6. sec θ = 5/4. Find tan θ/(1 + tan θ).</h3>
+<h3 id="q6.-sec-θ-54.-find-tan-θ1-tan-θ.">Q6. sec θ = \(\dfrac{5}{4}\). Find tan θ/(1 + tan θ).</h3>
 <ul>
-<li>tan θ = √(25/16 − 1) = 3/4 → (3/4)/(7/4) = <strong>3/7</strong></li>
+<li>tan θ = \(\sqrt{\frac{25}{16} − 1}\) = \(\dfrac{3}{4}\) → \(\dfrac{ 1 }{ 2 }\) = <strong>\(\dfrac{3}{7}\)</strong></li>
 </ul>
-<h3 id="q7.-tan-a-1-and-tan-b-3.-find-cos-a-cos-b-sin-a-sin-b.">Q7. tan A = 1 and tan B = √3. Find cos A cos B − sin A sin B.</h3>
+<h3 id="q7.-tan-a-1-and-tan-b-3.-find-cos-a-cos-b-sin-a-sin-b.">Q7. tan A = 1 and tan B = \(\sqrt{3}\). Find cos A cos B − sin A sin B.</h3>
 <ul>
 <li>A = 45° and B = 60°</li>
-<li>(1/√2)(1/2) − (1/√2)(√3/2) = <strong>(1 − √3)/(2√2)</strong></li>
+<li>(\(\dfrac{1}{\sqrt{2}}\))(\(\dfrac{1}{2}\)) − (\(\dfrac{1}{\sqrt{2}}\))(√\(\dfrac{3}{2}\)) = <strong>\(\dfrac{1 - \sqrt{3}}{2\sqrt{2}}\)</strong></li>
 </ul>
 <h3 id="q8.-prove-sec-θ-tan-θ1-sin-θ-cos-θ.">Q8. Prove (sec θ + tan θ)(1 − sin θ) = cos θ.</h3>
 <ul>
-<li>LHS = <a href="1%20−%20sin%20θ">(1 + sin θ)/cos θ</a> = (1 − sin²θ)/cos θ = cos²θ/cos θ = <strong>cos θ</strong> ✓</li>
+<li>LHS = <a href="1%20−%20sin%20θ">\(\dfrac{1 + \sin  \theta }{c}\)os θ</a> = \(\dfrac{1 - \sin ^{2}\theta }{c}\)os θ = \(\cos ^{2}\theta \)/cos θ = <strong>cos θ</strong> ✓</li>
 </ul>
 <h3 id="q9.-cot-θ1-tan-θ-cosec-θsec-θ">Q9. “cot θ/(1 − tan θ) = cosec θ/sec θ”</h3>
 <blockquote>
-<p><strong>Note (misprint):</strong> this is <strong>not</strong> an identity. The right side simplifies to cosec θ/sec θ = cos θ/sin θ = cot θ, so the statement would need 1 − tan θ = 1, which is false. Check at θ = 30°: the left side is √3/(1 − 1/√3) ≈ 4.10, but the right side is √3 ≈ 1.73. What <em>is</em> true is <strong>cosec θ/sec θ = cot θ</strong>. Learners should not try to “prove” the printed version.</p>
+<p><strong>Note (misprint):</strong> this is <strong>not</strong> an identity. The right side simplifies to cosec θ/sec θ = cos θ/sin θ = cot θ, so the statement would need 1 − tan θ = 1, which is false. Check at θ = 30°: the left side is \(\dfrac{\sqrt{3}}{1 - \frac{1}{\sqrt{3}}}\) ≈ 4.10, but the right side is \(\sqrt{3}\) ≈ 1.73. What <em>is</em> true is <strong>cosec θ/sec θ = cot θ</strong>. Learners should not try to “prove” the printed version.</p>
 </blockquote>
-<h3 id="q10.-prove-1-cos-θ1-cos-θ-cosec-θ-cot-θ².">Q10. Prove (1 − cos θ)/(1 + cos θ) = (cosec θ − cot θ)².</h3>
+<h3 id="q10.-prove-1-cos-θ1-cos-θ-cosec-θ-cot-θ².">Q10. Prove \(\dfrac{1 - \cos  \theta }{1 + \cos  \theta }\) = (cosec θ − cot θ)².</h3>
 <ul>
-<li>RHS = [(1 − cos θ)/sin θ]² = (1 − cos θ)²/(1 − cos²θ) = (1 − cos θ)²/[(1 − cos θ)(1 + cos θ)] = <strong>(1 − cos θ)/(1 + cos θ)</strong> ✓</li>
+<li>RHS = [\(\dfrac{1 - \cos  \theta }{s}\)in θ]² = (1 − cos θ)²/(1 − \(\cos ^{2}\theta \)) = (1 − cos θ)²/[(1 − cos θ)(1 + cos θ)] = <strong>\(\dfrac{1 - \cos  \theta }{1 + \cos  \theta }\)</strong> ✓</li>
 </ul>
-<h3 id="q11.-prove-tan-θ-sin-θtan-θ-sin-θ-sec-θ-1sec-θ-1.">Q11. Prove (tan θ + sin θ)/(tan θ − sin θ) = (sec θ + 1)/(sec θ − 1).</h3>
+<h3 id="q11.-prove-tan-θ-sin-θtan-θ-sin-θ-sec-θ-1sec-θ-1.">Q11. Prove \(\dfrac{\tan  \theta  + \sin  \theta }{\tan  \theta  - \sin  \theta }\) = \(\dfrac{\sec  \theta  + 1}{\sec  \theta  - 1}\).</h3>
 <ul>
-<li>Take sin θ out of the top and bottom of the LHS: sin θ(sec θ + 1)/[sin θ(sec θ − 1)] = <strong>(sec θ + 1)/(sec θ − 1)</strong> ✓ (using tan θ = sin θ sec θ)</li>
+<li>Take sin θ out of the top and bottom of the LHS: sin θ(sec θ + 1)/[sin θ(sec θ − 1)] = <strong>\(\dfrac{\sec  \theta  + 1}{\sec  \theta  - 1}\)</strong> ✓ (using tan θ = sin θ sec θ)</li>
 </ul>
-<h3 id="q12.-prove-tan-a-cot-bcot-a-tan-b-tan-a-cot-b.">Q12. Prove (tan A + cot B)/(cot A + tan B) = tan A cot B.</h3>
+<h3 id="q12.-prove-tan-a-cot-bcot-a-tan-b-tan-a-cot-b.">Q12. Prove \(\dfrac{\tan  A + \cot  B}{\cot  A + \tan  B}\) = tan A cot B.</h3>
 <ul>
-<li>Write cot A = 1/tan A and tan B = 1/cot B. The denominator becomes (cot B + tan A)/(tan A cot B).</li>
-<li>So LHS = (tan A + cot B) × tan A cot B/(tan A + cot B) = <strong>tan A cot B</strong> ✓</li>
+<li>Write cot A = 1/tan A and tan B = 1/cot B. The denominator becomes \(\dfrac{\cot  B + \tan  A}{\tan  A \cot  B}\).</li>
+<li>So LHS = (tan A + cot B) × tan A cot \(\dfrac{B}{\tan  A + \cot  B}\) = <strong>tan A cot B</strong> ✓</li>
 </ul>
-<h3 id="q13.-prove-1-cos-a1-cos-a-cosec-a-cot-a.">Q13. Prove √[(1 + cos A)/(1 − cos A)] = cosec A + cot A.</h3>
+<h3 id="q13.-prove-1-cos-a1-cos-a-cosec-a-cot-a.">Q13. Prove √[\(\dfrac{1 + \cos  A}{1 - \cos  A}\)] = cosec A + cot A.</h3>
 <ul>
-<li>Multiply inside the root by (1 + cos A)/(1 + cos A): √[(1 + cos A)²/sin²A] = (1 + cos A)/sin A = <strong>cosec A + cot A</strong> ✓</li>
+<li>Multiply inside the root by \(\dfrac{1 + \cos  A}{1 + \cos  A}\): √[(1 + cos A)²/\(\sin ^{2}A\)] = \(\dfrac{1 + \cos  A}{s}\)in A = <strong>cosec A + cot A</strong> ✓</li>
 </ul>
-<h3 id="q14.-prove-cosec-a-1cosec-a-1-cos-a1-sin-a.">Q14. Prove √[(cosec A + 1)/(cosec A − 1)] = cos A/(1 − sin A).</h3>
+<h3 id="q14.-prove-cosec-a-1cosec-a-1-cos-a1-sin-a.">Q14. Prove √[\(\dfrac{\cos ec A + 1}{\cos ec A - 1}\)] = cos \(\dfrac{A}{1 - \sin  A}\).</h3>
 <ul>
-<li>Multiply the top and bottom of the fraction by sin A: (1 + sin A)/(1 − sin A).</li>
-<li>Multiply by (1 − sin A)/(1 − sin A): √[(1 − sin²A)/(1 − sin A)²] = <strong>cos A/(1 − sin A)</strong> ✓</li>
+<li>Multiply the top and bottom of the fraction by sin A: \(\dfrac{1 + \sin  A}{1 - \sin  A}\).</li>
+<li>Multiply by \(\dfrac{1 - \sin  A}{1 - \sin  A}\): √[\(\dfrac{1 - \sin ^{2}A}{1 - \sin  A}\)²] = <strong>cos \(\dfrac{A}{1 - \sin  A}\)</strong> ✓</li>
 </ul>
-<h3 id="q15.-prove-sin³a-cos³a-sin-a-cos-a1-sin-a-cos-a.">Q15. Prove sin³A − cos³A = (sin A − cos A)(1 + sin A cos A).</h3>
+<h3 id="q15.-prove-sin³a-cos³a-sin-a-cos-a1-sin-a-cos-a.">Q15. Prove \(\sin ^{3}A\) − \(\cos ^{3}A\) = (sin A − cos A)(1 + sin A cos A).</h3>
 <ul>
-<li>a³ − b³ = (a − b)(a² + ab + b²), and sin²A + cos²A = 1 → <strong>(sin A − cos A)(1 + sin A cos A)</strong> ✓</li>
+<li>\(a^{3}\) − \(b^{3}\) = (a − b)(\(a^{2}\) + ab + \(b^{2}\)), and \(\sin ^{2}A\) + \(\cos ^{2}A\) = 1 → <strong>(sin A − cos A)(1 + sin A cos A)</strong> ✓</li>
 </ul>
-<h3 id="q16.-prove-cos-a1-tan-a-sin-a1-cot-a-cos-a-sin-a.">Q16. Prove cos A/(1 − tan A) + sin A/(1 − cot A) = cos A + sin A.</h3>
+<h3 id="q16.-prove-cos-a1-tan-a-sin-a1-cot-a-cos-a-sin-a.">Q16. Prove cos \(\dfrac{A}{1 - \tan  A}\) + sin \(\dfrac{A}{1 - \cot  A}\) = cos A + sin A.</h3>
 <ul>
-<li>First term = cos²A/(cos A − sin A). Second term = sin²A/(sin A − cos A) = −sin²A/(cos A − sin A).</li>
-<li>Sum = (cos²A − sin²A)/(cos A − sin A) = <strong>cos A + sin A</strong> ✓</li>
+<li>First term = cos²\(\dfrac{A}{\cos  A - \sin  A}\). Second term = sin²\(\dfrac{A}{\sin  A - \cos  A}\) = −sin²\(\dfrac{A}{\cos  A - \sin  A}\).</li>
+<li>Sum = \(\dfrac{\cos ^{2}A - \sin ^{2}A}{\cos  A - \sin  A}\) = <strong>cos A + sin A</strong> ✓</li>
 </ul>
-<h3 id="q17.-prove-sec-a-1sec-a-1-sec-a-1sec-a-1-2-cosec-a.">Q17. Prove √[(sec A − 1)/(sec A + 1)] + √[(sec A + 1)/(sec A − 1)] = 2 cosec A.</h3>
+<h3 id="q17.-prove-sec-a-1sec-a-1-sec-a-1sec-a-1-2-cosec-a.">Q17. Prove √[\(\dfrac{\sec  A - 1}{\sec  A + 1}\)] + √[\(\dfrac{\sec  A + 1}{\sec  A - 1}\)] = 2 cosec A.</h3>
 <ul>
-<li>Put both over a common denominator: [(sec A − 1) + (sec A + 1)]/√(sec²A − 1) = 2 sec A/tan A = 2/sin A = <strong>2 cosec A</strong> ✓</li>
+<li>Put both over a common denominator: [(sec A − 1) + (sec A + 1)]/\(\sqrt{\sec ^{2}A − 1}\) = 2 sec A/tan A = 2/sin A = <strong>2 cosec A</strong> ✓</li>
 </ul>
-<h3 id="q18.-prove-cosec-a-sin-asec-a-cos-a-1tan-a-cot-a.">Q18. Prove (cosec A − sin A)(sec A − cos A) = 1/(tan A + cot A).</h3>
+<h3 id="q18.-prove-cosec-a-sin-asec-a-cos-a-1tan-a-cot-a.">Q18. Prove (cosec A − sin A)(sec A − cos A) = \(\dfrac{1}{\tan  A + \cot  A}\).</h3>
 <ul>
-<li>LHS = (cos²A/sin A)(sin²A/cos A) = sin A cos A</li>
-<li>RHS = 1/[(sin²A + cos²A)/(sin A cos A)] = sin A cos A ✓</li>
+<li>LHS = (\(\cos ^{2}A\)/sin A)(\(\sin ^{2}A\)/cos A) = sin A cos A</li>
+<li>RHS = 1/[\(\dfrac{\sin ^{2}A + \cos ^{2}A}{\sin  A \cos  A}\)] = sin A cos A ✓</li>
 </ul>
 <h3 id="q19.-prove-1-cot-θ-cosec-θ1-tan-θ-sec-θ-2.">Q19. Prove (1 + cot θ − cosec θ)(1 + tan θ + sec θ) = 2.</h3>
 <ul>
-<li>= [(sin θ + cos θ − 1)/sin θ] × [(cos θ + sin θ + 1)/cos θ]</li>
+<li>= [\(\dfrac{\sin  \theta  + \cos  \theta  - 1}{s}\)in θ] × [\(\dfrac{\cos  \theta  + \sin  \theta  + 1}{c}\)os θ]</li>
 <li>The top is a difference of squares: (sin θ + cos θ)² − 1 = 2 sin θ cos θ</li>
 <li>So the expression = 2 sin θ cos θ/(sin θ cos θ) = <strong>2</strong> ✓</li>
 </ul>
-<h3 id="q20.-prove-2sin⁶θ-cos⁶θ-3sin⁴θ-cos⁴θ-1-0.">Q20. Prove 2(sin⁶θ + cos⁶θ) − 3(sin⁴θ + cos⁴θ) + 1 = 0.</h3>
+<h3 id="q20.-prove-2sin⁶θ-cos⁶θ-3sin⁴θ-cos⁴θ-1-0.">Q20. Prove 2(\(\sin ^{6}\theta \) + \(\cos ^{6}\theta \)) − 3(\(\sin ^{4}\theta \) + \(\cos ^{4}\theta \)) + 1 = 0.</h3>
 <ul>
-<li>sin⁶θ + cos⁶θ = 1 − 3s²c², where s = sin θ and c = cos θ</li>
-<li>sin⁴θ + cos⁴θ = 1 − 2s²c²</li>
-<li>2(1 − 3s²c²) − 3(1 − 2s²c²) + 1 = 2 − 6s²c² − 3 + 6s²c² + 1 = <strong>0</strong> ✓</li>
+<li>\(\sin ^{6}\theta \) + \(\cos ^{6}\theta \) = 1 − \(3s^{2}\)\(c^{2}\), where s = sin θ and c = cos θ</li>
+<li>\(\sin ^{4}\theta \) + \(\cos ^{4}\theta \) = 1 − \(2s^{2}\)\(c^{2}\)</li>
+<li>2(1 − \(3s^{2}\)\(c^{2}\)) − 3(1 − \(2s^{2}\)\(c^{2}\)) + 1 = 2 − \(6s^{2}\)\(c^{2}\) − 3 + \(6s^{2}\)\(c^{2}\) + 1 = <strong>0</strong> ✓</li>
 </ul>
-<h3 id="q21.-sec-θ-tan-θ-p.-show-that-sin-θ-p²-1p²-1.">Q21. sec θ + tan θ = p. Show that sin θ = (p² − 1)/(p² + 1).</h3>
+<h3 id="q21.-sec-θ-tan-θ-p.-show-that-sin-θ-p²-1p²-1.">Q21. sec θ + tan θ = p. Show that sin θ = \(\dfrac{p^{2} - 1}{p^{2} + 1}\).</h3>
 <ul>
-<li>(sec θ + tan θ)(sec θ − tan θ) = sec²θ − tan²θ = 1, so sec θ − tan θ = 1/p</li>
-<li>Adding and subtracting: sec θ = (p² + 1)/(2p) and tan θ = (p² − 1)/(2p)</li>
-<li>sin θ = tan θ/sec θ = <strong>(p² − 1)/(p² + 1)</strong> ✓</li>
+<li>(sec θ + tan θ)(sec θ − tan θ) = \(\sec ^{2}\theta \) − \(\tan ^{2}\theta \) = 1, so sec θ − tan θ = \(\dfrac{1}{p}\)</li>
+<li>Adding and subtracting: sec θ = \(\dfrac{p^{2} + 1}{2p}\) and tan θ = \(\dfrac{p^{2} - 1}{2p}\)</li>
+<li>sin θ = tan θ/sec θ = <strong>\(\dfrac{p^{2} - 1}{p^{2} + 1}\)</strong> ✓</li>
 </ul>
 <h3 id="q22.-prove-cos90-a1-sin90-a-1-sin90-acos90-a-2-sec90-a.">Q22. Prove cos(90° − A)/[1 + sin(90° − A)] + [1 + sin(90° − A)]/cos(90° − A) = 2 sec(90° − A).</h3>
 <ul>
-<li>This becomes sin A/(1 + cos A) + (1 + cos A)/sin A = [sin²A + (1 + cos A)²]/[sin A(1 + cos A)]</li>
-<li>The top = sin²A + 1 + 2cos A + cos²A = 2(1 + cos A). So the expression = 2/sin A = 2 cosec A = <strong>2 sec(90° − A)</strong> ✓</li>
+<li>This becomes sin \(\dfrac{A}{1 + \cos  A}\) + \(\dfrac{1 + \cos  A}{s}\)in A = [\(\sin ^{2}A\) + (1 + cos A)²]/[sin A(1 + cos A)]</li>
+<li>The top = \(\sin ^{2}A\) + 1 + 2cos A + \(\cos ^{2}A\) = 2(1 + cos A). So the expression = 2/sin A = 2 cosec A = <strong>2 sec(90° − A)</strong> ✓</li>
 </ul>
-<h3 id="q23.-prove-sin90-a-cos90-atan-a-sin²90-a.">Q23. Prove sin(90° − A) cos(90° − A)/tan A = sin²(90° − A).</h3>
+<h3 id="q23.-prove-sin90-a-cos90-atan-a-sin²90-a.">Q23. Prove sin(90° − A) cos\(\dfrac{90^{\circ} - A}{t}\)an A = sin²(90° − A).</h3>
 <ul>
-<li>= cos A sin A/(sin A/cos A) = cos²A = <strong>sin²(90° − A)</strong> ✓</li>
+<li>= cos A sin \(\dfrac{A}{\sin  A/\cos  A}\) = \(\cos ^{2}A\) = <strong>sin²(90° − A)</strong> ✓</li>
 </ul>
-<h3 id="q24.-tan-θ-34-and-θ-α-90.-find-cot-α.">Q24. tan θ = 3/4 and θ + α = 90°. Find cot α.</h3>
+<h3 id="q24.-tan-θ-34-and-θ-α-90.-find-cot-α.">Q24. tan θ = \(\dfrac{3}{4}\) and θ + α = 90°. Find cot α.</h3>
 <ul>
-<li>cot α = cot(90° − θ) = tan θ = <strong>3/4</strong></li>
+<li>cot α = cot(90° − θ) = tan θ = <strong>\(\dfrac{3}{4}\)</strong></li>
 </ul>
 <h3 id="q25.-cos2θ-54-sin-θ-and-2θ-54-is-acute.-find-θ.">Q25. cos(2θ + 54°) = sin θ, and (2θ + 54°) is acute. Find θ.</h3>
 <ul>
@@ -937,7 +937,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <h2 class="sec">Intext Exercises</h2>
 <p><strong>Q1. In right triangle ABC (⊥ at C): AB=10, BC=8. Find sin A, cos A, tan A.</strong></p>
 <blockquote>
-<p>AC=√(100−64)=6. sinA=BC/AB=8/10=4/5. cosA=AC/AB=6/10=3/5. tanA=8/6=4/3.</p>
+<p>AC=\(\sqrt{100−64}\)=6. sinA=BC/AB=\(\dfrac{8}{10}\)=\(\dfrac{4}{5}\). cosA=AC/AB=\(\dfrac{6}{10}\)=\(\dfrac{3}{5}\). tanA=\(\dfrac{8}{6}\)=\(\dfrac{4}{3}\).</p>
 </blockquote>
 <table>
 <colgroup>
@@ -945,13 +945,13 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 </colgroup>
 <tbody>
 <tr class="odd">
-<td><strong>✓ Answer: sinA=4/5, cosA=3/5, tanA=4/3</strong></td>
+<td><strong>✓ Answer: sinA=\(\dfrac{4}{5}\), cosA=\(\dfrac{3}{5}\), tanA=\(\dfrac{4}{3}\)</strong></td>
 </tr>
 </tbody>
 </table>
 <p><strong>Q2. Evaluate: 2sin 30° + cos 60° − tan 45°</strong></p>
 <blockquote>
-<p>= 2(1/2) + 1/2 − 1 = 1+0.5−1 = 0.5 = 1/2</p>
+<p>= 2(\(\dfrac{1}{2}\)) + \(\dfrac{1}{2}\) − 1 = 1+0.5−1 = 0.5 = \(\dfrac{1}{2}\)</p>
 </blockquote>
 <table>
 <colgroup>
@@ -959,17 +959,17 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 </colgroup>
 <tbody>
 <tr class="odd">
-<td><strong>✓ Answer: 1/2</strong></td>
+<td><strong>✓ Answer: \(\dfrac{1}{2}\)</strong></td>
 </tr>
 </tbody>
 </table>
-<p><strong>Q3. Prove: tan² A + 1 = sec² A</strong></p>
+<p><strong>Q3. Prove: \(\tan ^{2} A\) + 1 = \(\sec ^{2} A\)</strong></p>
 <blockquote>
-<p>sin²A+cos²A=1. Divide by cos²A: tan²A+1=sec²A ✔</p>
+<p>\(\sin ^{2}A\)+\(\cos ^{2}A\)=1. Divide by \(\cos ^{2}A\): \(\tan ^{2}A\)+1=\(\sec ^{2}A\) ✔</p>
 </blockquote>
 <p><strong>Q4. A tower 75m high. Angle of elevation = 30°. Find horizontal distance.</strong></p>
 <blockquote>
-<p>tan30=75/d ⇒ 1/√3=75/d ⇒ d=75√3≈129.9m</p>
+<p>tan30=\(\dfrac{75}{d}\) ⇒ \(\dfrac{1}{\sqrt{3}}\)=\(\dfrac{75}{d}\) ⇒ d=\(75\sqrt{3}\)≈129.9m</p>
 </blockquote>
 <table>
 <colgroup>
@@ -977,7 +977,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 </colgroup>
 <tbody>
 <tr class="odd">
-<td><strong>✓ Answer: 75√3 m ≈ 129.9m</strong></td>
+<td><strong>✓ Answer: \(75\sqrt{3}\) m ≈ 129.9m</strong></td>
 </tr>
 </tbody>
 </table>
@@ -1007,7 +1007,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 </tr>
 </tbody>
 </table>
-<div class="pq" data-ans="adj=12. sin=5/13,cos=12/13,tan=5/12,cosec=13/5,sec=13/12,cot=12/5."><textarea placeholder="Write your final answer here"></textarea><button class="psub">Submit</button><div class="pres"></div><div class="pans" hidden><b>Answer:</b> adj=12. sin=5/13,cos=12/13,tan=5/12,cosec=13/5,sec=13/12,cot=12/5.</div></div>
+<div class="pq" data-ans="adj=12. sin=5/13,cos=12/13,tan=5/12,cosec=13/5,sec=13/12,cot=12/5."><textarea placeholder="Write your final answer here"></textarea><button class="psub">Submit</button><div class="pres"></div><div class="pans" hidden><b>Answer:</b> adj=12. sin=\(\dfrac{5}{13}\),cos=\(\dfrac{12}{13}\),tan=\(\dfrac{5}{12}\),cosec=\(\dfrac{13}{5}\),sec=\(\dfrac{13}{12}\),cot=\(\dfrac{12}{5}\).</div></div>
 <table>
 <colgroup>
 <col style="width: 100%" />
@@ -1015,11 +1015,11 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <tbody>
 <tr class="odd">
 <td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
-<p>Q2. If tanθ=7/24, find sinθ and cosθ.</p></td>
+<p>Q2. If tanθ=\(\dfrac{7}{24}\), find sinθ and cosθ.</p></td>
 </tr>
 </tbody>
 </table>
-<div class="pq" data-ans="opp=7,adj=24,hyp=25. sin=7/25,cos=24/25."><textarea placeholder="Write your final answer here"></textarea><button class="psub">Submit</button><div class="pres"></div><div class="pans" hidden><b>Answer:</b> opp=7,adj=24,hyp=25. sin=7/25,cos=24/25.</div></div>
+<div class="pq" data-ans="opp=7,adj=24,hyp=25. sin=7/25,cos=24/25."><textarea placeholder="Write your final answer here"></textarea><button class="psub">Submit</button><div class="pres"></div><div class="pans" hidden><b>Answer:</b> opp=7,adj=24,hyp=25. sin=\(\dfrac{7}{25}\),cos=\(\dfrac{24}{25}\).</div></div>
 <p><strong>B. Using the Table</strong></p>
 <table>
 <colgroup>
@@ -1028,11 +1028,11 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <tbody>
 <tr class="odd">
 <td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
-<p>Q3. Evaluate: sin² 30° + cos² 30°.</p></td>
+<p>Q3. Evaluate: \(\sin ^{2} 30^{\circ}\) + \(\cos ^{2} 30^{\circ}\).</p></td>
 </tr>
 </tbody>
 </table>
-<div class="pq" data-ans="1/4+3/4=1 (identity ✔)."><textarea placeholder="Write your final answer here"></textarea><button class="psub">Submit</button><div class="pres"></div><div class="pans" hidden><b>Answer:</b> 1/4+3/4=1 (identity ✔).</div></div>
+<div class="pq" data-ans="1/4+3/4=1 (identity ✔)."><textarea placeholder="Write your final answer here"></textarea><button class="psub">Submit</button><div class="pres"></div><div class="pans" hidden><b>Answer:</b> \(\dfrac{1}{4}\)+\(\dfrac{3}{4}\)=1 (identity ✔).</div></div>
 <table>
 <colgroup>
 <col style="width: 100%" />
@@ -1040,11 +1040,11 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <tbody>
 <tr class="odd">
 <td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
-<p>Q4. Evaluate: 2tan² 45° + cos² 30° − sin² 60°.</p></td>
+<p>Q4. Evaluate: 2\(\tan ^{2} 45^{\circ}\) + \(\cos ^{2} 30^{\circ}\) − \(\sin ^{2} 60^{\circ}\).</p></td>
 </tr>
 </tbody>
 </table>
-<div class="pq" data-ans="2(1)+3/4−3/4=2."><textarea placeholder="Write your final answer here"></textarea><button class="psub">Submit</button><div class="pres"></div><div class="pans" hidden><b>Answer:</b> 2(1)+3/4−3/4=2.</div></div>
+<div class="pq" data-ans="2(1)+3/4−3/4=2."><textarea placeholder="Write your final answer here"></textarea><button class="psub">Submit</button><div class="pres"></div><div class="pans" hidden><b>Answer:</b> 2(1)+\(\dfrac{3}{4}\)−\(\dfrac{3}{4}\)=2.</div></div>
 <table>
 <colgroup>
 <col style="width: 100%" />
@@ -1052,11 +1052,11 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <tbody>
 <tr class="odd">
 <td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
-<p>Q5. Evaluate: (sin 30° + cos 45°) / (tan 45° − cos 60°).</p></td>
+<p>Q5. Evaluate: \(\dfrac{\sin  30^{\circ} + \cos  45^{\circ}}{\tan  45^{\circ} - \cos  60^{\circ}}\).</p></td>
 </tr>
 </tbody>
 </table>
-<div class="pq" data-ans="(1/2+1/√2)/(1−1/2)=(1/2+√2/2)/(1/2)=(1+√2)/1=1+√2."><textarea placeholder="Write your final answer here"></textarea><button class="psub">Submit</button><div class="pres"></div><div class="pans" hidden><b>Answer:</b> (1/2+1/√2)/(1−1/2)=(1/2+√2/2)/(1/2)=(1+√2)/1=1+√2.</div></div>
+<div class="pq" data-ans="(1/2+1/√2)/(1−1/2)=(1/2+√2/2)/(1/2)=(1+√2)/1=1+√2."><textarea placeholder="Write your final answer here"></textarea><button class="psub">Submit</button><div class="pres"></div><div class="pans" hidden><b>Answer:</b> \(\dfrac{1/2+1/\sqrt{2}}{1-1/2}\)=\(\dfrac{1/2+\sqrt{2}/2}{1/2}\)=\(\dfrac{1+\sqrt{2}}{1}\)=1+\(\sqrt{2}\).</div></div>
 <p><strong>C. Identities</strong></p>
 <table>
 <colgroup>
@@ -1065,11 +1065,11 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <tbody>
 <tr class="odd">
 <td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
-<p>Q6. Prove: sinθ / (1+cosθ) + (1+cosθ) / sinθ = 2cosecθ.</p></td>
+<p>Q6. Prove: sinθ / (1+cosθ) + \(\dfrac{1+\cos \theta }{s}\)inθ = 2cosecθ.</p></td>
 </tr>
 </tbody>
 </table>
-<div class="pq" data-ans="LHS=(sin²θ+(1+cosθ)²)/(sinθ(1+cosθ))=(sin²θ+1+2cosθ+cos²θ)/(sinθ(1+cosθ))=(2+2cosθ)/(sinθ(1+cosθ))=2/sinθ=2cosecθ ✔"><textarea placeholder="Write your final answer here"></textarea><button class="psub">Submit</button><div class="pres"></div><div class="pans" hidden><b>Answer:</b> LHS=(sin²θ+(1+cosθ)²)/(sinθ(1+cosθ))=(sin²θ+1+2cosθ+cos²θ)/(sinθ(1+cosθ))=(2+2cosθ)/(sinθ(1+cosθ))=2/sinθ=2cosecθ ✔</div></div>
+<div class="pq" data-ans="LHS=(sin²θ+(1+cosθ)²)/(sinθ(1+cosθ))=(sin²θ+1+2cosθ+cos²θ)/(sinθ(1+cosθ))=(2+2cosθ)/(sinθ(1+cosθ))=2/sinθ=2cosecθ ✔"><textarea placeholder="Write your final answer here"></textarea><button class="psub">Submit</button><div class="pres"></div><div class="pans" hidden><b>Answer:</b> LHS=(\(\sin ^{2}\theta \)+(1+cosθ)²)/(sinθ(1+cosθ))=(\(\sin ^{2}\theta \)+1+2cosθ+\(\cos ^{2}\theta \))/(sinθ(1+cosθ))=(2+2cosθ)/(sinθ(1+cosθ))=2/sinθ=2cosecθ ✔</div></div>
 <table>
 <colgroup>
 <col style="width: 100%" />
@@ -1081,7 +1081,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 </tr>
 </tbody>
 </table>
-<div class="pq" data-ans="LHS=sinθ/cosθ+cosθ/sinθ=(sin²θ+cos²θ)/(sinθcosθ)=1/(sinθcosθ)=(1/cosθ)(1/sinθ)=secθ×cosecθ ✔"><textarea placeholder="Write your final answer here"></textarea><button class="psub">Submit</button><div class="pres"></div><div class="pans" hidden><b>Answer:</b> LHS=sinθ/cosθ+cosθ/sinθ=(sin²θ+cos²θ)/(sinθcosθ)=1/(sinθcosθ)=(1/cosθ)(1/sinθ)=secθ×cosecθ ✔</div></div>
+<div class="pq" data-ans="LHS=sinθ/cosθ+cosθ/sinθ=(sin²θ+cos²θ)/(sinθcosθ)=1/(sinθcosθ)=(1/cosθ)(1/sinθ)=secθ×cosecθ ✔"><textarea placeholder="Write your final answer here"></textarea><button class="psub">Submit</button><div class="pres"></div><div class="pans" hidden><b>Answer:</b> LHS=sinθ/cosθ+cosθ/sinθ=\(\dfrac{\sin ^{2}\theta +\cos ^{2}\theta }{\sin \theta \cos \theta }\)=\(\dfrac{1}{\sin \theta \cos \theta }\)=(1/cosθ)(1/sinθ)=secθ×cosecθ ✔</div></div>
 <table>
 <colgroup>
 <col style="width: 100%" />
@@ -1089,11 +1089,11 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <tbody>
 <tr class="odd">
 <td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
-<p>Q8. If sinθ=3/5, find cosθ and verify identity.</p></td>
+<p>Q8. If sinθ=\(\dfrac{3}{5}\), find cosθ and verify identity.</p></td>
 </tr>
 </tbody>
 </table>
-<div class="pq" data-ans="cosθ=4/5. sin²+cos²=9/25+16/25=1 ✔"><textarea placeholder="Write your final answer here"></textarea><button class="psub">Submit</button><div class="pres"></div><div class="pans" hidden><b>Answer:</b> cosθ=4/5. sin²+cos²=9/25+16/25=1 ✔</div></div>
+<div class="pq" data-ans="cosθ=4/5. sin²+cos²=9/25+16/25=1 ✔"><textarea placeholder="Write your final answer here"></textarea><button class="psub">Submit</button><div class="pres"></div><div class="pans" hidden><b>Answer:</b> cosθ=\(\dfrac{4}{5}\). sin²+cos²=\(\dfrac{9}{25}\)+\(\dfrac{16}{25}\)=1 ✔</div></div>
 <p><strong>D. Heights and Distances</strong></p>
 <table>
 <colgroup>
@@ -1106,7 +1106,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 </tr>
 </tbody>
 </table>
-<div class="pq" data-ans="tan45=h/80 ⇒ h=80m."><textarea placeholder="Write your final answer here"></textarea><button class="psub">Submit</button><div class="pres"></div><div class="pans" hidden><b>Answer:</b> tan45=h/80 ⇒ h=80m.</div></div>
+<div class="pq" data-ans="tan45=h/80 ⇒ h=80m."><textarea placeholder="Write your final answer here"></textarea><button class="psub">Submit</button><div class="pres"></div><div class="pans" hidden><b>Answer:</b> tan45=\(\dfrac{h}{80}\) ⇒ h=80m.</div></div>
 <table>
 <colgroup>
 <col style="width: 100%" />
@@ -1118,7 +1118,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 </tr>
 </tbody>
 </table>
-<div class="pq" data-ans="sin60=150/l ⇒ l=150/(√3/2)=300/√3=100√3≈173.2m."><textarea placeholder="Write your final answer here"></textarea><button class="psub">Submit</button><div class="pres"></div><div class="pans" hidden><b>Answer:</b> sin60=150/l ⇒ l=150/(√3/2)=300/√3=100√3≈173.2m.</div></div>
+<div class="pq" data-ans="sin60=150/l ⇒ l=150/(√3/2)=300/√3=100√3≈173.2m."><textarea placeholder="Write your final answer here"></textarea><button class="psub">Submit</button><div class="pres"></div><div class="pans" hidden><b>Answer:</b> sin60=\(\dfrac{150}{l}\) ⇒ l=\(\dfrac{150}{√ 1 }\)=\(\dfrac{300}{\sqrt{3}}\)=\(100\sqrt{3}\)≈173.2m.</div></div>
 <table>
 <colgroup>
 <col style="width: 100%" />
@@ -1130,7 +1130,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 </tr>
 </tbody>
 </table>
-<div class="pq" data-ans="Height difference=20m, horizontal=25m. tanθ=20/25=4/5. θ=tan⁻¹(0.8)≈38.7°."><textarea placeholder="Write your final answer here"></textarea><button class="psub">Submit</button><div class="pres"></div><div class="pans" hidden><b>Answer:</b> Height difference=20m, horizontal=25m. tanθ=20/25=4/5. θ=tan⁻¹(0.8)≈38.7°.</div></div>
+<div class="pq" data-ans="Height difference=20m, horizontal=25m. tanθ=20/25=4/5. θ=tan⁻¹(0.8)≈38.7°."><textarea placeholder="Write your final answer here"></textarea><button class="psub">Submit</button><div class="pres"></div><div class="pans" hidden><b>Answer:</b> Height difference=20m, horizontal=25m. tanθ=\(\dfrac{20}{25}\)=\(\dfrac{4}{5}\). θ=tan⁻¹(0.8)≈38.7°.</div></div>
 <table>
 <colgroup>
 <col style="width: 100%" />
@@ -1142,11 +1142,11 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 </tr>
 </tbody>
 </table>
-<div class="pq" data-ans="Height of cliff: tan30=h/150 ⇒ h=150/√3=50√3. Rock: tan45=50√3/d ⇒ d=50√3≈86.6m."><textarea placeholder="Write your final answer here"></textarea><button class="psub">Submit</button><div class="pres"></div><div class="pans" hidden><b>Answer:</b> Height of cliff: tan30=h/150 ⇒ h=150/√3=50√3. Rock: tan45=50√3/d ⇒ d=50√3≈86.6m.</div></div>
+<div class="pq" data-ans="Height of cliff: tan30=h/150 ⇒ h=150/√3=50√3. Rock: tan45=50√3/d ⇒ d=50√3≈86.6m."><textarea placeholder="Write your final answer here"></textarea><button class="psub">Submit</button><div class="pres"></div><div class="pans" hidden><b>Answer:</b> Height of cliff: tan30=\(\dfrac{h}{150}\) ⇒ h=\(\dfrac{150}{\sqrt{3}}\)=\(50\sqrt{3}\). Rock: tan45=50√\(\dfrac{3}{d}\) ⇒ d=\(50\sqrt{3}\)≈86.6m.</div></div>
 <h2 class="sec">Extra Solved Questions</h2>
 <p><strong>T.E. Q1. From a point 80m from the base of a tower, the angle of elevation of the top is 60°. Find height.</strong></p>
 <blockquote>
-<p>tan60°=h/80 ⇒ √3=h/80 ⇒ h=80√3≈138.6m</p>
+<p>tan60°=\(\dfrac{h}{80}\) ⇒ \(\sqrt{3}\)=\(\dfrac{h}{80}\) ⇒ h=\(80\sqrt{3}\)≈138.6m</p>
 </blockquote>
 <table>
 <colgroup>
@@ -1154,19 +1154,19 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 </colgroup>
 <tbody>
 <tr class="odd">
-<td><strong>✓ Answer: h = 80√3 ≈ 138.6m</strong></td>
+<td><strong>✓ Answer: h = \(80\sqrt{3}\) ≈ 138.6m</strong></td>
 </tr>
 </tbody>
 </table>
-<p><strong>T.E. Q2. Prove: (1+sinθ)(1−sinθ) = cos²θ</strong></p>
+<p><strong>T.E. Q2. Prove: (1+sinθ)(1−sinθ) = \(\cos ^{2}\theta \)</strong></p>
 <blockquote>
-<p>LHS=(1−sin²θ)=cos²θ=RHS ✔ (difference of squares)</p>
+<p>LHS=(1−\(\sin ^{2}\theta \))=\(\cos ^{2}\theta \)=RHS ✔ (difference of squares)</p>
 </blockquote>
-<p><strong>T.E. Q3. If sinθ+cosθ=p and secθ+cosecθ=q. Show q(p²−1)=2p.</strong></p>
+<p><strong>T.E. Q3. If sinθ+cosθ=p and secθ+cosecθ=q. Show q(\(p^{2}\)−1)=2p.</strong></p>
 <blockquote>
-<p>p²=(sin+cos)²=1+2sincos. p²−1=2sincos.</p>
-<p>q=1/cos+1/sin=(sin+cos)/(sincos)=p/(sincos).</p>
-<p>q(p²−1)=p/(sincos)×2sincos=2p ✔</p>
+<p>\(p^{2}\)=(sin+cos)²=1+2sincos. \(p^{2}\)−1=2sincos.</p>
+<p>q=1/cos+1/sin=\(\dfrac{\sin +\cos }{\sin cos}\)=\(\dfrac{p}{\sin cos}\).</p>
+<p>q(\(p^{2}\)−1)=\(\dfrac{p}{\sin cos}\)×2sincos=2p ✔</p>
 </blockquote>
 <h2 class="sec">Short Answer</h2>
 <ol start="35" type="1">
@@ -1181,12 +1181,12 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <td><strong>Answer:</strong></td>
 </tr>
 <tr class="even">
-<td>1. sin²θ + cos²θ = 1 2. 1 + tan²θ = sec²θ 3. 1 + cot²θ = cosec²θ</td>
+<td>1. \(\sin ^{2}\theta \) + \(\cos ^{2}\theta \) = 1 2. 1 + \(\tan ^{2}\theta \) = \(\sec ^{2}\theta \) 3. 1 + \(\cot ^{2}\theta \) = \(\cos ec^{2}\theta \)</td>
 </tr>
 </tbody>
 </table>
 <ol start="36" type="1">
-<li><p>If sinθ=1/2, find all other trig ratios.</p></li>
+<li><p>If sinθ=\(\dfrac{1}{2}\), find all other trig ratios.</p></li>
 </ol>
 <table>
 <colgroup>
@@ -1197,7 +1197,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <td><strong>Answer:</strong></td>
 </tr>
 <tr class="even">
-<td>sin=1/2 ⇒ θ=30°. cos=√3/2, tan=1/√3, cosec=2, sec=2/√3, cot=√3.</td>
+<td>sin=\(\dfrac{1}{2}\) ⇒ θ=30°. cos=√\(\dfrac{3}{2}\), tan=\(\dfrac{1}{\sqrt{3}}\), cosec=2, sec=\(\dfrac{2}{\sqrt{3}}\), cot=\(\sqrt{3}\).</td>
 </tr>
 </tbody>
 </table>
@@ -1213,32 +1213,32 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <td><strong>Answer:</strong></td>
 </tr>
 <tr class="even">
-<td>cos60°=4/l ⇒ 1/2=4/l ⇒ l=8m.</td>
+<td>cos60°=\(\dfrac{4}{l}\) ⇒ \(\dfrac{1}{2}\)=\(\dfrac{4}{l}\) ⇒ l=8m.</td>
 </tr>
 </tbody>
 </table>
 <h2 class="sec">Long Answer</h2>
-<p><strong>Q1. (5 marks) Prove: (tan A − sin A)/(tan A + sin A) = (sec A − 1)/(sec A + 1).</strong></p>
+<p><strong>Q1. (5 marks) Prove: \(\dfrac{\tan  A - \sin  A}{\tan  A + \sin  A}\) = \(\dfrac{\sec  A - 1}{\sec  A + 1}\).</strong></p>
 <p><strong>Solution:</strong></p>
 <blockquote>
-<p>LHS = (sinA/cosA − sinA)/(sinA/cosA + sinA)</p>
+<p>LHS = \(\dfrac{\sin A/\cos A - \sin A}{\sin A/\cos A + \sin A}\)</p>
 <p>= (sinA(1/cosA − 1))/(sinA(1/cosA + 1))</p>
-<p>= (1/cosA − 1)/(1/cosA + 1)</p>
-<p>= (secA − 1)/(secA + 1)</p>
+<p>= \(\dfrac{1/\cos A - 1}{1/\cos A + 1}\)</p>
+<p>= \(\dfrac{\sec A - 1}{\sec A + 1}\)</p>
 <p>= RHS ✔</p>
 </blockquote>
 <p><strong>Q2. (5 marks) Two boys observe a tree from opposite sides. Angles of elevation are 30° and 60°. Distance between boys is 100m. Find height of tree.</strong></p>
 <p><strong>Solution:</strong></p>
 <blockquote>
-<p>Let height=h, distance of boy 1 from tree=d₁, boy 2=d₂.</p>
-<p>d₁+d₂=100.</p>
-<p>tan30°=h/d₁ ⇒ d₁=h√3.</p>
-<p>tan60°=h/d₂ ⇒ d₂=h/√3.</p>
-<p>h√3 + h/√3 = 100</p>
-<p>h(√3 + 1/√3) = 100</p>
-<p>h × (3+1)/√3 = 100</p>
-<p>h × 4/√3 = 100</p>
-<p>h = 100√3/4 = 25√3 ≈ 43.3m</p>
+<p>Let height=h, distance of boy 1 from tree=\(d_{1}\), boy 2=\(d_{2}\).</p>
+<p>\(d_{1}\)+\(d_{2}\)=100.</p>
+<p>tan30°=h/\(d_{1}\) ⇒ \(d_{1}\)=h\(\sqrt{3}\).</p>
+<p>tan60°=h/\(d_{2}\) ⇒ \(d_{2}\)=\(\dfrac{h}{\sqrt{3}}\).</p>
+<p>h\(\sqrt{3}\) + \(\dfrac{h}{\sqrt{3}}\) = 100</p>
+<p>h(\(\sqrt{3}\) + \(\dfrac{1}{\sqrt{3}}\)) = 100</p>
+<p>h × \(\dfrac{3+1}{\sqrt{3}}\) = 100</p>
+<p>h × \(\dfrac{4}{\sqrt{3}}\) = 100</p>
+<p>h = 100√\(\dfrac{3}{4}\) = \(25\sqrt{3}\) ≈ 43.3m</p>
 </blockquote>
 <table>
 <colgroup>
@@ -1246,7 +1246,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 </colgroup>
 <tbody>
 <tr class="odd">
-<td><strong>✓ Answer: Height of tree = 25√3 ≈ 43.3m</strong></td>
+<td><strong>✓ Answer: Height of tree = \(25\sqrt{3}\) ≈ 43.3m</strong></td>
 </tr>
 </tbody>
 </table>
@@ -1267,7 +1267,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 </tr>
 </tbody>
 </table>
-<p><strong>Mistake 2: sin²θ+cos²θ=2</strong></p>
+<p><strong>Mistake 2: \(\sin ^{2}\theta \)+\(\cos ^{2}\theta \)=2</strong></p>
 <table>
 <colgroup>
 <col style="width: 48%" />
@@ -1276,9 +1276,9 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <tbody>
 <tr class="odd">
 <td><p><strong>✗ WRONG</strong></p>
-<p>sin²θ+cos²θ=2</p></td>
+<p>\(\sin ^{2}\theta \)+\(\cos ^{2}\theta \)=2</p></td>
 <td><p><strong>✓ CORRECT</strong></p>
-<p>sin²θ+cos²θ=1 always. This is THE fundamental identity.</p>
+<p>\(\sin ^{2}\theta \)+\(\cos ^{2}\theta \)=1 always. This is THE fundamental identity.</p>
 <p>Why: Derived from Pythagoras by dividing AB²=AC²+BC² by AB². The result is 1, not 2.</p></td>
 </tr>
 </tbody>
@@ -1299,7 +1299,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 </tr>
 </tbody>
 </table>
-<p><strong>Mistake 4: sin30°=√3/2 (wrong)</strong></p>
+<p><strong>Mistake 4: sin30°=√\(\dfrac{3}{2}\) (wrong)</strong></p>
 <table>
 <colgroup>
 <col style="width: 48%" />
@@ -1308,10 +1308,10 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <tbody>
 <tr class="odd">
 <td><p><strong>✗ WRONG</strong></p>
-<p>sin30°=√3/2</p></td>
+<p>sin30°=√\(\dfrac{3}{2}\)</p></td>
 <td><p><strong>✓ CORRECT</strong></p>
-<p>sin30°=1/2 and cos30°=√3/2. sin60°=√3/2.</p>
-<p>Why: Remember: sin values increase from 0 to 90. sin30=1/2 (smaller); sin60=√3/2 (larger).</p></td>
+<p>sin30°=\(\dfrac{1}{2}\) and cos30°=√\(\dfrac{3}{2}\). sin60°=√\(\dfrac{3}{2}\).</p>
+<p>Why: Remember: sin values increase from 0 to 90. sin30=\(\dfrac{1}{2}\) (smaller); sin60=√\(\dfrac{3}{2}\) (larger).</p></td>
 </tr>
 </tbody>
 </table>
@@ -1327,7 +1327,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <p>Height = 100×30 = 3000 (multiplying by angle instead of trig ratio)</p></td>
 <td><p><strong>✓ CORRECT</strong></p>
 <p>Height = distance × tan(angle of elevation). Always use the trig function, not the angle number.</p>
-<p>Why: The formula is h=d×tanθ where tanθ is the trig value (e.g., tan30°=1/√3), not 30 itself.</p></td>
+<p>Why: The formula is h=d×tanθ where tanθ is the trig value (e.g., tan30°=\(\dfrac{1}{\sqrt{3}}\)), not 30 itself.</p></td>
 </tr>
 </tbody>
 </table>
@@ -1347,7 +1347,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 </tr>
 </tbody>
 </table>
-<p><strong>Mistake 7: Forgetting to square in sin²θ</strong></p>
+<p><strong>Mistake 7: Forgetting to square in \(\sin ^{2}\theta \)</strong></p>
 <table>
 <colgroup>
 <col style="width: 48%" />
@@ -1356,10 +1356,10 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <tbody>
 <tr class="odd">
 <td><p><strong>✗ WRONG</strong></p>
-<p>sin²θ = 2sinθ</p></td>
+<p>\(\sin ^{2}\theta \) = 2sinθ</p></td>
 <td><p><strong>✓ CORRECT</strong></p>
-<p>sin²θ means (sinθ)² = sinθ × sinθ. It is NOT 2sinθ.</p>
-<p>Why: sin²θ = (sinθ)². Just like x²=x×x, not 2x. Always apply the exponent to the entire (sinθ).</p></td>
+<p>\(\sin ^{2}\theta \) means (sinθ)² = sinθ × sinθ. It is NOT 2sinθ.</p>
+<p>Why: \(\sin ^{2}\theta \) = (sinθ)². Just like \(x^{2}\)=x×x, not 2x. Always apply the exponent to the entire (sinθ).</p></td>
 </tr>
 </tbody>
 </table>
@@ -1388,21 +1388,21 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 </tr>
 <tr class="even">
 <td>30°</td>
-<td>1/2</td>
-<td>√3/2</td>
-<td>1/√3</td>
+<td>\(\dfrac{1}{2}\)</td>
+<td>√\(\dfrac{3}{2}\)</td>
+<td>\(\dfrac{1}{\sqrt{3}}\)</td>
 </tr>
 <tr class="odd">
 <td>45°</td>
-<td>1/√2</td>
-<td>1/√2</td>
+<td>\(\dfrac{1}{\sqrt{2}}\)</td>
+<td>\(\dfrac{1}{\sqrt{2}}\)</td>
 <td>1</td>
 </tr>
 <tr class="even">
 <td>60°</td>
-<td>√3/2</td>
-<td>1/2</td>
-<td>√3</td>
+<td>√\(\dfrac{3}{2}\)</td>
+<td>\(\dfrac{1}{2}\)</td>
+<td>\(\sqrt{3}\)</td>
 </tr>
 <tr class="odd">
 <td>90°</td>
@@ -1421,9 +1421,9 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <td><strong>📐 FORMULA BOX</strong></td>
 </tr>
 <tr class="even">
-<td><p>SOH-CAH-TOA: sin=O/H, cos=A/H, tan=O/A</p>
+<td><p>SOH-CAH-TOA: sin=\(\dfrac{O}{H}\), cos=\(\dfrac{A}{H}\), tan=\(\dfrac{O}{A}\)</p>
 <p>RECIPROCALS: cosec=1/sin, sec=1/cos, cot=1/tan</p>
-<p>IDENTITIES: sin²θ+cos²θ=1 | 1+tan²θ=sec²θ | 1+cot²θ=cosec²θ</p>
+<p>IDENTITIES: \(\sin ^{2}\theta \)+\(\cos ^{2}\theta \)=1 | 1+\(\tan ^{2}\theta \)=\(\sec ^{2}\theta \) | 1+\(\cot ^{2}\theta \)=\(\cos ec^{2}\theta \)</p>
 <p>COMPLEMENTARY: sinθ=cos(90-θ), tanθ=cot(90-θ)</p>
 <p>HEIGHTS: h = d×tanθ (angle of elevation θ, horizontal distance d)</p></td>
 </tr>
@@ -1431,11 +1431,11 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 </table>
 <p><strong>Fast Practice</strong></p>
 <ol start="38" type="1">
-<li><p>sin² 45° + cos² 45° = ? [1]</p></li>
-<li><p>tan 30° × tan 60° = ? [1/√3 × √3 = 1]</p></li>
-<li><p>If cosθ=3/5, sinθ=? [4/5]</p></li>
+<li><p>\(\sin ^{2} 45^{\circ}\) + \(\cos ^{2} 45^{\circ}\) = ? [1]</p></li>
+<li><p>tan 30° × tan 60° = ? [\(\dfrac{1}{\sqrt{3}}\) × \(\sqrt{3}\) = 1]</p></li>
+<li><p>If cosθ=\(\dfrac{3}{5}\), sinθ=? [\(\dfrac{4}{5}\)]</p></li>
 <li><p>Height when angle=45°, distance=50m? [50m]</p></li>
-<li><p>1+tan² 60° = ? [1+3=4=sec² 60°=(2)² ✔]</p></li>
+<li><p>1+\(\tan ^{2} 60^{\circ}\) = ? [1+3=4=\(\sec ^{2} 60^{\circ}\)=(2)² ✔]</p></li>
 </ol>
 </section><section class="pane" id="p7"><h2 class="sec">Unit Test — Lesson 18</h2>
 <table>
@@ -1454,17 +1454,17 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <p><strong>Section A [15 Marks]</strong></p>
 <p><strong>A1. MCQ:</strong></p>
 <ol start="43" type="1">
-<li><p>cos 60° = (A)√3/2 (B)1/2 (C)1 (D)0</p></li>
+<li><p>cos 60° = (A)√\(\dfrac{3}{2}\) (B)\(\dfrac{1}{2}\) (C)1 (D)0</p></li>
 <li><p>tanθ=sinθ/___: (A)tanθ (B)cotθ (C)cosθ (D)secθ</p></li>
-<li><p>sin²θ+cos²θ=: (A)0 (B)2 (C)1 (D)θ</p></li>
-<li><p>cosec 30°=: (A)2 (B)1/2 (C)√3 (D)√2</p></li>
-<li><p>Height=d×tanθ. If d=100,θ=45°: h=: (A)100 (B)√3×100 (C)50 (D)200</p></li>
+<li><p>\(\sin ^{2}\theta \)+\(\cos ^{2}\theta \)=: (A)0 (B)2 (C)1 (D)θ</p></li>
+<li><p>cosec 30°=: (A)2 (B)\(\dfrac{1}{2}\) (C)\(\sqrt{3}\) (D)\(\sqrt{2}\)</p></li>
+<li><p>Height=d×tanθ. If d=100,θ=45°: h=: (A)100 (B)\(\sqrt{3}\)×100 (C)50 (D)200</p></li>
 </ol>
 <p><strong>A2. Fill in Blanks:</strong></p>
 <ol start="48" type="1">
 <li><p>sin 0° = ___.</p></li>
 <li><p>tan(90−θ) = ___.</p></li>
-<li><p>Identity: 1+cot²θ = ___.</p></li>
+<li><p>Identity: 1+\(\cot ^{2}\theta \) = ___.</p></li>
 <li><p>cosecθ = 1/___.</p></li>
 <li><p>For angle of elevation θ: h = d × ___.</p></li>
 </ol>
@@ -1472,7 +1472,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <ol start="53" type="1">
 <li><p>sin 45°=cos 45°. [T/F]</p></li>
 <li><p>tan 0°=0. [T/F]</p></li>
-<li><p>sec²θ−tan²θ=0. [T/F]</p></li>
+<li><p>\(\sec ^{2}\theta \)−\(\tan ^{2}\theta \)=0. [T/F]</p></li>
 <li><p>sin(90−θ)=sinθ. [T/F]</p></li>
 <li><p>For acute angle, all six ratios positive. [T/F]</p></li>
 </ol>
@@ -1502,7 +1502,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <tbody>
 <tr class="odd">
 <td><strong>✓</strong></td>
-<td><strong>Answer:</strong> adj=√(289−64)=15. sin=8/17,cos=15/17,tan=8/15,cot=15/8.</td>
+<td><strong>Answer:</strong> adj=\(\sqrt{289−64}\)=15. sin=\(\dfrac{8}{17}\),cos=\(\dfrac{15}{17}\),tan=\(\dfrac{8}{15}\),cot=\(\dfrac{15}{8}\).</td>
 </tr>
 </tbody>
 </table>
@@ -1529,11 +1529,11 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <tbody>
 <tr class="odd">
 <td><strong>✓</strong></td>
-<td><strong>Answer:</strong> (1/2)(1/2)+(√3/2)(√3/2)=1/4+3/4=1.</td>
+<td><strong>Answer:</strong> (\(\dfrac{1}{2}\))(\(\dfrac{1}{2}\))+(√\(\dfrac{3}{2}\))(√\(\dfrac{3}{2}\))=\(\dfrac{1}{4}\)+\(\dfrac{3}{4}\)=1.</td>
 </tr>
 </tbody>
 </table>
-<p><strong>B3 (2): Prove: sinθ/(1−cosθ) = (1+cosθ)/sinθ.</strong></p>
+<p><strong>B3 (2): Prove: sinθ/(1−cosθ) = \(\dfrac{1+\cos \theta }{s}\)inθ.</strong></p>
 <table>
 <colgroup>
 <col style="width: 100%" />
@@ -1558,11 +1558,11 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <tbody>
 <tr class="odd">
 <td><strong>✓</strong></td>
-<td><strong>Answer:</strong> Cross multiply: sin²θ=(1−cosθ)(1+cosθ)=1−cos²θ=sin²θ ✔</td>
+<td><strong>Answer:</strong> Cross multiply: \(\sin ^{2}\theta \)=(1−cosθ)(1+cosθ)=1−\(\cos ^{2}\theta \)=\(\sin ^{2}\theta \) ✔</td>
 </tr>
 </tbody>
 </table>
-<p><strong>B4 (2): A tree 20m tall casts a shadow 20√3 m long. Find angle of elevation of sun.</strong></p>
+<p><strong>B4 (2): A tree 20m tall casts a shadow \(20\sqrt{3}\) m long. Find angle of elevation of sun.</strong></p>
 <table>
 <colgroup>
 <col style="width: 100%" />
@@ -1586,11 +1586,11 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <tbody>
 <tr class="odd">
 <td><strong>✓</strong></td>
-<td><strong>Answer:</strong> tanθ=20/(20√3)=1/√3=tan30°. θ=30°.</td>
+<td><strong>Answer:</strong> tanθ=\(\dfrac{20}{20\sqrt{3}}\)=\(\dfrac{1}{\sqrt{3}}\)=tan30°. θ=30°.</td>
 </tr>
 </tbody>
 </table>
-<p><strong>B5 (2): If secθ=13/5, find tanθ and sinθ.</strong></p>
+<p><strong>B5 (2): If secθ=\(\dfrac{13}{5}\), find tanθ and sinθ.</strong></p>
 <table>
 <colgroup>
 <col style="width: 100%" />
@@ -1614,12 +1614,12 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <tbody>
 <tr class="odd">
 <td><strong>✓</strong></td>
-<td><strong>Answer:</strong> cosθ=5/13. sinθ=12/13. tanθ=12/5.</td>
+<td><strong>Answer:</strong> cosθ=\(\dfrac{5}{13}\). sinθ=\(\dfrac{12}{13}\). tanθ=\(\dfrac{12}{5}\).</td>
 </tr>
 </tbody>
 </table>
 <p><strong>Section C [15 Marks]</strong></p>
-<p><strong>C1 (5): Prove: (sin A+cosec A)²+(cos A+sec A)²=7+tan²A+cot²A.</strong></p>
+<p><strong>C1 (5): Prove: (sin A+cosec A)²+(cos A+sec A)²=7+\(\tan ^{2}A\)+\(\cot ^{2}A\).</strong></p>
 <table>
 <colgroup>
 <col style="width: 100%" />
@@ -1649,7 +1649,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <tbody>
 <tr class="odd">
 <td><strong>✓</strong></td>
-<td><strong>Answer:</strong> LHS=sin²A+2sinAcosecA+cosec²A+cos²A+2cosAsecA+sec²A=1+2+cosec²A+2+sec²A=(5+cosec²A+sec²A)=(5+(1+cot²A)+(1+tan²A))=7+cot²A+tan²A=RHS ✔</td>
+<td><strong>Answer:</strong> LHS=\(\sin ^{2}A\)+2sinAcosecA+\(\cos ec^{2}A\)+\(\cos ^{2}A\)+2cosAsecA+\(\sec ^{2}A\)=1+2+\(\cos ec^{2}A\)+2+\(\sec ^{2}A\)=(5+\(\cos ec^{2}A\)+\(\sec ^{2}A\))=(5+(1+\(\cot ^{2}A\))+(1+\(\tan ^{2}A\)))=7+\(\cot ^{2}A\)+\(\tan ^{2}A\)=RHS ✔</td>
 </tr>
 </tbody>
 </table>
@@ -1681,11 +1681,11 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <tbody>
 <tr class="odd">
 <td><strong>✓</strong></td>
-<td><strong>Answer:</strong> d₁=50/tan45=50m. d₂=50/tan60=50/√3m. Distance=50−50/√3=50(1−1/√3)=50(√3−1)/√3≈50×0.423=21.13m.</td>
+<td><strong>Answer:</strong> \(d_{1}\)=50/tan45=50m. \(d_{2}\)=50/tan60=50/\(\sqrt{3}\)m. Distance=50−\(\dfrac{50}{\sqrt{3}}\)=50(1−\(\dfrac{1}{\sqrt{3}}\))=50\(\dfrac{\sqrt{3}-1}{\sqrt{3}}\)≈50×0.423=21.13m.</td>
 </tr>
 </tbody>
 </table>
-<p><strong>C3 (5): If tanθ+cotθ=5, find tan²θ+cot²θ.</strong></p>
+<p><strong>C3 (5): If tanθ+cotθ=5, find \(\tan ^{2}\theta \)+\(\cot ^{2}\theta \).</strong></p>
 <table>
 <colgroup>
 <col style="width: 100%" />
@@ -1711,7 +1711,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <tbody>
 <tr class="odd">
 <td><strong>✓</strong></td>
-<td><strong>Answer:</strong> (tanθ+cotθ)²=tan²θ+2×tanθ×cotθ+cot²θ. tanθ×cotθ=1. So 25=tan²θ+2+cot²θ ⇒ tan²θ+cot²θ=23.</td>
+<td><strong>Answer:</strong> (tanθ+cotθ)²=\(\tan ^{2}\theta \)+2×tanθ×cotθ+\(\cot ^{2}\theta \). tanθ×cotθ=1. So 25=\(\tan ^{2}\theta \)+2+\(\cot ^{2}\theta \) ⇒ \(\tan ^{2}\theta \)+\(\cot ^{2}\theta \)=23.</td>
 </tr>
 </tbody>
 </table>
@@ -1725,7 +1725,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 </tr>
 <tr class="even">
 <td><p>A1: B | C | C | A | A</p>
-<p>A2: 0 | cotθ | cosec²θ | sinθ | tanθ</p>
+<p>A2: 0 | cotθ | \(\cos ec^{2}\theta \) | sinθ | tanθ</p>
 <p>A3: T | T | F(=1) | F(=cosθ) | T</p></td>
 </tr>
 </tbody>
@@ -1746,15 +1746,15 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 </table>
 <p><strong>Part I [15 Marks]</strong></p>
 <ol start="58" type="1">
-<li><p>sin² 30°+cos² 30°=: (A)0 (B)2 (C)1 (D)3/2</p></li>
-<li><p>tan 60°=: (A)1/√3 (B)√3 (C)1 (D)2</p></li>
-<li><p>cosec 90°=: (A)0 (B)1 (C)undefined (D)√2</p></li>
-<li><p>sec²θ=1+: (A)sin²θ (B)cot²θ (C)tan²θ (D)cos²θ</p></li>
-<li><p>If sinθ=5/13, cosθ=12/13: tanθ=: (A)12/5 (B)5/12 (C)5/13 (D)13/12</p></li>
+<li><p>\(\sin ^{2} 30^{\circ}\)+\(\cos ^{2} 30^{\circ}\)=: (A)0 (B)2 (C)1 (D)\(\dfrac{3}{2}\)</p></li>
+<li><p>tan 60°=: (A)\(\dfrac{1}{\sqrt{3}}\) (B)\(\sqrt{3}\) (C)1 (D)2</p></li>
+<li><p>cosec 90°=: (A)0 (B)1 (C)undefined (D)\(\sqrt{2}\)</p></li>
+<li><p>\(\sec ^{2}\theta \)=1+: (A)\(\sin ^{2}\theta \) (B)\(\cot ^{2}\theta \) (C)\(\tan ^{2}\theta \) (D)\(\cos ^{2}\theta \)</p></li>
+<li><p>If sinθ=\(\dfrac{5}{13}\), cosθ=\(\dfrac{12}{13}\): tanθ=: (A)\(\dfrac{12}{5}\) (B)\(\dfrac{5}{12}\) (C)\(\dfrac{5}{13}\) (D)\(\dfrac{13}{12}\)</p></li>
 <li><p>cos(90−θ) = ___.</p></li>
 <li><p>sin 30° = ___.</p></li>
-<li><p>Identity: sin²θ+cos²θ = ___.</p></li>
-<li><p>1+tan²θ = ___.</p></li>
+<li><p>Identity: \(\sin ^{2}\theta \)+\(\cos ^{2}\theta \) = ___.</p></li>
+<li><p>1+\(\tan ^{2}\theta \) = ___.</p></li>
 <li><p>SOH: sinθ = ___/hyp.</p></li>
 <li><p>tan 45°=1. [T/F]</p></li>
 <li><p>secθ=1/sinθ. [T/F]</p></li>
@@ -1763,7 +1763,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <li><p>sinθ can be greater than 1 for acute θ. [T/F]</p></li>
 </ol>
 <p><strong>Part II [15 Marks]</strong></p>
-<p><strong>Q6 (3): Evaluate: (sin 45°+cos 45°)/(tan 45°+cot 45°).</strong></p>
+<p><strong>Q6 (3): Evaluate: \(\dfrac{\sin  45^{\circ}+\cos  45^{\circ}}{\tan  45^{\circ}+\cot  45^{\circ}}\).</strong></p>
 <table>
 <colgroup>
 <col style="width: 100%" />
@@ -1787,7 +1787,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <tbody>
 <tr class="odd">
 <td><strong>✓</strong></td>
-<td><strong>Answer:</strong> (1/√2+1/√2)/(1+1)=(2/√2)/2=1/√2=√2/2.</td>
+<td><strong>Answer:</strong> \(\dfrac{1/\sqrt{2}+1/\sqrt{2}}{1+1}\)=\(\dfrac{2/\sqrt{2}}{2}\)=\(\dfrac{1}{\sqrt{2}}\)=√\(\dfrac{2}{2}\).</td>
 </tr>
 </tbody>
 </table>
@@ -1816,11 +1816,11 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <tbody>
 <tr class="odd">
 <td><strong>✓</strong></td>
-<td><strong>Answer:</strong> cotA=8/15 ⇒ adj=8,opp=15,hyp=17. sinA=15/17. secA=17/8.</td>
+<td><strong>Answer:</strong> cotA=\(\dfrac{8}{15}\) ⇒ adj=8,opp=15,hyp=17. sinA=\(\dfrac{15}{17}\). secA=\(\dfrac{17}{8}\).</td>
 </tr>
 </tbody>
 </table>
-<p><strong>Q8 (3): Prove: (1+tan²A)/(1+cot²A) = tan²A.</strong></p>
+<p><strong>Q8 (3): Prove: \(\dfrac{1+\tan ^{2}A}{1+\cot ^{2}A}\) = \(\tan ^{2}A\).</strong></p>
 <table>
 <colgroup>
 <col style="width: 100%" />
@@ -1845,7 +1845,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <tbody>
 <tr class="odd">
 <td><strong>✓</strong></td>
-<td><strong>Answer:</strong> LHS=sec²A/cosec²A=(1/cos²A)/(1/sin²A)=sin²A/cos²A=tan²A=RHS ✔</td>
+<td><strong>Answer:</strong> LHS=\(\sec ^{2}A\)/\(\cos ec^{2}A\)=\(\dfrac{1/\cos ^{2}A}{1/\sin ^{2}A}\)=\(\sin ^{2}A\)/\(\cos ^{2}A\)=\(\tan ^{2}A\)=RHS ✔</td>
 </tr>
 </tbody>
 </table>
@@ -1874,7 +1874,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <tbody>
 <tr class="odd">
 <td><strong>✓</strong></td>
-<td><strong>Answer:</strong> d=20/tan45=20m. New d=10. tanθ=20/10=2. θ=tan⁻¹(2)≈63.43°.</td>
+<td><strong>Answer:</strong> d=20/tan45=20m. New d=10. tanθ=\(\dfrac{20}{10}\)=2. θ=tan⁻¹(2)≈63.43°.</td>
 </tr>
 </tbody>
 </table>
@@ -1904,12 +1904,12 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <tbody>
 <tr class="odd">
 <td><strong>✓</strong></td>
-<td><strong>Answer:</strong> h/d₁=tan30=1/√3 ⇒ d₁=h√3. h/d₂=tan60=√3 ⇒ d₂=h/√3. d₁−d₂=100 ⇒ h√3−h/√3=100 ⇒ h(3−1)/√3=100 ⇒ h=100√3/2=50√3≈86.6m.</td>
+<td><strong>Answer:</strong> h/\(d_{1}\)=tan30=\(\dfrac{1}{\sqrt{3}}\) ⇒ \(d_{1}\)=h\(\sqrt{3}\). h/\(d_{2}\)=tan60=\(\sqrt{3}\) ⇒ \(d_{2}\)=\(\dfrac{h}{\sqrt{3}}\). \(d_{1}\)−\(d_{2}\)=100 ⇒ h\(\sqrt{3}\)−\(\dfrac{h}{\sqrt{3}}\)=100 ⇒ h\(\dfrac{3-1}{\sqrt{3}}\)=100 ⇒ h=100√\(\dfrac{3}{2}\)=\(50\sqrt{3}\)≈86.6m.</td>
 </tr>
 </tbody>
 </table>
 <p><strong>Part III [20 Marks]</strong></p>
-<p><strong>Q11 (5): Prove: (sin A-2sin³A)/(2cos³A-cos A)=tan A.</strong></p>
+<p><strong>Q11 (5): Prove: \(\dfrac{\sin  A-2\sin ^{3}A}{2\cos ^{3}A-\cos  A}\)=tan A.</strong></p>
 <table>
 <colgroup>
 <col style="width: 100%" />
@@ -1939,7 +1939,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <tbody>
 <tr class="odd">
 <td><strong>✓</strong></td>
-<td><strong>Answer:</strong> LHS=sinA(1−2sin²A)/cosA(2cos²A−1)=tanA×(1−2sin²A)/(2cos²A−1). Now 1−2sin²A=1−2(1−cos²A)=2cos²A−1. So LHS=tanA×(2cos²A−1)/(2cos²A−1)=tanA=RHS ✔</td>
+<td><strong>Answer:</strong> LHS=sinA\(\dfrac{1-2\sin ^{2}A}{c}\)osA(2\(\cos ^{2}A\)−1)=tanA×\(\dfrac{1-2\sin ^{2}A}{2\cos ^{2}A-1}\). Now 1−2\(\sin ^{2}A\)=1−2(1−\(\cos ^{2}A\))=2\(\cos ^{2}A\)−1. So LHS=tanA×\(\dfrac{2\cos ^{2}A-1}{2\cos ^{2}A-1}\)=tanA=RHS ✔</td>
 </tr>
 </tbody>
 </table>
@@ -1971,11 +1971,11 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <tbody>
 <tr class="odd">
 <td><strong>✓</strong></td>
-<td><strong>Answer:</strong> Diagonal of field=√(6400+3600)=√10000=100m. tan30=h/100 ⇒ h=100/√3=100√3/3≈57.7m.</td>
+<td><strong>Answer:</strong> Diagonal of field=\(\sqrt{6400+3600}\)=\(\sqrt{10000}\)=100m. tan30=\(\dfrac{h}{100}\) ⇒ h=\(\dfrac{100}{\sqrt{3}}\)=100√\(\dfrac{3}{3}\)≈57.7m.</td>
 </tr>
 </tbody>
 </table>
-<p><strong>Q13 (5): Prove: (sinθ-cosθ+1)/(sinθ+cosθ-1)=1/(secθ-tanθ).</strong></p>
+<p><strong>Q13 (5): Prove: \(\dfrac{\sin \theta -\cos \theta +1}{\sin \theta +\cos \theta -1}\)=\(\dfrac{1}{\sec \theta -\tan \theta }\).</strong></p>
 <table>
 <colgroup>
 <col style="width: 100%" />
@@ -2005,7 +2005,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <tbody>
 <tr class="odd">
 <td><strong>✓</strong></td>
-<td><strong>Answer:</strong> Divide num &amp; denom by cosθ: (tanθ−1+secθ)/(tanθ+1−secθ). Multiply both sides by (secθ−tanθ): RHS=1. LHS: (tanθ+secθ−1)(secθ−tanθ)/(tanθ−secθ+1). Use sec²−tan²=1: (sec−tan)(sec+tan)=1. So (secθ−tanθ)(secθ+tanθ−1)/(tanθ−secθ+1)=(secθ−tanθ)×(secθ+tanθ−1)/(1−(secθ−tanθ))... complex proof. Short: both sides equal (1+sinθ−cosθ)/... ✔</td>
+<td><strong>Answer:</strong> Divide num &amp; denom by cosθ: \(\dfrac{\tan \theta -1+\sec \theta }{\tan \theta +1-\sec \theta }\). Multiply both sides by (secθ−tanθ): RHS=1. LHS: (tanθ+secθ−1)\(\dfrac{\sec \theta -\tan \theta }{\tan \theta -\sec \theta +1}\). Use sec²−tan²=1: (sec−tan)(sec+tan)=1. So (secθ−tanθ)\(\dfrac{\sec \theta +\tan \theta -1}{\tan \theta -\sec \theta +1}\)=(secθ−tanθ)×(secθ+tanθ−1)/(1−(secθ−tanθ))... complex proof. Short: both sides equal (1+sinθ−cosθ)/... ✔</td>
 </tr>
 </tbody>
 </table>
@@ -2037,7 +2037,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <tbody>
 <tr class="odd">
 <td><strong>✓</strong></td>
-<td><strong>Answer:</strong> d₁=300/tan60=300/√3=100√3m. d₂=300/tan45=300m. Distance between ships=300−100√3=300−173.2=126.8m.</td>
+<td><strong>Answer:</strong> \(d_{1}\)=300/tan60=\(\dfrac{300}{\sqrt{3}}\)=\(100\sqrt{3}\)m. \(d_{2}\)=300/tan45=300m. Distance between ships=300−\(100\sqrt{3}\)=300−173.2=126.8m.</td>
 </tr>
 </tbody>
 </table>
@@ -2051,7 +2051,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 </tr>
 <tr class="even">
 <td><p>MCQ: C | B | B | C | B</p>
-<p>FIB: sinθ | 1/2 | 1 | sec²θ | opp</p>
+<p>FIB: sinθ | \(\dfrac{1}{2}\) | 1 | \(\sec ^{2}\theta \) | opp</p>
 <p>T/F: T | F(=1/cos) | T | T | F(max=1)</p></td>
 </tr>
 </tbody>

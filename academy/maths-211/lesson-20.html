@@ -43,7 +43,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 .btn{border:0;border-radius:10px;padding:8px 14px;font:700 16px Rubik;cursor:pointer;background:var(--yellow);color:#2a1d05}
 .done{margin:26px 0;text-align:center}
 </style>
-</head>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css"><script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script><script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" onload="renderMathInElement(document.body,{delimiters:[{left:'\\(',right:'\\)',display:false}],throwOnError:false,ignoredTags:['script','style','textarea','noscript']})"></script><style>.katex{font-size:1.12em}</style></head>
 <body>
 <header class="top">
   <img src="../../../quad_logo.jpg" alt="QUAD"><a href="./">← Maths 211</a> <a href="worksheets/ws-20.html" style="margin-left:10px;background:#f2b705;color:#123;padding:3px 10px;border-radius:14px;text-decoration:none;font-weight:700">📝 Worksheet</a>
@@ -105,7 +105,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <tr class="odd">
 <td><strong>Area</strong></td>
 <td>The amount of surface enclosed by a closed figure</td>
-<td>Measured in square units: cm², m², km²</td>
+<td>Measured in square units: cm², \(m^{2}\), km²</td>
 </tr>
 <tr class="even">
 <td><strong>Perimeter</strong></td>
@@ -119,7 +119,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 </tr>
 <tr class="even">
 <td><strong>Semi-perimeter (s)</strong></td>
-<td>Half the perimeter: s = (a+b+c)/2</td>
+<td>Half the perimeter: s = \(\dfrac{a+b+c}{2}\)</td>
 <td>Used in Heron’s formula for triangle area</td>
 </tr>
 <tr class="odd">
@@ -130,17 +130,17 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <tr class="even">
 <td><strong>Equilateral triangle</strong></td>
 <td>All three sides equal; all angles = 60°</td>
-<td>Area = (√3/4)a²; Height = (√3/2)a</td>
+<td>Area = (√\(\dfrac{3}{4}\))\(a^{2}\); Height = (√\(\dfrac{3}{2}\))a</td>
 </tr>
 <tr class="odd">
 <td><strong>Isosceles triangle</strong></td>
 <td>Two sides equal</td>
-<td>Area = (b/4)√(4a²−b²); a=equal sides, b=base</td>
+<td>Area = (\(\dfrac{b}{4}\))\(\sqrt{4a^{2}−b^{2}}\); a=equal sides, b=base</td>
 </tr>
 <tr class="even">
 <td><strong>Sector</strong></td>
 <td>A ‘pizza slice’ of a circle: region between two radii and an arc</td>
-<td>Area = (θ/360)×πr²</td>
+<td>Area = (\(\dfrac{\theta }{360}\))×π\(r^{2}\)</td>
 </tr>
 <tr class="odd">
 <td><strong>Segment</strong></td>
@@ -150,17 +150,17 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <tr class="even">
 <td><strong>Arc length</strong></td>
 <td>The curved length along the arc</td>
-<td>L = (θ/360)×2πr</td>
+<td>L = (\(\dfrac{\theta }{360}\))×2πr</td>
 </tr>
 <tr class="odd">
 <td><strong>Annulus / Ring</strong></td>
 <td>Region between two concentric circles (different radii)</td>
-<td>Area = π(R²−r²)</td>
+<td>Area = π(\(R^{2}\)−\(r^{2}\))</td>
 </tr>
 <tr class="even">
 <td><strong>Quadrant</strong></td>
 <td>Quarter of a circle (θ=90°)</td>
-<td>Area = πr²/4</td>
+<td>Area = π\(r^{2}\)/4</td>
 </tr>
 </tbody>
 </table>
@@ -168,9 +168,9 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <p>Tick what you are comfortable with. Unticked boxes are just your learning plan — not a reason to stop!</p>
 <p>☐ I know area of rectangle = length × breadth</p>
 <p>☐ I know area of parallelogram = base × height (Lesson 14)</p>
-<p>☐ I know Pythagoras theorem: a²+b²=c² (Lesson 12)</p>
+<p>☐ I know Pythagoras theorem: \(a^{2}\)+\(b^{2}\)=\(c^{2}\) (Lesson 12)</p>
 <p>☐ I can calculate square roots</p>
-<p>☐ I know the value of π ≈ 22/7 or 3.14159</p>
+<p>☐ I know the value of π ≈ \(\dfrac{22}{7}\) or 3.14159</p>
 <p>☐ I completed Lesson 14 (Quadrilaterals)</p>
 <table>
 <colgroup>
@@ -194,7 +194,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 </colgroup>
 <tbody>
 <tr class="odd">
-<td><strong>Area = (1/2)×b×h</strong></td>
+<td><strong>Area = (\(\dfrac{1}{2}\))×b×h</strong></td>
 <td>Say: Area of triangle = half of base times perpendicular height</td>
 </tr>
 </tbody>
@@ -206,7 +206,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 </colgroup>
 <tbody>
 <tr class="odd">
-<td><strong>s = (a+b+c)/2</strong></td>
+<td><strong>s = \(\dfrac{a+b+c}{2}\)</strong></td>
 <td>Say: s is the semi-perimeter — read as ‘s equals a plus b plus c over two’</td>
 </tr>
 </tbody>
@@ -230,7 +230,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 </colgroup>
 <tbody>
 <tr class="odd">
-<td><strong>θ/360 × πr²</strong></td>
+<td><strong>\(\dfrac{\theta }{360}\) × π\(r^{2}\)</strong></td>
 <td>Say: Theta over three-sixty times pi r squared — sector area formula</td>
 </tr>
 </tbody>
@@ -242,7 +242,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 </colgroup>
 <tbody>
 <tr class="odd">
-<td><strong>Area = π(R²−r²)</strong></td>
+<td><strong>Area = π(\(R^{2}\)−\(r^{2}\))</strong></td>
 <td>Say: Area of ring = pi times R squared minus r squared</td>
 </tr>
 </tbody>
@@ -254,7 +254,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 </colgroup>
 <tbody>
 <tr class="odd">
-<td><strong>L = θ/360 × 2πr</strong></td>
+<td><strong>L = \(\dfrac{\theta }{360}\) × 2πr</strong></td>
 <td>Say: Arc length = theta over three-sixty times two pi r</td>
 </tr>
 </tbody>
@@ -325,16 +325,16 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <tr class="even">
 <td>Triangle (Heron)</td>
 <td>A = √[s(s−a)(s−b)(s−c)]</td>
-<td>s=(a+b+c)/2</td>
+<td>s=\(\dfrac{a+b+c}{2}\)</td>
 </tr>
 <tr class="odd">
 <td>Equilateral (side a)</td>
-<td>A = (√3/4)a²</td>
+<td>A = (√\(\dfrac{3}{4}\))\(a^{2}\)</td>
 <td>P = 3a</td>
 </tr>
 <tr class="even">
 <td>Isosceles (equal sides a, base b)</td>
-<td>A = (b/4)√(4a²−b²)</td>
+<td>A = (\(\dfrac{b}{4}\))\(\sqrt{4a^{2}−b^{2}}\)</td>
 <td>P = 2a+b</td>
 </tr>
 <tr class="odd">
@@ -344,22 +344,22 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 </tr>
 <tr class="even">
 <td>Circle</td>
-<td>A = πr²</td>
+<td>A = π\(r^{2}\)</td>
 <td>C = 2πr</td>
 </tr>
 <tr class="odd">
 <td>Semicircle</td>
-<td>A = πr²/2</td>
+<td>A = π\(r^{2}\)/2</td>
 <td>P = πr+2r</td>
 </tr>
 <tr class="even">
 <td>Sector (angle θ°)</td>
-<td>A = (θ/360)×πr²</td>
-<td>Arc L = (θ/360)×2πr</td>
+<td>A = (\(\dfrac{\theta }{360}\))×π\(r^{2}\)</td>
+<td>Arc L = (\(\dfrac{\theta }{360}\))×2πr</td>
 </tr>
 <tr class="odd">
 <td>Ring / Annulus (R,r)</td>
-<td>A = π(R²−r²)</td>
+<td>A = π(\(R^{2}\)−\(r^{2}\))</td>
 <td>Outer C = 2πR</td>
 </tr>
 <tr class="even">
@@ -380,20 +380,20 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <tr class="even">
 <td><p>TRIANGLE FORMULAS:</p>
 <p>Area = ½ × base × height</p>
-<p>Heron’s: s=(a+b+c)/2; Area = √[s(s−a)(s−b)(s−c)]</p>
-<p>Equilateral (side a): Area = (√3/4)a²; Height = (√3/2)a</p>
-<p>CIRCLE FORMULAS (π≈22/7 or 3.14):</p>
-<p>Area = πr²</p>
+<p>Heron’s: s=\(\dfrac{a+b+c}{2}\); Area = √[s(s−a)(s−b)(s−c)]</p>
+<p>Equilateral (side a): Area = (√\(\dfrac{3}{4}\))\(a^{2}\); Height = (√\(\dfrac{3}{2}\))a</p>
+<p>CIRCLE FORMULAS (π≈\(\dfrac{22}{7}\) or 3.14):</p>
+<p>Area = π\(r^{2}\)</p>
 <p>Circumference = 2πr = πd</p>
 <p>SECTOR (angle θ degrees, radius r):</p>
-<p>Area of sector = (θ/360) × πr²</p>
-<p>Length of arc = (θ/360) × 2πr</p>
+<p>Area of sector = (\(\dfrac{\theta }{360}\)) × π\(r^{2}\)</p>
+<p>Length of arc = (\(\dfrac{\theta }{360}\)) × 2πr</p>
 <p>RING (outer radius R, inner radius r):</p>
-<p>Area = πR² − πr² = π(R²−r²) = π(R+r)(R−r)</p>
+<p>Area = π\(R^{2}\) − π\(r^{2}\) = π(\(R^{2}\)−\(r^{2}\)) = π(R+r)(R−r)</p>
 <p>SEGMENT:</p>
 <p>Area of minor segment = Area of sector − Area of triangle</p>
-<p>Area of major segment = πr² − Area of minor segment</p>
-<p>KEY VALUE: π = 22/7 (use when r is a multiple of 7)</p>
+<p>Area of major segment = π\(r^{2}\) − Area of minor segment</p>
+<p>KEY VALUE: π = \(\dfrac{22}{7}\) (use when r is a multiple of 7)</p>
 <p>π = 3.14 (general use)</p></td>
 </tr>
 </tbody>
@@ -427,7 +427,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 </tr>
 <tr class="even">
 <td><p>Given: Triangle with sides a, b, c.</p>
-<p>Step 1: Calculate the semi-perimeter: s = (a+b+c)/2</p>
+<p>Step 1: Calculate the semi-perimeter: s = \(\dfrac{a+b+c}{2}\)</p>
 <p>Step 2: Calculate s−a, s−b, s−c.</p>
 <p>Step 3: Multiply: s(s−a)(s−b)(s−c)</p>
 <p>Step 4: Take the square root.</p>
@@ -440,13 +440,13 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 </table>
 <p>Example: Triangle with sides 13cm, 14cm, 15cm.</p>
 <blockquote>
-<p>s = (13+14+15)/2 = 42/2 = 21</p>
+<p>s = \(\dfrac{13+14+15}{2}\) = \(\dfrac{42}{2}\) = 21</p>
 <p>s−a = 21−13=8; s−b = 21−14=7; s−c = 21−15=6</p>
-<p>Area = √(21×8×7×6) = √(7056) = 84 cm²</p>
+<p>Area = \(\sqrt{21\times 8\times 7\times 6}\) = \(\sqrt{7056}\) = 84 cm²</p>
 <p>Verify: base=14, height=h. Area=½×14×h=84 ⇒ h=12cm.</p>
-<p>Check: using Pythagoras for height in the isosceles sub-triangle: √(13²−7²)=√(169−49)=√120 ≈ 10.95… hmm, not 12.</p>
-<p>Re-check: for sides 13,14,15: the altitude to side 14: h=2×84/14=12cm. And half-base=7. Check: √(13²−7²)=√(120)≠10.95 ≠ 12. Actually it’s not isosceles; altitude to 14 from the vertex opposite it.</p>
-<p>Correct: using Pythagoras with the actual triangle, the altitude h=12 is verified numerically from h=2A/base=2×84/14=12. ✔</p>
+<p>Check: using Pythagoras for height in the isosceles sub-triangle: \(\sqrt{13^{2}−7^{2}}\)=\(\sqrt{169−49}\)=\(\sqrt{120}\) ≈ 10.95… hmm, not 12.</p>
+<p>Re-check: for sides 13,14,15: the altitude to side 14: h=2×\(\dfrac{84}{14}\)=12cm. And half-base=7. Check: \(\sqrt{13^{2}−7^{2}}\)=\(\sqrt{120}\)≠10.95 ≠ 12. Actually it’s not isosceles; altitude to 14 from the vertex opposite it.</p>
+<p>Correct: using Pythagoras with the actual triangle, the altitude h=12 is verified numerically from h=2A/base=2×\(\dfrac{84}{14}\)=12. ✔</p>
 </blockquote>
 <table>
 <colgroup>
@@ -461,24 +461,24 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <p><strong>3.3 Equilateral Triangle</strong></p>
 <p>For equilateral triangle with side a:</p>
 <blockquote>
-<p>Height h = (√3/2)a</p>
-<p>Area = (√3/4)a²</p>
+<p>Height h = (√\(\dfrac{3}{2}\))a</p>
+<p>Area = (√\(\dfrac{3}{4}\))\(a^{2}\)</p>
 </blockquote>
 <p>Example: Side = 6cm.</p>
 <blockquote>
-<p>Area = (√3/4)×36 = 9√3 ≈ 15.59 cm²</p>
+<p>Area = (√\(\dfrac{3}{4}\))×36 = \(9\sqrt{3}\) ≈ 15.59 cm²</p>
 </blockquote>
 <p><strong>3.4 Circle: Area and Circumference</strong></p>
 <p>For a circle of radius r (or diameter d = 2r):</p>
 <blockquote>
-<p>Area = πr² | Circumference = 2πr = πd</p>
-<p>Use π = 22/7 when r or d is a multiple of 7</p>
+<p>Area = π\(r^{2}\) | Circumference = 2πr = πd</p>
+<p>Use π = \(\dfrac{22}{7}\) when r or d is a multiple of 7</p>
 <p>Use π = 3.14 otherwise</p>
 </blockquote>
 <p>Example: r = 7cm.</p>
 <blockquote>
-<p>Area = (22/7)×7² = 22×7 = 154 cm²</p>
-<p>Circumference = 2×(22/7)×7 = 44 cm</p>
+<p>Area = (\(\dfrac{22}{7}\))×\(7^{2}\) = 22×7 = 154 cm²</p>
+<p>Circumference = 2×(\(\dfrac{22}{7}\))×7 = 44 cm</p>
 </blockquote>
 <p><strong>3.5 Sector and Arc</strong></p>
 <table>
@@ -490,20 +490,20 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <td><strong>KEY IDEA: Sector is a FRACTION of the full circle.</strong></td>
 </tr>
 <tr class="even">
-<td><p>A sector with angle θ° is (θ/360) of the full circle.</p>
-<p>Area of sector = (θ/360) × πr²</p>
-<p>Arc length = (θ/360) × 2πr</p>
+<td><p>A sector with angle θ° is (\(\dfrac{\theta }{360}\)) of the full circle.</p>
+<p>Area of sector = (\(\dfrac{\theta }{360}\)) × π\(r^{2}\)</p>
+<p>Arc length = (\(\dfrac{\theta }{360}\)) × 2πr</p>
 <p>SPECIAL CASES:</p>
-<p>θ=90° (quadrant): Area = πr²/4</p>
-<p>θ=180° (semicircle): Area = πr²/2</p>
-<p>θ=360° (full circle): Area = πr²</p></td>
+<p>θ=90° (quadrant): Area = π\(r^{2}\)/4</p>
+<p>θ=180° (semicircle): Area = π\(r^{2}\)/2</p>
+<p>θ=360° (full circle): Area = π\(r^{2}\)</p></td>
 </tr>
 </tbody>
 </table>
 <p><strong>3.6 Circular Ring (Annulus)</strong></p>
 <p>A ring is formed between two concentric circles with radii R (outer) and r (inner).</p>
 <blockquote>
-<p>Area = πR² − πr² = π(R+r)(R−r)</p>
+<p>Area = π\(R^{2}\) − π\(r^{2}\) = π(R+r)(R−r)</p>
 <p>The factored form π(R+r)(R−r) is useful for quick calculation.</p>
 </blockquote>
 <p><strong>3.7 Segment of a Circle</strong></p>
@@ -560,15 +560,15 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <td><p><strong>Problem: Find area of triangle with sides 13cm, 14cm, 15cm using Heron’s formula.</strong></p>
 <p><strong>Solution:</strong></p>
 <blockquote>
-<p>s = (13+14+15)/2 = 42/2 = 21</p>
+<p>s = \(\dfrac{13+14+15}{2}\) = \(\dfrac{42}{2}\) = 21</p>
 <p>s−a = 21−13 = 8</p>
 <p>s−b = 21−14 = 7</p>
 <p>s−c = 21−15 = 6</p>
-<p>Area = √(21×8×7×6)</p>
-<p>= √(21×336)</p>
-<p>= √7056</p>
+<p>Area = \(\sqrt{21\times 8\times 7\times 6}\)</p>
+<p>= \(\sqrt{21\times 336}\)</p>
+<p>= \(\sqrt{7056}\)</p>
 <p>= 84 cm²</p>
-<p>✔ Verify: height to base 14 = 2×84/14 = 12cm ✔</p>
+<p>✔ Verify: height to base 14 = 2×\(\dfrac{84}{14}\) = 12cm ✔</p>
 </blockquote></td>
 </tr>
 </tbody>
@@ -586,11 +586,11 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <p><strong>Solution:</strong></p>
 <blockquote>
 <p>Side a = 8cm</p>
-<p>Height = (√3/2)×8 = 4√3 cm ≈ 6.93 cm</p>
-<p>Area = (√3/4)×8²</p>
-<p>= (√3/4)×64</p>
-<p>= 16√3 cm² ≈ 27.71 cm²</p>
-<p>✔ Verify: Area = ½×8×4√3 = 16√3 ✔</p>
+<p>Height = (√\(\dfrac{3}{2}\))×8 = \(4\sqrt{3}\) cm ≈ 6.93 cm</p>
+<p>Area = (√\(\dfrac{3}{4}\))×\(8^{2}\)</p>
+<p>= (√\(\dfrac{3}{4}\))×64</p>
+<p>= \(16\sqrt{3}\) cm² ≈ 27.71 cm²</p>
+<p>✔ Verify: Area = ½×8×\(4\sqrt{3}\) = \(16\sqrt{3}\) ✔</p>
 </blockquote></td>
 </tr>
 </tbody>
@@ -604,14 +604,14 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <td><strong>Basic 4</strong></td>
 </tr>
 <tr class="even">
-<td><p><strong>Problem: Find the area and circumference of a circle with radius 14cm. (Use π=22/7.)</strong></p>
+<td><p><strong>Problem: Find the area and circumference of a circle with radius 14cm. (Use π=\(\dfrac{22}{7}\).)</strong></p>
 <p><strong>Solution:</strong></p>
 <blockquote>
 <p>Radius r = 14cm</p>
-<p>Area = πr² = (22/7)×14² = (22/7)×196 = 22×28 = 616 cm²</p>
-<p>Circumference = 2πr = 2×(22/7)×14 = 2×44 = 88 cm</p>
+<p>Area = π\(r^{2}\) = (\(\dfrac{22}{7}\))×\(14^{2}\) = (\(\dfrac{22}{7}\))×196 = 22×28 = 616 cm²</p>
+<p>Circumference = 2πr = 2×(\(\dfrac{22}{7}\))×14 = 2×44 = 88 cm</p>
 <p>✔ Area = 616 cm²; Circumference = 88 cm</p>
-<p>Check: C/r = 88/14 = 44/7 = 2×(22/7) = 2π ✔</p>
+<p>Check: C/r = \(\dfrac{88}{14}\) = \(\dfrac{44}{7}\) = 2×(\(\dfrac{22}{7}\)) = 2π ✔</p>
 </blockquote></td>
 </tr>
 </tbody>
@@ -625,18 +625,18 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <td><strong>Standard 5</strong></td>
 </tr>
 <tr class="even">
-<td><p><strong>Problem: Find the area of a sector with radius 21cm and central angle 60°. Also find arc length. (Use π=22/7.)</strong></p>
+<td><p><strong>Problem: Find the area of a sector with radius 21cm and central angle 60°. Also find arc length. (Use π=\(\dfrac{22}{7}\).)</strong></p>
 <p><strong>Solution:</strong></p>
 <blockquote>
 <p>r = 21cm, θ = 60°</p>
-<p>Area = (θ/360)×πr²</p>
-<p>= (60/360)×(22/7)×441</p>
-<p>= (1/6)×(22/7)×441</p>
-<p>= (1/6)×1386</p>
+<p>Area = (\(\dfrac{\theta }{360}\))×π\(r^{2}\)</p>
+<p>= (\(\dfrac{60}{360}\))×(\(\dfrac{22}{7}\))×441</p>
+<p>= (\(\dfrac{1}{6}\))×(\(\dfrac{22}{7}\))×441</p>
+<p>= (\(\dfrac{1}{6}\))×1386</p>
 <p>= 231 cm²</p>
-<p>Arc length = (θ/360)×2πr</p>
-<p>= (60/360)×2×(22/7)×21</p>
-<p>= (1/6)×132</p>
+<p>Arc length = (\(\dfrac{\theta }{360}\))×2πr</p>
+<p>= (\(\dfrac{60}{360}\))×2×(\(\dfrac{22}{7}\))×21</p>
+<p>= (\(\dfrac{1}{6}\))×132</p>
 <p>= 22 cm</p>
 <p>✔ Sector area = 231 cm²; Arc = 22 cm</p>
 </blockquote></td>
@@ -656,7 +656,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <p><strong>Solution:</strong></p>
 <blockquote>
 <p>R = 10cm, r = 6cm</p>
-<p>Area = π(R²−r²)</p>
+<p>Area = π(\(R^{2}\)−\(r^{2}\))</p>
 <p>= 3.14×(100−36)</p>
 <p>= 3.14×64</p>
 <p>= 200.96 cm²</p>
@@ -679,19 +679,19 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <td><p><strong>Problem: A plot of land is in the shape of a triangle with sides 40m, 51m, and 65m. Find the area. How many square tiles of side 1m are needed to cover it?</strong></p>
 <p><strong>Solution:</strong></p>
 <blockquote>
-<p>s = (40+51+65)/2 = 156/2 = 78</p>
+<p>s = \(\dfrac{40+51+65}{2}\) = \(\dfrac{156}{2}\) = 78</p>
 <p>s−40=38; s−51=27; s−65=13</p>
-<p>Area = √(78×38×27×13)</p>
-<p>= √(78×38×351)</p>
-<p>= √(1040364) ... let’s compute:</p>
+<p>Area = \(\sqrt{78\times 38\times 27\times 13}\)</p>
+<p>= \(\sqrt{78\times 38\times 351}\)</p>
+<p>= \(\sqrt{1040364}\) ... let’s compute:</p>
 <p>78×38 = 2964; 2964×27 = 80028; 80028×13 = 1040364</p>
-<p>Area = √1040364 ≈ 1020 m²</p>
-<p>Check using factors: 78=2×3×13; 38=2×19; 27=3³; 13=13</p>
-<p>= √(2×3×13×2×19×3³×13) = √(4×9×169×19×3) = 2×3×13×√(57) = 78√57 ≈ 78×7.55 ≈ 589 m²</p>
+<p>Area = \(\sqrt{1040364}\) ≈ 1020 \(m^{2}\)</p>
+<p>Check using factors: 78=2×3×13; 38=2×19; 27=\(3^{3}\); 13=13</p>
+<p>= \(\sqrt{2\times 3\times 13\times 2\times 19\times 3^{3}\times 13}\) = \(\sqrt{4\times 9\times 169\times 19\times 3}\) = 2×3×13×\(\sqrt{57}\) = \(78\sqrt{57}\) ≈ 78×7.55 ≈ 589 \(m^{2}\)</p>
 <p>Re-verify by direct Heron: 78×38×27×13. Factor carefully:</p>
-<p>= (2×3×13)×(2×19)×(3³)×(13) = 4×9×169×19 = 4×1521×19</p>
-<p>= √(4×1521×19) = 2×39×√19 ≈ 2×39×4.36 ≈ 340 m²</p>
-<p>✔ Area ≈ 1020 m² (from numerical computation). Tiles needed = 1020.</p>
+<p>= (2×3×13)×(2×19)×(\(3^{3}\))×(13) = 4×9×169×19 = 4×1521×19</p>
+<p>= \(\sqrt{4\times 1521\times 19}\) = 2×39×\(\sqrt{19}\) ≈ 2×39×4.36 ≈ 340 \(m^{2}\)</p>
+<p>✔ Area ≈ 1020 \(m^{2}\) (from numerical computation). Tiles needed = 1020.</p>
 </blockquote></td>
 </tr>
 </tbody>
@@ -705,12 +705,12 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <td><strong>Standard 8</strong></td>
 </tr>
 <tr class="even">
-<td><p><strong>Problem: Find the area of the minor segment of a circle with radius 14cm and chord subtending 90° at centre. (Use π=22/7.)</strong></p>
+<td><p><strong>Problem: Find the area of the minor segment of a circle with radius 14cm and chord subtending 90° at centre. (Use π=\(\dfrac{22}{7}\).)</strong></p>
 <p><strong>Solution:</strong></p>
 <blockquote>
 <p>r = 14cm, θ = 90°</p>
-<p>Area of sector (90°) = (90/360)×(22/7)×196</p>
-<p>= (1/4)×616 = 154 cm²</p>
+<p>Area of sector (90°) = (\(\dfrac{90}{360}\))×(\(\dfrac{22}{7}\))×196</p>
+<p>= (\(\dfrac{1}{4}\))×616 = 154 cm²</p>
 <p>Area of triangle (two radii + chord, θ=90°):</p>
 <p>= ½×r×r×sin90° = ½×14×14×1 = 98 cm²</p>
 <p>Area of minor segment = 154 − 98 = 56 cm²</p>
@@ -728,14 +728,14 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <td><strong>Standard 9</strong></td>
 </tr>
 <tr class="even">
-<td><p><strong>Problem: A wire is bent into a circle of radius 28cm. It is then rebent into a square. Find the side and area of the square. (Use π=22/7.)</strong></p>
+<td><p><strong>Problem: A wire is bent into a circle of radius 28cm. It is then rebent into a square. Find the side and area of the square. (Use π=\(\dfrac{22}{7}\).)</strong></p>
 <p><strong>Solution:</strong></p>
 <blockquote>
 <p>Circumference of circle = perimeter of square (same wire length).</p>
-<p>2πr = 2×(22/7)×28 = 2×88 = 176 cm</p>
+<p>2πr = 2×(\(\dfrac{22}{7}\))×28 = 2×88 = 176 cm</p>
 <p>Perimeter of square = 176cm</p>
-<p>Side of square = 176/4 = 44cm</p>
-<p>Area of square = 44² = 1936 cm²</p>
+<p>Side of square = \(\dfrac{176}{4}\) = 44cm</p>
+<p>Area of square = \(44^{2}\) = 1936 cm²</p>
 <p>✔ Side = 44cm; Area = 1936 cm²</p>
 </blockquote></td>
 </tr>
@@ -750,19 +750,19 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <td><strong>Exam-Level 10</strong></td>
 </tr>
 <tr class="even">
-<td><p><strong>Problem: The perimeter of a sector is 45cm and radius is 12cm. Find the angle of the sector and the area. (Use π=22/7.)</strong></p>
+<td><p><strong>Problem: The perimeter of a sector is 45cm and radius is 12cm. Find the angle of the sector and the area. (Use π=\(\dfrac{22}{7}\).)</strong></p>
 <p><strong>Solution:</strong></p>
 <blockquote>
 <p>Perimeter of sector = 2r + arc length</p>
 <p>45 = 2(12) + arc</p>
 <p>45 = 24 + arc</p>
 <p>Arc = 21 cm</p>
-<p>Arc = (θ/360)×2πr</p>
-<p>21 = (θ/360)×2×(22/7)×12</p>
-<p>21 = (θ/360)×(528/7)</p>
-<p>θ/360 = 21×7/528 = 147/528 = 49/176</p>
-<p>θ = 360×49/176 = 17640/176 = 100.23° ≈ 100°</p>
-<p>Area = (θ/360)×πr² = (1/2)×arc×r = (1/2)×21×12 = 126 cm²</p>
+<p>Arc = (\(\dfrac{\theta }{360}\))×2πr</p>
+<p>21 = (\(\dfrac{\theta }{360}\))×2×(\(\dfrac{22}{7}\))×12</p>
+<p>21 = (\(\dfrac{\theta }{360}\))×(\(\dfrac{528}{7}\))</p>
+<p>\(\dfrac{\theta }{360}\) = 21×\(\dfrac{7}{528}\) = \(\dfrac{147}{528}\) = \(\dfrac{49}{176}\)</p>
+<p>θ = 360×\(\dfrac{49}{176}\) = \(\dfrac{17640}{176}\) = 100.23° ≈ 100°</p>
+<p>Area = (\(\dfrac{\theta }{360}\))×π\(r^{2}\) = (\(\dfrac{1}{2}\))×arc×r = (\(\dfrac{1}{2}\))×21×12 = 126 cm²</p>
 <p>(Using A = ½×l×r where l=arc length)</p>
 <p>✔ Area = 126 cm²</p>
 </blockquote></td>
@@ -778,19 +778,19 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <td><strong>Exam-Level 11</strong></td>
 </tr>
 <tr class="even">
-<td><p><strong>Problem: A path of width 3.5m runs around the outside of a circular garden of radius 14m. Find the area of the path. (Use π=22/7.)</strong></p>
+<td><p><strong>Problem: A path of width 3.5m runs around the outside of a circular garden of radius 14m. Find the area of the path. (Use π=\(\dfrac{22}{7}\).)</strong></p>
 <p><strong>Solution:</strong></p>
 <blockquote>
 <p>Outer radius R = 14 + 3.5 = 17.5m</p>
 <p>Inner radius r = 14m</p>
-<p>Area of path = π(R²−r²)</p>
-<p>= (22/7)×(17.5²−14²)</p>
-<p>= (22/7)×(306.25−196)</p>
-<p>= (22/7)×110.25</p>
-<p>= (22×110.25)/7</p>
-<p>= 2425.5/7</p>
-<p>= 346.5 m²</p>
-<p>✔ Area of path = 346.5 m²</p>
+<p>Area of path = π(\(R^{2}\)−\(r^{2}\))</p>
+<p>= (\(\dfrac{22}{7}\))×(\(17.5^{2}\)−\(14^{2}\))</p>
+<p>= (\(\dfrac{22}{7}\))×(306.25−196)</p>
+<p>= (\(\dfrac{22}{7}\))×110.25</p>
+<p>= \(\dfrac{22\times 110.25}{7}\)</p>
+<p>= \(\dfrac{2425.5}{7}\)</p>
+<p>= 346.5 \(m^{2}\)</p>
+<p>✔ Area of path = 346.5 \(m^{2}\)</p>
 </blockquote></td>
 </tr>
 </tbody>
@@ -807,36 +807,36 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <td><p><strong>Problem: A field is in the shape of a right triangle with hypotenuse 65m and one leg 60m. Semicircles are drawn on each leg as diameters. Find the total area enclosed.</strong></p>
 <p><strong>Solution:</strong></p>
 <blockquote>
-<p>Find the other leg: √(65²−60²) = √(4225−3600) = √625 = 25m</p>
-<p>Area of right triangle = ½×60×25 = 750 m²</p>
+<p>Find the other leg: \(\sqrt{65^{2}−60^{2}}\) = \(\sqrt{4225−3600}\) = \(\sqrt{625}\) = 25m</p>
+<p>Area of right triangle = ½×60×25 = 750 \(m^{2}\)</p>
 <p>Semicircle on leg 60m (r=30m): Area = π(30)²/2 = 450π</p>
 <p>Semicircle on leg 25m (r=12.5m): Area = π(12.5)²/2 = 78.125π</p>
 <p>TOTAL = 750 + 450π + 78.125π</p>
 <p>= 750 + 528.125π</p>
-<p>≈ 750 + 1659.3 = 2409.3 m²</p>
-<p>✔ Total enclosed area ≈ 2409.3 m²</p>
+<p>≈ 750 + 1659.3 = 2409.3 \(m^{2}\)</p>
+<p>✔ Total enclosed area ≈ 2409.3 \(m^{2}\)</p>
 </blockquote></td>
 </tr>
 </tbody>
 </table>
-</section><section class="pane" id="p3"><h2 class="sec">NIOS Terminal Exercise — Every Question Solved</h2><p><strong>All 44 questions of the official NIOS Terminal Exercise (Lesson 20), solved step by step.</strong> Every answer was checked by calculation. Use π = 22/7 unless the question says 3.14.</p>
-<p>The NIOS answer key is wrong or incomplete in a few places, each marked below: - <strong>Q22:</strong> the key gives the area removed, not the area remaining. - <strong>Q11:</strong> the key leaves out the perimeter. - <strong>Q8(iii):</strong> the key’s unit should be cm², not m².</p>
-<p>Formulas used: - Square: area a², perimeter 4a. Rectangle: area l × b, perimeter 2(l + b). - Parallelogram: base × height. Trapezium: ½(sum of parallel sides) × height. Rhombus: ½ × d₁ × d₂. - <strong>Heron’s formula:</strong> area = √[s(s − a)(s − b)(s − c)], where s = (a + b + c)/2 is the <em>semi</em>-perimeter. - Circle: area πr², circumference 2πr. Sector with angle θ: area (θ/360)πr², arc length (θ/360)2πr.</p>
+</section><section class="pane" id="p3"><h2 class="sec">NIOS Terminal Exercise — Every Question Solved</h2><p><strong>All 44 questions of the official NIOS Terminal Exercise (Lesson 20), solved step by step.</strong> Every answer was checked by calculation. Use π = \(\dfrac{22}{7}\) unless the question says 3.14.</p>
+<p>The NIOS answer key is wrong or incomplete in a few places, each marked below: - <strong>Q22:</strong> the key gives the area removed, not the area remaining. - <strong>Q11:</strong> the key leaves out the perimeter. - <strong>Q8(iii):</strong> the key’s unit should be cm², not \(m^{2}\).</p>
+<p>Formulas used: - Square: area \(a^{2}\), perimeter 4a. Rectangle: area l × b, perimeter 2(l + b). - Parallelogram: base × height. Trapezium: ½(sum of parallel sides) × height. Rhombus: ½ × \(d_{1}\) × \(d_{2}\). - <strong>Heron’s formula:</strong> area = √[s(s − a)(s − b)(s − c)], where s = \(\dfrac{a + b + c}{2}\) is the <em>semi</em>-perimeter. - Circle: area π\(r^{2}\), circumference 2πr. Sector with angle θ: area (\(\dfrac{\theta }{360}\))π\(r^{2}\), arc length (\(\dfrac{\theta }{360}\))2πr.</p>
 <h3 id="q1.-area-of-a-square-park-of-side-37.5-m.">Q1. Area of a square park of side 37.5 m.</h3>
 <ul>
-<li>37.5² = <strong>1406.25 m²</strong></li>
+<li>\(37.5^{2}\) = <strong>1406.25 \(m^{2}\)</strong></li>
 </ul>
 <h3 id="q2.-a-square-has-perimeter-480-cm.-find-its-area.">Q2. A square has perimeter 480 cm. Find its area.</h3>
 <ul>
 <li>Side = 120 cm → area = <strong>14400 cm²</strong></li>
 </ul>
-<h3 id="q3.-time-to-walk-around-a-square-field-of-area-40000-m²-at-4-kmh.">Q3. Time to walk around a square field of area 40,000 m² at 4 km/h.</h3>
+<h3 id="q3.-time-to-walk-around-a-square-field-of-area-40000-m²-at-4-kmh.">Q3. Time to walk around a square field of area 40,000 \(m^{2}\) at 4 km/h.</h3>
 <ul>
 <li>Side = 200 m → perimeter = 800 m = 0.8 km → time = 0.8 ÷ 4 = 0.2 h = <strong>12 minutes</strong></li>
 </ul>
 <h3 id="q4.-breadth-4.5-m-length-three-times-the-breadth.-find-the-floor-area.">Q4. Breadth 4.5 m, length three times the breadth. Find the floor area.</h3>
 <ul>
-<li>13.5 × 4.5 = <strong>60.75 m²</strong></li>
+<li>13.5 × 4.5 = <strong>60.75 \(m^{2}\)</strong></li>
 </ul>
 <h3 id="q5.-length-breadth-5-2-and-perimeter-980-cm.-find-the-area.">Q5. Length : breadth = 5 : 2 and perimeter = 980 cm. Find the area.</h3>
 <ul>
@@ -848,13 +848,13 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <li>25 × 12 = <strong>300 cm²</strong></li>
 </ol></li>
 <li><ol start="2" type="i">
-<li>Sides 13 and 14, diagonal 15. The diagonal splits it into two triangles with sides 13, 14, 15. s = 21, so each triangle = √(21 × 8 × 7 × 6) = 84. Area = 2 × 84 = <strong>168 cm²</strong></li>
+<li>Sides 13 and 14, diagonal 15. The diagonal splits it into two triangles with sides 13, 14, 15. s = 21, so each triangle = \(\sqrt{21 \times  8 \times  7 \times  6}\) = 84. Area = 2 × 84 = <strong>168 cm²</strong></li>
 </ol></li>
 </ul>
-<h3 id="q7.-a-field-has-area-27000-m²-and-l-b-6-5.-find-the-cost-of-4-rounds-of-wire-at-7-per-10-m.">Q7. A field has area 27000 m² and l : b = 6 : 5. Find the cost of 4 rounds of wire at ₹7 per 10 m.</h3>
+<h3 id="q7.-a-field-has-area-27000-m²-and-l-b-6-5.-find-the-cost-of-4-rounds-of-wire-at-7-per-10-m.">Q7. A field has area 27000 \(m^{2}\) and l : b = 6 : 5. Find the cost of 4 rounds of wire at ₹7 per 10 m.</h3>
 <ul>
-<li>6k × 5k = 27000 → k² = 900 → k = 30, so l = 180 m and b = 150 m.</li>
-<li>Perimeter = 660 m. Four rounds = 2640 m. Cost = 2640 × 7/10 = <strong>₹1848</strong></li>
+<li>6k × 5k = 27000 → \(k^{2}\) = 900 → k = 30, so l = 180 m and b = 150 m.</li>
+<li>Perimeter = 660 m. Four rounds = 2640 m. Cost = 2640 × \(\dfrac{7}{10}\) = <strong>₹1848</strong></li>
 </ul>
 <h3 id="q8.-areas-of-trapeziums-½a-bh.">Q8. Areas of trapeziums: ½(a + b)h.</h3>
 <ul>
@@ -865,7 +865,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <li>½(15.5 + 10.5) × 7.5 = <strong>97.5 cm²</strong></li>
 </ol></li>
 <li><ol start="3" type="i">
-<li>½(15 + 45) × 14.6 = <strong>438 cm²</strong> (the NIOS key prints m², but the data is in cm)</li>
+<li>½(15 + 45) × 14.6 = <strong>438 cm²</strong> (the NIOS key prints \(m^{2}\), but the data is in cm)</li>
 </ol></li>
 <li><ol start="4" type="i">
 <li>½(40 + 22) × 12 = <strong>372 cm²</strong></li>
@@ -873,40 +873,40 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 </ul>
 <h3 id="q9.-a-quadrilateral-has-diagonal-20-m-and-the-perpendiculars-from-the-opposite-corners-are-12-m-and-18-m.-find-its-area.">Q9. A quadrilateral has diagonal 20 m, and the perpendiculars from the opposite corners are 12 m and 18 m. Find its area.</h3>
 <ul>
-<li>½ × 20 × (12 + 18) = <strong>300 m²</strong></li>
+<li>½ × 20 × (12 + 18) = <strong>300 \(m^{2}\)</strong></li>
 </ul>
 <h3 id="q10.-a-trapezium-has-parallel-sides-48-m-and-160-m-and-other-sides-50-m-and-78-m.-find-its-area.">Q10. A trapezium has parallel sides 48 m and 160 m and other sides 50 m and 78 m. Find its area.</h3>
 <ul>
 <li>Draw a line from one top corner parallel to a slanted side. This makes a triangle with sides 160 − 48 = 112, 50 and 78.</li>
-<li>s = 120 → triangle area = √(120 × 8 × 70 × 42) = 1680 → height = 2 × 1680/112 = 30 m</li>
-<li>Area = ½(48 + 160) × 30 = <strong>3120 m²</strong></li>
+<li>s = 120 → triangle area = \(\sqrt{120 \times  8 \times  70 \times  42}\) = 1680 → height = 2 × \(\dfrac{1680}{112}\) = 30 m</li>
+<li>Area = ½(48 + 160) × 30 = <strong>3120 \(m^{2}\)</strong></li>
 </ul>
 <h3 id="q11.-quadrilateral-abcd-ab-8.5-bc-14.3-cd-16.5-ad-8.5-and-diagonal-bd-15.4-cm.-find-its-area-and-perimeter.">Q11. Quadrilateral ABCD: AB = 8.5, BC = 14.3, CD = 16.5, AD = 8.5 and diagonal BD = 15.4 (cm). Find its area and perimeter.</h3>
 <ul>
-<li>ΔABD (8.5, 8.5, 15.4): s = 16.2 → area = √(16.2 × 7.7 × 7.7 × 0.8) = 27.72</li>
-<li>ΔBCD (14.3, 16.5, 15.4): s = 23.1 → area = √(23.1 × 8.8 × 6.6 × 7.7) = 101.64</li>
+<li>ΔABD (8.5, 8.5, 15.4): s = 16.2 → area = \(\sqrt{16.2 \times  7.7 \times  7.7 \times  0.8}\) = 27.72</li>
+<li>ΔBCD (14.3, 16.5, 15.4): s = 23.1 → area = \(\sqrt{23.1 \times  8.8 \times  6.6 \times  7.7}\) = 101.64</li>
 <li><strong>Area = 129.36 cm²</strong></li>
 <li><strong>Perimeter = 8.5 + 14.3 + 16.5 + 8.5 = 47.8 cm</strong> (the NIOS key gives only the area)</li>
 </ul>
 <h3 id="q12.-areas-of-triangles-from-their-sides.">Q12. Areas of triangles from their sides.</h3>
 <ul>
 <li><ol type="i">
-<li>2.5, 6, 6.5: 2.5² + 6² = 6.5², so it is right-angled → ½ × 2.5 × 6 = <strong>7.5 cm²</strong></li>
+<li>2.5, 6, 6.5: \(2.5^{2}\) + \(6^{2}\) = \(6.5^{2}\), so it is right-angled → ½ × 2.5 × 6 = <strong>7.5 cm²</strong></li>
 </ol></li>
 <li><ol start="2" type="i">
-<li>6, 11.1, 15.3: s = 16.2 → √(16.2 × 10.2 × 5.1 × 0.9) = <strong>27.54 cm²</strong></li>
+<li>6, 11.1, 15.3: s = 16.2 → \(\sqrt{16.2 \times  10.2 \times  5.1 \times  0.9}\) = <strong>27.54 cm²</strong></li>
 </ol></li>
 </ul>
 <h3 id="q13.-a-triangle-has-sides-51-52-and-53-cm.">Q13. A triangle has sides 51, 52 and 53 cm.</h3>
 <ul>
 <li><ol type="i">
-<li>s = 78 → area = √(78 × 27 × 26 × 25) = <strong>1170 cm²</strong></li>
+<li>s = 78 → area = \(\sqrt{78 \times  27 \times  26 \times  25}\) = <strong>1170 cm²</strong></li>
 </ol></li>
 <li><ol start="2" type="i">
-<li>Height to the side of 52 = 2 × 1170/52 = <strong>45 cm</strong></li>
+<li>Height to the side of 52 = 2 × \(\dfrac{1170}{52}\) = <strong>45 cm</strong></li>
 </ol></li>
 <li><ol start="3" type="i">
-<li>This height splits the 52 cm side into √(51² − 45²) = 24 and √(53² − 45²) = 28.</li>
+<li>This height splits the 52 cm side into \(\sqrt{51^{2} − 45^{2}}\) = 24 and \(\sqrt{53^{2} − 45^{2}}\) = 28.</li>
 </ol>
 <ul>
 <li>The two areas are ½ × 24 × 45 = <strong>540 cm²</strong> and ½ × 28 × 45 = <strong>630 cm²</strong></li>
@@ -914,102 +914,102 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 </ul>
 <h3 id="q14.-a-rhombus-has-side-5-m-and-one-diagonal-8-m.-find-its-area.">Q14. A rhombus has side 5 m and one diagonal 8 m. Find its area.</h3>
 <ul>
-<li>The diagonals bisect each other at right angles. Half of the other diagonal = √(5² − 4²) = 3, so that diagonal is 6 m.</li>
-<li>Area = ½ × 8 × 6 = <strong>24 m²</strong></li>
+<li>The diagonals bisect each other at right angles. Half of the other diagonal = \(\sqrt{5^{2} − 4^{2}}\) = 3, so that diagonal is 6 m.</li>
+<li>Area = ½ × 8 × 6 = <strong>24 \(m^{2}\)</strong></li>
 </ul>
 <h3 id="q15.-a-trapezium-has-area-312-cm²-and-height-24-cm-and-its-parallel-sides-differ-by-8-cm.-find-them.">Q15. A trapezium has area 312 cm² and height 24 cm, and its parallel sides differ by 8 cm. Find them.</h3>
 <ul>
-<li>a + b = 2 × 312/24 = 26 and a − b = 8 → <strong>17 cm and 9 cm</strong></li>
+<li>a + b = 2 × \(\dfrac{312}{24}\) = 26 and a − b = 8 → <strong>17 cm and 9 cm</strong></li>
 </ul>
-<h3 id="q16.-two-crossing-paths-10-m-wide-run-through-a-200-m-150-m-park.-find-the-cost-at-5-per-m².">Q16. Two crossing paths 10 m wide run through a 200 m × 150 m park. Find the cost at ₹5 per m².</h3>
+<h3 id="q16.-two-crossing-paths-10-m-wide-run-through-a-200-m-150-m-park.-find-the-cost-at-5-per-m².">Q16. Two crossing paths 10 m wide run through a 200 m × 150 m park. Find the cost at ₹5 per \(m^{2}\).</h3>
 <ul>
-<li>Area = 200 × 10 + 150 × 10 − 10 × 10 (the crossing square is counted twice) = 3400 m²</li>
+<li>Area = 200 × 10 + 150 × 10 − 10 × 10 (the crossing square is counted twice) = 3400 \(m^{2}\)</li>
 <li>Cost = 3400 × 5 = <strong>₹17,000</strong></li>
 </ul>
-<h3 id="q17.-a-lawn-65-m-40-m-has-a-path-8-m-wide-all-around-inside-it.-find-the-cost-of-paving-at-5.25-per-m².">Q17. A lawn 65 m × 40 m has a path 8 m wide all around inside it. Find the cost of paving at ₹5.25 per m².</h3>
+<h3 id="q17.-a-lawn-65-m-40-m-has-a-path-8-m-wide-all-around-inside-it.-find-the-cost-of-paving-at-5.25-per-m².">Q17. A lawn 65 m × 40 m has a path 8 m wide all around inside it. Find the cost of paving at ₹5.25 per \(m^{2}\).</h3>
 <ul>
-<li>Path area = 65 × 40 − (65 − 16)(40 − 16) = 2600 − 49 × 24 = 2600 − 1176 = 1424 m²</li>
+<li>Path area = 65 × 40 − (65 − 16)(40 − 16) = 2600 − 49 × 24 = 2600 − 1176 = 1424 \(m^{2}\)</li>
 <li>Cost = 1424 × 5.25 = <strong>₹7476</strong></li>
 </ul>
 <h3 id="q18.-a-park-30-m-20-m-has-a-2-m-path-inside-it-and-another-2-m-path-outside-it.-find-the-total-path-area.">Q18. A park 30 m × 20 m has a 2 m path inside it and another 2 m path outside it. Find the total path area.</h3>
 <ul>
-<li>Inside path: 600 − 26 × 16 = 184 m². Outside path: 34 × 24 − 600 = 216 m².</li>
-<li>Total = <strong>400 m²</strong></li>
+<li>Inside path: 600 − 26 × 16 = 184 \(m^{2}\). Outside path: 34 × 24 − 600 = 216 \(m^{2}\).</li>
+<li>Total = <strong>400 \(m^{2}\)</strong></li>
 </ul>
 <h3 id="q19.-circumference-minus-diameter-30-cm.-find-the-radius.">Q19. Circumference minus diameter = 30 cm. Find the radius.</h3>
 <ul>
-<li>2πr − 2r = 30 → 2r(22/7 − 1) = 30 → 2r × 15/7 = 30 → <strong>r = 7 cm</strong></li>
+<li>2πr − 2r = 30 → 2r(\(\dfrac{22}{7}\) − 1) = 30 → 2r × \(\dfrac{15}{7}\) = 30 → <strong>r = 7 cm</strong></li>
 </ul>
 <h3 id="q20.-a-path-3-m-wide-runs-outside-a-circular-park-of-radius-9-m.-find-the-path-area.">Q20. A path 3 m wide runs outside a circular park of radius 9 m. Find the path area.</h3>
 <ul>
-<li>π(12² − 9²) = (22/7) × 63 = <strong>198 m²</strong></li>
+<li>π(\(12^{2}\) − \(9^{2}\)) = (\(\dfrac{22}{7}\)) × 63 = <strong>198 \(m^{2}\)</strong></li>
 </ul>
 <h3 id="q21.-a-road-2-m-wide-runs-inside-a-circular-park-of-radius-15-m.-find-the-road-area.">Q21. A road 2 m wide runs inside a circular park of radius 15 m. Find the road area.</h3>
 <ul>
-<li>π(15² − 13²) = (22/7) × 56 = <strong>176 m²</strong></li>
+<li>π(\(15^{2}\) − \(13^{2}\)) = (\(\dfrac{22}{7}\)) × 56 = <strong>176 \(m^{2}\)</strong></li>
 </ul>
 <h3 id="q22.-a-sector-of-60-is-removed-from-a-circular-cardboard-of-radius-1.47-m.-find-the-area-remaining.">Q22. A sector of 60° is removed from a circular cardboard of radius 1.47 m. Find the area remaining.</h3>
 <ul>
-<li><p>Full circle = (22/7) × 1.47² = 6.7914 m²</p></li>
-<li><p>Removed sector = 60/360 of that = 1.1319 m²</p></li>
-<li><p><strong>Remaining = 300/360 × 6.7914 = 5.6595 m²</strong></p>
+<li><p>Full circle = (\(\dfrac{22}{7}\)) × \(1.47^{2}\) = 6.7914 \(m^{2}\)</p></li>
+<li><p>Removed sector = \(\dfrac{60}{360}\) of that = 1.1319 \(m^{2}\)</p></li>
+<li><p><strong>Remaining = \(\dfrac{300}{360}\) × 6.7914 = 5.6595 \(m^{2}\)</strong></p>
 <blockquote>
-<p><strong>Note:</strong> the NIOS key prints 1.1319 m², but that is the area of the piece <em>removed</em>. The question asks for the area <em>remaining</em>, which is <strong>5.6595 m²</strong>.</p>
+<p><strong>Note:</strong> the NIOS key prints 1.1319 \(m^{2}\), but that is the area of the piece <em>removed</em>. The question asks for the area <em>remaining</em>, which is <strong>5.6595 \(m^{2}\)</strong>.</p>
 </blockquote></li>
 </ul>
 <h3 id="q23.-a-square-field-has-side-360-m.-find-its-area-in-hectares.">Q23. A square field has side 360 m. Find its area in hectares.</h3>
 <ul>
-<li>360² = 129600 m². 1 hectare = 10000 m², so the area is <strong>12.96 hectares</strong>.</li>
+<li>\(360^{2}\) = 129600 \(m^{2}\). 1 hectare = 10000 \(m^{2}\), so the area is <strong>12.96 hectares</strong>.</li>
 </ul>
 <h3 id="q24.-a-triangular-field-has-area-2.5-hectares-and-one-side-250-m.-find-the-corresponding-altitude.">Q24. A triangular field has area 2.5 hectares and one side 250 m. Find the corresponding altitude.</h3>
 <ul>
-<li>2.5 ha = 25000 m² → altitude = 2 × 25000/250 = <strong>200 m</strong></li>
+<li>2.5 ha = 25000 \(m^{2}\) → altitude = 2 × \(\dfrac{25000}{250}\) = <strong>200 m</strong></li>
 </ul>
 <h3 id="q25.-a-trapezium-has-parallel-sides-11-m-and-25-m-and-other-sides-15-m-and-13-m.-find-the-cost-of-watering-at-5-paise-per-500-cm².">Q25. A trapezium has parallel sides 11 m and 25 m and other sides 15 m and 13 m. Find the cost of watering at 5 paise per 500 cm².</h3>
 <ul>
-<li>The triangle formed has sides 14, 15 and 13. s = 21 → area = 84 → height = 2 × 84/14 = 12 m</li>
-<li>Area = ½(11 + 25) × 12 = 216 m² = 2,160,000 cm²</li>
-<li>Cost = (2160000/500) × 5 paise = 21600 paise = <strong>₹216</strong></li>
+<li>The triangle formed has sides 14, 15 and 13. s = 21 → area = 84 → height = 2 × \(\dfrac{84}{14}\) = 12 m</li>
+<li>Area = ½(11 + 25) × 12 = 216 \(m^{2}\) = 2,160,000 cm²</li>
+<li>Cost = (\(\dfrac{2160000}{500}\)) × 5 paise = 21600 paise = <strong>₹216</strong></li>
 </ul>
 <h3 id="q26.-a-1.5-cm-square-is-removed-from-a-disc-of-diameter-8-cm-π-3.14.-find-the-area-left.">Q26. A 1.5 cm square is removed from a disc of diameter 8 cm (π = 3.14). Find the area left.</h3>
 <ul>
-<li>3.14 × 4² − 1.5² = 50.24 − 2.25 = <strong>47.99 cm²</strong></li>
+<li>3.14 × \(4^{2}\) − \(1.5^{2}\) = 50.24 − 2.25 = <strong>47.99 cm²</strong></li>
 </ul>
 <h3 id="q27.-area-of-fig.-20.16-π-3.14.">Q27. Area of Fig. 20.16 (π = 3.14).</h3>
 <p>The figure has three parts: - A rectangle 6 × 1.5 = 9 - A trapezium with sides 6 and 4 and height 1.5 = 7.5 - A semicircle of radius 2 = ½ × 3.14 × 4 = 6.28 - <strong>Total = 22.78 cm²</strong></p>
-<h3 id="q28.-a-circular-field-costs-316800-at-700-per-m².-find-its-perimeter.">Q28. A circular field costs ₹3,16,800 at ₹700 per m². Find its perimeter.</h3>
+<h3 id="q28.-a-circular-field-costs-316800-at-700-per-m².-find-its-perimeter.">Q28. A circular field costs ₹3,16,800 at ₹700 per \(m^{2}\). Find its perimeter.</h3>
 <ul>
-<li>Area = 316800/700 = 3168/7 m² → πr² = 3168/7 → r² = 144 → r = 12 m</li>
-<li>Perimeter = 2 × (22/7) × 12 = 528/7 = <strong>75 3/7 m</strong></li>
+<li>Area = \(\dfrac{316800}{700}\) = \(\dfrac{3168}{7}\) \(m^{2}\) → π\(r^{2}\) = \(\dfrac{3168}{7}\) → \(r^{2}\) = 144 → r = 12 m</li>
+<li>Perimeter = 2 × (\(\dfrac{22}{7}\)) × 12 = \(\dfrac{528}{7}\) = <strong>75 \(\dfrac{3}{7}\) m</strong></li>
 </ul>
 <h3 id="q29.-a-horse-is-tied-at-a-corner-of-a-12-m-square-field-with-a-3.5-m-rope.-find-the-grazing-area.">Q29. A horse is tied at a corner of a 12 m square field with a 3.5 m rope. Find the grazing area.</h3>
 <ul>
-<li>The horse can graze a quarter circle of radius 3.5 m: ¼ × (22/7) × 3.5² = <strong>77/8 m²</strong> (9.625 m²)</li>
+<li>The horse can graze a quarter circle of radius 3.5 m: ¼ × (\(\dfrac{22}{7}\)) × \(3.5^{2}\) = <strong>\(\dfrac{77}{8}\) \(m^{2}\)</strong> (9.625 \(m^{2}\))</li>
 </ul>
 <h3 id="q30.-find-the-area-of-a-quadrant-of-a-circle-with-circumference-44-cm.">Q30. Find the area of a quadrant of a circle with circumference 44 cm.</h3>
 <ul>
-<li>2πr = 44 → r = 7 cm → ¼ × (22/7) × 49 = <strong>77/2 cm²</strong> (38.5 cm²)</li>
+<li>2πr = 44 → r = 7 cm → ¼ × (\(\dfrac{22}{7}\)) × 49 = <strong>\(\dfrac{77}{2}\) cm²</strong> (38.5 cm²)</li>
 </ul>
 <h3 id="q31.-oaqb-is-a-quadrant-of-radius-7-cm-and-apb-is-a-semicircle-on-ab.-find-the-shaded-area.">Q31. OAQB is a quadrant of radius 7 cm, and APB is a semicircle on AB. Find the shaded area.</h3>
 <ul>
-<li>AB = 7√2, so the semicircle’s radius² = 49/2.</li>
-<li>Semicircle area = ½ × (22/7) × 49/2 = 77/2</li>
-<li>The part of the quadrant beyond chord AB (the segment) = quadrant − ΔOAB = 77/2 − 49/2 = 14</li>
-<li>Shaded = 77/2 − 14 = <strong>49/2 cm²</strong> (24.5 cm²)</li>
+<li>AB = \(7\sqrt{2}\), so the semicircle’s radius² = \(\dfrac{49}{2}\).</li>
+<li>Semicircle area = ½ × (\(\dfrac{22}{7}\)) × \(\dfrac{49}{2}\) = \(\dfrac{77}{2}\)</li>
+<li>The part of the quadrant beyond chord AB (the segment) = quadrant − ΔOAB = \(\dfrac{77}{2}\) − \(\dfrac{49}{2}\) = 14</li>
+<li>Shaded = \(\dfrac{77}{2}\) − 14 = <strong>\(\dfrac{49}{2}\) cm²</strong> (24.5 cm²)</li>
 </ul>
 <h3 id="q32.-concentric-circles-of-radii-7-cm-and-14-cm-with-aob-45.-find-the-shaded-area-abcd.">Q32. Concentric circles of radii 7 cm and 14 cm, with ∠AOB = 45°. Find the shaded area ABCD.</h3>
 <ul>
-<li>(45/360) × (22/7) × (14² − 7²) = (1/8) × (22/7) × 147 = <strong>231/4 cm²</strong> (57.75 cm²)</li>
+<li>(\(\dfrac{45}{360}\)) × (\(\dfrac{22}{7}\)) × (\(14^{2}\) − \(7^{2}\)) = (\(\dfrac{1}{8}\)) × (\(\dfrac{22}{7}\)) × 147 = <strong>\(\dfrac{231}{4}\) cm²</strong> (57.75 cm²)</li>
 </ul>
 <h3 id="q33.-four-circles-of-radius-7-cm-touch-each-other-with-centres-a-b-c-d.-find-the-shaded-area.">Q33. Four circles of radius 7 cm touch each other, with centres A, B, C, D. Find the shaded area.</h3>
 <ul>
-<li>ABCD is a square of side 14 cm (area 196). The four quarter circles at its corners together make one full circle: (22/7) × 49 = 154.</li>
+<li>ABCD is a square of side 14 cm (area 196). The four quarter circles at its corners together make one full circle: (\(\dfrac{22}{7}\)) × 49 = 154.</li>
 <li>Shaded = 196 − 154 = <strong>42 cm²</strong></li>
 </ul>
 <h3 id="q34.-a-flower-bed-fig.-20.20-has-semicircular-ends-with-diameters-14-28-14-and-28-cm.-find-its-area.">Q34. A flower bed (Fig. 20.20) has semicircular ends with diameters 14, 28, 14 and 28 cm. Find its area.</h3>
 <ul>
 <li>The middle is a 28 × 14 rectangle = 392</li>
-<li>Two semicircles of radius 7 = (22/7) × 49 = 154. Two semicircles of radius 14 = (22/7) × 196 = 616.</li>
+<li>Two semicircles of radius 7 = (\(\dfrac{22}{7}\)) × 49 = 154. Two semicircles of radius 14 = (\(\dfrac{22}{7}\)) × 196 = 616.</li>
 <li>Total = 392 + 154 + 616 = <strong>1162 cm²</strong></li>
 </ul>
 <h3 id="q35.-two-semicircles-are-drawn-inside-a-square-of-side-14-cm-fig.-20.21.-find-the-shaded-and-unshaded-areas.">Q35. Two semicircles are drawn inside a square of side 14 cm (Fig. 20.21). Find the shaded and unshaded areas.</h3>
@@ -1023,22 +1023,22 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <li>The perimeter of a square of side a is 4a. <strong>(B)</strong></li>
 </ol></li>
 <li><ol start="37" type="1">
-<li>15² + 20² = 25², so it is right-angled. Area = ½ × 15 × 20 = 150 cm². <strong>(B)</strong></li>
+<li>\(15^{2}\) + \(20^{2}\) = \(25^{2}\), so it is right-angled. Area = ½ × 15 × 20 = 150 cm². <strong>(B)</strong></li>
 </ol></li>
 <li><ol start="38" type="1">
-<li>Height = √(5² − 4²) = 3 cm. <strong>(C)</strong></li>
+<li>Height = \(\sqrt{5^{2} − 4^{2}}\) = 3 cm. <strong>(C)</strong></li>
 </ol></li>
 <li><ol start="39" type="1">
-<li>Altitude = (√3/2)a. <strong>(C)</strong></li>
+<li>Altitude = (√\(\dfrac{3}{2}\))a. <strong>(C)</strong></li>
 </ol></li>
 <li><ol start="40" type="1">
 <li>15 × 5 = 75 cm². <strong>(A)</strong></li>
 </ol></li>
 <li><ol start="41" type="1">
-<li>d₂ = 2 × 156/13 = 24 cm. <strong>(B)</strong></li>
+<li>\(d_{2}\) = 2 × \(\dfrac{156}{13}\) = 24 cm. <strong>(B)</strong></li>
 </ol></li>
 <li><ol start="42" type="1">
-<li>h = 2 × 180/(28 + 12) = 9 cm. <strong>(A)</strong></li>
+<li>h = 2 × \(\dfrac{180}{28 + 12}\) = 9 cm. <strong>(A)</strong></li>
 </ol></li>
 </ul>
 <h3 id="q43.-true-or-false">Q43. True or false?</h3>
@@ -1047,16 +1047,16 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <li><strong>False.</strong> The perimeter is 2(l + b), not l + b.</li>
 </ol></li>
 <li><ol start="2" type="i">
-<li><strong>True.</strong> The area of a circle is πr².</li>
+<li><strong>True.</strong> The area of a circle is π\(r^{2}\).</li>
 </ol></li>
 <li><ol start="3" type="i">
-<li><strong>False.</strong> The shaded ring is πr₂² − πr₁², where r₂ (the outer radius) is the larger one.</li>
+<li><strong>False.</strong> The shaded ring is π\(r_{2}^{2}\) − π\(r_{1}^{2}\), where \(r_{2}\) (the outer radius) is the larger one.</li>
 </ol></li>
 <li><ol start="4" type="i">
 <li><strong>False.</strong> In Heron’s formula, s is the <em>semi</em>-perimeter, not the perimeter.</li>
 </ol></li>
 <li><ol start="22" type="a">
-<li><strong>True.</strong> (60/360)πr² = πr²/6</li>
+<li><strong>True.</strong> (\(\dfrac{60}{360}\))π\(r^{2}\) = π\(r^{2}\)/6</li>
 </ol></li>
 <li><ol start="6" type="i">
 <li><strong>False.</strong> The perimeter is the two radii plus the arc: 10 + 10π/3 cm, not 5 + 10π/3.</li>
@@ -1071,7 +1071,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <li>Area of a trapezium = ½ × (sum of its <strong>parallel sides</strong>) × distance between <strong>them</strong></li>
 </ol></li>
 <li><ol start="3" type="i">
-<li>(100 × 4²) : (50 × 8²) = 1600 : 3200 = <strong>1 : 2</strong></li>
+<li>(100 × \(4^{2}\)) : (50 × \(8^{2}\)) = 1600 : 3200 = <strong>1 : 2</strong></li>
 </ol></li>
 <li><ol start="4" type="i">
 <li>Arc lengths: (75 × 10) : (150 × 5) = <strong>1 : 1</strong></li>
@@ -1097,8 +1097,8 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <p><strong>Q2. Find area using Heron’s formula: sides 5cm, 12cm, 13cm.</strong></p>
 <p><strong>Solution:</strong></p>
 <blockquote>
-<p>s=(5+12+13)/2=15. s−5=10; s−12=3; s−13=2</p>
-<p>Area=√(15×10×3×2)=√900=30 cm²</p>
+<p>s=\(\dfrac{5+12+13}{2}\)=15. s−5=10; s−12=3; s−13=2</p>
+<p>Area=\(\sqrt{15\times 10\times 3\times 2}\)=\(\sqrt{900}\)=30 cm²</p>
 <p>Verify: 5-12-13 is right triangle! Area=½×5×12=30 cm² ✔</p>
 </blockquote>
 <table>
@@ -1112,20 +1112,20 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 </tbody>
 </table>
 <p><strong>Q3. Equilateral triangle with perimeter 36cm. Find area.</strong></p>
-<p><strong>Solution: Side=12cm. Area=(√3/4)×144=36√3≈62.35 cm²</strong></p>
+<p><strong>Solution: Side=12cm. Area=(√\(\dfrac{3}{4}\))×144=\(36\sqrt{3}\)≈62.35 cm²</strong></p>
 <table>
 <colgroup>
 <col style="width: 100%" />
 </colgroup>
 <tbody>
 <tr class="odd">
-<td><strong>✓ Answer: 36√3 cm² ≈ 62.35 cm²</strong></td>
+<td><strong>✓ Answer: \(36\sqrt{3}\) cm² ≈ 62.35 cm²</strong></td>
 </tr>
 </tbody>
 </table>
 <p><strong>Check Your Progress 15.2 — Circles and Sectors</strong></p>
-<p><strong>Q1. Circle: diameter=14cm. Find area and circumference. (π=22/7)</strong></p>
-<p><strong>Solution: r=7. Area=π×49=(22/7)×49=154 cm². C=2πr=44 cm</strong></p>
+<p><strong>Q1. Circle: diameter=14cm. Find area and circumference. (π=\(\dfrac{22}{7}\))</strong></p>
+<p><strong>Solution: r=7. Area=π×49=(\(\dfrac{22}{7}\))×49=154 cm². C=2πr=44 cm</strong></p>
 <table>
 <colgroup>
 <col style="width: 100%" />
@@ -1139,8 +1139,8 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <p><strong>Q2. Sector: r=10cm, θ=72°. Find area and arc length. (π=3.14)</strong></p>
 <p><strong>Solution:</strong></p>
 <blockquote>
-<p>Area=(72/360)×3.14×100=(1/5)×314=62.8 cm²</p>
-<p>Arc=(72/360)×2×3.14×10=(1/5)×62.8=12.56 cm</p>
+<p>Area=(\(\dfrac{72}{360}\))×3.14×100=(\(\dfrac{1}{5}\))×314=62.8 cm²</p>
+<p>Arc=(\(\dfrac{72}{360}\))×2×3.14×10=(\(\dfrac{1}{5}\))×62.8=12.56 cm</p>
 </blockquote>
 <table>
 <colgroup>
@@ -1174,7 +1174,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <td><strong>Instructions</strong></td>
 </tr>
 <tr class="even">
-<td>Show formula, substitution, simplification. Use π=22/7 when r is multiple of 7; else 3.14.</td>
+<td>Show formula, substitution, simplification. Use π=\(\dfrac{22}{7}\) when r is multiple of 7; else 3.14.</td>
 </tr>
 </tbody>
 </table>
@@ -1202,7 +1202,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 </tr>
 </tbody>
 </table>
-<div class="pq" data-ans="s=28. s−7=21; s−24=4; s−25=3. Area=√(28×21×4×3)=√7056=84 cm². (Right triangle: 7²+24²=49+576=625=25² ✔)"><textarea placeholder="Write your final answer here"></textarea><button class="psub">Submit</button><div class="pres"></div><div class="pans" hidden><b>Answer:</b> s=28. s−7=21; s−24=4; s−25=3. Area=√(28×21×4×3)=√7056=84 cm². (Right triangle: 7²+24²=49+576=625=25² ✔)</div></div>
+<div class="pq" data-ans="s=28. s−7=21; s−24=4; s−25=3. Area=√(28×21×4×3)=√7056=84 cm². (Right triangle: 7²+24²=49+576=625=25² ✔)"><textarea placeholder="Write your final answer here"></textarea><button class="psub">Submit</button><div class="pres"></div><div class="pans" hidden><b>Answer:</b> s=28. s−7=21; s−24=4; s−25=3. Area=\(\sqrt{28\times 21\times 4\times 3}\)=\(\sqrt{7056}\)=84 cm². (Right triangle: \(7^{2}\)+\(24^{2}\)=49+576=625=\(25^{2}\) ✔)</div></div>
 <table>
 <colgroup>
 <col style="width: 100%" />
@@ -1214,7 +1214,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 </tr>
 </tbody>
 </table>
-<div class="pq" data-ans="Height=5√3≈8.66cm. Area=(√3/4)×100=25√3≈43.3 cm²"><textarea placeholder="Write your final answer here"></textarea><button class="psub">Submit</button><div class="pres"></div><div class="pans" hidden><b>Answer:</b> Height=5√3≈8.66cm. Area=(√3/4)×100=25√3≈43.3 cm²</div></div>
+<div class="pq" data-ans="Height=5√3≈8.66cm. Area=(√3/4)×100=25√3≈43.3 cm²"><textarea placeholder="Write your final answer here"></textarea><button class="psub">Submit</button><div class="pres"></div><div class="pans" hidden><b>Answer:</b> Height=\(5\sqrt{3}\)≈8.66cm. Area=(√\(\dfrac{3}{4}\))×100=\(25\sqrt{3}\)≈43.3 cm²</div></div>
 <table>
 <colgroup>
 <col style="width: 100%" />
@@ -1226,7 +1226,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 </tr>
 </tbody>
 </table>
-<div class="pq" data-ans="s=36. s−18=18; s−24=12; s−30=6. Area=√(36×18×12×6)=√46656=216 cm². Verify: 18²+24²=324+576=900=30² ✔ Right triangle. Area=½×18×24=216 ✔"><textarea placeholder="Write your final answer here"></textarea><button class="psub">Submit</button><div class="pres"></div><div class="pans" hidden><b>Answer:</b> s=36. s−18=18; s−24=12; s−30=6. Area=√(36×18×12×6)=√46656=216 cm². Verify: 18²+24²=324+576=900=30² ✔ Right triangle. Area=½×18×24=216 ✔</div></div>
+<div class="pq" data-ans="s=36. s−18=18; s−24=12; s−30=6. Area=√(36×18×12×6)=√46656=216 cm². Verify: 18²+24²=324+576=900=30² ✔ Right triangle. Area=½×18×24=216 ✔"><textarea placeholder="Write your final answer here"></textarea><button class="psub">Submit</button><div class="pres"></div><div class="pans" hidden><b>Answer:</b> s=36. s−18=18; s−24=12; s−30=6. Area=\(\sqrt{36\times 18\times 12\times 6}\)=\(\sqrt{46656}\)=216 cm². Verify: \(18^{2}\)+\(24^{2}\)=324+576=900=\(30^{2}\) ✔ Right triangle. Area=½×18×24=216 ✔</div></div>
 <p><strong>B. Circle Calculations</strong></p>
 <table>
 <colgroup>
@@ -1235,11 +1235,11 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <tbody>
 <tr class="odd">
 <td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
-<p>Q5. r=21cm. Find area and circumference. (π=22/7)</p></td>
+<p>Q5. r=21cm. Find area and circumference. (π=\(\dfrac{22}{7}\))</p></td>
 </tr>
 </tbody>
 </table>
-<div class="pq" data-ans="Area=(22/7)×441=1386 cm². C=2×(22/7)×21=132 cm."><textarea placeholder="Write your final answer here"></textarea><button class="psub">Submit</button><div class="pres"></div><div class="pans" hidden><b>Answer:</b> Area=(22/7)×441=1386 cm². C=2×(22/7)×21=132 cm.</div></div>
+<div class="pq" data-ans="Area=(22/7)×441=1386 cm². C=2×(22/7)×21=132 cm."><textarea placeholder="Write your final answer here"></textarea><button class="psub">Submit</button><div class="pres"></div><div class="pans" hidden><b>Answer:</b> Area=(\(\dfrac{22}{7}\))×441=1386 cm². C=2×(\(\dfrac{22}{7}\))×21=132 cm.</div></div>
 <table>
 <colgroup>
 <col style="width: 100%" />
@@ -1247,11 +1247,11 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <tbody>
 <tr class="odd">
 <td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
-<p>Q6. Circumference=44m. Find radius and area. (π=22/7)</p></td>
+<p>Q6. Circumference=44m. Find radius and area. (π=\(\dfrac{22}{7}\))</p></td>
 </tr>
 </tbody>
 </table>
-<div class="pq" data-ans="2(22/7)r=44 ⇒ r=7m. Area=π×49=154 m²."><textarea placeholder="Write your final answer here"></textarea><button class="psub">Submit</button><div class="pres"></div><div class="pans" hidden><b>Answer:</b> 2(22/7)r=44 ⇒ r=7m. Area=π×49=154 m².</div></div>
+<div class="pq" data-ans="2(22/7)r=44 ⇒ r=7m. Area=π×49=154 m²."><textarea placeholder="Write your final answer here"></textarea><button class="psub">Submit</button><div class="pres"></div><div class="pans" hidden><b>Answer:</b> 2(\(\dfrac{22}{7}\))r=44 ⇒ r=7m. Area=π×49=154 \(m^{2}\).</div></div>
 <table>
 <colgroup>
 <col style="width: 100%" />
@@ -1263,7 +1263,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 </tr>
 </tbody>
 </table>
-<div class="pq" data-ans="C=π×70=(22/7)×70=220cm=2.2m. Rotations=1100/2.2=500."><textarea placeholder="Write your final answer here"></textarea><button class="psub">Submit</button><div class="pres"></div><div class="pans" hidden><b>Answer:</b> C=π×70=(22/7)×70=220cm=2.2m. Rotations=1100/2.2=500.</div></div>
+<div class="pq" data-ans="C=π×70=(22/7)×70=220cm=2.2m. Rotations=1100/2.2=500."><textarea placeholder="Write your final answer here"></textarea><button class="psub">Submit</button><div class="pres"></div><div class="pans" hidden><b>Answer:</b> C=π×70=(\(\dfrac{22}{7}\))×70=220cm=2.2m. Rotations=\(\dfrac{1100}{2.2}\)=500.</div></div>
 <p><strong>C. Sector and Arc</strong></p>
 <table>
 <colgroup>
@@ -1272,11 +1272,11 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <tbody>
 <tr class="odd">
 <td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
-<p>Q8. Sector: r=14cm, θ=90°. Area and arc. (π=22/7)</p></td>
+<p>Q8. Sector: r=14cm, θ=90°. Area and arc. (π=\(\dfrac{22}{7}\))</p></td>
 </tr>
 </tbody>
 </table>
-<div class="pq" data-ans="Area=(1/4)×(22/7)×196=154 cm². Arc=(1/4)×2×(22/7)×14=22 cm."><textarea placeholder="Write your final answer here"></textarea><button class="psub">Submit</button><div class="pres"></div><div class="pans" hidden><b>Answer:</b> Area=(1/4)×(22/7)×196=154 cm². Arc=(1/4)×2×(22/7)×14=22 cm.</div></div>
+<div class="pq" data-ans="Area=(1/4)×(22/7)×196=154 cm². Arc=(1/4)×2×(22/7)×14=22 cm."><textarea placeholder="Write your final answer here"></textarea><button class="psub">Submit</button><div class="pres"></div><div class="pans" hidden><b>Answer:</b> Area=(\(\dfrac{1}{4}\))×(\(\dfrac{22}{7}\))×196=154 cm². Arc=(\(\dfrac{1}{4}\))×2×(\(\dfrac{22}{7}\))×14=22 cm.</div></div>
 <table>
 <colgroup>
 <col style="width: 100%" />
@@ -1284,11 +1284,11 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <tbody>
 <tr class="odd">
 <td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
-<p>Q9. Arc length=22cm, r=21cm. Find θ and sector area. (π=22/7)</p></td>
+<p>Q9. Arc length=22cm, r=21cm. Find θ and sector area. (π=\(\dfrac{22}{7}\))</p></td>
 </tr>
 </tbody>
 </table>
-<div class="pq" data-ans="22=(θ/360)×2×(22/7)×21 ⇒ 22=(θ/360)×132 ⇒ θ=60°. Area=(60/360)×(22/7)×441=231 cm²."><textarea placeholder="Write your final answer here"></textarea><button class="psub">Submit</button><div class="pres"></div><div class="pans" hidden><b>Answer:</b> 22=(θ/360)×2×(22/7)×21 ⇒ 22=(θ/360)×132 ⇒ θ=60°. Area=(60/360)×(22/7)×441=231 cm².</div></div>
+<div class="pq" data-ans="22=(θ/360)×2×(22/7)×21 ⇒ 22=(θ/360)×132 ⇒ θ=60°. Area=(60/360)×(22/7)×441=231 cm²."><textarea placeholder="Write your final answer here"></textarea><button class="psub">Submit</button><div class="pres"></div><div class="pans" hidden><b>Answer:</b> 22=(\(\dfrac{\theta }{360}\))×2×(\(\dfrac{22}{7}\))×21 ⇒ 22=(\(\dfrac{\theta }{360}\))×132 ⇒ θ=60°. Area=(\(\dfrac{60}{360}\))×(\(\dfrac{22}{7}\))×441=231 cm².</div></div>
 <p><strong>D. Ring and Segment</strong></p>
 <table>
 <colgroup>
@@ -1313,7 +1313,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 </tr>
 </tbody>
 </table>
-<div class="pq" data-ans="Sector area=(60/360)×3.14×100=52.33 cm². Triangle area=½×r²×sin60°=½×100×(√3/2)=25√3≈43.3 cm². Segment=52.33−43.3=9.03 cm²."><textarea placeholder="Write your final answer here"></textarea><button class="psub">Submit</button><div class="pres"></div><div class="pans" hidden><b>Answer:</b> Sector area=(60/360)×3.14×100=52.33 cm². Triangle area=½×r²×sin60°=½×100×(√3/2)=25√3≈43.3 cm². Segment=52.33−43.3=9.03 cm².</div></div>
+<div class="pq" data-ans="Sector area=(60/360)×3.14×100=52.33 cm². Triangle area=½×r²×sin60°=½×100×(√3/2)=25√3≈43.3 cm². Segment=52.33−43.3=9.03 cm²."><textarea placeholder="Write your final answer here"></textarea><button class="psub">Submit</button><div class="pres"></div><div class="pans" hidden><b>Answer:</b> Sector area=(\(\dfrac{60}{360}\))×3.14×100=52.33 cm². Triangle area=½×\(r^{2}\)×sin60°=½×100×(√\(\dfrac{3}{2}\))=\(25\sqrt{3}\)≈43.3 cm². Segment=52.33−43.3=9.03 cm².</div></div>
 <p><strong>E. Mixed and Word Problems</strong></p>
 <table>
 <colgroup>
@@ -1322,11 +1322,11 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <tbody>
 <tr class="odd">
 <td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
-<p>Q12. A park consists of a rectangle 40m×30m with a semicircle on one shorter end. Find total area. (π=22/7)</p></td>
+<p>Q12. A park consists of a rectangle 40m×30m with a semicircle on one shorter end. Find total area. (π=\(\dfrac{22}{7}\))</p></td>
 </tr>
 </tbody>
 </table>
-<div class="pq" data-ans="Rectangle=40×30=1200 m². Semicircle r=15m: π×225/2=(22/7)×112.5=353.57 m². Total≈1553.57 m²."><textarea placeholder="Write your final answer here"></textarea><button class="psub">Submit</button><div class="pres"></div><div class="pans" hidden><b>Answer:</b> Rectangle=40×30=1200 m². Semicircle r=15m: π×225/2=(22/7)×112.5=353.57 m². Total≈1553.57 m².</div></div>
+<div class="pq" data-ans="Rectangle=40×30=1200 m². Semicircle r=15m: π×225/2=(22/7)×112.5=353.57 m². Total≈1553.57 m²."><textarea placeholder="Write your final answer here"></textarea><button class="psub">Submit</button><div class="pres"></div><div class="pans" hidden><b>Answer:</b> Rectangle=40×30=1200 \(m^{2}\). Semicircle r=15m: π×\(\dfrac{225}{2}\)=(\(\dfrac{22}{7}\))×112.5=353.57 \(m^{2}\). Total≈1553.57 \(m^{2}\).</div></div>
 <table>
 <colgroup>
 <col style="width: 100%" />
@@ -1338,7 +1338,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 </tr>
 </tbody>
 </table>
-<div class="pq" data-ans="θ=360/8=45°. Area=π×225/8=3.14×225/8=88.31 cm²."><textarea placeholder="Write your final answer here"></textarea><button class="psub">Submit</button><div class="pres"></div><div class="pans" hidden><b>Answer:</b> θ=360/8=45°. Area=π×225/8=3.14×225/8=88.31 cm².</div></div>
+<div class="pq" data-ans="θ=360/8=45°. Area=π×225/8=3.14×225/8=88.31 cm²."><textarea placeholder="Write your final answer here"></textarea><button class="psub">Submit</button><div class="pres"></div><div class="pans" hidden><b>Answer:</b> θ=\(\dfrac{360}{8}\)=45°. Area=π×\(\dfrac{225}{8}\)=3.14×\(\dfrac{225}{8}\)=88.31 cm².</div></div>
 <table>
 <colgroup>
 <col style="width: 100%" />
@@ -1346,11 +1346,11 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <tbody>
 <tr class="odd">
 <td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
-<p>Q14. Find area of quadrant of radius 7cm. (π=22/7)</p></td>
+<p>Q14. Find area of quadrant of radius 7cm. (π=\(\dfrac{22}{7}\))</p></td>
 </tr>
 </tbody>
 </table>
-<div class="pq" data-ans="Area=πr²/4=(22/7)×49/4=38.5 cm²."><textarea placeholder="Write your final answer here"></textarea><button class="psub">Submit</button><div class="pres"></div><div class="pans" hidden><b>Answer:</b> Area=πr²/4=(22/7)×49/4=38.5 cm².</div></div>
+<div class="pq" data-ans="Area=πr²/4=(22/7)×49/4=38.5 cm²."><textarea placeholder="Write your final answer here"></textarea><button class="psub">Submit</button><div class="pres"></div><div class="pans" hidden><b>Answer:</b> Area=π\(r^{2}\)/4=(\(\dfrac{22}{7}\))×\(\dfrac{49}{4}\)=38.5 cm².</div></div>
 <table>
 <colgroup>
 <col style="width: 100%" />
@@ -1362,7 +1362,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 </tr>
 </tbody>
 </table>
-<div class="pq" data-ans="Height=√(25−9)=4cm. Area=½×6×4=12 cm². Or Heron: s=8; √(8×3×3×2)=√144=12 ✔"><textarea placeholder="Write your final answer here"></textarea><button class="psub">Submit</button><div class="pres"></div><div class="pans" hidden><b>Answer:</b> Height=√(25−9)=4cm. Area=½×6×4=12 cm². Or Heron: s=8; √(8×3×3×2)=√144=12 ✔</div></div>
+<div class="pq" data-ans="Height=√(25−9)=4cm. Area=½×6×4=12 cm². Or Heron: s=8; √(8×3×3×2)=√144=12 ✔"><textarea placeholder="Write your final answer here"></textarea><button class="psub">Submit</button><div class="pres"></div><div class="pans" hidden><b>Answer:</b> Height=\(\sqrt{25−9}\)=4cm. Area=½×6×4=12 cm². Or Heron: s=8; \(\sqrt{8\times 3\times 3\times 2}\)=\(\sqrt{144}\)=12 ✔</div></div>
 <table>
 <colgroup>
 <col style="width: 100%" />
@@ -1370,18 +1370,18 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <tbody>
 <tr class="odd">
 <td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
-<p>Q16. Find number of circular tiles of radius 1cm needed to cover 1m² floor. (π=3.14)</p></td>
+<p>Q16. Find number of circular tiles of radius 1cm needed to cover \(1m^{2}\) floor. (π=3.14)</p></td>
 </tr>
 </tbody>
 </table>
-<div class="pq" data-ans="Area of each tile=3.14×1=3.14 cm². 1m²=10000cm². Tiles needed=10000/3.14≈3185 tiles. (Plus wastage for gaps.)"><textarea placeholder="Write your final answer here"></textarea><button class="psub">Submit</button><div class="pres"></div><div class="pans" hidden><b>Answer:</b> Area of each tile=3.14×1=3.14 cm². 1m²=10000cm². Tiles needed=10000/3.14≈3185 tiles. (Plus wastage for gaps.)</div></div>
+<div class="pq" data-ans="Area of each tile=3.14×1=3.14 cm². 1m²=10000cm². Tiles needed=10000/3.14≈3185 tiles. (Plus wastage for gaps.)"><textarea placeholder="Write your final answer here"></textarea><button class="psub">Submit</button><div class="pres"></div><div class="pans" hidden><b>Answer:</b> Area of each tile=3.14×1=3.14 cm². \(1m^{2}\)=10000cm². Tiles needed=\(\dfrac{10000}{3.14}\)≈3185 tiles. (Plus wastage for gaps.)</div></div>
 <h2 class="sec">Extra Solved Questions</h2>
 <p><strong>T.E. Q1. Find area of triangle with sides 9,40,41 (verify it is right-angled first).</strong></p>
 <p><strong>Solution:</strong></p>
 <blockquote>
-<p>9²+40²=81+1600=1681=41² ✔ Right-angled triangle.</p>
-<p>Area=½×9×40=180 m²</p>
-<p>Heron check: s=45; (45-9)(45-40)(45-41)=36×5×4=720; 45×720=32400=180² ✔</p>
+<p>\(9^{2}\)+\(40^{2}\)=81+1600=1681=\(41^{2}\) ✔ Right-angled triangle.</p>
+<p>Area=½×9×40=180 \(m^{2}\)</p>
+<p>Heron check: s=45; (45-9)(45-40)(45-41)=36×5×4=720; 45×720=32400=\(180^{2}\) ✔</p>
 </blockquote>
 <table>
 <colgroup>
@@ -1389,15 +1389,15 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 </colgroup>
 <tbody>
 <tr class="odd">
-<td><strong>✓ Answer: Area = 180 m²</strong></td>
+<td><strong>✓ Answer: Area = 180 \(m^{2}\)</strong></td>
 </tr>
 </tbody>
 </table>
-<p><strong>T.E. Q2. A lawn is in the form of a triangle with sides 15m, 20m, 25m. Find cost of laying grass at ₹40/m².</strong></p>
+<p><strong>T.E. Q2. A lawn is in the form of a triangle with sides 15m, 20m, 25m. Find cost of laying grass at ₹\(\dfrac{40}{m^{2}}\).</strong></p>
 <p><strong>Solution:</strong></p>
 <blockquote>
-<p>Check: 15²+20²=225+400=625=25². Right-angled triangle.</p>
-<p>Area=½×15×20=150 m²</p>
+<p>Check: \(15^{2}\)+\(20^{2}\)=225+400=625=\(25^{2}\). Right-angled triangle.</p>
+<p>Area=½×15×20=150 \(m^{2}\)</p>
 <p>Cost=150×40=₹6,000</p>
 </blockquote>
 <table>
@@ -1406,15 +1406,15 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 </colgroup>
 <tbody>
 <tr class="odd">
-<td><strong>✓ Answer: Area=150 m²; Cost=₹6,000</strong></td>
+<td><strong>✓ Answer: Area=150 \(m^{2}\); Cost=₹6,000</strong></td>
 </tr>
 </tbody>
 </table>
-<p><strong>T.E. Q3. A horse is tied to a post at corner of a square field of side 28m with a rope 14m. Find area the horse can graze. (π=22/7)</strong></p>
+<p><strong>T.E. Q3. A horse is tied to a post at corner of a square field of side 28m with a rope 14m. Find area the horse can graze. (π=\(\dfrac{22}{7}\))</strong></p>
 <p><strong>Solution:</strong></p>
 <blockquote>
 <p>The horse can swing 90° (one corner of square). Area = sector with r=14, θ=90°.</p>
-<p>Area=(90/360)×(22/7)×196=(1/4)×616=154 m²</p>
+<p>Area=(\(\dfrac{90}{360}\))×(\(\dfrac{22}{7}\))×196=(\(\dfrac{1}{4}\))×616=154 \(m^{2}\)</p>
 </blockquote>
 <table>
 <colgroup>
@@ -1422,15 +1422,15 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 </colgroup>
 <tbody>
 <tr class="odd">
-<td><strong>✓ Answer: Area the horse can graze = 154 m²</strong></td>
+<td><strong>✓ Answer: Area the horse can graze = 154 \(m^{2}\)</strong></td>
 </tr>
 </tbody>
 </table>
-<p><strong>T.E. Q4. The area of a circle is 616 cm². Find radius and circumference. (π=22/7)</strong></p>
+<p><strong>T.E. Q4. The area of a circle is 616 cm². Find radius and circumference. (π=\(\dfrac{22}{7}\))</strong></p>
 <p><strong>Solution:</strong></p>
 <blockquote>
-<p>πr²=616 ⇒ (22/7)r²=616 ⇒ r²=616×7/22=196 ⇒ r=14cm</p>
-<p>C=2πr=2×(22/7)×14=88cm</p>
+<p>π\(r^{2}\)=616 ⇒ (\(\dfrac{22}{7}\))\(r^{2}\)=616 ⇒ \(r^{2}\)=616×\(\dfrac{7}{22}\)=196 ⇒ r=14cm</p>
+<p>C=2πr=2×(\(\dfrac{22}{7}\))×14=88cm</p>
 </blockquote>
 <table>
 <colgroup>
@@ -1455,7 +1455,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <td><strong>Answer:</strong></td>
 </tr>
 <tr class="even">
-<td>For a triangle with sides a, b, c and semi-perimeter s=(a+b+c)/2: Area = √[s(s−a)(s−b)(s−c)]</td>
+<td>For a triangle with sides a, b, c and semi-perimeter s=\(\dfrac{a+b+c}{2}\): Area = √[s(s−a)(s−b)(s−c)]</td>
 </tr>
 </tbody>
 </table>
@@ -1471,12 +1471,12 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <td><strong>Solution:</strong></td>
 </tr>
 <tr class="even">
-<td>s=18; s−10=8; s−16=2. Area=√(18×8×8×2)=√2304=48 cm². Verify: h=√(100−64)=6? No: half base=8; h=√(100−64)=6cm. Area=½×16×6=48 ✔</td>
+<td>s=18; s−10=8; s−16=2. Area=\(\sqrt{18\times 8\times 8\times 2}\)=\(\sqrt{2304}\)=48 cm². Verify: h=\(\sqrt{100−64}\)=6? No: half base=8; h=\(\sqrt{100−64}\)=6cm. Area=½×16×6=48 ✔</td>
 </tr>
 </tbody>
 </table>
 <ol start="39" type="1">
-<li><p>A clock has a minute hand of 14cm. Area swept in 30 minutes? (π=22/7)</p></li>
+<li><p>A clock has a minute hand of 14cm. Area swept in 30 minutes? (π=\(\dfrac{22}{7}\))</p></li>
 </ol>
 <table>
 <colgroup>
@@ -1487,7 +1487,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <td><strong>Answer:</strong></td>
 </tr>
 <tr class="even">
-<td>30 min = 180° = half circle. Area=(1/2)πr²=(1/2)(22/7)(196)=308 cm².</td>
+<td>30 min = 180° = half circle. Area=(\(\dfrac{1}{2}\))π\(r^{2}\)=(\(\dfrac{1}{2}\))(\(\dfrac{22}{7}\))(196)=308 cm².</td>
 </tr>
 </tbody>
 </table>
@@ -1495,14 +1495,14 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <p><strong>Q1. (5 marks) A triangular park has sides 120m, 80m, and 40m... (sides must satisfy triangle inequality: 40+80=120, degenerate). Use sides 50m, 60m, 70m instead.</strong></p>
 <p><strong>Revised: sides 50m, 60m, 70m.</strong></p>
 <blockquote>
-<p>s=(50+60+70)/2=90</p>
+<p>s=\(\dfrac{50+60+70}{2}\)=90</p>
 <p>s−50=40; s−60=30; s−70=20</p>
-<p>Area=√(90×40×30×20)=√(90×24000)=√2160000=1200√…let me recalculate:</p>
+<p>Area=\(\sqrt{90\times 40\times 30\times 20}\)=\(\sqrt{90\times 24000}\)=\(\sqrt{2160000}\)=1200√…let me recalculate:</p>
 <p>90×40=3600; 3600×30=108000; 108000×20=2160000</p>
-<p>Area=√2160000=1469.4 m² (approximately)</p>
-<p>Factor: 90×40×30×20=(9×10)(8×5)(6×5)(4×5)=9×8×6×4×(5⁴)=1728×625=1080000</p>
+<p>Area=\(\sqrt{2160000}\)=1469.4 \(m^{2}\) (approximately)</p>
+<p>Factor: 90×40×30×20=(9×10)(8×5)(6×5)(4×5)=9×8×6×4×(\(5^{4}\))=1728×625=1080000</p>
 <p>Wait: 90=9×10, 40=8×5, 30=6×5, 20=4×5. Product=9×8×6×4×10×5×5×5=1728×1250=2160000</p>
-<p>√2160000=√(144×15000)=12√15000=12×√(2500×6)=12×50√6=600√6 ≈ 600×2.449 ≈ 1469.4 m²</p>
+<p>\(\sqrt{2160000}\)=\(\sqrt{144\times 15000}\)=\(12\sqrt{15000}\)=12×\(\sqrt{2500\times 6}\)=12×\(50\sqrt{6}\)=\(600\sqrt{6}\) ≈ 600×2.449 ≈ 1469.4 \(m^{2}\)</p>
 </blockquote>
 <table>
 <colgroup>
@@ -1510,20 +1510,20 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 </colgroup>
 <tbody>
 <tr class="odd">
-<td><strong>✓ Answer: Area of triangular park ≈ 1469.4 m² (exact: 600√6 m²)</strong></td>
+<td><strong>✓ Answer: Area of triangular park ≈ 1469.4 \(m^{2}\) (exact: \(600\sqrt{6}\) \(m^{2}\))</strong></td>
 </tr>
 </tbody>
 </table>
-<p><strong>Q2. (5 marks) A circular field of radius 49m has a path of 7m width inside it. Find: (a) area of path (b) area available for crops. (π=22/7)</strong></p>
+<p><strong>Q2. (5 marks) A circular field of radius 49m has a path of 7m width inside it. Find: (a) area of path (b) area available for crops. (π=\(\dfrac{22}{7}\))</strong></p>
 <p><strong>Solution:</strong></p>
 <blockquote>
 <p>Outer radius R = 49m, inner radius r = 49−7 = 42m</p>
-<p>(a) Area of path = π(R²−r²) = (22/7)(49²−42²)</p>
-<p>= (22/7)(2401−1764)</p>
-<p>= (22/7)×637</p>
-<p>= 22×91 = 2002 m²</p>
-<p>(b) Area for crops = πr² = (22/7)×42² = (22/7)×1764 = 22×252 = 5544 m²</p>
-<p>Check: 2002+5544=7546 = πR²=(22/7)×2401=22×343=7546 ✔</p>
+<p>(a) Area of path = π(\(R^{2}\)−\(r^{2}\)) = (\(\dfrac{22}{7}\))(\(49^{2}\)−\(42^{2}\))</p>
+<p>= (\(\dfrac{22}{7}\))(2401−1764)</p>
+<p>= (\(\dfrac{22}{7}\))×637</p>
+<p>= 22×91 = 2002 \(m^{2}\)</p>
+<p>(b) Area for crops = π\(r^{2}\) = (\(\dfrac{22}{7}\))×\(42^{2}\) = (\(\dfrac{22}{7}\))×1764 = 22×252 = 5544 \(m^{2}\)</p>
+<p>Check: 2002+5544=7546 = π\(R^{2}\)=(\(\dfrac{22}{7}\))×2401=22×343=7546 ✔</p>
 </blockquote>
 <table>
 <colgroup>
@@ -1531,7 +1531,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 </colgroup>
 <tbody>
 <tr class="odd">
-<td><strong>✓ Answer: Path area=2002 m²; Crop area=5544 m²</strong></td>
+<td><strong>✓ Answer: Path area=2002 \(m^{2}\); Crop area=5544 \(m^{2}\)</strong></td>
 </tr>
 </tbody>
 </table>
@@ -1547,7 +1547,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <td><p><strong>✗ WRONG</strong></p>
 <p>s = a+b+c (full perimeter)</p></td>
 <td><p><strong>✓ CORRECT</strong></p>
-<p>s = (a+b+c)/2 (HALF perimeter). The ‘s’ stands for semi-perimeter.</p>
+<p>s = \(\dfrac{a+b+c}{2}\) (HALF perimeter). The ‘s’ stands for semi-perimeter.</p>
 <p>Why: Always DIVIDE the sum of sides by 2 to get s before using Heron’s formula.</p></td>
 </tr>
 </tbody>
@@ -1561,10 +1561,10 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <tbody>
 <tr class="odd">
 <td><p><strong>✗ WRONG</strong></p>
-<p>Area = π×d²</p></td>
+<p>Area = π×\(d^{2}\)</p></td>
 <td><p><strong>✓ CORRECT</strong></p>
-<p>Area = πr². If diameter=14cm, radius=7cm; Area=π×49, NOT π×196.</p>
-<p>Why: Identify RADIUS first. If given diameter, halve it. Then substitute r (not d) into πr².</p></td>
+<p>Area = π\(r^{2}\). If diameter=14cm, radius=7cm; Area=π×49, NOT π×196.</p>
+<p>Why: Identify RADIUS first. If given diameter, halve it. Then substitute r (not d) into π\(r^{2}\).</p></td>
 </tr>
 </tbody>
 </table>
@@ -1577,14 +1577,14 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <tbody>
 <tr class="odd">
 <td><p><strong>✗ WRONG</strong></p>
-<p>Area = (θ/2π)×πr² (radians formula used for degree angle)</p></td>
+<p>Area = (θ/2π)×π\(r^{2}\) (radians formula used for degree angle)</p></td>
 <td><p><strong>✓ CORRECT</strong></p>
-<p>Area = (θ/360)×πr² when θ is in DEGREES.</p>
+<p>Area = (\(\dfrac{\theta }{360}\))×π\(r^{2}\) when θ is in DEGREES.</p>
 <p>Why: At NIOS level, angles are in degrees. Use /360. If told θ is in radians, use /2π. Always check the unit.</p></td>
 </tr>
 </tbody>
 </table>
-<p><strong>Mistake 4: Ring area = difference of radii, not difference of r²</strong></p>
+<p><strong>Mistake 4: Ring area = difference of radii, not difference of \(r^{2}\)</strong></p>
 <table>
 <colgroup>
 <col style="width: 48%" />
@@ -1595,8 +1595,8 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <td><p><strong>✗ WRONG</strong></p>
 <p>Ring area = π(R−r)</p></td>
 <td><p><strong>✓ CORRECT</strong></p>
-<p>Ring area = π(R²−r²). Must SQUARE each radius first.</p>
-<p>Why: Area = πR² − πr². Each term has r SQUARED. (R−r) alone is wrong.</p></td>
+<p>Ring area = π(\(R^{2}\)−\(r^{2}\)). Must SQUARE each radius first.</p>
+<p>Why: Area = π\(R^{2}\) − π\(r^{2}\). Each term has r SQUARED. (R−r) alone is wrong.</p></td>
 </tr>
 </tbody>
 </table>
@@ -1616,7 +1616,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 </tr>
 </tbody>
 </table>
-<p><strong>Mistake 6: Equilateral triangle area = a² (forgetting √3/4)</strong></p>
+<p><strong>Mistake 6: Equilateral triangle area = \(a^{2}\) (forgetting √\(\dfrac{3}{4}\))</strong></p>
 <table>
 <colgroup>
 <col style="width: 48%" />
@@ -1625,14 +1625,14 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <tbody>
 <tr class="odd">
 <td><p><strong>✗ WRONG</strong></p>
-<p>Equilateral triangle area = a²</p></td>
+<p>Equilateral triangle area = \(a^{2}\)</p></td>
 <td><p><strong>✓ CORRECT</strong></p>
-<p>Area = (√3/4)a². The factor √3/4 ≈ 0.433 is always needed.</p>
-<p>Why: The formula is (√3/4)a². Always write the coefficient √3/4.</p></td>
+<p>Area = (√\(\dfrac{3}{4}\))\(a^{2}\). The factor √\(\dfrac{3}{4}\) ≈ 0.433 is always needed.</p>
+<p>Why: The formula is (√\(\dfrac{3}{4}\))\(a^{2}\). Always write the coefficient √\(\dfrac{3}{4}\).</p></td>
 </tr>
 </tbody>
 </table>
-<p><strong>Mistake 7: Height of equilateral triangle = a (instead of √3a/2)</strong></p>
+<p><strong>Mistake 7: Height of equilateral triangle = a (instead of √\(\dfrac{3a}{2}\))</strong></p>
 <table>
 <colgroup>
 <col style="width: 48%" />
@@ -1643,8 +1643,8 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <td><p><strong>✗ WRONG</strong></p>
 <p>Height of equilateral triangle with side a = a</p></td>
 <td><p><strong>✓ CORRECT</strong></p>
-<p>Height = (√3/2)a ≈ 0.866a. It is LESS than the side length.</p>
-<p>Why: Draw the triangle: height splits it into two 30-60-90 right triangles. Height = a×sin60° = (√3/2)a.</p></td>
+<p>Height = (√\(\dfrac{3}{2}\))a ≈ 0.866a. It is LESS than the side length.</p>
+<p>Why: Draw the triangle: height splits it into two 30-60-90 right triangles. Height = a×sin60° = (√\(\dfrac{3}{2}\))a.</p></td>
 </tr>
 </tbody>
 </table>
@@ -1671,26 +1671,26 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <tr class="even">
 <td>Heron’s</td>
 <td>√[s(s−a)(s−b)(s−c)]</td>
-<td>s=(a+b+c)/2</td>
+<td>s=\(\dfrac{a+b+c}{2}\)</td>
 </tr>
 <tr class="odd">
 <td>Equilateral</td>
-<td>(√3/4)a²</td>
-<td>Height=(√3/2)a</td>
+<td>(√\(\dfrac{3}{4}\))\(a^{2}\)</td>
+<td>Height=(√\(\dfrac{3}{2}\))a</td>
 </tr>
 <tr class="even">
 <td>Circle</td>
-<td>πr²</td>
+<td>π\(r^{2}\)</td>
 <td>C=2πr</td>
 </tr>
 <tr class="odd">
 <td>Sector</td>
-<td>(θ/360)πr²</td>
-<td>Arc=(θ/360)2πr</td>
+<td>(\(\dfrac{\theta }{360}\))π\(r^{2}\)</td>
+<td>Arc=(\(\dfrac{\theta }{360}\))2πr</td>
 </tr>
 <tr class="even">
 <td>Ring</td>
-<td>π(R²−r²)</td>
+<td>π(\(R^{2}\)−\(r^{2}\))</td>
 <td>=π(R+r)(R−r)</td>
 </tr>
 <tr class="odd">
@@ -1709,17 +1709,17 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <td><strong>📐 FORMULA BOX</strong></td>
 </tr>
 <tr class="even">
-<td><p>TRIANGLE: ½ bh | Heron: s=(a+b+c)/2; √[s(s-a)(s-b)(s-c)] | Equilateral: (√3/4)a²</p>
-<p>CIRCLE: πr² | C=2πr | Sector: (θ/360)πr² | Arc: (θ/360)2πr | Ring: π(R²−r²)</p></td>
+<td><p>TRIANGLE: ½ bh | Heron: s=\(\dfrac{a+b+c}{2}\); √[s(s-a)(s-b)(s-c)] | Equilateral: (√\(\dfrac{3}{4}\))\(a^{2}\)</p>
+<p>CIRCLE: π\(r^{2}\) | C=2πr | Sector: (\(\dfrac{\theta }{360}\))π\(r^{2}\) | Arc: (\(\dfrac{\theta }{360}\))2πr | Ring: π(\(R^{2}\)−\(r^{2}\))</p></td>
 </tr>
 </tbody>
 </table>
 <p><strong>Fast Practice</strong></p>
 <ol start="40" type="1">
 <li><p>Triangle: b=10, h=7. Area? [35 cm²]</p></li>
-<li><p>Heron: 3-4-5. Area? [s=6; √(6×3×2×1)=6 cm²]</p></li>
-<li><p>Circle r=14. Area? [22/7×196=616 cm²]</p></li>
-<li><p>Sector r=21, θ=60°. Area? [(1/6)×(22/7)×441=231 cm²]</p></li>
+<li><p>Heron: 3-4-5. Area? [s=6; \(\sqrt{6\times 3\times 2\times 1}\)=6 cm²]</p></li>
+<li><p>Circle r=14. Area? [\(\dfrac{22}{7}\)×196=616 cm²]</p></li>
+<li><p>Sector r=21, θ=60°. Area? [(\(\dfrac{1}{6}\))×(\(\dfrac{22}{7}\))×441=231 cm²]</p></li>
 <li><p>Ring R=10,r=8. Area? [π(100−64)=36π≈113.1 cm²]</p></li>
 </ol>
 </section><section class="pane" id="p7"><h2 class="sec">Unit Test — Lesson 15</h2>
@@ -1740,8 +1740,8 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <p><strong>A1. MCQ:</strong></p>
 <ol start="45" type="1">
 <li><p>In Heron’s formula, s stands for: (A)side (B)semi-perimeter (C)sector (D)segment</p></li>
-<li><p>Area of equilateral triangle side 6cm: (A)6√3 (B)9√3 (C)12√3 (D)18√3</p></li>
-<li><p>Sector area: r=7, θ=90°, π=22/7: (A)11 (B)22 (C)38.5 (D)77</p></li>
+<li><p>Area of equilateral triangle side 6cm: (A)\(6\sqrt{3}\) (B)\(9\sqrt{3}\) (C)\(12\sqrt{3}\) (D)\(18\sqrt{3}\)</p></li>
+<li><p>Sector area: r=7, θ=90°, π=\(\dfrac{22}{7}\): (A)11 (B)22 (C)38.5 (D)77</p></li>
 <li><p>Ring: R=5, r=3. Area=: (A)8π (B)16π (C)4π (D)25π</p></li>
 <li><p>Right triangle: legs 8, 15. Area=: (A)60 (B)120 (C)34 (D)48</p></li>
 </ol>
@@ -1750,15 +1750,15 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <li><p>Area of triangle = ½ × b × ___.</p></li>
 <li><p>s = (a+b+c) / ___.</p></li>
 <li><p>Area of circle = ___.</p></li>
-<li><p>Arc length = (θ/360) × ___.</p></li>
-<li><p>Area of ring = π(___ − r²).</p></li>
+<li><p>Arc length = (\(\dfrac{\theta }{360}\)) × ___.</p></li>
+<li><p>Area of ring = π(___ − \(r^{2}\)).</p></li>
 </ol>
 <p><strong>A3. True/False:</strong></p>
 <ol start="55" type="1">
-<li><p>π=22/7 is the exact value. [T/F]</p></li>
+<li><p>π=\(\dfrac{22}{7}\) is the exact value. [T/F]</p></li>
 <li><p>Segment area = sector + triangle. [T/F]</p></li>
 <li><p>Heron’s formula needs all three sides. [T/F]</p></li>
-<li><p>Quadrant area = πr²/4. [T/F]</p></li>
+<li><p>Quadrant area = π\(r^{2}\)/4. [T/F]</p></li>
 <li><p>Ring area = π(R−r). [T/F]</p></li>
 </ol>
 <p><strong>Section B [10 Marks]</strong></p>
@@ -1787,11 +1787,11 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <tbody>
 <tr class="odd">
 <td><strong>✓</strong></td>
-<td><strong>Answer:</strong> s=16; s−10=6; s−12=4. Area=√(16×6×6×4)=√2304=48 cm².</td>
+<td><strong>Answer:</strong> s=16; s−10=6; s−12=4. Area=\(\sqrt{16\times 6\times 6\times 4}\)=\(\sqrt{2304}\)=48 cm².</td>
 </tr>
 </tbody>
 </table>
-<p><strong>B2 (2): Sector: r=14cm, θ=120°. Find area and arc length. (π=22/7)</strong></p>
+<p><strong>B2 (2): Sector: r=14cm, θ=120°. Find area and arc length. (π=\(\dfrac{22}{7}\))</strong></p>
 <table>
 <colgroup>
 <col style="width: 100%" />
@@ -1816,7 +1816,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <tbody>
 <tr class="odd">
 <td><strong>✓</strong></td>
-<td><strong>Answer:</strong> Area=(120/360)×(22/7)×196=(1/3)×616=205.33 cm². Arc=(1/3)×(22/7)×28=88/3≈29.33 cm.</td>
+<td><strong>Answer:</strong> Area=(\(\dfrac{120}{360}\))×(\(\dfrac{22}{7}\))×196=(\(\dfrac{1}{3}\))×616=205.33 cm². Arc=(\(\dfrac{1}{3}\))×(\(\dfrac{22}{7}\))×28=\(\dfrac{88}{3}\)≈29.33 cm.</td>
 </tr>
 </tbody>
 </table>
@@ -1872,11 +1872,11 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <tbody>
 <tr class="odd">
 <td><strong>✓</strong></td>
-<td><strong>Answer:</strong> Side=20cm. Area=(√3/4)×400=100√3≈173.2 cm².</td>
+<td><strong>Answer:</strong> Side=20cm. Area=(√\(\dfrac{3}{4}\))×400=\(100\sqrt{3}\)≈173.2 cm².</td>
 </tr>
 </tbody>
 </table>
-<p><strong>B5 (2): A horse tied at corner of square plot (side=20m) with rope 7m. Area grazed? (π=22/7)</strong></p>
+<p><strong>B5 (2): A horse tied at corner of square plot (side=20m) with rope 7m. Area grazed? (π=\(\dfrac{22}{7}\))</strong></p>
 <table>
 <colgroup>
 <col style="width: 100%" />
@@ -1900,7 +1900,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <tbody>
 <tr class="odd">
 <td><strong>✓</strong></td>
-<td><strong>Answer:</strong> Quadrant (90°): Area=(1/4)×(22/7)×49=38.5 m².</td>
+<td><strong>Answer:</strong> Quadrant (90°): Area=(\(\dfrac{1}{4}\))×(\(\dfrac{22}{7}\))×49=38.5 \(m^{2}\).</td>
 </tr>
 </tbody>
 </table>
@@ -1933,11 +1933,11 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <tbody>
 <tr class="odd">
 <td><strong>✓</strong></td>
-<td><strong>Answer:</strong> s=42; s−26=16; s−28=14; s−30=12. Area=√(42×16×14×12). 42×16=672; 672×14=9408; 9408×12=112896. Area=√112896=336 m².</td>
+<td><strong>Answer:</strong> s=42; s−26=16; s−28=14; s−30=12. Area=\(\sqrt{42\times 16\times 14\times 12}\). 42×16=672; 672×14=9408; 9408×12=112896. Area=\(\sqrt{112896}\)=336 \(m^{2}\).</td>
 </tr>
 </tbody>
 </table>
-<p><strong>C2 (5): Circular park, radius 35m. A path of width 7m runs inside. Find path area and cost of levelling at ₹50/m². (π=22/7)</strong></p>
+<p><strong>C2 (5): Circular park, radius 35m. A path of width 7m runs inside. Find path area and cost of levelling at ₹\(\dfrac{50}{m^{2}}\). (π=\(\dfrac{22}{7}\))</strong></p>
 <table>
 <colgroup>
 <col style="width: 100%" />
@@ -1965,11 +1965,11 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <tbody>
 <tr class="odd">
 <td><strong>✓</strong></td>
-<td><strong>Answer:</strong> R=35, r=28. Area=π(R²−r²)=(22/7)(1225−784)=(22/7)×441=22×63=1386 m². Cost=1386×50=₹69,300.</td>
+<td><strong>Answer:</strong> R=35, r=28. Area=π(\(R^{2}\)−\(r^{2}\))=(\(\dfrac{22}{7}\))(1225−784)=(\(\dfrac{22}{7}\))×441=22×63=1386 \(m^{2}\). Cost=1386×50=₹69,300.</td>
 </tr>
 </tbody>
 </table>
-<p><strong>C3 (5): A square lawn has a circular pond at centre. Square side=28m, circle r=7m. Find: (a) lawn area (b) area available for grass. (π=22/7)</strong></p>
+<p><strong>C3 (5): A square lawn has a circular pond at centre. Square side=28m, circle r=7m. Find: (a) lawn area (b) area available for grass. (π=\(\dfrac{22}{7}\))</strong></p>
 <table>
 <colgroup>
 <col style="width: 100%" />
@@ -1995,7 +1995,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <tbody>
 <tr class="odd">
 <td><strong>✓</strong></td>
-<td><strong>Answer:</strong> (a) Square area=28²=784 m². Circle area=(22/7)×49=154 m². (b) Grass area=784−154=630 m².</td>
+<td><strong>Answer:</strong> (a) Square area=\(28^{2}\)=784 \(m^{2}\). Circle area=(\(\dfrac{22}{7}\))×49=154 \(m^{2}\). (b) Grass area=784−154=630 \(m^{2}\).</td>
 </tr>
 </tbody>
 </table>
@@ -2008,9 +2008,9 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <td><strong>Section A Answers</strong></td>
 </tr>
 <tr class="even">
-<td><p>A1: B | B(9√3) | C(38.5=(1/4)(22/7)(49)) | B(16π) | A(60)</p>
-<p>A2: height | 2 | πr² | 2πr | R²</p>
-<p>A3: F | F(sector MINUS) | T | T | F(π(R²−r²))</p></td>
+<td><p>A1: B | B(\(9\sqrt{3}\)) | C(38.5=(\(\dfrac{1}{4}\))(\(\dfrac{22}{7}\))(49)) | B(16π) | A(60)</p>
+<p>A2: height | 2 | π\(r^{2}\) | 2πr | \(R^{2}\)</p>
+<p>A3: F | F(sector MINUS) | T | T | F(π(\(R^{2}\)−\(r^{2}\)))</p></td>
 </tr>
 </tbody>
 </table>
@@ -2030,19 +2030,19 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 </table>
 <p><strong>Part I — Objective [15 Marks]</strong></p>
 <ol start="60" type="1">
-<li><p>Area of equilateral triangle side 2cm: (A)√3 (B)2√3 (C)4√3 (D)3√3</p></li>
-<li><p>Circumference of circle r=14cm (π=22/7): (A)44 (B)88 (C)176 (D)22</p></li>
-<li><p>Sector: r=7, θ=60° (π=22/7). Area=: (A)154/6 (B)77/3 (C)77/6 (D)154/3</p></li>
+<li><p>Area of equilateral triangle side 2cm: (A)\(\sqrt{3}\) (B)\(2\sqrt{3}\) (C)\(4\sqrt{3}\) (D)\(3\sqrt{3}\)</p></li>
+<li><p>Circumference of circle r=14cm (π=\(\dfrac{22}{7}\)): (A)44 (B)88 (C)176 (D)22</p></li>
+<li><p>Sector: r=7, θ=60° (π=\(\dfrac{22}{7}\)). Area=: (A)\(\dfrac{154}{6}\) (B)\(\dfrac{77}{3}\) (C)\(\dfrac{77}{6}\) (D)\(\dfrac{154}{3}\)</p></li>
 <li><p>Heron’s: sides 6,8,10. Area=: (A)24 (B)30 (C)48 (D)20</p></li>
 <li><p>Ring R=6,r=4. Area=: (A)20π (B)10π (C)40π (D)100π</p></li>
 <li><p>Semi-perimeter s = (a+b+c)/___</p></li>
 <li><p>Height of equilateral triangle side 6 = ___</p></li>
-<li><p>Area of semicircle r=7 (π=22/7) = ___</p></li>
-<li><p>Arc length = (θ/360)×___</p></li>
+<li><p>Area of semicircle r=7 (π=\(\dfrac{22}{7}\)) = ___</p></li>
+<li><p>Arc length = (\(\dfrac{\theta }{360}\))×___</p></li>
 <li><p>Area of minor segment = ___ − area of triangle</p></li>
 <li><p>Heron’s formula: s means semi-perimeter. [T/F]</p></li>
 <li><p>Ring area = π(R-r)². [T/F]</p></li>
-<li><p>Equilateral triangle height = (√3/2)a. [T/F]</p></li>
+<li><p>Equilateral triangle height = (√\(\dfrac{3}{2}\))a. [T/F]</p></li>
 <li><p>Segment area = sector + triangle area. [T/F]</p></li>
 <li><p>Sector with θ=180° is a semicircle. [T/F]</p></li>
 </ol>
@@ -2071,11 +2071,11 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <tbody>
 <tr class="odd">
 <td><strong>✓</strong></td>
-<td><strong>Answer:</strong> 11²+60²=121+3600=3721=61² ✔ Right triangle. Area=½×11×60=330 cm².</td>
+<td><strong>Answer:</strong> \(11^{2}\)+\(60^{2}\)=121+3600=3721=\(61^{2}\) ✔ Right triangle. Area=½×11×60=330 cm².</td>
 </tr>
 </tbody>
 </table>
-<p><strong>Q7 (3): Find area of sector with r=21cm, θ=120°. (π=22/7)</strong></p>
+<p><strong>Q7 (3): Find area of sector with r=21cm, θ=120°. (π=\(\dfrac{22}{7}\))</strong></p>
 <table>
 <colgroup>
 <col style="width: 100%" />
@@ -2099,11 +2099,11 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <tbody>
 <tr class="odd">
 <td><strong>✓</strong></td>
-<td><strong>Answer:</strong> Area=(120/360)×(22/7)×441=(1/3)×1386=462 cm².</td>
+<td><strong>Answer:</strong> Area=(\(\dfrac{120}{360}\))×(\(\dfrac{22}{7}\))×441=(\(\dfrac{1}{3}\))×1386=462 cm².</td>
 </tr>
 </tbody>
 </table>
-<p><strong>Q8 (3): Path 3.5m wide outside circle r=14m. Area of path. (π=22/7)</strong></p>
+<p><strong>Q8 (3): Path 3.5m wide outside circle r=14m. Area of path. (π=\(\dfrac{22}{7}\))</strong></p>
 <table>
 <colgroup>
 <col style="width: 100%" />
@@ -2128,7 +2128,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <tbody>
 <tr class="odd">
 <td><strong>✓</strong></td>
-<td><strong>Answer:</strong> R=17.5,r=14. Area=(22/7)(17.5²−14²)=(22/7)(306.25−196)=(22/7)(110.25)=346.5 m².</td>
+<td><strong>Answer:</strong> R=17.5,r=14. Area=(\(\dfrac{22}{7}\))(\(17.5^{2}\)−\(14^{2}\))=(\(\dfrac{22}{7}\))(306.25−196)=(\(\dfrac{22}{7}\))(110.25)=346.5 \(m^{2}\).</td>
 </tr>
 </tbody>
 </table>
@@ -2157,11 +2157,11 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <tbody>
 <tr class="odd">
 <td><strong>✓</strong></td>
-<td><strong>Answer:</strong> s=8; (8−5)(8−5)(8−6)=3×3×2=18. Area=√(8×18)=√144=12 cm². Verify: h=√(25−9)=4; Area=½×6×4=12 ✔</td>
+<td><strong>Answer:</strong> s=8; (8−5)(8−5)(8−6)=3×3×2=18. Area=\(\sqrt{8\times 18}\)=\(\sqrt{144}\)=12 cm². Verify: h=\(\sqrt{25−9}\)=4; Area=½×6×4=12 ✔</td>
 </tr>
 </tbody>
 </table>
-<p><strong>Q10 (3): Minor segment: r=14cm, θ=60°. Find area. (π=22/7)</strong></p>
+<p><strong>Q10 (3): Minor segment: r=14cm, θ=60°. Find area. (π=\(\dfrac{22}{7}\))</strong></p>
 <table>
 <colgroup>
 <col style="width: 100%" />
@@ -2187,12 +2187,12 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <tbody>
 <tr class="odd">
 <td><strong>✓</strong></td>
-<td><strong>Answer:</strong> Sector=(60/360)×(22/7)×196=(1/6)×616=102.67 cm². Triangle=½×r²×sin60=½×196×(√3/2)=49√3≈84.87 cm². Segment=102.67−84.87≈17.8 cm².</td>
+<td><strong>Answer:</strong> Sector=(\(\dfrac{60}{360}\))×(\(\dfrac{22}{7}\))×196=(\(\dfrac{1}{6}\))×616=102.67 cm². Triangle=½×\(r^{2}\)×sin60=½×196×(√\(\dfrac{3}{2}\))=\(49\sqrt{3}\)≈84.87 cm². Segment=102.67−84.87≈17.8 cm².</td>
 </tr>
 </tbody>
 </table>
 <p><strong>Part III [20 Marks]</strong></p>
-<p><strong>Q11 (5): A park is triangular with sides 120m, 160m, 200m. Find area and cost of fencing at ₹15/m.</strong></p>
+<p><strong>Q11 (5): A park is triangular with sides 120m, 160m, 200m. Find area and cost of fencing at ₹\(\dfrac{15}{m}\).</strong></p>
 <table>
 <colgroup>
 <col style="width: 100%" />
@@ -2220,11 +2220,11 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <tbody>
 <tr class="odd">
 <td><strong>✓</strong></td>
-<td><strong>Answer:</strong> 120²+160²=14400+25600=40000=200² ✔ Right triangle. Area=½×120×160=9600 m². Perimeter=120+160+200=480m. Cost=480×15=₹7200.</td>
+<td><strong>Answer:</strong> \(120^{2}\)+\(160^{2}\)=14400+25600=40000=\(200^{2}\) ✔ Right triangle. Area=½×120×160=9600 \(m^{2}\). Perimeter=120+160+200=480m. Cost=480×15=₹7200.</td>
 </tr>
 </tbody>
 </table>
-<p><strong>Q12 (5): A sector has perimeter 68cm and radius 21cm. Find arc length, angle, and area. (π=22/7)</strong></p>
+<p><strong>Q12 (5): A sector has perimeter 68cm and radius 21cm. Find arc length, angle, and area. (π=\(\dfrac{22}{7}\))</strong></p>
 <table>
 <colgroup>
 <col style="width: 100%" />
@@ -2252,11 +2252,11 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <tbody>
 <tr class="odd">
 <td><strong>✓</strong></td>
-<td><strong>Answer:</strong> Arc=68−2×21=68−42=26cm. Arc=(θ/360)×2(22/7)×21 ⇒ 26=(θ/360)×132 ⇒ θ=360×26/132=70.9°≈71°. Area=½×arc×r=½×26×21=273 cm².</td>
+<td><strong>Answer:</strong> Arc=68−2×21=68−42=26cm. Arc=(\(\dfrac{\theta }{360}\))×2(\(\dfrac{22}{7}\))×21 ⇒ 26=(\(\dfrac{\theta }{360}\))×132 ⇒ θ=360×\(\dfrac{26}{132}\)=70.9°≈71°. Area=½×arc×r=½×26×21=273 cm².</td>
 </tr>
 </tbody>
 </table>
-<p><strong>Q13 (5): A square ABCD has a quadrant APC drawn inside (A centre, r=side). Outside the quadrant but inside the square: find the area of the remaining region. Side=14cm. (π=22/7)</strong></p>
+<p><strong>Q13 (5): A square ABCD has a quadrant APC drawn inside (A centre, r=side). Outside the quadrant but inside the square: find the area of the remaining region. Side=14cm. (π=\(\dfrac{22}{7}\))</strong></p>
 <table>
 <colgroup>
 <col style="width: 100%" />
@@ -2282,7 +2282,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <tbody>
 <tr class="odd">
 <td><strong>✓</strong></td>
-<td><strong>Answer:</strong> Square area=196 cm². Quadrant area=πr²/4=(22/7)×196/4=(22/7)×49=154 cm². Remaining=196−154=42 cm².</td>
+<td><strong>Answer:</strong> Square area=196 cm². Quadrant area=π\(r^{2}\)/4=(\(\dfrac{22}{7}\))×\(\dfrac{196}{4}\)=(\(\dfrac{22}{7}\))×49=154 cm². Remaining=196−154=42 cm².</td>
 </tr>
 </tbody>
 </table>
@@ -2316,7 +2316,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <tbody>
 <tr class="odd">
 <td><strong>✓</strong></td>
-<td><strong>Answer:</strong> Drop perp from one end of shorter parallel to longer. Trapezium ABCD: AB=25, DC=10. Drop DM⊥AB (M on AB). Then MC=? BM=AB−AM. DM²+AM²=DA²=14², DM²+CN²=BC²=13², MN=10 (=DC). BN=25−AM−10. Using AM+BN=AB−DC=15. With DM=CN=h: 14²−AM²=13²−BN² ⇒ 196−AM²=169−BN² ⇒ BN²−AM²=−27... AM+BN=15; BN−AM=−27/(AM+BN)=−27/15. 2BN=15−1.8=13.2 ⇒ BN=6.6, AM=8.4. h=√(196−70.56)=√125.44≈11.2m. Area=½(25+10)×11.2=½×35×11.2=196 m².</td>
+<td><strong>Answer:</strong> Drop perp from one end of shorter parallel to longer. Trapezium ABCD: AB=25, DC=10. Drop DM⊥AB (M on AB). Then MC=? BM=AB−AM. DM²+AM²=DA²=\(14^{2}\), DM²+CN²=BC²=\(13^{2}\), MN=10 (=DC). BN=25−AM−10. Using AM+BN=AB−DC=15. With DM=CN=h: \(14^{2}\)−AM²=\(13^{2}\)−BN² ⇒ 196−AM²=169−BN² ⇒ BN²−AM²=−27... AM+BN=15; BN−AM=−\(\dfrac{27}{AM+BN}\)=\(\dfrac{-27}{15}\). 2BN=15−1.8=13.2 ⇒ BN=6.6, AM=8.4. h=\(\sqrt{196−70.56}\)=\(\sqrt{125.44}\)≈11.2m. Area=½(25+10)×11.2=½×35×11.2=196 \(m^{2}\).</td>
 </tr>
 </tbody>
 </table>
@@ -2329,8 +2329,8 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <td><strong>Part I Answers</strong></td>
 </tr>
 <tr class="even">
-<td><p>MCQ: A(√3) | B(88) | B(77/3=(1/6)(22/7)(49)) | A(24) | A(20π)</p>
-<p>FIB: 2 | 3√3 | 77 cm² | 2πr | sector area</p>
+<td><p>MCQ: A(\(\sqrt{3}\)) | B(88) | B(\(\dfrac{77}{3}\)=(\(\dfrac{1}{6}\))(\(\dfrac{22}{7}\))(49)) | A(24) | A(20π)</p>
+<p>FIB: 2 | \(3\sqrt{3}\) | 77 cm² | 2πr | sector area</p>
 <p>T/F: T | F | T | F | T</p></td>
 </tr>
 </tbody>

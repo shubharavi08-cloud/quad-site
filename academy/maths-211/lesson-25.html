@@ -43,7 +43,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 .btn{border:0;border-radius:10px;padding:8px 14px;font:700 16px Rubik;cursor:pointer;background:var(--yellow);color:#2a1d05}
 .done{margin:26px 0;text-align:center}
 </style>
-</head>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css"><script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script><script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" onload="renderMathInElement(document.body,{delimiters:[{left:'\\(',right:'\\)',display:false}],throwOnError:false,ignoredTags:['script','style','textarea','noscript']})"></script><style>.katex{font-size:1.12em}</style></head>
 <body>
 <header class="top">
   <img src="../../../quad_logo.jpg" alt="QUAD"><a href="./">← Maths 211</a> <a href="worksheets/ws-25.html" style="margin-left:10px;background:#f2b705;color:#123;padding:3px 10px;border-radius:14px;text-decoration:none;font-weight:700">📝 Worksheet</a>
@@ -130,7 +130,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <tr class="even">
 <td><strong>Midpoint (xᵢ)</strong></td>
 <td>The middle value of a class interval</td>
-<td>Midpoint of 20–30 = (20+30)/2 = 25</td>
+<td>Midpoint of 20–30 = \(\dfrac{20+30}{2}\) = 25</td>
 </tr>
 <tr class="odd">
 <td><strong>Mean</strong></td>
@@ -242,7 +242,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 </colgroup>
 <tbody>
 <tr class="odd">
-<td><strong>l + ((n/2 − cf)/f) × h</strong></td>
+<td><strong>l + (\(\dfrac{n/2 - cf}{f}\)) × h</strong></td>
 <td>Say: Median formula for grouped data</td>
 </tr>
 </tbody>
@@ -254,7 +254,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 </colgroup>
 <tbody>
 <tr class="odd">
-<td><strong>l + (f₁ − f₀)/(2f₁ − f₀ − f₂) × h</strong></td>
+<td><strong>l + \(\dfrac{f_{1} - f_{0}}{2f_{1} - f_{0} - f_{2}}\) × h</strong></td>
 <td>Say: Mode formula for grouped data</td>
 </tr>
 </tbody>
@@ -345,28 +345,28 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 </tr>
 <tr class="even">
 <td><p>UNGROUPED DATA (n values):</p>
-<p>Mean = Σx / n = (x₁+x₂+…+xₙ) / n</p>
+<p>Mean = Σx / n = \(\dfrac{x_{1}+x_{2}+…+x_{n}}{n}\)</p>
 <p>Median:</p>
-<p>n odd: Middle value = [(n+1)/2]ᵗʰ value (after sorting)</p>
-<p>n even: Average of (n/2)ᵗʰ and (n/2+1)ᵗʰ values</p>
+<p>n odd: Middle value = [\(\dfrac{n+1}{2}\)]ᵗʰ value (after sorting)</p>
+<p>n even: Average of (\(\dfrac{n}{2}\))ᵗʰ and (\(\dfrac{n}{2}\)+1)ᵗʰ values</p>
 <p>Mode: The value that occurs most frequently.</p>
 <p>GROUPED DATA (frequency table with class intervals):</p>
 <p>Mean (midpoint method): Σ(fᵢ × xᵢ) / Σfᵢ</p>
 <p>where xᵢ = midpoint of class i</p>
 <p>Mean (step-deviation method):</p>
-<p>uᵢ = (xᵢ − A) / h (A = assumed mean, h = class width)</p>
+<p>uᵢ = \(\dfrac{xᵢ - A}{h}\) (A = assumed mean, h = class width)</p>
 <p>Mean = A + (Σfᵢuᵢ / n) × h</p>
-<p>Median: l + [(n/2 − cf) / f] × h</p>
+<p>Median: l + [\(\dfrac{n/2 - cf}{f}\)] × h</p>
 <p>l = lower limit of median class</p>
 <p>n = total frequency</p>
 <p>cf = cumulative frequency BEFORE median class</p>
 <p>f = frequency of median class</p>
 <p>h = class width</p>
-<p>Mode: l + [(f₁ − f₀) / (2f₁ − f₀ − f₂)] × h</p>
+<p>Mode: l + [\(\dfrac{f_{1} - f_{0}}{2f_{1} - f_{0} - f_{2}}\)] × h</p>
 <p>l = lower limit of modal class</p>
-<p>f₁ = frequency of modal class</p>
-<p>f₀ = frequency of class BEFORE modal class</p>
-<p>f₂ = frequency of class AFTER modal class</p>
+<p>\(f_{1}\) = frequency of modal class</p>
+<p>\(f_{0}\) = frequency of class BEFORE modal class</p>
+<p>\(f_{2}\) = frequency of class AFTER modal class</p>
 <p>h = class width</p>
 <p>EMPIRICAL RELATION: Mode ≈ 3 × Median − 2 × Mean</p></td>
 </tr>
@@ -390,7 +390,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <p>Example: 12, 15, 18, 20, 25</p>
 <p>Sum = 12+15+18+20+25 = 90</p>
 <p>n = 5</p>
-<p>Mean = 90/5 = 18</p></td>
+<p>Mean = \(\dfrac{90}{5}\) = 18</p></td>
 </tr>
 </tbody>
 </table>
@@ -443,7 +443,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 </tbody>
 </table>
 <blockquote>
-<p>Mean = Σfx / n = 540 / 20 = 27</p>
+<p>Mean = Σfx / n = \(\dfrac{540}{20}\) = 27</p>
 </blockquote>
 <p><strong>3.3 Mean of Grouped Data — Midpoint Method</strong></p>
 <table>
@@ -455,14 +455,14 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <td><strong>STEP-BY-STEP: Grouped Mean</strong></td>
 </tr>
 <tr class="even">
-<td><p>Step 1: Find midpoint xᵢ = (lower + upper)/2 for each class.</p>
+<td><p>Step 1: Find midpoint xᵢ = \(\dfrac{lower + upper}{2}\) for each class.</p>
 <p>Step 2: Compute fᵢ × xᵢ for each class.</p>
 <p>Step 3: Sum all fᵢxᵢ to get Σfx.</p>
 <p>Step 4: n = Σf (total frequency).</p>
 <p>Step 5: Mean = Σfx / n</p>
 <p>STEP-DEVIATION METHOD (reduces calculation):</p>
 <p>Choose an assumed mean A (usually the midpoint of the middle class).</p>
-<p>uᵢ = (xᵢ − A) / h</p>
+<p>uᵢ = \(\dfrac{xᵢ - A}{h}\)</p>
 <p>Mean = A + (Σfᵢuᵢ / n) × h</p></td>
 </tr>
 </tbody>
@@ -470,11 +470,11 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <p><strong>3.4 Median of Ungrouped Data</strong></p>
 <p>Sort the data first. Then:</p>
 <ul>
-<li><p>If n is ODD: Median = value at position (n+1)/2</p></li>
-<li><p>If n is EVEN: Median = average of values at positions n/2 and n/2+1</p></li>
+<li><p>If n is ODD: Median = value at position \(\dfrac{n+1}{2}\)</p></li>
+<li><p>If n is EVEN: Median = average of values at positions \(\dfrac{n}{2}\) and \(\dfrac{n}{2}\)+1</p></li>
 </ul>
 <p>Example 1 (odd): 3, 7, 8, 11, 15. n=5. Median = 3rd value = 8.</p>
-<p>Example 2 (even): 10, 14, 16, 18, 22, 24. n=6. Median = (3rd+4th)/2 = (16+18)/2 = 17.</p>
+<p>Example 2 (even): 10, 14, 16, 18, 22, 24. n=6. Median = \(\dfrac{3rd+4th}{2}\) = \(\dfrac{16+18}{2}\) = 17.</p>
 <p><strong>3.5 Median of Grouped Data</strong></p>
 <table>
 <colgroup>
@@ -485,11 +485,11 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <td><strong>FORMULA AND MEANING</strong></td>
 </tr>
 <tr class="even">
-<td><p>Median = l + [(n/2 − cf) / f] × h</p>
+<td><p>Median = l + [\(\dfrac{n/2 - cf}{f}\)] × h</p>
 <p>HOW TO FIND THE MEDIAN CLASS:</p>
-<p>Step 1: Compute n/2.</p>
+<p>Step 1: Compute \(\dfrac{n}{2}\).</p>
 <p>Step 2: Build cumulative frequency (cf) column.</p>
-<p>Step 3: Find the class whose CUMULATIVE FREQUENCY first exceeds n/2.</p>
+<p>Step 3: Find the class whose CUMULATIVE FREQUENCY first exceeds \(\dfrac{n}{2}\).</p>
 <p>That is the MEDIAN CLASS.</p>
 <p>Step 4: l = lower boundary of median class.</p>
 <p>cf = cumulative frequency of class BEFORE median class.</p>
@@ -509,12 +509,12 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <td><strong>FORMULA</strong></td>
 </tr>
 <tr class="even">
-<td><p>Mode = l + [(f₁ − f₀) / (2f₁ − f₀ − f₂)] × h</p>
+<td><p>Mode = l + [\(\dfrac{f_{1} - f_{0}}{2f_{1} - f_{0} - f_{2}}\)] × h</p>
 <p>MODAL CLASS = the class with the HIGHEST frequency.</p>
 <p>l = lower limit of modal class</p>
-<p>f₁ = frequency of modal class (the highest)</p>
-<p>f₀ = frequency of the class BEFORE modal class</p>
-<p>f₂ = frequency of the class AFTER modal class</p>
+<p>\(f_{1}\) = frequency of modal class (the highest)</p>
+<p>\(f_{0}\) = frequency of the class BEFORE modal class</p>
+<p>\(f_{2}\) = frequency of the class AFTER modal class</p>
 <p>h = class width</p></td>
 </tr>
 </tbody>
@@ -564,8 +564,8 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <p><strong>Solution:</strong></p>
 <blockquote>
 <p>Sort: 2, 3, 4, 5, 5, 7, 8, 8, 8, 9. n = 10.</p>
-<p>MEAN: Sum = 2+3+4+5+5+7+8+8+8+9 = 59. Mean = 59/10 = 5.9</p>
-<p>MEDIAN: n=10 (even). Positions 5 and 6: 5th=5, 6th=7. Median = (5+7)/2 = 6.</p>
+<p>MEAN: Sum = 2+3+4+5+5+7+8+8+8+9 = 59. Mean = \(\dfrac{59}{10}\) = 5.9</p>
+<p>MEDIAN: n=10 (even). Positions 5 and 6: 5th=5, 6th=7. Median = \(\dfrac{5+7}{2}\) = 6.</p>
 <p>MODE: 8 appears 3 times (most). Mode = 8.</p>
 <p>✔ Mean=5.9, Median=6, Mode=8</p>
 </blockquote></td>
@@ -591,7 +591,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <p>40 | 3 | 120</p>
 <p>50 | 1 | 50</p>
 <p>TOTAL | n = 20 | Σfx = 540</p>
-<p>Mean = Σfx / n = 540 / 20 = 27</p>
+<p>Mean = Σfx / n = \(\dfrac{540}{20}\) = 27</p>
 <p>✔ Mean = 27 marks</p>
 </blockquote></td>
 </tr>
@@ -616,7 +616,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <p>30–40 | 35 | 6 | 210</p>
 <p>40–50 | 45 | 5 | 225</p>
 <p>TOTAL | | 35 | 875</p>
-<p>Mean = 875/35 = 25</p>
+<p>Mean = \(\dfrac{875}{35}\) = 25</p>
 <p>✔ Mean = 25</p>
 </blockquote></td>
 </tr>
@@ -634,14 +634,14 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <td><p><strong>Problem: Find mean of the same data using step-deviation method (A = 25, h = 10).</strong></p>
 <p><strong>Solution:</strong></p>
 <blockquote>
-<p>Class | Mid x | u=(x−25)/10 | f | fu</p>
+<p>Class | Mid x | u=\(\dfrac{x-25}{10}\) | f | fu</p>
 <p>0–10 | 5 | −2 | 4 | −8</p>
 <p>10–20 | 15 | −1 | 8 | −8</p>
 <p>20–30 | 25 | 0 | 12 | 0</p>
 <p>30–40 | 35 | 1 | 6 | 6</p>
 <p>40–50 | 45 | 2 | 5 | 10</p>
 <p>TOTAL | | | 35 | 0</p>
-<p>Mean = A + (Σfu/n) × h = 25 + (0/35) × 10 = 25 + 0 = 25</p>
+<p>Mean = A + (Σfu/n) × h = 25 + (\(\dfrac{0}{35}\)) × 10 = 25 + 0 = 25</p>
 <p>✔ Mean = 25 (same as midpoint method — always!)</p>
 </blockquote></td>
 </tr>
@@ -666,11 +666,11 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <p>30–40 | 12 | 23 ← median class (cf first exceeds 17.5)</p>
 <p>40–50 | 7 | 30</p>
 <p>50–60 | 5 | 35</p>
-<p>n/2 = 35/2 = 17.5</p>
+<p>\(\dfrac{n}{2}\) = \(\dfrac{35}{2}\) = 17.5</p>
 <p>Median class: 30–40 (cf of 23 is the first to exceed 17.5)</p>
 <p>l = 30, cf = 11, f = 12, h = 10</p>
-<p>Median = 30 + [(17.5 − 11) / 12] × 10</p>
-<p>= 30 + [6.5/12] × 10</p>
+<p>Median = 30 + [\(\dfrac{17.5 - 11}{12}\)] × 10</p>
+<p>= 30 + [\(\dfrac{6.5}{12}\)] × 10</p>
 <p>= 30 + 5.42</p>
 <p>= 35.42</p>
 <p>✔ Median ≈ 35.42</p>
@@ -691,11 +691,11 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <p><strong>Solution:</strong></p>
 <blockquote>
 <p>Modal class = 30–40 (highest frequency = 12).</p>
-<p>l = 30, f₁ = 12, f₀ = 8, f₂ = 7, h = 10</p>
-<p>Mode = l + [(f₁ − f₀) / (2f₁ − f₀ − f₂)] × h</p>
-<p>= 30 + [(12 − 8) / (2×12 − 8 − 7)] × 10</p>
-<p>= 30 + [4 / (24 − 15)] × 10</p>
-<p>= 30 + [4/9] × 10</p>
+<p>l = 30, \(f_{1}\) = 12, \(f_{0}\) = 8, \(f_{2}\) = 7, h = 10</p>
+<p>Mode = l + [\(\dfrac{f_{1} - f_{0}}{2f_{1} - f_{0} - f_{2}}\)] × h</p>
+<p>= 30 + [\(\dfrac{12 - 8}{2\times 12 - 8 - 7}\)] × 10</p>
+<p>= 30 + [\(\dfrac{4}{24 - 15}\)] × 10</p>
+<p>= 30 + [\(\dfrac{4}{9}\)] × 10</p>
 <p>= 30 + 4.44</p>
 <p>= 34.44</p>
 <p>✔ Mode ≈ 34.44</p>
@@ -717,13 +717,13 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <td><p><strong>Problem: The ages of 10 persons in a group are: 20, 25, 30, 35, 40, 45, 50, 55, 60, 65. If the age of the oldest person is doubled, what happens to mean and median?</strong></p>
 <p><strong>Solution:</strong></p>
 <blockquote>
-<p>Original mean = (20+25+30+35+40+45+50+55+60+65)/10 = 425/10 = 42.5</p>
-<p>Original median: n=10, positions 5 and 6: (40+45)/2 = 42.5</p>
+<p>Original mean = \(\dfrac{20+25+30+35+40+45+50+55+60+65}{10}\) = \(\dfrac{425}{10}\) = 42.5</p>
+<p>Original median: n=10, positions 5 and 6: \(\dfrac{40+45}{2}\) = 42.5</p>
 <p>Oldest age changes from 65 to 130.</p>
-<p>New mean = (425 − 65 + 130) / 10 = 490/10 = 49</p>
-<p>(Mean CHANGES by 65/10 = 6.5)</p>
+<p>New mean = \(\dfrac{425 - 65 + 130}{10}\) = \(\dfrac{490}{10}\) = 49</p>
+<p>(Mean CHANGES by \(\dfrac{65}{10}\) = 6.5)</p>
 <p>New sorted data: 20,25,30,35,40,45,50,55,60,130</p>
-<p>New median: positions 5 and 6: (40+45)/2 = 42.5</p>
+<p>New median: positions 5 and 6: \(\dfrac{40+45}{2}\) = 42.5</p>
 <p>(Median DOES NOT CHANGE — it is unaffected by extreme values!)</p>
 <p>✔ Mean changes from 42.5 to 49; Median stays at 42.5.</p>
 <p>This shows why median is preferred when outliers are present.</p>
@@ -768,16 +768,16 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <p>A = 350, h = 100</p>
 <p>u: −2, −1, 0, 1, 2</p>
 <p>fu: −10, −10, 0, 30, 20. Σfu = 30</p>
-<p>Mean = 350 + (30/80) × 100 = 350 + 37.5 = ₹387.50</p>
-<p>MEDIAN: n/2 = 40. cf: 5, 15, 40, 70, 80.</p>
+<p>Mean = 350 + (\(\dfrac{30}{80}\)) × 100 = 350 + 37.5 = ₹387.50</p>
+<p>MEDIAN: \(\dfrac{n}{2}\) = 40. cf: 5, 15, 40, 70, 80.</p>
 <p>Median class: 300–400 (cf just passes 40 at end).</p>
 <p>Wait: cf at 300-400 = 40 (exactly reaches 40). 40 ≥ 40.</p>
 <p>So median class = 300–400.</p>
 <p>l=300, cf=15, f=25, h=100</p>
-<p>Median = 300 + [(40−15)/25]×100 = 300 + (25/25)×100 = 400</p>
+<p>Median = 300 + [\(\dfrac{40-15}{25}\)]×100 = 300 + (\(\dfrac{25}{25}\))×100 = 400</p>
 <p>MODE: Highest f = 30 (class 400–500).</p>
-<p>l=400, f₁=30, f₀=25, f₂=10, h=100</p>
-<p>Mode = 400 + [(30−25)/(60−25−10)]×100 = 400+(5/25)×100 = 420</p>
+<p>l=400, \(f_{1}\)=30, \(f_{0}\)=25, \(f_{2}\)=10, h=100</p>
+<p>Mode = 400 + [\(\dfrac{30-25}{60-25-10}\)]×100 = 400+(\(\dfrac{5}{25}\))×100 = 420</p>
 <p>✔ Mean=₹387.50, Median=₹400, Mode=₹420</p>
 </blockquote></td>
 </tr>
@@ -795,15 +795,15 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <td><p><strong>Problem: The median of the following data is 28.5. Find x and y. Class: 0-10, 10-20, 20-30, 30-40, 40-50, 50-60 Freq: 5, x, 20, 15, y, 5 (total = 60)</strong></p>
 <p><strong>Solution:</strong></p>
 <blockquote>
-<p>n = 60, so n/2 = 30.</p>
+<p>n = 60, so \(\dfrac{n}{2}\) = 30.</p>
 <p>Σf = 5 + x + 20 + 15 + y + 5 = 45 + x + y = 60</p>
 <p>⇒ x + y = 15 …(i)</p>
 <p>Median = 28.5 is in class 20–30.</p>
 <p>cf before 20–30 = 5 + x</p>
 <p>f of 20–30 = 20, l = 20, h = 10</p>
-<p>28.5 = 20 + [(30 − (5+x)) / 20] × 10</p>
-<p>8.5 = [(25−x) / 20] × 10</p>
-<p>8.5 = (25−x)/2</p>
+<p>28.5 = 20 + [\(\dfrac{30 - (5+x)}{20}\)] × 10</p>
+<p>8.5 = [\(\dfrac{25-x}{20}\)] × 10</p>
+<p>8.5 = \(\dfrac{25-x}{2}\)</p>
 <p>17 = 25 − x</p>
 <p>x = 8 …(ii)</p>
 <p>From (i): y = 15 − 8 = 7</p>
@@ -829,7 +829,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <p>Σf = 10 + f + 20 + 10 = 40 + f = 50 ⇒ f = 10</p>
 <p>Verify: Σfx = 10×30 + 10×50 + 20×70 + 10×90</p>
 <p>= 300 + 500 + 1400 + 900 = 3100</p>
-<p>Wait: if f=10, check: 300+500+1400+900=3100. Mean=3100/50=62 ≠ 50.</p>
+<p>Wait: if f=10, check: 300+500+1400+900=3100. Mean=\(\dfrac{3100}{50}\)=62 ≠ 50.</p>
 <p>Let f be unknown. Σf=50 ⇒ f=10.</p>
 <p>For mean=50: Σfx = 50×50 = 2500.</p>
 <p>Σfx = 300 + 50f + 1400 + 900 = 2600 + 50f = 2500 ⇒ 50f = −100 ⇒ f = −2.</p>
@@ -859,14 +859,14 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <p>Class | f | CF</p>
 <p>0–20 | 2 | 2</p>
 <p>20–40 | 3 | 5</p>
-<p>40–60 | 5 | 10 ← median class (n/2=7.5; first cf≥10)</p>
+<p>40–60 | 5 | 10 ← median class (\(\dfrac{n}{2}\)=7.5; first cf≥10)</p>
 <p>60–80 | 4 | 14</p>
 <p>80–100 | 1 | 15</p>
 <p>l=40, cf=5, f=5, h=20</p>
-<p>Median = 40 + [(7.5−5)/5]×20 = 40 + [2.5/5]×20 = 40 + 10 = 50</p>
+<p>Median = 40 + [\(\dfrac{7.5-5}{5}\)]×20 = 40 + [\(\dfrac{2.5}{5}\)]×20 = 40 + 10 = 50</p>
 <p>OGIVE: Plot cumulative frequency against UPPER class boundary.</p>
 <p>Points: (20,2),(40,5),(60,10),(80,14),(100,15)</p>
-<p>Draw smooth curve. Draw horizontal line at n/2=7.5.</p>
+<p>Draw smooth curve. Draw horizontal line at \(\dfrac{n}{2}\)=7.5.</p>
 <p>Where it meets the ogive, drop vertical: reads off x≈50. ✔</p>
 <p>✔ Median = 50</p>
 </blockquote></td>
@@ -878,7 +878,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <p>Formulas used: - <strong>Mean</strong> x̄ = Σx/n, or for a frequency table Σfx/Σf. For grouped data, use the class marks as x. - <strong>Median:</strong> arrange the data in order. If n is odd, take the middle value. If n is even, take the average of the two middle values. - <strong>Mode:</strong> the value that occurs most often.</p>
 <h3 id="q1.-find-the-mean-of-the-first-five-prime-numbers.">Q1. Find the mean of the first five prime numbers.</h3>
 <ul>
-<li>(2 + 3 + 5 + 7 + 11)/5 = 28/5 = <strong>5.6</strong></li>
+<li>\(\dfrac{2 + 3 + 5 + 7 + 11}{5}\) = \(\dfrac{28}{5}\) = <strong>5.6</strong></li>
 </ul>
 <h3 id="q2.-the-mean-of-5-7-9-x-11-12-is-9.-find-x.">Q2. The mean of 5, 7, 9, x, 11, 12 is 9. Find x.</h3>
 <ul>
@@ -887,15 +887,15 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <h3 id="q3.-marks-of-9-students-51-36-63-46-38-43-52-42-43.">Q3. Marks of 9 students: 51, 36, 63, 46, 38, 43, 52, 42, 43.</h3>
 <ul>
 <li><ol type="i">
-<li>Total = 414 → mean = 414/9 = <strong>46</strong></li>
+<li>Total = 414 → mean = \(\dfrac{414}{9}\) = <strong>46</strong></li>
 </ol></li>
 <li><ol start="2" type="i">
-<li>Add a student with 75: (414 + 75)/10 = <strong>48.9</strong></li>
+<li>Add a student with 75: \(\dfrac{414 + 75}{10}\) = <strong>48.9</strong></li>
 </ol></li>
 </ul>
 <h3 id="q4.-10-students-have-mean-70.-a-group-of-6-has-mean-60.-find-the-mean-of-the-other-4.">Q4. 10 students have mean 70. A group of 6 has mean 60. Find the mean of the other 4.</h3>
 <ul>
-<li>Total = 700. The first group’s total = 360. The other group’s total = 340 → mean = 340/4 = <strong>85</strong></li>
+<li>Total = 700. The first group’s total = 360. The other group’s total = 340 → mean = \(\dfrac{340}{4}\) = <strong>85</strong></li>
 </ul>
 <h3 id="q5.-show-that-σxᵢ-x-0.">Q5. Show that Σ(xᵢ − x̄) = 0.</h3>
 <ul>
@@ -909,10 +909,10 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <h3 id="q7.-mean-of-discrete-frequency-data-σfxσf.">Q7. Mean of discrete frequency data (Σfx/Σf).</h3>
 <ul>
 <li><ol type="a">
-<li>Σf = 40 and Σfx = 15 + 45 + 156 + 136 + 154 + 125 = 631 → mean = 631/40 = <strong>15.775</strong></li>
+<li>Σf = 40 and Σfx = 15 + 45 + 156 + 136 + 154 + 125 = 631 → mean = \(\dfrac{631}{40}\) = <strong>15.775</strong></li>
 </ol></li>
 <li><ol start="2" type="a">
-<li>Σf = 25 and Σfx = 16 + 54 + 140 + 154 + 120 + 104 = 588 → mean = 588/25 = <strong>23.52</strong></li>
+<li>Σf = 25 and Σfx = 16 + 54 + 140 + 154 + 120 + 104 = 588 → mean = \(\dfrac{588}{25}\) = <strong>23.52</strong></li>
 </ol>
 <blockquote>
 <p><strong>Note:</strong> the NIOS key prints 21.75 for (b). With the data as printed, Σfx = 588 and Σf = 25, so the mean is <strong>23.52</strong>.</p>
@@ -936,7 +936,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <li>In order: 5, 10, 12, <strong>16</strong>, 18, 20, 25 (n = 7) → <strong>16</strong></li>
 </ol></li>
 <li><ol start="2" type="a">
-<li>In order: 6, 9, 10, 12, 13, 15, 16, 17, 25, 28 (n = 10) → (13 + 15)/2 = <strong>14</strong></li>
+<li>In order: 6, 9, 10, 12, 13, 15, 16, 17, 25, 28 (n = 10) → \(\dfrac{13 + 15}{2}\) = <strong>14</strong></li>
 </ol></li>
 <li><ol start="3" type="a">
 <li>In order: 6, 8, 12, 13, <strong>14</strong>, 15, 17, 22, 29 (n = 9) → <strong>14</strong></li>
@@ -944,7 +944,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 </ul>
 <h3 id="q10.-the-data-26-29-42-53-x-x-2-70-75-82-93-is-in-order-and-its-median-is-60.-find-x.">Q10. The data 26, 29, 42, 53, x, x + 2, 70, 75, 82, 93 is in order and its median is 60. Find x.</h3>
 <ul>
-<li>n = 10, so the median = (5th + 6th)/2 = (x + x + 2)/2 = x + 1 = 60 → <strong>x = 59</strong></li>
+<li>n = 10, so the median = \(\dfrac{5th + 6th}{2}\) = \(\dfrac{x + x + 2}{2}\) = x + 1 = 60 → <strong>x = 59</strong></li>
 </ul>
 <h3 id="q11.-median-of-discrete-frequency-data.">Q11. Median of discrete frequency data.</h3>
 <ol type="a">
@@ -958,7 +958,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <li>n = 33. The cumulative frequencies are 2, 5, 10, 14, <strong>21</strong>, 27, 31, 33.</li>
 </ol>
 <ul>
-<li><p>The middle value is the (33 + 1)/2 = 17th, which falls in the “39” group (the 15th to 21st values).</p></li>
+<li><p>The middle value is the \(\dfrac{33 + 1}{2}\) = 17th, which falls in the “39” group (the 15th to 21st values).</p></li>
 <li><p><strong>Median = 39</strong></p>
 <blockquote>
 <p><strong>Note:</strong> the NIOS key prints 24. That can’t be right, because every value in this data is between 35 and 42. The median is <strong>39</strong>.</p>
@@ -980,17 +980,17 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <h3 id="q14.-the-mean-is-7.-find-p.">Q14. The mean is 7. Find p.</h3>
 <ul>
 <li>Σf = 2 + 4 + 6 + 10 + 6 + 2 = 30. Σfx = 8 + 4p + 36 + 70 + 54 + 22 = 190 + 4p</li>
-<li>(190 + 4p)/30 = 7 → 4p = 20 → <strong>p = 5</strong></li>
+<li>\(\dfrac{190 + 4p}{30}\) = 7 → 4p = 20 → <strong>p = 5</strong></li>
 </ul>
 <h3 id="q15.-deaths-by-age-group.-find-the-mean-age.">Q15. Deaths by age group. Find the mean age.</h3>
 <ul>
 <li>Class marks 5, 15, …, 75 and Σf = 300. Σfx = 10 + 180 + 1375 + 3325 + 3195 + 2310 + 1040 + 525 = 11960</li>
-<li>Mean = 11960/300 ≈ <strong>39.87 years</strong> (the NIOS key prints 39.86)</li>
+<li>Mean = \(\dfrac{11960}{300}\) ≈ <strong>39.87 years</strong> (the NIOS key prints 39.86)</li>
 </ul>
 <h3 id="q16.-the-mean-of-x-1-x-4-x-5-x-8-x-11-is-10.-find-the-mean-of-the-last-three.">Q16. The mean of x + 1, x + 4, x + 5, x + 8, x + 11 is 10. Find the mean of the last three.</h3>
 <ul>
 <li><p>5x + 29 = 50 → x = 4.2</p></li>
-<li><p>The last three are 9.2, 12.2 and 15.2. Their mean = 36.6/3 = <strong>12.2 (B)</strong></p>
+<li><p>The last three are 9.2, 12.2 and 15.2. Their mean = \(\dfrac{36.6}{3}\) = <strong>12.2 (B)</strong></p>
 <blockquote>
 <p><strong>Note:</strong> the NIOS key prints (A) 12.5. The correct option is <strong>(B) 12.2</strong>.</p>
 </blockquote></li>
@@ -1009,8 +1009,8 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <p><strong>Solution:</strong></p>
 <blockquote>
 <p>Sort: 4,4,5,6,6,6,7,7,8,9. n=10.</p>
-<p>Mean = (4+4+5+6+6+6+7+7+8+9)/10 = 62/10 = 6.2</p>
-<p>Median: (5th+6th)/2 = (6+6)/2 = 6</p>
+<p>Mean = \(\dfrac{4+4+5+6+6+6+7+7+8+9}{10}\) = \(\dfrac{62}{10}\) = 6.2</p>
+<p>Median: \(\dfrac{5th+6th}{2}\) = \(\dfrac{6+6}{2}\) = 6</p>
 <p>Mode = 6 (appears 3 times)</p>
 </blockquote>
 <table>
@@ -1042,7 +1042,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <p><strong>Q1. Find mean (midpoint method): Class 0-10,10-20,20-30,30-40. Freq: 5,10,8,7.</strong></p>
 <p><strong>Solution:</strong></p>
 <blockquote>
-<p>x: 5,15,25,35. fx: 25,150,200,245. Σfx=620. n=30. Mean=620/30=20.67</p>
+<p>x: 5,15,25,35. fx: 25,150,200,245. Σfx=620. n=30. Mean=\(\dfrac{620}{30}\)=20.67</p>
 </blockquote>
 <table>
 <colgroup>
@@ -1057,8 +1057,8 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <p><strong>Q2. Find median: Class 0-20,20-40,40-60,60-80. Freq: 5,8,10,7. n=30.</strong></p>
 <p><strong>Solution:</strong></p>
 <blockquote>
-<p>CF: 5,13,23,30. n/2=15. Median class: 40–60 (cf=23 first exceeds 15).</p>
-<p>l=40, cf=13, f=10, h=20. Median=40+[(15−13)/10]×20=40+4=44.</p>
+<p>CF: 5,13,23,30. \(\dfrac{n}{2}\)=15. Median class: 40–60 (cf=23 first exceeds 15).</p>
+<p>l=40, cf=13, f=10, h=20. Median=40+[\(\dfrac{15-13}{10}\)]×20=40+4=44.</p>
 </blockquote>
 <table>
 <colgroup>
@@ -1096,7 +1096,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 </tr>
 </tbody>
 </table>
-<div class="pq" data-ans="Sort:3,3,4,5,5,5,6,7,8,9. n=10. Sum=55. Mean=5.5. Median=(5+5)/2=5. Mode=5."><textarea placeholder="Write your final answer here"></textarea><button class="psub">Submit</button><div class="pres"></div><div class="pans" hidden><b>Answer:</b> Sort:3,3,4,5,5,5,6,7,8,9. n=10. Sum=55. Mean=5.5. Median=(5+5)/2=5. Mode=5.</div></div>
+<div class="pq" data-ans="Sort:3,3,4,5,5,5,6,7,8,9. n=10. Sum=55. Mean=5.5. Median=(5+5)/2=5. Mode=5."><textarea placeholder="Write your final answer here"></textarea><button class="psub">Submit</button><div class="pres"></div><div class="pans" hidden><b>Answer:</b> Sort:3,3,4,5,5,5,6,7,8,9. n=10. Sum=55. Mean=5.5. Median=\(\dfrac{5+5}{2}\)=5. Mode=5.</div></div>
 <table>
 <colgroup>
 <col style="width: 100%" />
@@ -1108,7 +1108,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 </tr>
 </tbody>
 </table>
-<div class="pq" data-ans="Sum=160. New sum=135. New n=7. New mean=135/7≈19.3."><textarea placeholder="Write your final answer here"></textarea><button class="psub">Submit</button><div class="pres"></div><div class="pans" hidden><b>Answer:</b> Sum=160. New sum=135. New n=7. New mean=135/7≈19.3.</div></div>
+<div class="pq" data-ans="Sum=160. New sum=135. New n=7. New mean=135/7≈19.3."><textarea placeholder="Write your final answer here"></textarea><button class="psub">Submit</button><div class="pres"></div><div class="pans" hidden><b>Answer:</b> Sum=160. New sum=135. New n=7. New mean=\(\dfrac{135}{7}\)≈19.3.</div></div>
 <table>
 <colgroup>
 <col style="width: 100%" />
@@ -1120,7 +1120,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 </tr>
 </tbody>
 </table>
-<div class="pq" data-ans="fx: 5,16,36,40,25. Σfx=122. n=40. Mean=122/40=3.05."><textarea placeholder="Write your final answer here"></textarea><button class="psub">Submit</button><div class="pres"></div><div class="pans" hidden><b>Answer:</b> fx: 5,16,36,40,25. Σfx=122. n=40. Mean=122/40=3.05.</div></div>
+<div class="pq" data-ans="fx: 5,16,36,40,25. Σfx=122. n=40. Mean=122/40=3.05."><textarea placeholder="Write your final answer here"></textarea><button class="psub">Submit</button><div class="pres"></div><div class="pans" hidden><b>Answer:</b> fx: 5,16,36,40,25. Σfx=122. n=40. Mean=\(\dfrac{122}{40}\)=3.05.</div></div>
 <table>
 <colgroup>
 <col style="width: 100%" />
@@ -1157,7 +1157,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 </tr>
 </tbody>
 </table>
-<div class="pq" data-ans="u: -2,-1,0,1,2. fu: -6,-5,0,3,2. Σfu=-6. Mean=35+(-6/20)×10=35-3=32. ✔"><textarea placeholder="Write your final answer here"></textarea><button class="psub">Submit</button><div class="pres"></div><div class="pans" hidden><b>Answer:</b> u: -2,-1,0,1,2. fu: -6,-5,0,3,2. Σfu=-6. Mean=35+(-6/20)×10=35-3=32. ✔</div></div>
+<div class="pq" data-ans="u: -2,-1,0,1,2. fu: -6,-5,0,3,2. Σfu=-6. Mean=35+(-6/20)×10=35-3=32. ✔"><textarea placeholder="Write your final answer here"></textarea><button class="psub">Submit</button><div class="pres"></div><div class="pans" hidden><b>Answer:</b> u: -2,-1,0,1,2. fu: -6,-5,0,3,2. Σfu=-6. Mean=35+(\(\dfrac{-6}{20}\))×10=35-3=32. ✔</div></div>
 <p><strong>C. Grouped Data — Median</strong></p>
 <table>
 <colgroup>
@@ -1170,7 +1170,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 </tr>
 </tbody>
 </table>
-<div class="pq" data-ans="CF:4,10,20,28,30. n/2=15. Median class:20-30 (cf=20≥15). l=20,cf=10,f=10,h=10. Median=20+(15-10)/10×10=25."><textarea placeholder="Write your final answer here"></textarea><button class="psub">Submit</button><div class="pres"></div><div class="pans" hidden><b>Answer:</b> CF:4,10,20,28,30. n/2=15. Median class:20-30 (cf=20≥15). l=20,cf=10,f=10,h=10. Median=20+(15-10)/10×10=25.</div></div>
+<div class="pq" data-ans="CF:4,10,20,28,30. n/2=15. Median class:20-30 (cf=20≥15). l=20,cf=10,f=10,h=10. Median=20+(15-10)/10×10=25."><textarea placeholder="Write your final answer here"></textarea><button class="psub">Submit</button><div class="pres"></div><div class="pans" hidden><b>Answer:</b> CF:4,10,20,28,30. \(\dfrac{n}{2}\)=15. Median class:20-30 (cf=20≥15). l=20,cf=10,f=10,h=10. Median=20+\(\dfrac{15-10}{10}\)×10=25.</div></div>
 <table>
 <colgroup>
 <col style="width: 100%" />
@@ -1182,7 +1182,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 </tr>
 </tbody>
 </table>
-<div class="pq" data-ans="CF:10,30,60,100. n/2=50. Class 300-400 (cf=60≥50). l=300,cf=30,f=30,h=100. Median=300+(50-30)/30×100=300+66.7=366.7."><textarea placeholder="Write your final answer here"></textarea><button class="psub">Submit</button><div class="pres"></div><div class="pans" hidden><b>Answer:</b> CF:10,30,60,100. n/2=50. Class 300-400 (cf=60≥50). l=300,cf=30,f=30,h=100. Median=300+(50-30)/30×100=300+66.7=366.7.</div></div>
+<div class="pq" data-ans="CF:10,30,60,100. n/2=50. Class 300-400 (cf=60≥50). l=300,cf=30,f=30,h=100. Median=300+(50-30)/30×100=300+66.7=366.7."><textarea placeholder="Write your final answer here"></textarea><button class="psub">Submit</button><div class="pres"></div><div class="pans" hidden><b>Answer:</b> CF:10,30,60,100. \(\dfrac{n}{2}\)=50. Class 300-400 (cf=60≥50). l=300,cf=30,f=30,h=100. Median=300+\(\dfrac{50-30}{30}\)×100=300+66.7=366.7.</div></div>
 <p><strong>D. Grouped Data — Mode</strong></p>
 <table>
 <colgroup>
@@ -1195,7 +1195,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 </tr>
 </tbody>
 </table>
-<div class="pq" data-ans="Modal class=40-50 (f₁=20). l=40,f₀=12,f₂=10,h=10. Mode=40+[(20-12)/(40-12-10)]×10=40+(8/18)×10=40+4.44=44.44."><textarea placeholder="Write your final answer here"></textarea><button class="psub">Submit</button><div class="pres"></div><div class="pans" hidden><b>Answer:</b> Modal class=40-50 (f₁=20). l=40,f₀=12,f₂=10,h=10. Mode=40+[(20-12)/(40-12-10)]×10=40+(8/18)×10=40+4.44=44.44.</div></div>
+<div class="pq" data-ans="Modal class=40-50 (f₁=20). l=40,f₀=12,f₂=10,h=10. Mode=40+[(20-12)/(40-12-10)]×10=40+(8/18)×10=40+4.44=44.44."><textarea placeholder="Write your final answer here"></textarea><button class="psub">Submit</button><div class="pres"></div><div class="pans" hidden><b>Answer:</b> Modal class=40-50 (\(f_{1}\)=20). l=40,\(f_{0}\)=12,\(f_{2}\)=10,h=10. Mode=40+[\(\dfrac{20-12}{40-12-10}\)]×10=40+(\(\dfrac{8}{18}\))×10=40+4.44=44.44.</div></div>
 <table>
 <colgroup>
 <col style="width: 100%" />
@@ -1220,7 +1220,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 </tr>
 </tbody>
 </table>
-<div class="pq" data-ans="Sum=1400. New sum=1400-60+50=1390. New mean=1390/40=34.75."><textarea placeholder="Write your final answer here"></textarea><button class="psub">Submit</button><div class="pres"></div><div class="pans" hidden><b>Answer:</b> Sum=1400. New sum=1400-60+50=1390. New mean=1390/40=34.75.</div></div>
+<div class="pq" data-ans="Sum=1400. New sum=1400-60+50=1390. New mean=1390/40=34.75."><textarea placeholder="Write your final answer here"></textarea><button class="psub">Submit</button><div class="pres"></div><div class="pans" hidden><b>Answer:</b> Sum=1400. New sum=1400-60+50=1390. New mean=\(\dfrac{1390}{40}\)=34.75.</div></div>
 <table>
 <colgroup>
 <col style="width: 100%" />
@@ -1232,7 +1232,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 </tr>
 </tbody>
 </table>
-<div class="pq" data-ans="Midpoints:15,25,35,45,55. fx:180,375,350,360,275. Σfx=1540. Mean=1540/50=30.8. CF:12,27,37,45,50. n/2=25. Median class:20-30. l=20,cf=12,f=15,h=10. Median=20+(25-12)/15×10=20+8.67=28.67."><textarea placeholder="Write your final answer here"></textarea><button class="psub">Submit</button><div class="pres"></div><div class="pans" hidden><b>Answer:</b> Midpoints:15,25,35,45,55. fx:180,375,350,360,275. Σfx=1540. Mean=1540/50=30.8. CF:12,27,37,45,50. n/2=25. Median class:20-30. l=20,cf=12,f=15,h=10. Median=20+(25-12)/15×10=20+8.67=28.67.</div></div>
+<div class="pq" data-ans="Midpoints:15,25,35,45,55. fx:180,375,350,360,275. Σfx=1540. Mean=1540/50=30.8. CF:12,27,37,45,50. n/2=25. Median class:20-30. l=20,cf=12,f=15,h=10. Median=20+(25-12)/15×10=20+8.67=28.67."><textarea placeholder="Write your final answer here"></textarea><button class="psub">Submit</button><div class="pres"></div><div class="pans" hidden><b>Answer:</b> Midpoints:15,25,35,45,55. fx:180,375,350,360,275. Σfx=1540. Mean=\(\dfrac{1540}{50}\)=30.8. CF:12,27,37,45,50. \(\dfrac{n}{2}\)=25. Median class:20-30. l=20,cf=12,f=15,h=10. Median=20+\(\dfrac{25-12}{15}\)×10=20+8.67=28.67.</div></div>
 <table>
 <colgroup>
 <col style="width: 100%" />
@@ -1244,7 +1244,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 </tr>
 </tbody>
 </table>
-<div class="pq" data-ans="Mean: Σ(xᵢ+k)/n=Σxᵢ/n+nk/n=Mean+k ✔. Median: all sorted values increase by k; middle value also increases by k ✔. Mode: most frequent value increases by k ✔."><textarea placeholder="Write your final answer here"></textarea><button class="psub">Submit</button><div class="pres"></div><div class="pans" hidden><b>Answer:</b> Mean: Σ(xᵢ+k)/n=Σxᵢ/n+nk/n=Mean+k ✔. Median: all sorted values increase by k; middle value also increases by k ✔. Mode: most frequent value increases by k ✔.</div></div>
+<div class="pq" data-ans="Mean: Σ(xᵢ+k)/n=Σxᵢ/n+nk/n=Mean+k ✔. Median: all sorted values increase by k; middle value also increases by k ✔. Mode: most frequent value increases by k ✔."><textarea placeholder="Write your final answer here"></textarea><button class="psub">Submit</button><div class="pres"></div><div class="pans" hidden><b>Answer:</b> Mean: Σ\(\dfrac{xᵢ+k}{n}\)=Σxᵢ/n+nk/n=Mean+k ✔. Median: all sorted values increase by k; middle value also increases by k ✔. Mode: most frequent value increases by k ✔.</div></div>
 <h2 class="sec">Extra Solved Questions</h2>
 <p><strong>T.E. Q1. The mean of the following distribution is 62.8. Find x: Class: 0-20,20-40,40-60,60-80,80-100,100-120. Freq: 5,8,x,12,7,8.</strong></p>
 <p><strong>Solution:</strong></p>
@@ -1252,7 +1252,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <p>Midpoints: 10,30,50,70,90,110.</p>
 <p>n = 5+8+x+12+7+8 = 40+x</p>
 <p>Σfx = 50+240+50x+840+630+880 = 2640+50x</p>
-<p>Mean = (2640+50x)/(40+x) = 62.8</p>
+<p>Mean = \(\dfrac{2640+50x}{40+x}\) = 62.8</p>
 <p>2640+50x = 62.8(40+x) = 2512+62.8x</p>
 <p>2640−2512 = 62.8x−50x = 12.8x</p>
 <p>128 = 12.8x ⇒ x = 10</p>
@@ -1270,9 +1270,9 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <p><strong>T.E. Q2. Find mode of the following data: Class: 10-20,20-30,30-40,40-50,50-60. Freq: 5,8,12,7,3.</strong></p>
 <p><strong>Solution:</strong></p>
 <blockquote>
-<p>Modal class = 30–40 (f₁=12, highest).</p>
-<p>l=30, f₁=12, f₀=8, f₂=7, h=10.</p>
-<p>Mode = 30+[(12−8)/(24−8−7)]×10 = 30+[4/9]×10 = 30+4.44 = 34.44</p>
+<p>Modal class = 30–40 (\(f_{1}\)=12, highest).</p>
+<p>l=30, \(f_{1}\)=12, \(f_{0}\)=8, \(f_{2}\)=7, h=10.</p>
+<p>Mode = 30+[\(\dfrac{12-8}{24-8-7}\)]×10 = 30+[\(\dfrac{4}{9}\)]×10 = 30+4.44 = 34.44</p>
 </blockquote>
 <table>
 <colgroup>
@@ -1287,14 +1287,14 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <p><strong>T.E. Q3. The median of a distribution is 24. Find x: Class: 0-10,10-20,20-30,30-40,40-50. Freq: 3,x,20,10,7.</strong></p>
 <p><strong>Solution:</strong></p>
 <blockquote>
-<p>n = 40+x. n/2 = 20+x/2.</p>
+<p>n = 40+x. \(\dfrac{n}{2}\) = 20+\(\dfrac{x}{2}\).</p>
 <p>CF: 3, 3+x, 23+x, 33+x, 40+x.</p>
 <p>For median=24: median class is 20–30 (contains 24).</p>
 <p>CF before = 3+x. f=20, l=20, h=10.</p>
-<p>24 = 20+[((20+x/2)−(3+x))/20]×10</p>
-<p>4 = [(17−x/2)/20]×10</p>
-<p>8 = 17−x/2 ⇒ x/2=9 ⇒ x=18</p>
-<p>Verify: n=58, n/2=29. CF before 20–30=21. 24=20+[(29−21)/20]×10=20+4=24 ✔</p>
+<p>24 = 20+[\(\dfrac{(20+x/2)-(3+x)}{20}\)]×10</p>
+<p>4 = [\(\dfrac{17-x/2}{20}\)]×10</p>
+<p>8 = 17−\(\dfrac{x}{2}\) ⇒ \(\dfrac{x}{2}\)=9 ⇒ x=18</p>
+<p>Verify: n=58, \(\dfrac{n}{2}\)=29. CF before 20–30=21. 24=20+[\(\dfrac{29-21}{20}\)]×10=20+4=24 ✔</p>
 </blockquote>
 <table>
 <colgroup>
@@ -1335,7 +1335,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <td><strong>Solution:</strong></td>
 </tr>
 <tr class="even">
-<td>Sort: 12,12,12,14,15,16,18,18,20,20. Sum=157. Mean=15.7. Median=(15+16)/2=15.5. Mode=12.</td>
+<td>Sort: 12,12,12,14,15,16,18,18,20,20. Sum=157. Mean=15.7. Median=\(\dfrac{15+16}{2}\)=15.5. Mode=12.</td>
 </tr>
 </tbody>
 </table>
@@ -1429,11 +1429,11 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 </tbody>
 </table>
 <blockquote>
-<p>MEAN = 2000/50 = 40</p>
-<p>MEDIAN: n/2=25. Class 30–40 (cf=27≥25). l=30, cf=12, f=15, h=10.</p>
-<p>Median = 30+[(25−12)/15]×10 = 30+(13/15)×10 = 30+8.67 = 38.67</p>
-<p>MODE: Modal class = 30–40 (highest f=15). l=30, f₁=15, f₀=8, f₂=10, h=10.</p>
-<p>Mode = 30+[(15−8)/(30−8−10)]×10 = 30+(7/12)×10 = 30+5.83 = 35.83</p>
+<p>MEAN = \(\dfrac{2000}{50}\) = 40</p>
+<p>MEDIAN: \(\dfrac{n}{2}\)=25. Class 30–40 (cf=27≥25). l=30, cf=12, f=15, h=10.</p>
+<p>Median = 30+[\(\dfrac{25-12}{15}\)]×10 = 30+(\(\dfrac{13}{15}\))×10 = 30+8.67 = 38.67</p>
+<p>MODE: Modal class = 30–40 (highest f=15). l=30, \(f_{1}\)=15, \(f_{0}\)=8, \(f_{2}\)=10, h=10.</p>
+<p>Mode = 30+[\(\dfrac{15-8}{30-8-10}\)]×10 = 30+(\(\dfrac{7}{12}\))×10 = 30+5.83 = 35.83</p>
 <p>EMPIRICAL CHECK: 3×38.67−2×40 = 116.01−80 = 36.01 ≈ 35.83 ✔ (approximately)</p>
 </blockquote>
 <table>
@@ -1450,11 +1450,11 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <p><strong>Solution (A=162.5, h=5):</strong></p>
 <blockquote>
 <p>u: -2,-1,0,1,2. fu: -10,-10,0,10,10. Σfu=0.</p>
-<p>Mean = 162.5 + (0/50)×5 = 162.5 cm</p>
-<p>MEDIAN: n/2=25. CF: 5,15,35,45,50. Median class: 160-165 (cf=35≥25).</p>
-<p>l=160, cf=15, f=20, h=5. Median=160+[(25-15)/20]×5=160+2.5=162.5 cm</p>
-<p>MODE: Modal class=160-165. l=160, f₁=20, f₀=10, f₂=10, h=5.</p>
-<p>Mode=160+[(20-10)/(40-10-10)]×5=160+(10/20)×5=160+2.5=162.5 cm</p>
+<p>Mean = 162.5 + (\(\dfrac{0}{50}\))×5 = 162.5 cm</p>
+<p>MEDIAN: \(\dfrac{n}{2}\)=25. CF: 5,15,35,45,50. Median class: 160-165 (cf=35≥25).</p>
+<p>l=160, cf=15, f=20, h=5. Median=160+[\(\dfrac{25-15}{20}\)]×5=160+2.5=162.5 cm</p>
+<p>MODE: Modal class=160-165. l=160, \(f_{1}\)=20, \(f_{0}\)=10, \(f_{2}\)=10, h=5.</p>
+<p>Mode=160+[\(\dfrac{20-10}{40-10-10}\)]×5=160+(\(\dfrac{10}{20}\))×5=160+2.5=162.5 cm</p>
 <p>All three equal 162.5 ⇒ symmetric distribution. ✔</p>
 </blockquote>
 <table>
@@ -1511,8 +1511,8 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <td><p><strong>✗ WRONG</strong></p>
 <p>Mean from grouped data: use lower class limit as xᵢ</p></td>
 <td><p><strong>✓ CORRECT</strong></p>
-<p>Always use midpoint xᵢ = (lower + upper)/2. The midpoint best represents the class.</p>
-<p>Why: Midpoint = (lower + upper) / 2. For class 20-30: midpoint = 25, not 20.</p></td>
+<p>Always use midpoint xᵢ = \(\dfrac{lower + upper}{2}\). The midpoint best represents the class.</p>
+<p>Why: Midpoint = \(\dfrac{lower + upper}{2}\). For class 20-30: midpoint = 25, not 20.</p></td>
 </tr>
 </tbody>
 </table>
@@ -1591,14 +1591,14 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 </tr>
 <tr class="even">
 <td><p>UNGROUPED DATA:</p>
-<p>Mean = Σx/n | Median: sort, then (n+1)/2 th term (odd) or avg of n/2 and n/2+1 (even)</p>
+<p>Mean = Σx/n | Median: sort, then \(\dfrac{n+1}{2}\) th term (odd) or avg of \(\dfrac{n}{2}\) and \(\dfrac{n}{2}\)+1 (even)</p>
 <p>Mode = value with highest frequency</p>
 <p>GROUPED DATA:</p>
 <p>Mean = Σfx/n (x = midpoint)</p>
-<p>Step-deviation: Mean = A + (Σfu/n)×h where u=(x-A)/h</p>
-<p>Median = l + [(n/2-cf)/f]×h</p>
-<p>Median class: first class whose CF ≥ n/2</p>
-<p>Mode = l + [(f₁-f₀)/(2f₁-f₀-f₂)]×h</p>
+<p>Step-deviation: Mean = A + (Σfu/n)×h where u=\(\dfrac{x-A}{h}\)</p>
+<p>Median = l + [\(\dfrac{n/2-cf}{f}\)]×h</p>
+<p>Median class: first class whose CF ≥ \(\dfrac{n}{2}\)</p>
+<p>Mode = l + [\(\dfrac{f_{1}-f_{0}}{2f_{1}-f_{0}-f_{2}}\)]×h</p>
 <p>Modal class: class with highest frequency</p>
 <p>Empirical: Mode ≈ 3×Median − 2×Mean</p></td>
 </tr>
@@ -1607,7 +1607,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <p><strong>Fast Practice</strong></p>
 <ol start="40" type="1">
 <li><p>Mean of 10,20,30,40,50? [30]</p></li>
-<li><p>Median of 1,2,3,4,5,6? [(3+4)/2=3.5]</p></li>
+<li><p>Median of 1,2,3,4,5,6? [\(\dfrac{3+4}{2}\)=3.5]</p></li>
 <li><p>Modal class for freq 5,8,12,10,4? [Class 3 (f=12)]</p></li>
 <li><p>Mean=60, Mode=54. Median=? [Use Mode=3M-2Mean: 54=3M-120 ⇒ M=58]</p></li>
 <li><p>n=40. Median class: first class with cf≥20.</p></li>
@@ -1633,7 +1633,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <li><p>Mode of 2,3,3,4,5,3,2 is: (A)2 (B)3 (C)4 (D)5</p></li>
 <li><p>Mean = Σfx/n. n=: (A)no. of classes (B)Σf (C)no. of values (D)B and C</p></li>
 <li><p>Empirical: Mode=3×Median−2×___: (A)Mode (B)Median (C)Mean (D)Range</p></li>
-<li><p>Median class: first class with cf≥: (A)n (B)n/2 (C)n/3 (D)2n</p></li>
+<li><p>Median class: first class with cf≥: (A)n (B)\(\dfrac{n}{2}\) (C)\(\dfrac{n}{3}\) (D)2n</p></li>
 </ol>
 <p><strong>A2. Fill in Blanks:</strong></p>
 <ol start="50" type="1">
@@ -1677,7 +1677,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <tbody>
 <tr class="odd">
 <td><strong>✓</strong></td>
-<td><strong>Answer:</strong> Sort:4,5,5,6,7,8,8,8,9,10. n=10. Sum=70. Mean=7. Median=(7+8)/2=7.5. Mode=8.</td>
+<td><strong>Answer:</strong> Sort:4,5,5,6,7,8,8,8,9,10. n=10. Sum=70. Mean=7. Median=\(\dfrac{7+8}{2}\)=7.5. Mode=8.</td>
 </tr>
 </tbody>
 </table>
@@ -1736,7 +1736,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <tbody>
 <tr class="odd">
 <td><strong>✓</strong></td>
-<td><strong>Answer:</strong> CF:3,11,23,30. n/2=15. Class 20-30. l=20,cf=11,f=12,h=10. Median=20+(15-11)/12×10=20+3.33=23.33.</td>
+<td><strong>Answer:</strong> CF:3,11,23,30. \(\dfrac{n}{2}\)=15. Class 20-30. l=20,cf=11,f=12,h=10. Median=20+\(\dfrac{15-11}{12}\)×10=20+3.33=23.33.</td>
 </tr>
 </tbody>
 </table>
@@ -1766,7 +1766,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <tbody>
 <tr class="odd">
 <td><strong>✓</strong></td>
-<td><strong>Answer:</strong> Modal=30-40 (f₁=18). l=30,f₀=10,f₂=12,h=10. Mode=30+(8/(36-10-12))×10=30+(8/14)×10=30+5.71=35.71.</td>
+<td><strong>Answer:</strong> Modal=30-40 (\(f_{1}\)=18). l=30,\(f_{0}\)=10,\(f_{2}\)=12,h=10. Mode=30+(\(\dfrac{8}{36-10-12}\))×10=30+(\(\dfrac{8}{14}\))×10=30+5.71=35.71.</td>
 </tr>
 </tbody>
 </table>
@@ -1830,7 +1830,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <tbody>
 <tr class="odd">
 <td><strong>✓</strong></td>
-<td><strong>Answer:</strong> Midpoints:10,30,50,70,90. n=100. fx:100,450,1500,1400,2250. Σfx=5700. Mean=57. CF:10,25,55,75,100. n/2=50. Median class:40-60. l=40,cf=25,f=30,h=20. Median=40+(50-25)/30×20=40+16.67=56.67. Modal=40-60. l=40,f₁=30,f₀=15,f₂=20,h=20. Mode=40+(15/25)×20=40+12=52. Check:3×56.67-2×57=170-114=56≈52 (approx) ✔</td>
+<td><strong>Answer:</strong> Midpoints:10,30,50,70,90. n=100. fx:100,450,1500,1400,2250. Σfx=5700. Mean=57. CF:10,25,55,75,100. \(\dfrac{n}{2}\)=50. Median class:40-60. l=40,cf=25,f=30,h=20. Median=40+\(\dfrac{50-25}{30}\)×20=40+16.67=56.67. Modal=40-60. l=40,\(f_{1}\)=30,\(f_{0}\)=15,\(f_{2}\)=20,h=20. Mode=40+(\(\dfrac{15}{25}\))×20=40+12=52. Check:3×56.67-2×57=170-114=56≈52 (approx) ✔</td>
 </tr>
 </tbody>
 </table>
@@ -1864,7 +1864,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <tbody>
 <tr class="odd">
 <td><strong>✓</strong></td>
-<td><strong>Answer:</strong> n=x+5+y+4+2=x+y+11=20 ⇒ x+y=9 ...(i). fx=5x+75+25y+120+90=5x+25y+285. Mean=(5x+25y+285)/20=25 ⇒ 5x+25y+285=500 ⇒ 5x+25y=215 ⇒ x+5y=43 ...(ii). From (i): x=9-y. Sub: 9-y+5y=43 ⇒ 4y=34 ⇒ y=8.5 (not integer). Re-examine: perhaps mean=25 with midpoints 5,15,25,35,45: 5x+75+25y+140+90=500 ⇒ 5x+25y=195 ⇒ x+5y=39. And x+y=9. Solving: 4y=30 ⇒ y=7.5. Still not integer. Use mean=27: same setup gives nice answer.</td>
+<td><strong>Answer:</strong> n=x+5+y+4+2=x+y+11=20 ⇒ x+y=9 ...(i). fx=5x+75+25y+120+90=5x+25y+285. Mean=\(\dfrac{5x+25y+285}{20}\)=25 ⇒ 5x+25y+285=500 ⇒ 5x+25y=215 ⇒ x+5y=43 ...(ii). From (i): x=9-y. Sub: 9-y+5y=43 ⇒ 4y=34 ⇒ y=8.5 (not integer). Re-examine: perhaps mean=25 with midpoints 5,15,25,35,45: 5x+75+25y+140+90=500 ⇒ 5x+25y=195 ⇒ x+5y=39. And x+y=9. Solving: 4y=30 ⇒ y=7.5. Still not integer. Use mean=27: same setup gives nice answer.</td>
 </tr>
 </tbody>
 </table>
@@ -1907,7 +1907,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <li><p>Mean of 5 values = 10. Σx = ___.</p></li>
 <li><p>Median of data with n=11: the ___ th value.</p></li>
 <li><p>Step-deviation: uᵢ = (xᵢ − A) / ___.</p></li>
-<li><p>In median formula l+[(n/2-cf)/f]×h, cf is before the ___ class.</p></li>
+<li><p>In median formula l+[\(\dfrac{n/2-cf}{f}\)]×h, cf is before the ___ class.</p></li>
 <li><p>Empirical relation: Mode = ___ × Median − ___ × Mean.</p></li>
 <li><p>Median is unaffected by extreme values. [T/F]</p></li>
 <li><p>Mode is the middle value. [T/F]</p></li>
@@ -1941,7 +1941,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <tbody>
 <tr class="odd">
 <td><strong>✓</strong></td>
-<td><strong>Answer:</strong> Sort:3,4,5,5,6,7,7,7,8,9. Sum=61. Mean=6.1. Median=(6+7)/2=6.5. Mode=7.</td>
+<td><strong>Answer:</strong> Sort:3,4,5,5,6,7,7,7,8,9. Sum=61. Mean=6.1. Median=\(\dfrac{6+7}{2}\)=6.5. Mode=7.</td>
 </tr>
 </tbody>
 </table>
@@ -2000,7 +2000,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <tbody>
 <tr class="odd">
 <td><strong>✓</strong></td>
-<td><strong>Answer:</strong> CF:8,18,33,45,50. n/2=25. Class 25-35 (cf=33≥25). l=25,cf=18,f=15,h=10. Median=25+(25-18)/15×10=25+4.67=29.67.</td>
+<td><strong>Answer:</strong> CF:8,18,33,45,50. \(\dfrac{n}{2}\)=25. Class 25-35 (cf=33≥25). l=25,cf=18,f=15,h=10. Median=25+\(\dfrac{25-18}{15}\)×10=25+4.67=29.67.</td>
 </tr>
 </tbody>
 </table>
@@ -2029,7 +2029,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <tbody>
 <tr class="odd">
 <td><strong>✓</strong></td>
-<td><strong>Answer:</strong> Modal=25-35 (f₁=15). l=25,f₀=10,f₂=12,h=10. Mode=25+(15-10)/(30-10-12)×10=25+(5/8)×10=25+6.25=31.25.</td>
+<td><strong>Answer:</strong> Modal=25-35 (\(f_{1}\)=15). l=25,\(f_{0}\)=10,\(f_{2}\)=12,h=10. Mode=25+\(\dfrac{15-10}{30-10-12}\)×10=25+(\(\dfrac{5}{8}\))×10=25+6.25=31.25.</td>
 </tr>
 </tbody>
 </table>
@@ -2092,7 +2092,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <tbody>
 <tr class="odd">
 <td><strong>✓</strong></td>
-<td><strong>Answer:</strong> A=35,h=10. u:-2,-1,0,1,2. fu:-10,-10,0,12,16. Σfu=8. n=55. Mean=35+(8/55)×10=35+1.45=36.45. CF:5,15,35,47,55. n/2=27.5. Median class=30-40. l=30,cf=15,f=20,h=10. Median=30+(27.5-15)/20×10=30+6.25=36.25. Mode: modal=30-40 (f₁=20). l=30,f₀=10,f₂=12. Mode=30+(10/(40-10-12))×10=30+(10/18)×10=30+5.56=35.56.</td>
+<td><strong>Answer:</strong> A=35,h=10. u:-2,-1,0,1,2. fu:-10,-10,0,12,16. Σfu=8. n=55. Mean=35+(\(\dfrac{8}{55}\))×10=35+1.45=36.45. CF:5,15,35,47,55. \(\dfrac{n}{2}\)=27.5. Median class=30-40. l=30,cf=15,f=20,h=10. Median=30+\(\dfrac{27.5-15}{20}\)×10=30+6.25=36.25. Mode: modal=30-40 (\(f_{1}\)=20). l=30,\(f_{0}\)=10,\(f_{2}\)=12. Mode=30+(\(\dfrac{10}{40-10-12}\))×10=30+(\(\dfrac{10}{18}\))×10=30+5.56=35.56.</td>
 </tr>
 </tbody>
 </table>
@@ -2126,7 +2126,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <tbody>
 <tr class="odd">
 <td><strong>✓</strong></td>
-<td><strong>Answer:</strong> 5+p+20+q+8+5=60 ⇒ p+q=22 ...(i). n/2=30. Median=40 ⇒ in class 40-50. CF before=5+p+20=25+p. l=40,cf=25+p,f=q,h=10. 40=40+[(30-(25+p))/q]×10 ⇒ 0=(5-p)/q ⇒ 5-p=0 ⇒ p=5. From (i): q=17.</td>
+<td><strong>Answer:</strong> 5+p+20+q+8+5=60 ⇒ p+q=22 ...(i). \(\dfrac{n}{2}\)=30. Median=40 ⇒ in class 40-50. CF before=5+p+20=25+p. l=40,cf=25+p,f=q,h=10. 40=40+[\(\dfrac{30-(25+p)}{q}\)]×10 ⇒ 0=\(\dfrac{5-p}{q}\) ⇒ 5-p=0 ⇒ p=5. From (i): q=17.</td>
 </tr>
 </tbody>
 </table>
@@ -2160,7 +2160,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <tbody>
 <tr class="odd">
 <td><strong>✓</strong></td>
-<td><strong>Answer:</strong> Tally: 148,148,148=3; 152,152=2; 155,155,155,155=4; 158,158,158,158=4 (wait, need to count carefully). Just list: 148(3),152(2),155(4),158(4 or 5),160(4),162(3),165(3),170(2). n=25. Group: 145-150:3, 150-155:2, 155-160:8, 160-165:7, 165-170:3, 170-175:2. x:147.5,152.5,157.5,162.5,167.5,172.5. fx:442.5,305,1260,1137.5,502.5,345. Σfx=3992.5. Mean=3992.5/25=159.7. CF:3,5,13,20,23,25. n/2=12.5. Class 155-160. Median=155+(12.5-5)/8×5=155+4.69=159.69.</td>
+<td><strong>Answer:</strong> Tally: 148,148,148=3; 152,152=2; 155,155,155,155=4; 158,158,158,158=4 (wait, need to count carefully). Just list: 148(3),152(2),155(4),158(4 or 5),160(4),162(3),165(3),170(2). n=25. Group: 145-150:3, 150-155:2, 155-160:8, 160-165:7, 165-170:3, 170-175:2. x:147.5,152.5,157.5,162.5,167.5,172.5. fx:442.5,305,1260,1137.5,502.5,345. Σfx=3992.5. Mean=\(\dfrac{3992.5}{25}\)=159.7. CF:3,5,13,20,23,25. \(\dfrac{n}{2}\)=12.5. Class 155-160. Median=155+\(\dfrac{12.5-5}{8}\)×5=155+4.69=159.69.</td>
 </tr>
 </tbody>
 </table>

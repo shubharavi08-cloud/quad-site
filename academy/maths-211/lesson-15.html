@@ -43,7 +43,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 .btn{border:0;border-radius:10px;padding:8px 14px;font:700 16px Rubik;cursor:pointer;background:var(--yellow);color:#2a1d05}
 .done{margin:26px 0;text-align:center}
 </style>
-</head>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css"><script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script><script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" onload="renderMathInElement(document.body,{delimiters:[{left:'\\(',right:'\\)',display:false}],throwOnError:false,ignoredTags:['script','style','textarea','noscript']})"></script><style>.katex{font-size:1.12em}</style></head>
 <body>
 <header class="top">
   <img src="../../../quad_logo.jpg" alt="QUAD"><a href="./">← Maths 211</a> <a href="worksheets/ws-15.html" style="margin-left:10px;background:#f2b705;color:#123;padding:3px 10px;border-radius:14px;text-decoration:none;font-weight:700">📝 Worksheet</a>
@@ -460,7 +460,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 </tbody>
 </table>
 <p><strong>3.3 Theorem 3 — Angle in a Semicircle</strong></p>
-<p>Special case of Theorem 1: if AB is a diameter, the angle ∠AOB at centre = 180°. Therefore the angle at the circumference = 180/2 = 90°.</p>
+<p>Special case of Theorem 1: if AB is a diameter, the angle ∠AOB at centre = 180°. Therefore the angle at the circumference = \(\dfrac{180}{2}\) = 90°.</p>
 <table>
 <colgroup>
 <col style="width: 100%" />
@@ -488,8 +488,8 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <p>∠A + ∠C = 180° and ∠B + ∠D = 180°</p>
 <p>Proof: Arc BCD subtends ∠A at A and reflex ∠BOD at centre.</p>
 <p>Arc BAD subtends ∠C at C and ∠BOD at centre.</p>
-<p>∠A = (reflex ∠BOD)/2 and ∠C = ∠BOD/2</p>
-<p>∠A + ∠C = (reflex ∠BOD + ∠BOD)/2 = 360°/2 = 180° ✔</p>
+<p>∠A = \(\dfrac{reflex ∠BOD}{2}\) and ∠C = ∠BOD/2</p>
+<p>∠A + ∠C = \(\dfrac{reflex ∠BOD + ∠BOD}{2}\) = 360°/2 = 180° ✔</p>
 <p>ALSO: exterior angle of cyclic quad = opposite interior angle.</p></td>
 </tr>
 </tbody>
@@ -645,7 +645,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <blockquote>
 <p>Since PA = PB (equal tangents from external point):</p>
 <p>⇒ ΔAPB is isosceles.</p>
-<p>∠PAB = ∠PBA = (180−60)/2 = 60°</p>
+<p>∠PAB = ∠PBA = \(\dfrac{180-60}{2}\) = 60°</p>
 <p>So ΔAPB is equilateral! AB = PA = PB = 8cm.</p>
 <p>∠OAP = 90° (tangent ⊥ radius)</p>
 <p>∠OAB = 90° − ∠PAB = 90° − 60° = 30°</p>
@@ -675,7 +675,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <p>OA² = OM² + AM² = 36 + 64 = 100</p>
 <p>OA = 10cm = radius</p>
 <p>✔ Radius = 10cm</p>
-<p>Verify: OM²+AM² = 36+64 = 100 = 10² ✔</p>
+<p>Verify: OM²+AM² = 36+64 = 100 = \(10^{2}\) ✔</p>
 </blockquote></td>
 </tr>
 </tbody>
@@ -864,7 +864,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <h3 id="q1.-a-chord-is-16-cm-long-and-6-cm-from-the-centre.-find-the-radius.">Q1. A chord is 16 cm long and 6 cm from the centre. Find the radius.</h3>
 <ul>
 <li>The perpendicular from the centre halves the chord, so each half is 8 cm.</li>
-<li>r = √(8² + 6²) = √100 = <strong>10 cm</strong></li>
+<li>r = \(\sqrt{8^{2} + 6^{2}}\) = \(\sqrt{100}\) = <strong>10 cm</strong></li>
 </ul>
 <h3 id="q2.-in-fig.-15.28-two-congruent-circles-have-radius-3-cm.-arc-ab-subtends-30-and-has-length-a-cm.-arc-cd-subtends-60.-find-arc-cd.">Q2. In Fig. 15.28, two congruent circles have radius 3 cm. Arc AB subtends 30° and has length a cm. Arc CD subtends 60°. Find arc CD.</h3>
 <ul>
@@ -877,8 +877,8 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 </ul>
 <h3 id="q4.-in-fig.-15.29-the-radius-is-5-cm.-ab-8-cm-and-cd-6-cm-are-parallel-chords-on-the-same-side-of-the-centre.-find-the-distance-between-them.">Q4. In Fig. 15.29, the radius is 5 cm. AB = 8 cm and CD = 6 cm are parallel chords on the same side of the centre. Find the distance between them.</h3>
 <ul>
-<li>Distance of AB from O = √(5² − 4²) = 3 cm</li>
-<li>Distance of CD from O = √(5² − 3²) = 4 cm</li>
+<li>Distance of AB from O = \(\sqrt{5^{2} − 4^{2}}\) = 3 cm</li>
+<li>Distance of CD from O = \(\sqrt{5^{2} − 3^{2}}\) = 4 cm</li>
 <li>Both chords are on the same side, so the distance between them = 4 − 3 = <strong>1 cm</strong></li>
 </ul>
 <h3 id="q5.-in-fig.-15.30-arc-pq-arc-qr-poq-15-and-sor-110.-find-sop.">Q5. In Fig. 15.30, arc PQ = arc QR, ∠POQ = 15° and ∠SOR = 110°. Find ∠SOP.</h3>
@@ -899,9 +899,9 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 </ul>
 <h3 id="q8.-in-fig.-15.33-the-radius-is-9-cm.-ab-14-cm-and-cd-6-cm-are-parallel-chords-on-opposite-sides-of-the-centre.-find-the-distance-between-them.">Q8. In Fig. 15.33, the radius is 9 cm. AB = 14 cm and CD = 6 cm are parallel chords on opposite sides of the centre. Find the distance between them.</h3>
 <ul>
-<li>Distance of AB from O = √(9² − 7²) = √32 = 4√2 cm</li>
-<li>Distance of CD from O = √(9² − 3²) = √72 = 6√2 cm</li>
-<li>They are on opposite sides, so the distance = 4√2 + 6√2 = <strong>10√2 cm</strong> (about 14.14 cm)</li>
+<li>Distance of AB from O = \(\sqrt{9^{2} − 7^{2}}\) = \(\sqrt{32}\) = \(4\sqrt{2}\) cm</li>
+<li>Distance of CD from O = \(\sqrt{9^{2} − 3^{2}}\) = \(\sqrt{72}\) = \(6\sqrt{2}\) cm</li>
+<li>They are on opposite sides, so the distance = \(4\sqrt{2}\) + \(6\sqrt{2}\) = <strong>\(10\sqrt{2}\) cm</strong> (about 14.14 cm)</li>
 </ul>
 <h3 id="q9.-in-fig.-15.34-chords-ab-and-cd-meet-at-p-inside-the-circle.-om-cd-on-ab-and-opm-opn.-is-i-om-on-ii-ab-cd">Q9. In Fig. 15.34, chords AB and CD meet at P inside the circle. OM ⊥ CD, ON ⊥ AB and ∠OPM = ∠OPN. Is (i) OM = ON? (ii) AB = CD?</h3>
 <ul>
@@ -910,10 +910,10 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <li><strong>(i) Yes, OM = ON</strong> (CPCT).</li>
 <li><strong>(ii) Yes, AB = CD.</strong> The chords are the same distance from the centre, so they are equal.</li>
 </ul>
-<h3 id="q10.-c₁-and-c₂-are-concentric-circles-with-centre-o.-line-l-cuts-c₁-at-p-and-q-and-c₂-at-a-and-b.-on-l.-is-pa-bq">Q10. C₁ and C₂ are concentric circles with centre O. Line l cuts C₁ at P and Q, and C₂ at A and B. ON ⊥ l. Is PA = BQ?</h3>
+<h3 id="q10.-c₁-and-c₂-are-concentric-circles-with-centre-o.-line-l-cuts-c₁-at-p-and-q-and-c₂-at-a-and-b.-on-l.-is-pa-bq">Q10. \(C_{1}\) and \(C_{2}\) are concentric circles with centre O. Line l cuts \(C_{1}\) at P and Q, and \(C_{2}\) at A and B. ON ⊥ l. Is PA = BQ?</h3>
 <ul>
-<li>ON is perpendicular to chord PQ of C₁, so N is the midpoint of PQ: NP = NQ.</li>
-<li>ON is also perpendicular to chord AB of C₂, so N is the midpoint of AB: NA = NB.</li>
+<li>ON is perpendicular to chord PQ of \(C_{1}\), so N is the midpoint of PQ: NP = NQ.</li>
+<li>ON is also perpendicular to chord AB of \(C_{2}\), so N is the midpoint of AB: NA = NB.</li>
 <li>PA = NP − NA = NQ − NB = BQ. <strong>Yes, PA = BQ.</strong></li>
 </ul>
 <h2 class="sec">Intext Exercises — Nios Textbook Solutions</h2>
@@ -953,7 +953,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <blockquote>
 <p>∠P+∠R=180 ⇒ 85+3∠Q=180 ⇒ ∠Q=31.67°. Hmm: ∠P+∠R=180 and ∠Q+∠S=180.</p>
 <p>If ∠R=3∠Q: ∠P+3∠Q=180; also ∠R=3∠Q.</p>
-<p>∠P=85: 85+3∠Q=180 ⇒ 3∠Q=95 ⇒ ∠Q=95/3≈31.7° (not clean).</p>
+<p>∠P=85: 85+3∠Q=180 ⇒ 3∠Q=95 ⇒ ∠Q=\(\dfrac{95}{3}\)≈31.7° (not clean).</p>
 <p>Clean version: ∠P=110°, ∠Q+∠S=180°, ∠P+∠R=180 ⇒ ∠R=70°.</p>
 <p>If ∠Q=3∠S and ∠Q+∠S=180 ⇒ 4∠S=180 ⇒ ∠S=45°, ∠Q=135°</p>
 </blockquote>
@@ -1134,7 +1134,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 </tr>
 </tbody>
 </table>
-<div class="pq" data-ans="Rt ΔOTP: tan30=OT/PT ⇒ PT=OT/tan30=5√3≃8.66cm. OP=OT/sin30=10cm."><textarea placeholder="Write your final answer here"></textarea><button class="psub">Submit</button><div class="pres"></div><div class="pans" hidden><b>Answer:</b> Rt ΔOTP: tan30=OT/PT ⇒ PT=OT/tan30=5√3≃8.66cm. OP=OT/sin30=10cm.</div></div>
+<div class="pq" data-ans="Rt ΔOTP: tan30=OT/PT ⇒ PT=OT/tan30=5√3≃8.66cm. OP=OT/sin30=10cm."><textarea placeholder="Write your final answer here"></textarea><button class="psub">Submit</button><div class="pres"></div><div class="pans" hidden><b>Answer:</b> Rt ΔOTP: tan30=OT/PT ⇒ PT=OT/tan30=\(5\sqrt{3}\)≃8.66cm. OP=OT/sin30=10cm.</div></div>
 <table>
 <colgroup>
 <col style="width: 100%" />
@@ -1146,7 +1146,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 </tr>
 </tbody>
 </table>
-<div class="pq" data-ans="OA=r, ∠OAP=90°, ∠APO=30° (bisects 60°). In rt ΔOAP: sin30=r/OP ⇒ OP=2r. cos30=PA/OP ⇒ PA=OP×cos30=2r×√3/2=r√3... hmm. Actually PA=OA×tan60... wait: tan(∠OPA)=OA/PA ⇒ tan30=r/PA ⇒ PA=r/tan30=r√3≠r. For PA=r: ∠OAP=30° not 90. Revisit: ∠APB=60 ⇒ each half=30 = ∠APO. In rt ΔOAP: ∠AOP=60°. OA=r. sin60=r/OP... tangent is correct when PA⊥OA: sin30=r/OP ⇒ OP=2r; cos30=PA/OP ⇒ PA=2r×√3/2=r√3. So PA=r√3, not r. Statement needs correction."><textarea placeholder="Write your final answer here"></textarea><button class="psub">Submit</button><div class="pres"></div><div class="pans" hidden><b>Answer:</b> OA=r, ∠OAP=90°, ∠APO=30° (bisects 60°). In rt ΔOAP: sin30=r/OP ⇒ OP=2r. cos30=PA/OP ⇒ PA=OP×cos30=2r×√3/2=r√3... hmm. Actually PA=OA×tan60... wait: tan(∠OPA)=OA/PA ⇒ tan30=r/PA ⇒ PA=r/tan30=r√3≠r. For PA=r: ∠OAP=30° not 90. Revisit: ∠APB=60 ⇒ each half=30 = ∠APO. In rt ΔOAP: ∠AOP=60°. OA=r. sin60=r/OP... tangent is correct when PA⊥OA: sin30=r/OP ⇒ OP=2r; cos30=PA/OP ⇒ PA=2r×√3/2=r√3. So PA=r√3, not r. Statement needs correction.</div></div>
+<div class="pq" data-ans="OA=r, ∠OAP=90°, ∠APO=30° (bisects 60°). In rt ΔOAP: sin30=r/OP ⇒ OP=2r. cos30=PA/OP ⇒ PA=OP×cos30=2r×√3/2=r√3... hmm. Actually PA=OA×tan60... wait: tan(∠OPA)=OA/PA ⇒ tan30=r/PA ⇒ PA=r/tan30=r√3≠r. For PA=r: ∠OAP=30° not 90. Revisit: ∠APB=60 ⇒ each half=30 = ∠APO. In rt ΔOAP: ∠AOP=60°. OA=r. sin60=r/OP... tangent is correct when PA⊥OA: sin30=r/OP ⇒ OP=2r; cos30=PA/OP ⇒ PA=2r×√3/2=r√3. So PA=r√3, not r. Statement needs correction."><textarea placeholder="Write your final answer here"></textarea><button class="psub">Submit</button><div class="pres"></div><div class="pans" hidden><b>Answer:</b> OA=r, ∠OAP=90°, ∠APO=30° (bisects 60°). In rt ΔOAP: sin30=r/OP ⇒ OP=2r. cos30=PA/OP ⇒ PA=OP×cos30=2r×√\(\dfrac{3}{2}\)=r\(\sqrt{3}\)... hmm. Actually PA=OA×tan60... wait: tan(∠OPA)=OA/PA ⇒ tan30=r/PA ⇒ PA=r/tan30=r\(\sqrt{3}\)≠r. For PA=r: ∠OAP=30° not 90. Revisit: ∠APB=60 ⇒ each half=30 = ∠APO. In rt ΔOAP: ∠AOP=60°. OA=r. sin60=r/OP... tangent is correct when PA⊥OA: sin30=r/OP ⇒ OP=2r; cos30=PA/OP ⇒ PA=2r×√\(\dfrac{3}{2}\)=r\(\sqrt{3}\). So PA=r\(\sqrt{3}\), not r. Statement needs correction.</div></div>
 <p><strong>D. Chord Properties</strong></p>
 <table>
 <colgroup>
@@ -1159,7 +1159,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 </tr>
 </tbody>
 </table>
-<div class="pq" data-ans="Half chord=12. r²=5²+12²=25+144=169. r=13cm. ✔"><textarea placeholder="Write your final answer here"></textarea><button class="psub">Submit</button><div class="pres"></div><div class="pans" hidden><b>Answer:</b> Half chord=12. r²=5²+12²=25+144=169. r=13cm. ✔</div></div>
+<div class="pq" data-ans="Half chord=12. r²=5²+12²=25+144=169. r=13cm. ✔"><textarea placeholder="Write your final answer here"></textarea><button class="psub">Submit</button><div class="pres"></div><div class="pans" hidden><b>Answer:</b> Half chord=12. \(r^{2}\)=\(5^{2}\)+\(12^{2}\)=25+144=169. r=13cm. ✔</div></div>
 <table>
 <colgroup>
 <col style="width: 100%" />
@@ -1171,7 +1171,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 </tr>
 </tbody>
 </table>
-<div class="pq" data-ans="r²=12²+5²=169 ⇒ r=13. d=√(13²−5²)=√(169−25)=√144=12cm."><textarea placeholder="Write your final answer here"></textarea><button class="psub">Submit</button><div class="pres"></div><div class="pans" hidden><b>Answer:</b> r²=12²+5²=169 ⇒ r=13. d=√(13²−5²)=√(169−25)=√144=12cm.</div></div>
+<div class="pq" data-ans="r²=12²+5²=169 ⇒ r=13. d=√(13²−5²)=√(169−25)=√144=12cm."><textarea placeholder="Write your final answer here"></textarea><button class="psub">Submit</button><div class="pres"></div><div class="pans" hidden><b>Answer:</b> \(r^{2}\)=\(12^{2}\)+\(5^{2}\)=169 ⇒ r=13. d=\(\sqrt{13^{2}−5^{2}}\)=\(\sqrt{169−25}\)=\(\sqrt{144}\)=12cm.</div></div>
 <p><strong>E. Alternate Segment and Mixed</strong></p>
 <table>
 <colgroup>
@@ -1196,7 +1196,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 </tr>
 </tbody>
 </table>
-<div class="pq" data-ans="OA=OB ⇒ ∠OAB=∠OBA=(180−80)/2=50°. ∠ACB=80/2=40°."><textarea placeholder="Write your final answer here"></textarea><button class="psub">Submit</button><div class="pres"></div><div class="pans" hidden><b>Answer:</b> OA=OB ⇒ ∠OAB=∠OBA=(180−80)/2=50°. ∠ACB=80/2=40°.</div></div>
+<div class="pq" data-ans="OA=OB ⇒ ∠OAB=∠OBA=(180−80)/2=50°. ∠ACB=80/2=40°."><textarea placeholder="Write your final answer here"></textarea><button class="psub">Submit</button><div class="pres"></div><div class="pans" hidden><b>Answer:</b> OA=OB ⇒ ∠OAB=∠OBA=\(\dfrac{180-80}{2}\)=50°. ∠ACB=\(\dfrac{80}{2}\)=40°.</div></div>
 <p><strong>F. HOTS Proofs</strong></p>
 <table>
 <colgroup>
@@ -1260,10 +1260,10 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <p><strong>T.E. Q4. Two circles of radii 5cm and 3cm have centres 8cm apart. Find the length of their common external tangent.</strong></p>
 <p><strong>Solution:</strong></p>
 <blockquote>
-<p>For external tangent: L = √(d²−(r₁−r₂)²) = √(64−4) = √60 ≈ 7.75cm</p>
-<p>For internal tangent: L = √(d²−(r₁+r₂)²) = √(64−64) = 0 (circles touch internally? No: d=8=r₁+r₂=8 ⇒ internally tangent).</p>
+<p>For external tangent: L = √(\(d^{2}\)−(\(r_{1}\)−\(r_{2}\))²) = \(\sqrt{64−4}\) = \(\sqrt{60}\) ≈ 7.75cm</p>
+<p>For internal tangent: L = √(\(d^{2}\)−(\(r_{1}\)+\(r_{2}\))²) = \(\sqrt{64−64}\) = 0 (circles touch internally? No: d=8=\(r_{1}\)+\(r_{2}\)=8 ⇒ internally tangent).</p>
 <p>So circles are EXTERNALLY tangent (touch at one point). Common internal tangent has length 0.</p>
-<p>External tangent length = √(8²−(5−3)²) = √(64−4) = √60 ≈ 7.75 cm</p>
+<p>External tangent length = √(\(8^{2}\)−(5−3)²) = \(\sqrt{64−4}\) = \(\sqrt{60}\) ≈ 7.75 cm</p>
 </blockquote>
 <table>
 <colgroup>
@@ -1271,7 +1271,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 </colgroup>
 <tbody>
 <tr class="odd">
-<td><strong>✓ Answer: Common external tangent ≈ 7.75 cm; Circles are externally tangent (d=r₁+r₂)</strong></td>
+<td><strong>✓ Answer: Common external tangent ≈ 7.75 cm; Circles are externally tangent (d=\(r_{1}\)+\(r_{2}\))</strong></td>
 </tr>
 </tbody>
 </table>
@@ -1320,7 +1320,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <td><strong>Solution:</strong></td>
 </tr>
 <tr class="even">
-<td>tan60=PA/OA... wait: rt ΔOAP: ∠OAP=90°, ∠AOP=60°. tan60=PA/OA ⇒ PA=5√3 cm.</td>
+<td>tan60=PA/OA... wait: rt ΔOAP: ∠OAP=90°, ∠AOP=60°. tan60=PA/OA ⇒ PA=\(5\sqrt{3}\) cm.</td>
 </tr>
 </tbody>
 </table>
@@ -1563,7 +1563,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <li><p>AB diameter. ∠BAC=30°. ∠BCA=? [60°]</p></li>
 <li><p>Cyclic quad. ∠A=120°. ∠C=? [60°]</p></li>
 <li><p>Tangents PA,PB. ∠APB=70°. ∠AOB=? [110°]</p></li>
-<li><p>Chord=20cm, distance from centre=? if r=13cm. [d=√(169-100)=√69≃8.3cm]</p></li>
+<li><p>Chord=20cm, distance from centre=? if r=13cm. [d=\(\sqrt{169-100}\)=\(\sqrt{69}\)≃8.3cm]</p></li>
 </ol>
 </section><section class="pane" id="p7"><h2 class="sec">Unit Test — Lesson 13</h2>
 <table>
@@ -1629,7 +1629,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <tbody>
 <tr class="odd">
 <td><strong>✓</strong></td>
-<td><strong>Answer:</strong> ∠BAC=130/2=65° (angle at centre = 2× circumference).</td>
+<td><strong>Answer:</strong> ∠BAC=\(\dfrac{130}{2}\)=65° (angle at centre = 2× circumference).</td>
 </tr>
 </tbody>
 </table>
@@ -1715,7 +1715,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <tbody>
 <tr class="odd">
 <td><strong>✓</strong></td>
-<td><strong>Answer:</strong> Half chord=12. d=√(13²−12²)=√(169−144)=√25=5cm.</td>
+<td><strong>Answer:</strong> Half chord=12. d=\(\sqrt{13^{2}−12^{2}}\)=\(\sqrt{169−144}\)=\(\sqrt{25}\)=5cm.</td>
 </tr>
 </tbody>
 </table>
@@ -1844,7 +1844,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <tbody>
 <tr class="odd">
 <td><strong>✓</strong></td>
-<td><strong>Answer:</strong> In quad OAPB: ∠OAP=∠OBP=90°, ∠APB=60°. ∠AOB=360−90−90−60=120°. ∠OAP=90°. In rt ΔOAP: tan30=OA/PA ⇒ PA=OA/tan30=6√3≈10.39cm.</td>
+<td><strong>Answer:</strong> In quad OAPB: ∠OAP=∠OBP=90°, ∠APB=60°. ∠AOB=360−90−90−60=120°. ∠OAP=90°. In rt ΔOAP: tan30=OA/PA ⇒ PA=OA/tan30=\(6\sqrt{3}\)≈10.39cm.</td>
 </tr>
 </tbody>
 </table>
@@ -1977,7 +1977,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <tbody>
 <tr class="odd">
 <td><strong>✓</strong></td>
-<td><strong>Answer:</strong> Half chord=15. r=√(8²+15²)=√(64+225)=√289=17cm.</td>
+<td><strong>Answer:</strong> Half chord=15. r=\(\sqrt{8^{2}+15^{2}}\)=\(\sqrt{64+225}\)=\(\sqrt{289}\)=17cm.</td>
 </tr>
 </tbody>
 </table>
@@ -2170,7 +2170,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <tbody>
 <tr class="odd">
 <td><strong>✓</strong></td>
-<td><strong>Answer:</strong> L=√(d²−(r₁−r₂)²)=√(100−4)=√96=4√6≄9.8cm.</td>
+<td><strong>Answer:</strong> L=√(\(d^{2}\)−(\(r_{1}\)−\(r_{2}\))²)=\(\sqrt{100−4}\)=\(\sqrt{96}\)=\(4\sqrt{6}\)≄9.8cm.</td>
 </tr>
 </tbody>
 </table>

@@ -43,7 +43,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 .btn{border:0;border-radius:10px;padding:8px 14px;font:700 16px Rubik;cursor:pointer;background:var(--yellow);color:#2a1d05}
 .done{margin:26px 0;text-align:center}
 </style>
-</head>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css"><script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script><script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" onload="renderMathInElement(document.body,{delimiters:[{left:'\\(',right:'\\)',display:false}],throwOnError:false,ignoredTags:['script','style','textarea','noscript']})"></script><style>.katex{font-size:1.12em}</style></head>
 <body>
 <header class="top">
   <img src="../../../quad_logo.jpg" alt="QUAD"><a href="./">← Maths 211</a> <a href="worksheets/ws-12.html" style="margin-left:10px;background:#f2b705;color:#123;padding:3px 10px;border-radius:14px;text-decoration:none;font-weight:700">📝 Worksheet</a>
@@ -251,9 +251,9 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <p>Position of the circumcentre O and orthocentre H in acute, right and obtuse triangles</p>
 <p><strong>3.7 Useful results for equilateral triangles (side a)</strong></p>
 <ul>
-<li>Each median = altitude = (√3/2)·a</li>
-<li>Circumradius R = AG = ⅔ × (√3/2)a = <strong>(√3/3)·a = a/√3</strong></li>
-<li>Inradius r = GD = ⅓ × (√3/2)a = <strong>(√3/6)·a</strong></li>
+<li>Each median = altitude = (√\(\dfrac{3}{2}\))·a</li>
+<li>Circumradius R = AG = ⅔ × (√\(\dfrac{3}{2}\))a = <strong>(√\(\dfrac{3}{3}\))·a = \(\dfrac{a}{\sqrt{3}}\)</strong></li>
+<li>Inradius r = GD = ⅓ × (√\(\dfrac{3}{2}\))a = <strong>(√\(\dfrac{3}{6}\))·a</strong></li>
 <li>So R = 2r.</li>
 </ul>
 </section><section class="pane" id="p2"><h2 class="sec">Worked Examples (12 Fully Solved)</h2>
@@ -267,19 +267,19 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 </blockquote>
 <p><strong>Example 3.</strong> G is the centroid and AG = 10 cm. Find the length of the median AD.</p>
 <blockquote>
-<p>AG = ⅔ AD → AD = 10 × 3/2 = <strong>15 cm</strong>.</p>
+<p>AG = ⅔ AD → AD = 10 × \(\dfrac{3}{2}\) = <strong>15 cm</strong>.</p>
 </blockquote>
 <p><strong>Example 4.</strong> ABC is equilateral with side 12 cm. Find its median, AG, GD, the circumradius and the inradius.</p>
 <blockquote>
-<p>Median = (√3/2) × 12 = <strong>6√3 cm</strong> (≈ 10.39 cm). AG = ⅔ × 6√3 = <strong>4√3 cm</strong> = circumradius. GD = ⅓ × 6√3 = <strong>2√3 cm</strong> = inradius.</p>
+<p>Median = (√\(\dfrac{3}{2}\)) × 12 = <strong>\(6\sqrt{3}\) cm</strong> (≈ 10.39 cm). AG = ⅔ × \(6\sqrt{3}\) = <strong>\(4\sqrt{3}\) cm</strong> = circumradius. GD = ⅓ × \(6\sqrt{3}\) = <strong>\(2\sqrt{3}\) cm</strong> = inradius.</p>
 </blockquote>
 <p><strong>Example 5.</strong> In ΔABC, AB = AC = 13 cm and BC = 10 cm. Find the length of the median AD and AG.</p>
 <blockquote>
-<p>In an isosceles triangle, the median AD is also the altitude, so BD = 5 cm and AD = √(13² − 5²) = √144 = <strong>12 cm</strong>. AG = ⅔ × 12 = <strong>8 cm</strong>.</p>
+<p>In an isosceles triangle, the median AD is also the altitude, so BD = 5 cm and AD = \(\sqrt{13^{2} − 5^{2}}\) = \(\sqrt{144}\) = <strong>12 cm</strong>. AG = ⅔ × 12 = <strong>8 cm</strong>.</p>
 </blockquote>
 <p><strong>Example 6.</strong> A right triangle has legs 6 cm and 8 cm. Where are its circumcentre and orthocentre, and what is the circumradius?</p>
 <blockquote>
-<p>Hypotenuse = √(36 + 64) = 10 cm. The circumcentre is the <strong>mid-point of the hypotenuse</strong>, so the circumradius = <strong>5 cm</strong>. The orthocentre is at the <strong>right-angle vertex</strong>.</p>
+<p>Hypotenuse = \(\sqrt{36 + 64}\) = 10 cm. The circumcentre is the <strong>mid-point of the hypotenuse</strong>, so the circumradius = <strong>5 cm</strong>. The orthocentre is at the <strong>right-angle vertex</strong>.</p>
 </blockquote>
 <p><strong>Example 7.</strong> A right triangle has hypotenuse 26 cm. Find its circumradius.</p>
 <blockquote>
@@ -287,7 +287,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 </blockquote>
 <p><strong>Example 8.</strong> Find the centroid of the triangle with vertices (2, 3), (4, −1) and (6, 4).</p>
 <blockquote>
-<p>G = ((2 + 4 + 6)/3, (3 − 1 + 4)/3) = <strong>(4, 2)</strong>.</p>
+<p>G = (\(\dfrac{2 + 4 + 6}{3}\), \(\dfrac{3 - 1 + 4}{3}\)) = <strong>(4, 2)</strong>.</p>
 </blockquote>
 <p><strong>Example 9.</strong> Find the inradius of a right triangle with sides 3, 4 and 5 cm.</p>
 <blockquote>
@@ -295,7 +295,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 </blockquote>
 <p><strong>Example 10.</strong> An equilateral triangle has inradius 3 cm. Find its side and its circumradius.</p>
 <blockquote>
-<p>r = (√3/6)a → a = 6r/√3 = 18/√3 = <strong>6√3 cm</strong>. R = 2r = <strong>6 cm</strong>.</p>
+<p>r = (√\(\dfrac{3}{6}\))a → a = 6r/\(\sqrt{3}\) = \(\dfrac{18}{\sqrt{3}}\) = <strong>\(6\sqrt{3}\) cm</strong>. R = 2r = <strong>6 cm</strong>.</p>
 </blockquote>
 <p><strong>Example 11.</strong> In ΔABC, ∠A = 70°. The bisectors of ∠B and ∠C meet at I. Find ∠BIC.</p>
 <blockquote>
@@ -306,12 +306,12 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <li>the <strong>circumcentre</strong>; (b) the <strong>incentre</strong>.</li>
 </ol>
 </section><section class="pane" id="p3"><h2 class="sec">NIOS Terminal Exercise — Every Question Solved</h2><p><strong>All 4 questions of the official NIOS Terminal Exercise (Lesson 12), solved step by step.</strong> Every answer was checked by calculation, and both answers in the NIOS key (Q3 and Q4) are correct.</p>
-<h3 id="q1.-in-fig.-12.27-d-e-and-f-are-the-mid-points-of-the-sides-of-δabc.-show-that-be-cf-32-bc.">Q1. In Fig. 12.27, D, E and F are the mid-points of the sides of ΔABC. Show that BE + CF &gt; (3/2) BC.</h3>
+<h3 id="q1.-in-fig.-12.27-d-e-and-f-are-the-mid-points-of-the-sides-of-δabc.-show-that-be-cf-32-bc.">Q1. In Fig. 12.27, D, E and F are the mid-points of the sides of ΔABC. Show that BE + CF &gt; (\(\dfrac{3}{2}\)) BC.</h3>
 <ul>
 <li>BE and CF are medians. They meet at the centroid G.</li>
 <li>The centroid divides each median in the ratio 2 : 1, so BG = ⅔ BE and CG = ⅔ CF.</li>
 <li>In ΔGBC, the sum of any two sides is greater than the third: BG + CG &gt; BC.</li>
-<li>So ⅔ BE + ⅔ CF &gt; BC. Multiply both sides by 3/2: <strong>BE + CF &gt; (3/2) BC</strong>. Proved.</li>
+<li>So ⅔ BE + ⅔ CF &gt; BC. Multiply both sides by \(\dfrac{3}{2}\): <strong>BE + CF &gt; (\(\dfrac{3}{2}\)) BC</strong>. Proved.</li>
 </ul>
 <h3 id="q2.-abc-is-isosceles-with-ab-ac-and-d-is-the-mid-point-of-bc.-show-that-the-centroid-incentre-circumcentre-and-orthocentre-all-lie-on-ad.">Q2. ABC is isosceles with AB = AC, and D is the mid-point of BC. Show that the centroid, incentre, circumcentre and orthocentre all lie on AD.</h3>
 <p>In ΔABD and ΔACD: AB = AC, BD = CD and AD is common. So ΔABD ≅ ΔACD (<strong>SSS</strong>), which gives: - ∠BAD = ∠CAD, so AD is the <strong>angle bisector</strong> of ∠A. The incentre lies on it. - AD joins A to the mid-point of BC, so AD is a <strong>median</strong>. The centroid lies on it. - ∠ADB = ∠ADC, and these add to 180°, so each is 90°. So AD is the <strong>altitude</strong> from A, and the orthocentre lies on it. - AD meets BC at its mid-point at 90°, so AD is the <strong>perpendicular bisector</strong> of BC. The circumcentre lies on it.</p>
@@ -319,13 +319,13 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <h3 id="q3.-abc-is-isosceles-with-ab-ac-17-cm-and-bc-16-cm.-g-is-the-centroid.-find-ag.">Q3. ABC is isosceles with AB = AC = 17 cm and BC = 16 cm. G is the centroid. Find AG.</h3>
 <ul>
 <li>The median AD is also the altitude, and BD = 8 cm.</li>
-<li>AD = √(17² − 8²) = √(289 − 64) = √225 = 15 cm</li>
+<li>AD = \(\sqrt{17^{2} − 8^{2}}\) = \(\sqrt{289 − 64}\) = \(\sqrt{225}\) = 15 cm</li>
 <li>AG = ⅔ × 15 = <strong>10 cm</strong></li>
 </ul>
 <h3 id="q4.-abc-is-equilateral-with-side-12-cm-and-g-is-its-centroid.-find-ag.">Q4. ABC is equilateral with side 12 cm, and G is its centroid. Find AG.</h3>
 <ul>
-<li>Median AD = (√3/2) × 12 = 6√3 cm</li>
-<li>AG = ⅔ × 6√3 = <strong>4√3 cm</strong> (about 6.93 cm)</li>
+<li>Median AD = (√\(\dfrac{3}{2}\)) × 12 = \(6\sqrt{3}\) cm</li>
+<li>AG = ⅔ × \(6\sqrt{3}\) = <strong>\(4\sqrt{3}\) cm</strong> (about 6.93 cm)</li>
 </ul>
 <h2 class="sec">Intext Exercises — Nios Textbook Solutions</h2>
 <p><strong>Check Your Progress 12.1</strong></p>
@@ -342,7 +342,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 </blockquote>
 <p><strong>Q3. In equilateral ΔABC, G is the centroid and AG = 4.8 cm. Find AD and BE.</strong></p>
 <blockquote>
-<p>AG = ⅔ AD → AD = 4.8 × 3/2 = <strong>7.2 cm</strong>. All medians of an equilateral triangle are equal, so <strong>BE = 7.2 cm</strong>.</p>
+<p>AG = ⅔ AD → AD = 4.8 × \(\dfrac{3}{2}\) = <strong>7.2 cm</strong>. All medians of an equilateral triangle are equal, so <strong>BE = 7.2 cm</strong>.</p>
 </blockquote>
 <p><strong>Q4. If H is the orthocentre of ΔABC, show that A is the orthocentre of ΔHBC.</strong></p>
 <blockquote>
@@ -354,7 +354,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <li>The point equidistant from the sides is the <strong>incentre (b)</strong>.</li>
 </ol>
 </section><section class="pane" id="p4"><style>.pq{margin:6px 0 16px}.pq textarea{width:100%;min-height:64px;font:18px/1.4 Rubik,sans-serif;padding:8px;border:2px solid #cfd8dc;border-radius:10px;box-sizing:border-box}.pq button{font:600 16px Rubik,sans-serif;border:0;border-radius:18px;padding:6px 14px;margin:6px 6px 0 0;cursor:pointer}.pq .psub{background:#139fb3;color:#fff}.pq .py{background:#2e8b57;color:#fff}.pq .pn{background:#b5462b;color:#fff}.pq .pres{font-size:17px;margin-top:6px}.pq .ok{color:#2e8b57;font-weight:700}.pq .no{color:#b5462b;font-weight:700}.pq .pans{background:#eef8f3;border-left:5px solid #2e8b57;padding:8px 10px;border-radius:8px;margin-top:6px;font-size:17px}.pscore{position:sticky;top:0;z-index:5;background:#fff8e1;border:2px solid #f2b705;border-radius:12px;padding:8px 12px;margin:8px 0;font:600 18px Rubik,sans-serif}.pscore .preset{background:#123;color:#fff;border:0;border-radius:14px;padding:3px 10px;margin-left:6px;font-size:14px}</style><h2 class="sec">Practice Exercises</h2>
-<ol type="1"><li>AD is a median and AD = 12 cm. Find AG and GD.<div class="pq" data-ans="AG = 8 cm, GD = 4 cm"><textarea placeholder="Write your final answer here"></textarea><button class="psub">Submit</button><div class="pres"></div><div class="pans" hidden><b>Answer:</b> AG = 8 cm, GD = 4 cm</div></div></li><li>G is the centroid and GE = 3 cm, where BE is a median. Find BE and BG.<div class="pq" data-ans="BE = 9 cm, BG = 6 cm"><textarea placeholder="Write your final answer here"></textarea><button class="psub">Submit</button><div class="pres"></div><div class="pans" hidden><b>Answer:</b> BE = 9 cm, BG = 6 cm</div></div></li><li>An equilateral triangle has side 9 cm. Find its circumradius and inradius.<div class="pq" data-ans="R = 3√3 cm, r = 1.5√3 cm"><textarea placeholder="Write your final answer here"></textarea><button class="psub">Submit</button><div class="pres"></div><div class="pans" hidden><b>Answer:</b> R = 3√3 cm, r = 1.5√3 cm</div></div></li><li>A right triangle has legs 5 cm and 12 cm. Find its circumradius, and say where its orthocentre lies.<div class="pq" data-ans="R = 6.5 cm; at the right-angle vertex"><textarea placeholder="Write your final answer here"></textarea><button class="psub">Submit</button><div class="pres"></div><div class="pans" hidden><b>Answer:</b> R = 6.5 cm; at the right-angle vertex</div></div></li><li>Find the centroid of the triangle with vertices (−1, 2), (5, 4) and (2, −3).<div class="pq" data-ans="(2, 1)"><textarea placeholder="Write your final answer here"></textarea><button class="psub">Submit</button><div class="pres"></div><div class="pans" hidden><b>Answer:</b> (2, 1)</div></div></li><li>∠A = 50° in ΔABC and I is the incentre. Find ∠BIC.<div class="pq" data-ans="115°"><textarea placeholder="Write your final answer here"></textarea><button class="psub">Submit</button><div class="pres"></div><div class="pans" hidden><b>Answer:</b> 115°</div></div></li><li>In isosceles ΔABC, AB = AC = 10 cm and BC = 12 cm. Find the median AD and AG.<div class="pq" data-ans="AD = 8 cm, AG = 16/3 cm"><textarea placeholder="Write your final answer here"></textarea><button class="psub">Submit</button><div class="pres"></div><div class="pans" hidden><b>Answer:</b> AD = 8 cm, AG = 16/3 cm</div></div></li><li>Name the centre that always lies inside the triangle and is equidistant from all three sides.<div class="pq" data-ans="incentre"><textarea placeholder="Write your final answer here"></textarea><button class="psub">Submit</button><div class="pres"></div><div class="pans" hidden><b>Answer:</b> incentre</div></div></li><li>Prove that the medians of an equilateral triangle are equal.<div class="pq" data-ans="each median = (√3/2)a"><textarea placeholder="Write your final answer here"></textarea><button class="psub">Submit</button><div class="pres"></div><div class="pans" hidden><b>Answer:</b> each median = (√3/2)a</div></div></li><li>In which triangle does the circumcentre lie on one of its sides? Which side?<div class="pq" data-ans="a right triangle; on the hypotenuse (at its mid-point)."><textarea placeholder="Write your final answer here"></textarea><button class="psub">Submit</button><div class="pres"></div><div class="pans" hidden><b>Answer:</b> a right triangle; on the hypotenuse (at its mid-point).</div></div></li></ol>
+<ol type="1"><li>AD is a median and AD = 12 cm. Find AG and GD.<div class="pq" data-ans="AG = 8 cm, GD = 4 cm"><textarea placeholder="Write your final answer here"></textarea><button class="psub">Submit</button><div class="pres"></div><div class="pans" hidden><b>Answer:</b> AG = 8 cm, GD = 4 cm</div></div></li><li>G is the centroid and GE = 3 cm, where BE is a median. Find BE and BG.<div class="pq" data-ans="BE = 9 cm, BG = 6 cm"><textarea placeholder="Write your final answer here"></textarea><button class="psub">Submit</button><div class="pres"></div><div class="pans" hidden><b>Answer:</b> BE = 9 cm, BG = 6 cm</div></div></li><li>An equilateral triangle has side 9 cm. Find its circumradius and inradius.<div class="pq" data-ans="R = 3√3 cm, r = 1.5√3 cm"><textarea placeholder="Write your final answer here"></textarea><button class="psub">Submit</button><div class="pres"></div><div class="pans" hidden><b>Answer:</b> R = \(3\sqrt{3}\) cm, r = \(1.5\sqrt{3}\) cm</div></div></li><li>A right triangle has legs 5 cm and 12 cm. Find its circumradius, and say where its orthocentre lies.<div class="pq" data-ans="R = 6.5 cm; at the right-angle vertex"><textarea placeholder="Write your final answer here"></textarea><button class="psub">Submit</button><div class="pres"></div><div class="pans" hidden><b>Answer:</b> R = 6.5 cm; at the right-angle vertex</div></div></li><li>Find the centroid of the triangle with vertices (−1, 2), (5, 4) and (2, −3).<div class="pq" data-ans="(2, 1)"><textarea placeholder="Write your final answer here"></textarea><button class="psub">Submit</button><div class="pres"></div><div class="pans" hidden><b>Answer:</b> (2, 1)</div></div></li><li>∠A = 50° in ΔABC and I is the incentre. Find ∠BIC.<div class="pq" data-ans="115°"><textarea placeholder="Write your final answer here"></textarea><button class="psub">Submit</button><div class="pres"></div><div class="pans" hidden><b>Answer:</b> 115°</div></div></li><li>In isosceles ΔABC, AB = AC = 10 cm and BC = 12 cm. Find the median AD and AG.<div class="pq" data-ans="AD = 8 cm, AG = 16/3 cm"><textarea placeholder="Write your final answer here"></textarea><button class="psub">Submit</button><div class="pres"></div><div class="pans" hidden><b>Answer:</b> AD = 8 cm, AG = \(\dfrac{16}{3}\) cm</div></div></li><li>Name the centre that always lies inside the triangle and is equidistant from all three sides.<div class="pq" data-ans="incentre"><textarea placeholder="Write your final answer here"></textarea><button class="psub">Submit</button><div class="pres"></div><div class="pans" hidden><b>Answer:</b> incentre</div></div></li><li>Prove that the medians of an equilateral triangle are equal.<div class="pq" data-ans="each median = (√3/2)a"><textarea placeholder="Write your final answer here"></textarea><button class="psub">Submit</button><div class="pres"></div><div class="pans" hidden><b>Answer:</b> each median = (√\(\dfrac{3}{2}\))a</div></div></li><li>In which triangle does the circumcentre lie on one of its sides? Which side?<div class="pq" data-ans="a right triangle; on the hypotenuse (at its mid-point)."><textarea placeholder="Write your final answer here"></textarea><button class="psub">Submit</button><div class="pres"></div><div class="pans" hidden><b>Answer:</b> a right triangle; on the hypotenuse (at its mid-point).</div></div></li></ol>
 <h2 class="sec">Extra Solved Questions</h2>
 <p>(See the NIOS exercises tab.)</p>
 <h2 class="sec">Short Answer</h2>
@@ -375,9 +375,9 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <p>At the mid-point of the hypotenuse. The angle in a semicircle is 90°, so the hypotenuse is a diameter of the circumcircle, and its mid-point is the centre.</p>
 </blockquote>
 <h2 class="sec">Long Answer (5 Marks Each)</h2>
-<p><strong>Q1. In ΔABC, BE and CF are medians (E and F are the mid-points of AC and AB). Show that BE + CF &gt; (3/2) BC.</strong></p>
+<p><strong>Q1. In ΔABC, BE and CF are medians (E and F are the mid-points of AC and AB). Show that BE + CF &gt; (\(\dfrac{3}{2}\)) BC.</strong></p>
 <blockquote>
-<p>Let the medians meet at the centroid G. Then BG = ⅔ BE and CG = ⅔ CF. In ΔGBC, the sum of two sides is greater than the third: BG + CG &gt; BC. So ⅔ BE + ⅔ CF &gt; BC → BE + CF &gt; (3/2) BC. Proved.</p>
+<p>Let the medians meet at the centroid G. Then BG = ⅔ BE and CG = ⅔ CF. In ΔGBC, the sum of two sides is greater than the third: BG + CG &gt; BC. So ⅔ BE + ⅔ CF &gt; BC → BE + CF &gt; (\(\dfrac{3}{2}\)) BC. Proved.</p>
 </blockquote>
 <p><strong>Q2. Show that in an isosceles triangle ABC (AB = AC), the bisector of ∠A is also a median, an altitude and the perpendicular bisector of BC.</strong></p>
 <blockquote>
@@ -385,7 +385,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 </blockquote>
 <p><strong>Q3. An equilateral triangle has side a. Find its circumradius and inradius in terms of a.</strong></p>
 <blockquote>
-<p>The median is (√3/2)a. The centres coincide at G, so R = AG = ⅔ × (√3/2)a = a/√3 and r = GD = ⅓ × (√3/2)a = a/(2√3) = (√3/6)a.</p>
+<p>The median is (√\(\dfrac{3}{2}\))a. The centres coincide at G, so R = AG = ⅔ × (√\(\dfrac{3}{2}\))a = \(\dfrac{a}{\sqrt{3}}\) and r = GD = ⅓ × (√\(\dfrac{3}{2}\))a = \(\dfrac{a}{2\sqrt{3}}\) = (√\(\dfrac{3}{6}\))a.</p>
 </blockquote>
 <script src="assets/practice.js" defer></script></section><section class="pane" id="p5"><div id="quiz"></div></section><section class="pane" id="p6"><h2 class="sec">Common Mistakes</h2>
 <table>
@@ -429,8 +429,8 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <li>Altitudes → <strong>Orthocentre H</strong>.</li>
 <li>Medians → <strong>Centroid G</strong> → AG : GD = <strong>2 : 1</strong> → balance point.</li>
 <li>Right triangle: O = mid-point of the hypotenuse, H = right-angle vertex.</li>
-<li>Equilateral triangle: all four coincide; R = a/√3, r = (√3/6)a, R = 2r.</li>
-<li>Centroid of (x₁, y₁), (x₂, y₂), (x₃, y₃) = ((x₁ + x₂ + x₃)/3, (y₁ + y₂ + y₃)/3).</li>
+<li>Equilateral triangle: all four coincide; R = \(\dfrac{a}{\sqrt{3}}\), r = (√\(\dfrac{3}{6}\))a, R = 2r.</li>
+<li>Centroid of (\(x_{1}\), \(y_{1}\)), (\(x_{2}\), \(y_{2}\)), (\(x_{3}\), \(y_{3}\)) = (\(\dfrac{x_{1} + x_{2} + x_{3}}{3}\), \(\dfrac{y_{1} + y_{2} + y_{3}}{3}\)).</li>
 </ul>
 </section><section class="pane" id="p7"><h2 class="sec">Unit Test — Lesson 12</h2>
 <p>Time: 40 minutes · Marks: 25</p>
@@ -465,11 +465,11 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 </ol>
 <p><strong>Part C (5 marks each)</strong></p>
 <ol start="10" type="1">
-<li>Show that BE + CF &gt; (3/2)BC, where BE and CF are medians of ΔABC.</li>
+<li>Show that BE + CF &gt; (\(\dfrac{3}{2}\))BC, where BE and CF are medians of ΔABC.</li>
 <li>In isosceles ΔABC, AB = AC and D is the mid-point of BC. Show that the centroid, incentre, circumcentre and orthocentre all lie on AD.</li>
 <li>A right triangle has legs 7 cm and 24 cm. Find its circumradius and its inradius.</li>
 </ol>
-<p><strong>Answers:</strong> 1) perpendicular bisectors 2) sides 3) equilateral 4) 2 : 1 5) False (it is at the right-angle vertex) 6) R = 5√3 cm, r = 2.5√3 cm 7) (2, 1) 8) 12 cm 9) see Section 10 Q2 10) see Section 10 Q1 11) see the NIOS exercises tab, Q2 12) R = 12.5 cm, r = 3 cm</p>
+<p><strong>Answers:</strong> 1) perpendicular bisectors 2) sides 3) equilateral 4) 2 : 1 5) False (it is at the right-angle vertex) 6) R = \(5\sqrt{3}\) cm, r = \(2.5\sqrt{3}\) cm 7) (2, 1) 8) 12 cm 9) see Section 10 Q2 10) see Section 10 Q1 11) see the NIOS exercises tab, Q2 12) R = 12.5 cm, r = 3 cm</p>
 </section>
 <div class="done"><button class="btn" id="mark">✅ Mark this lesson as done</button></div>
 </main>

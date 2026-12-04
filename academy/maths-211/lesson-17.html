@@ -43,7 +43,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 .btn{border:0;border-radius:10px;padding:8px 14px;font:700 16px Rubik;cursor:pointer;background:var(--yellow);color:#2a1d05}
 .done{margin:26px 0;text-align:center}
 </style>
-</head>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css"><script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script><script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" onload="renderMathInElement(document.body,{delimiters:[{left:'\\(',right:'\\)',display:false}],throwOnError:false,ignoredTags:['script','style','textarea','noscript']})"></script><style>.katex{font-size:1.12em}</style></head>
 <body>
 <header class="top">
   <img src="../../../quad_logo.jpg" alt="QUAD"><a href="./">← Maths 211</a> <a href="worksheets/ws-17.html" style="margin-left:10px;background:#f2b705;color:#123;padding:3px 10px;border-radius:14px;text-decoration:none;font-weight:700">📝 Worksheet</a>
@@ -150,7 +150,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 </tr>
 <tr class="even">
 <td>Useful</td>
-<td>Tangent length PT = √(OP² − r²)</td>
+<td>Tangent length PT = \(\sqrt{OP^{2} − r^{2}}\)</td>
 </tr>
 </tbody>
 </table>
@@ -161,7 +161,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <p><img src="img/l17/rId20.png" style="width:4.94in;height:4.17333in" alt="Tangent is perpendicular to the radius, and the two tangents from P are equal" /></p>
 <p>Tangent is perpendicular to the radius, and the two tangents from P are equal</p>
 <ul>
-<li>∠OTP = 90°, so in right ΔOTP: <strong>PT² = OP² − r²</strong>.</li>
+<li>∠OTP = 90°, so in right ΔOTP: <strong>PT² = OP² − \(r^{2}\)</strong>.</li>
 <li>ΔOTP ≅ ΔOT′P (RHS: OT = OT′, OP is common, and both have a right angle). So <strong>PT = PT′</strong>, and ∠TPO = ∠T′PO.</li>
 </ul>
 <p><strong>3.3 Chords that meet inside the circle</strong></p>
@@ -179,11 +179,11 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 </section><section class="pane" id="p2"><h2 class="sec">Worked Examples (12 Fully Solved)</h2>
 <p><strong>Example 1.</strong> OP = 5 cm and the radius is 3 cm. Find the tangent length PT.</p>
 <blockquote>
-<p>PT = √(25 − 9) = <strong>4 cm</strong>.</p>
+<p>PT = \(\sqrt{25 − 9}\) = <strong>4 cm</strong>.</p>
 </blockquote>
 <p><strong>Example 2.</strong> OP = 13 cm and PT = 12 cm. Find the radius.</p>
 <blockquote>
-<p>r = √(169 − 144) = <strong>5 cm</strong>.</p>
+<p>r = \(\sqrt{169 − 144}\) = <strong>5 cm</strong>.</p>
 </blockquote>
 <p><strong>Example 3.</strong> Chords AB and CD meet at P inside, with PA = 3, PB = 8 and PC = 4. Find PD.</p>
 <blockquote>
@@ -191,7 +191,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 </blockquote>
 <p><strong>Example 4.</strong> Chords BA and DC meet at P outside, with PA = 4, PB = 10 and CD = 3. Let PC = x.</p>
 <blockquote>
-<p>PD = x + 3, so 4 × 10 = x(x + 3) → x² + 3x − 40 = 0 → (x + 8)(x − 5) = 0 → <strong>PC = 5 cm</strong>.</p>
+<p>PD = x + 3, so 4 × 10 = x(x + 3) → \(x^{2}\) + 3x − 40 = 0 → (x + 8)(x − 5) = 0 → <strong>PC = 5 cm</strong>.</p>
 </blockquote>
 <p><strong>Example 5.</strong> A secant PAB has PA = 4 cm and AB = 5 cm. Find the tangent PT.</p>
 <blockquote>
@@ -199,7 +199,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 </blockquote>
 <p><strong>Example 6.</strong> PT = 8 cm and PA = 4 cm on a secant PAB. Find AB.</p>
 <blockquote>
-<p>PB = 64/4 = 16 cm → AB = 16 − 4 = <strong>12 cm</strong>.</p>
+<p>PB = \(\dfrac{64}{4}\) = 16 cm → AB = 16 − 4 = <strong>12 cm</strong>.</p>
 </blockquote>
 <p><strong>Example 7.</strong> The tangent at P makes ∠QPY = 65° with chord PQ. Find the angle PQ makes at R on the major arc.</p>
 <blockquote>
@@ -221,9 +221,9 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <blockquote>
 <p>∠B = ∠C (equal sides). By the alternate segment theorem, ∠YAC = ∠B. So ∠YAC = ∠C. These are alternate angles, so <strong>XY ∥ BC</strong>.</p>
 </blockquote>
-<p><strong>Example 12.</strong> The tangent PT = 2√7 cm and OP = 8 cm. Find the radius.</p>
+<p><strong>Example 12.</strong> The tangent PT = \(2\sqrt{7}\) cm and OP = 8 cm. Find the radius.</p>
 <blockquote>
-<p>r² = 64 − 28 = 36 → <strong>r = 6 cm</strong>.</p>
+<p>\(r^{2}\) = 64 − 28 = 36 → <strong>r = 6 cm</strong>.</p>
 </blockquote>
 </section><section class="pane" id="p3"><h2 class="sec">NIOS Terminal Exercise — Every Question Solved</h2><p><strong>All 10 questions of the official NIOS Terminal Exercise (Lesson 17), solved step by step.</strong> Every answer was checked by calculation. Two questions have problems in the book, and both are marked: in Q4 the figure doesn’t match the lengths given, and Q6 has a misprint.</p>
 <h3 id="q1.-differentiate-between-a-secant-and-a-tangent-with-a-figure.">Q1. Differentiate between a secant and a tangent, with a figure.</h3>
@@ -247,11 +247,11 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 </ul>
 <h3 id="q4.-ot-7-cm-and-op-25-cm.-find-pt.-pt-is-another-tangent-find-pt-and-pot.">Q4. OT = 7 cm and OP = 25 cm. Find PT. PT′ is another tangent; find PT′ and ∠POT′.</h3>
 <ul>
-<li>PT = √(25² − 7²) = √576 = <strong>24 cm</strong>, and PT′ = PT = <strong>24 cm</strong> (tangents from the same point).</li>
+<li>PT = \(\sqrt{25^{2} − 7^{2}}\) = \(\sqrt{576}\) = <strong>24 cm</strong>, and PT′ = PT = <strong>24 cm</strong> (tangents from the same point).</li>
 <li><strong>Using the 30° marked at P in Fig. 17.29:</strong> ∠OPT′ = 30°, so ∠POT′ = 90° − 30° = <strong>60°</strong> (this is the NIOS answer).</li>
 </ul>
 <blockquote>
-<p><strong>Note:</strong> the figure doesn’t match the lengths given. With OT = 7 and OP = 25, ∠OPT = sin⁻¹(7/25) ≈ 16.3°, which makes ∠POT′ ≈ 73.7°. The NIOS answer of 60° uses the 30° drawn in the figure.</p>
+<p><strong>Note:</strong> the figure doesn’t match the lengths given. With OT = 7 and OP = 25, ∠OPT = sin⁻¹(\(\dfrac{7}{25}\)) ≈ 16.3°, which makes ∠POT′ ≈ 73.7°. The NIOS answer of 60° uses the 30° drawn in the figure.</p>
 </blockquote>
 <h3 id="q5.-in-fig.-17.30-the-perimeter-of-δabc-is-27-cm-pa-4-cm-and-qb-5-cm.-find-qc.">Q5. In Fig. 17.30, the perimeter of ΔABC is 27 cm, PA = 4 cm and QB = 5 cm. Find QC.</h3>
 <ul>
@@ -269,16 +269,16 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 </ul>
 <h3 id="q7.-chords-meet-inside-at-p-pa-x-3-pb-x-3-pd-3-and-pc-5⅓-cm.-find-x.">Q7. Chords meet inside at P: PA = (x + 3), PB = (x − 3), PD = 3 and PC = 5⅓ cm. Find x.</h3>
 <ul>
-<li>PA × PB = PC × PD → (x + 3)(x − 3) = (16/3) × 3 = 16</li>
-<li>x² − 9 = 16 → x² = 25 → <strong>x = 5</strong> (length can’t be negative)</li>
+<li>PA × PB = PC × PD → (x + 3)(x − 3) = (\(\dfrac{16}{3}\)) × 3 = 16</li>
+<li>\(x^{2}\) − 9 = 16 → \(x^{2}\) = 25 → <strong>x = 5</strong> (length can’t be negative)</li>
 </ul>
 <h3 id="q8.-chords-ba-and-dc-meet-outside-at-p-pa-4-pb-9-pc-x-and-pd-4x.-find-x.">Q8. Chords BA and DC meet outside at P: PA = 4, PB = 9, PC = x and PD = 4x. Find x.</h3>
 <ul>
-<li>4 × 9 = x × 4x → 4x² = 36 → <strong>x = 3</strong></li>
+<li>4 × 9 = x × 4x → \(4x^{2}\) = 36 → <strong>x = 3</strong></li>
 </ul>
 <h3 id="q9.-pab-is-a-secant-and-pt-a-tangent-with-pt-x-pa-4-cm-and-ab-5-cm.-find-x.">Q9. PAB is a secant and PT a tangent, with PT = x, PA = 4 cm and AB = 5 cm. Find x.</h3>
 <ul>
-<li>PB = PA + AB = 9 → x² = PA × PB = 36 → <strong>x = 6 cm</strong></li>
+<li>PB = PA + AB = 9 → \(x^{2}\) = PA × PB = 36 → <strong>x = 6 cm</strong></li>
 </ul>
 <h3 id="q10.-o-is-the-centre-xy-touches-the-circle-at-p-and-pbq-40.-find-i-qpy-ii-poq-iii-opq.">Q10. O is the centre, XY touches the circle at P and ∠PBQ = 40°. Find (i) ∠QPY (ii) ∠POQ (iii) ∠OPQ.</h3>
 <ul>
@@ -289,7 +289,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <li>∠POQ = 2∠PBQ = <strong>80°</strong></li>
 </ol></li>
 <li><ol start="3" type="i">
-<li>OP = OQ, so ∠OPQ = (180° − 80°)/2 = <strong>50°</strong> (check: 90° − 40° = 50° ✓)</li>
+<li>OP = OQ, so ∠OPQ = \(\dfrac{180^{\circ} - 80^{\circ}}{2}\) = <strong>50°</strong> (check: 90° − 40° = 50° ✓)</li>
 </ol></li>
 </ul>
 <h2 class="sec">Intext Exercises — Nios Textbook Solutions</h2>
@@ -310,7 +310,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <p><strong>Check Your Progress 17.2</strong></p>
 <p><strong>Q1. Fig. 17.19 (chords inside): PA = 3, PB = 6, PD = 4. Find PC.</strong></p>
 <blockquote>
-<p>3 × 6 = PC × 4 → PC = 18/4 = <strong>4.5 cm</strong>.</p>
+<p>3 × 6 = PC × 4 → PC = \(\dfrac{18}{4}\) = <strong>4.5 cm</strong>.</p>
 <p><strong>Note:</strong> the NIOS key prints 4.3 cm. It should be <strong>4.5 cm</strong> (18 ÷ 4 = 4.5).</p>
 </blockquote>
 <p><strong>Q2. PA = 4, PB = x + 3, PD = 3, PC = x + 5. Find x.</strong></p>
@@ -325,9 +325,9 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <blockquote>
 <p>4(x + 5) = 5(x + 2) → 4x + 20 = 5x + 10 → <strong>x = 10</strong>.</p>
 </blockquote>
-<p><strong>Q5. PT = 2√7 and OP = 8. Find the radius.</strong></p>
+<p><strong>Q5. PT = \(2\sqrt{7}\) and OP = 8. Find the radius.</strong></p>
 <blockquote>
-<p>r² = 64 − 28 = 36 → <strong>r = 6 cm</strong>. (The NIOS key prints this answer as “4. 6 cm”; it belongs to Q5.)</p>
+<p>\(r^{2}\) = 64 − 28 = 36 → <strong>r = 6 cm</strong>. (The NIOS key prints this answer as “4. 6 cm”; it belongs to Q5.)</p>
 </blockquote>
 <p><strong>Check Your Progress 17.3</strong></p>
 <p><strong>Q1.</strong> See Section 3.5 and its diagram.</p>
@@ -350,7 +350,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 </blockquote>
 <p><strong>Q2. Find the tangent length from a point 26 cm from the centre of a circle of radius 10 cm.</strong></p>
 <blockquote>
-<p>√(676 − 100) = <strong>24 cm</strong>.</p>
+<p>\(\sqrt{676 − 100}\) = <strong>24 cm</strong>.</p>
 </blockquote>
 <h2 class="sec">Long Answer (5 Marks Each)</h2>
 <p><strong>Q1. A circle is inscribed in ΔABC, touching AB at P, BC at Q and CA at R. Its perimeter is 27 cm, PA = 4 cm and QB = 5 cm. Find QC.</strong></p>
@@ -380,7 +380,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 </tr>
 <tr class="even">
 <td>PT = OP − r</td>
-<td>PT = √(OP² − r²) (Pythagoras)</td>
+<td>PT = \(\sqrt{OP^{2} − r^{2}}\) (Pythagoras)</td>
 </tr>
 <tr class="odd">
 <td>Taking the angle in the wrong segment</td>
@@ -394,7 +394,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 </table>
 <h2 class="sec">Quick Revision Sheet</h2>
 <ul>
-<li>Tangent ⊥ radius; PT² = OP² − r².</li>
+<li>Tangent ⊥ radius; PT² = OP² − \(r^{2}\).</li>
 <li>The two tangents from P are equal.</li>
 <li>Chords (inside or outside): PA × PB = PC × PD.</li>
 <li>Secant and tangent: PA × PB = PT².</li>
@@ -405,7 +405,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <ol type="1">
 <li>Define a tangent. (1)</li>
 <li>OP = 25 cm and r = 7 cm. Find PT. (2)</li>
-<li>Chords meet inside: PA = (x + 3), PB = (x − 3), PD = 3, PC = 16/3. Find x. (3)</li>
+<li>Chords meet inside: PA = (x + 3), PB = (x − 3), PD = 3, PC = \(\dfrac{16}{3}\). Find x. (3)</li>
 <li>Secants meet outside: PA = 4, PB = 9, PC = x and PD = 4x. Find x. (3)</li>
 <li>PA = 4 and AB = 5 on secant PAB. Find the tangent PT. (2)</li>
 <li>Prove that the tangent is perpendicular to the radius (using an activity). (4)</li>

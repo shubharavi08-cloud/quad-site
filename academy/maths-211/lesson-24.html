@@ -43,7 +43,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 .btn{border:0;border-radius:10px;padding:8px 14px;font:700 16px Rubik;cursor:pointer;background:var(--yellow);color:#2a1d05}
 .done{margin:26px 0;text-align:center}
 </style>
-</head>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css"><script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script><script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" onload="renderMathInElement(document.body,{delimiters:[{left:'\\(',right:'\\)',display:false}],throwOnError:false,ignoredTags:['script','style','textarea','noscript']})"></script><style>.katex{font-size:1.12em}</style></head>
 <body>
 <header class="top">
   <img src="../../../quad_logo.jpg" alt="QUAD"><a href="./">← Maths 211</a> <a href="worksheets/ws-24.html" style="margin-left:10px;background:#f2b705;color:#123;padding:3px 10px;border-radius:14px;text-decoration:none;font-weight:700">📝 Worksheet</a>
@@ -231,7 +231,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <tbody>
 <tr class="odd">
 <td><strong>Median from ogive</strong></td>
-<td>Say: draw horizontal at n/2; vertical drop gives median</td>
+<td>Say: draw horizontal at \(\dfrac{n}{2}\); vertical drop gives median</td>
 </tr>
 </tbody>
 </table>
@@ -325,7 +325,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 </tr>
 <tr class="even">
 <td><p>Sector angle for category = (frequency of category / total frequency) × 360°</p>
-<p>Example: 40 students, 15 play cricket (sector = 15/40×360=135°), 25 play football (sector=225°).</p>
+<p>Example: 40 students, 15 play cricket (sector = \(\dfrac{15}{40}\)×360=135°), 25 play football (sector=225°).</p>
 <p>ALWAYS CHECK: All sector angles must add up to exactly 360°.</p></td>
 </tr>
 </tbody>
@@ -367,7 +367,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <tr class="header">
 <th><strong>Subject</strong></th>
 <th><strong>Frequency</strong></th>
-<th><strong>Sector angle=(f/60)×360°</strong></th>
+<th><strong>Sector angle=(\(\dfrac{f}{60}\))×360°</strong></th>
 </tr>
 </thead>
 <tbody>
@@ -399,7 +399,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 </tbody>
 </table>
 <p><strong>3.3 Ogive (Cumulative Frequency Curve)</strong> <em>(extra — beyond the NIOS 211 syllabus)</em></p>
-<p>LESS-THAN OGIVE: Plot (upper class boundary, cumulative frequency) for each class. Join with a smooth curve. To find median: draw horizontal line at n/2, drop vertical to x-axis.</p>
+<p>LESS-THAN OGIVE: Plot (upper class boundary, cumulative frequency) for each class. Join with a smooth curve. To find median: draw horizontal line at \(\dfrac{n}{2}\), drop vertical to x-axis.</p>
 <p>MORE-THAN OGIVE: Plot (lower class boundary, "more than" cumulative frequency). The intersection of the two ogives gives the MEDIAN directly.</p>
 </section><section class="pane" id="p2"><h2 class="sec">Worked Examples</h2>
 <table>
@@ -415,10 +415,10 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <p><strong>Solution:</strong></p>
 <blockquote>
 <p>Sector angles:</p>
-<p>Sports: 30/180×360=60°</p>
-<p>Study: 50/180×360=100°</p>
-<p>TV: 40/180×360=80°</p>
-<p>Sleep: 60/180×360=120°</p>
+<p>Sports: \(\dfrac{30}{180}\)×360=60°</p>
+<p>Study: \(\dfrac{50}{180}\)×360=100°</p>
+<p>TV: \(\dfrac{40}{180}\)×360=80°</p>
+<p>Sleep: \(\dfrac{60}{180}\)×360=120°</p>
 <p>Total: 60+100+80+120=360° ✔</p>
 <p>✔ Draw 4-sector pie chart with these angles.</p>
 </blockquote></td>
@@ -445,8 +445,8 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <p>40 | 37</p>
 <p>50 | 40</p>
 <p>Plot points: (10,4),(20,12),(30,27),(40,37),(50,40)</p>
-<p>Join with smooth S-curve. n/2=20. At cf=20, x≈29.3 from the curve.</p>
-<p>Using formula: l=20, cf=12, f=15, h=10. Median=20+(8/15)×10=25.3</p>
+<p>Join with smooth S-curve. \(\dfrac{n}{2}\)=20. At cf=20, x≈29.3 from the curve.</p>
+<p>Using formula: l=20, cf=12, f=15, h=10. Median=20+(\(\dfrac{8}{15}\))×10=25.3</p>
 <p>✔ Median≈25.3 from graph</p>
 </blockquote></td>
 </tr>
@@ -621,7 +621,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <h3 id="q6.-weights-of-40-persons.">Q6. Weights of 40 persons.</h3>
 <ul>
 <li><ol type="i">
-<li>Class mark = (lower + upper)/2: <strong>42.5, 47.5, 52.5, 57.5, 62.5, 67.5</strong> (the NIOS key shows only the first one)</li>
+<li>Class mark = \(\dfrac{lower + upper}{2}\): <strong>42.5, 47.5, 52.5, 57.5, 62.5, 67.5</strong> (the NIOS key shows only the first one)</li>
 </ol></li>
 <li><ol start="2" type="i">
 <li>Cumulative frequency table:</li>
@@ -712,7 +712,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <li>The class limits of 25–30 are <strong>25 (lower) and 30 (upper)</strong></li>
 </ol></li>
 <li><ol start="3" type="i">
-<li>The class mark of 35–40 is (35 + 40)/2 = <strong>37.5</strong></li>
+<li>The class mark of 35–40 is \(\dfrac{35 + 40}{2}\) = <strong>37.5</strong></li>
 </ol></li>
 <li><ol start="4" type="i">
 <li>Class size = <strong>5</strong></li>
@@ -807,7 +807,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <li>Range = 32 − 10 = <strong>22 (A)</strong></li>
 </ol></li>
 <li><ol start="17" type="1">
-<li>Lower limit = 12 − 6/2 = <strong>9 (B)</strong></li>
+<li>Lower limit = 12 − \(\dfrac{6}{2}\) = <strong>9 (B)</strong></li>
 </ol></li>
 <li><ol start="18" type="1">
 <li>10 + 5 × 5 = <strong>35 (D)</strong></li>
@@ -1097,7 +1097,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <ul>
 <li>Primary data = collected by yourself. Secondary data = collected by others.</li>
 <li>Raw → arrayed (in order) → frequency table → grouped table.</li>
-<li>Class mark = (lower + upper)/2. Class size = upper − lower. Range = max − min.</li>
+<li>Class mark = \(\dfrac{lower + upper}{2}\). Class size = upper − lower. Range = max − min.</li>
 <li>Cumulative frequency = a running total. The last value = the total.</li>
 <li>Bar graph: gaps, equal widths. Histogram: touching bars, continuous classes.</li>
 <li>Frequency polygon: plot (class mark, frequency), and close it at both ends.</li>

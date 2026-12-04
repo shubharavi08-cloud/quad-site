@@ -2,36 +2,63 @@
 Only text between tags is touched; <script>, <style>, <textarea>, attributes and URLs are left alone."""
 import re
 
-SUP = {'⁰': '0', '¹': '1', '²': '2', '³': '3', '⁴': '4', '⁵': '5', '⁶': '6', '⁷': '7', '⁸': '8', '⁹': '9', 'ⁿ': 'n', '⁻': '-'}
+SUP = {'⁰': '0', '¹': '1', '²': '2', '³': '3', '⁴': '4', '⁵': '5', '⁶': '6', '⁷': '7', '⁸': '8', '⁹': '9', 'ⁿ': 'n', '⁻': '-', '⁺': '+'}
 SUPRE = '[' + ''.join(SUP) + ']+'
+SUB = {'₀':'0','₁':'1','₂':'2','₃':'3','₄':'4','₅':'5','₆':'6','₇':'7','₈':'8','₉':'9','ₙ':'n'}
+SUBRE = '[' + ''.join(SUB) + ']+'
 ATOM = r'(?:\d+(?:\.\d+)?|[a-zA-Zπθ])'                      # a number or ONE letter
 RAD = r'√(?:\([^()]{1,30}\)|\d+(?:\.\d+)?|[a-zA-Z](?![a-zA-Z]))'   # √16, √(a+b), √x
 TERM = r'(?:-?\d+(?:\.\d+)?)?(?:%s)|%s(?:%s)?' % (RAD, ATOM, SUPRE)  # 3√3, √2, x², 16
 FRAC = r'(?<![\w/.])(%s)\s?/\s?(%s)(?![\w/])' % (TERM, TERM)
 TRIG = r'(?<![a-zA-Z])(?:sin|cos|tan|cot|sec|cosec)%s?\s?(?:\d+°|θ|2?A|B|x)(?![a-zA-Z])' % SUPRE
-ANY = re.compile(TRIG + r'|%s|(?:-?\d+(?:\.\d+)?)?%s(?:%s)?|(?<![\w])%s%s' % (FRAC, RAD, SUPRE, ATOM, SUPRE))
+ANY = re.compile(TRIG + r'|%s|(?:-?\d+(?:\.\d+)?)?%s(?:%s)?|(?<![a-zA-Z])(?:\d+(?:\.\d+)?)?%s(?:%s)?(?:%s)' % (FRAC, RAD, SUPRE, ATOM, SUBRE, SUPRE) +
+                 r'|(?<![a-zA-Z])[a-zA-Z](?:%s)' % SUBRE + r'|(?<![a-zA-Z0-9])[a-zA-Z]_[a-zA-Z0-9](?![a-zA-Z0-9])')
 
 
 def tex(s):
+    s = re.sub(r'_{2,}', r'\\underline{\\hspace{1.2em}}', s)
+    s = s.replace('%', r'\%')
     s = re.sub(r'(?<![a-zA-Z\\])(sin|cos|tan|cot|sec|cosec)', lambda m: '\\' + m.group(1) + ' ' if m.group(1) != 'cosec' else '\\operatorname{cosec} ', s)
     s = s.replace('°', r'^{\circ}')
     s = s.replace('π', r'\pi ').replace('θ', r'\theta ')
+    s = re.sub(SUBRE, lambda m: '_{%s}' % ''.join(SUB[c] for c in m.group(0)), s)
+    s = re.sub(r'_([a-zA-Z0-9])(?![{])', r'_{\1}', s)
+    s = s.replace('±', r'\pm ').replace('×', r'\times ').replace('÷', r'\div ').replace('≈', r'\approx ').replace('≠', r'\ne ').replace('≤', r'\le ').replace('≥', r'\ge ')
     s = re.sub(SUPRE, lambda m: '^{%s}' % ''.join(SUP[c] for c in m.group(0)), s)
-    s = re.sub(r'√\(([^()]*)\)', r'\\sqrt{\1}', s)
+    s = re.sub(r'√\(([^()]*)\)', lambda m: '\\sqrt{%s}' % re.sub(r'(\d+)\s?/\s?(\d+)', r'\\frac{\1}{\2}', m.group(1)), s)
     s = re.sub(r'√(\d+(?:\.\d+)?|[a-zA-Z])', r'\\sqrt{\1}', s)
     return s
 
 
 GRP = r'\(([^()]{1,30})\)'
-BFRAC = re.compile(r'(?:%s|(%s))\s?/\s?(?:%s|(%s))' % (GRP, r'(?:-?\d+(?:\.\d+)?)?(?:√(?:\d+|[a-zA-Z]))|\d+(?:\.\d+)?|[a-zA-Z]', GRP, r'(?:-?\d+(?:\.\d+)?)?(?:√(?:\d+|[a-zA-Z]))|\d+(?:\.\d+)?|[a-zA-Z]'))
+BFRAC = re.compile(r'(?<!√)(?:%s|(%s))\s?/\s?(?:%s|(%s))' % (GRP, r'(?:-?\d+(?:\.\d+)?)?(?:√(?:\d+|[a-zA-Z]))|\d+(?:\.\d+)?|[a-zA-Z]', GRP, r'(?:-?\d+(?:\.\d+)?)?(?:√(?:\d+|[a-zA-Z]))|\d+(?:\.\d+)?|[a-zA-Z]'))
 
 def inner(x):
     x = x.strip()
     x = re.sub(r'(\d+(?:\.\d+)?|√\d+)\s?/\s?(\d+(?:\.\d+)?|√\d+)', lambda m: r'\frac{%s}{%s}' % (tex(m.group(1)), tex(m.group(2))), x)
     return tex(x.replace('−', '-'))
 
+NEST = re.compile(r'\(((?:[^()]|\([^()]*\))+)\)\s?/\s?(\([^()]+\)|\d*[a-zA-Z]\d*|\d+(?:\.\d+)?|√\d+)')
+LMF = re.compile(r'(?<!√\()(?<![\w/.)])([−-]?)(\d*[a-zA-Z]|\d+(?:\.\d+)?)\s?/\s?(\d*[a-zA-Z]|\d+(?:\.\d+)?)(?![\w/(])')
+
+def full(x):
+    x = x.strip().replace('−', '-')
+    x = re.sub(r'\(([^()]*)\)', lambda m: '(' + m.group(1) + ')', x)
+    return tex(x)
+
 def conv_text(t):
     keep = []
+    def nest(m):
+        num, den = m.group(1), m.group(2)
+        if den.startswith('('): den = den[1:-1]
+        if not re.search(r'[+\-−±√]', num) : return m.group(0)
+        keep.append(r'\(\dfrac{%s}{%s}\)' % (full(num), full(den))); return '\x00%d\x00' % (len(keep) - 1)
+    t = NEST.sub(nest, t)
+    def lmf(m):
+        a, b = m.group(2), m.group(3)
+        if re.fullmatch(r'[a-zA-Z]', a) and re.fullmatch(r'[a-zA-Z]', b) and not m.group(1) and not re.search(r'[=−±+]\s*$', t[max(0,m.start()-3):m.start()]): return m.group(0)
+        keep.append(r'\(\dfrac{%s%s}{%s}\)' % ('-' if m.group(1) else '', tex(a), tex(b))); return '\x00%d\x00' % (len(keep) - 1)
+    t = LMF.sub(lmf, t)
     def bf(m):
         if not (m.group(1) or m.group(3)): return m.group(0)      # needs at least one bracket group
         num = m.group(1) if m.group(1) is not None else m.group(2)

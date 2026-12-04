@@ -43,7 +43,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 .btn{border:0;border-radius:10px;padding:8px 14px;font:700 16px Rubik;cursor:pointer;background:var(--yellow);color:#2a1d05}
 .done{margin:26px 0;text-align:center}
 </style>
-</head>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css"><script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script><script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" onload="renderMathInElement(document.body,{delimiters:[{left:'\\(',right:'\\)',display:false}],throwOnError:false,ignoredTags:['script','style','textarea','noscript']})"></script><style>.katex{font-size:1.12em}</style></head>
 <body>
 <header class="top">
   <img src="../../../quad_logo.jpg" alt="QUAD"><a href="./">← Maths 211</a> <a href="worksheets/ws-09.html" style="margin-left:10px;background:#f2b705;color:#123;padding:3px 10px;border-radius:14px;text-decoration:none;font-weight:700">📝 Worksheet</a>
@@ -140,7 +140,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <tr class="even">
 <td><strong>Rate of Interest</strong></td>
 <td>The percentage charged per year on the outstanding amount</td>
-<td>R% per annum = (Extra Cost × 1200) / (Principal × n) %</td>
+<td>R% per annum = \(\dfrac{Extra Cost \times  1200}{Principal \times  n}\) %</td>
 </tr>
 <tr class="odd">
 <td><strong>n</strong></td>
@@ -254,7 +254,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 </colgroup>
 <tbody>
 <tr class="odd">
-<td><strong>Rate% p.a. = I×1200/(P×n)</strong></td>
+<td><strong>Rate% p.a. = I×\(\dfrac{1200}{P\times n}\)</strong></td>
 <td>Say: Rate percent per year = interest times 1200, divided by principal times n</td>
 </tr>
 </tbody>
@@ -340,7 +340,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <tr class="odd">
 <td>Each Instalment (I)</td>
 <td>Amount paid each period</td>
-<td>I = (P + Total Interest) / n</td>
+<td>I = \(\dfrac{P + Total Interest}{n}\)</td>
 </tr>
 <tr class="even">
 <td>Total Interest</td>
@@ -370,11 +370,11 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 </tr>
 <tr class="even">
 <td><p>1. Outstanding Balance (Principal): P = Cash Price − Down Payment</p>
-<p>2. Total Interest (Flat Rate): TI = P × R × n / (100 × 12) [for monthly instalments]</p>
-<p>TI = P × R × n / (100 × 4) [for quarterly instalments]</p>
-<p>3. Each Instalment: Instalment = (P + TI) / n</p>
-<p>4. Rate of Interest: R% p.a. = TI × 1200 / (P × n) [monthly]</p>
-<p>R% p.a. = TI × 400 / (P × n) [quarterly]</p></td>
+<p>2. Total Interest (Flat Rate): TI = P × R × \(\dfrac{n}{100 \times  12}\) [for monthly instalments]</p>
+<p>TI = P × R × \(\dfrac{n}{100 \times  4}\) [for quarterly instalments]</p>
+<p>3. Each Instalment: Instalment = \(\dfrac{P + TI}{n}\)</p>
+<p>4. Rate of Interest: R% p.a. = TI × \(\dfrac{1200}{P \times  n}\) [monthly]</p>
+<p>R% p.a. = TI × \(\dfrac{400}{P \times  n}\) [quarterly]</p></td>
 </tr>
 </tbody>
 </table>
@@ -393,7 +393,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <p>This makes the calculation simple but means you pay more interest than you would</p>
 <p>on a reducing-balance scheme. Flat rate is commonly used in hire purchase agreements.</p>
 <p>Flat rate formula is the same as Simple Interest:</p>
-<p>TI = P × R × T / 100, where T = n/12 years for monthly instalments</p></td>
+<p>TI = P × R × \(\dfrac{T}{100}\), where T = \(\dfrac{n}{12}\) years for monthly instalments</p></td>
 </tr>
 </tbody>
 </table>
@@ -408,13 +408,13 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <tr class="even">
 <td><p>SUMMARY OF ALL FORMULAS:</p>
 <p>P = Cash Price − Down Payment (outstanding balance / principal)</p>
-<p>FIND INTEREST: TI = P × R × n / (100 × 12) [monthly]</p>
-<p>TI = P × R × n / (100 × 4) [quarterly]</p>
-<p>FIND INSTALMENT: Each instalment = (P + TI) / n</p>
-<p>FIND RATE: R% p.a. = TI × 1200 / (P × n) [monthly]</p>
-<p>R% p.a. = TI × 400 / (P × n) [quarterly]</p>
+<p>FIND INTEREST: TI = P × R × \(\dfrac{n}{100 \times  12}\) [monthly]</p>
+<p>TI = P × R × \(\dfrac{n}{100 \times  4}\) [quarterly]</p>
+<p>FIND INSTALMENT: Each instalment = \(\dfrac{P + TI}{n}\)</p>
+<p>FIND RATE: R% p.a. = TI × \(\dfrac{1200}{P \times  n}\) [monthly]</p>
+<p>R% p.a. = TI × \(\dfrac{400}{P \times  n}\) [quarterly]</p>
 <p>FIND DOWN PAYMENT: D = Cash Price − P</p>
-<p>where P = (n × instalment) / (1 + R×n/1200)</p>
+<p>where P = \(\dfrac{n \times  instalment}{1 + R\times  0 }\)</p>
 <p>TOTAL INSTALMENT PRICE = Down Payment + n × (each instalment)</p>
 <p>EXTRA OVER CASH PRICE = Total Instalment Price − Cash Price</p></td>
 </tr>
@@ -447,7 +447,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <p>You paid ₹15,600 but cash price was ₹14,400.</p>
 <p>EXTRA = 15600 − 14400 = ₹1,200 → this is the INTEREST charged.</p>
 <p>Principal (balance) = 14400 − 2400 = ₹12,000</p>
-<p>Rate = 1200 × 1200 / (12000 × 12) = 10% per annum</p></td>
+<p>Rate = 1200 × \(\dfrac{1200}{12000 \times  12}\) = 10% per annum</p></td>
 </tr>
 </tbody>
 </table>
@@ -464,7 +464,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <td><p>Step 1: IDENTIFY all given values: Cash Price (C), Down Payment (D),</p>
 <p>Number of instalments (n), Rate (R%) or Instalment amount.</p>
 <p>Step 2: FIND outstanding balance: P = C − D</p>
-<p>Step 3: CALCULATE total interest: TI = P × R × n / (100 × 12) [for monthly]</p>
+<p>Step 3: CALCULATE total interest: TI = P × R × \(\dfrac{n}{100 \times  12}\) [for monthly]</p>
 <p>Step 4: FIND the unknown (instalment / rate / down payment / n).</p>
 <p>Step 5: VERIFY by computing the total cost and checking consistency.</p></td>
 </tr>
@@ -475,8 +475,8 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <blockquote>
 <p>Step 1: C = 15,000, D = 3,000, n = 12, R = 12%</p>
 <p>Step 2: P = 15,000 − 3,000 = ₹12,000</p>
-<p>Step 3: TI = 12,000 × 12 × 12 / (100 × 12) = 12,000 × 12 / 100 = ₹1,440</p>
-<p>Step 4: Each instalment = (P + TI) / n = (12,000 + 1,440) / 12 = 13,440 / 12 = ₹1,120</p>
+<p>Step 3: TI = 12,000 × 12 × \(\dfrac{12}{100 \times  12}\) = 12,000 × \(\dfrac{12}{100}\) = ₹1,440</p>
+<p>Step 4: Each instalment = \(\dfrac{P + TI}{n}\) = \(\dfrac{12,000 + 1,440}{12}\) = 13,\(\dfrac{440}{12}\) = ₹1,120</p>
 <p>Step 5: Total paid = 3,000 + 12×1,120 = 3,000 + 13,440 = ₹16,440</p>
 <p>Extra = 16,440 − 15,000 = ₹1,440 ✔ Matches total interest.</p>
 </blockquote>
@@ -497,9 +497,9 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <p>Step 2: P = 14,400 − 0 = ₹14,400</p>
 <p>Step 3: Total paid in instalments = 12 × 1,320 = ₹15,840</p>
 <p>Step 4: TI = Total paid − P = 15,840 − 14,400 = ₹1,440</p>
-<p>Step 5: R = TI × 1200 / (P × n) = 1,440 × 1200 / (14,400 × 12)</p>
-<p>R = 1,728,000 / 172,800 = 10% per annum</p>
-<p>Verify: TI = 14400×10×12/(100×12) = 14400×10/100 = 1440 ✔</p>
+<p>Step 5: R = TI × \(\dfrac{1200}{P \times  n}\) = 1,440 × \(\dfrac{1200}{14,400 \times  12}\)</p>
+<p>R = 1,728,\(\dfrac{000}{172}\),800 = 10% per annum</p>
+<p>Verify: TI = 14400×10×\(\dfrac{12}{100\times 12}\) = 14400×\(\dfrac{10}{100}\) = 1440 ✔</p>
 </blockquote>
 <table>
 <colgroup>
@@ -515,14 +515,14 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <p>Example: Cash price = ₹18,000. 15 monthly instalments of ₹1,150 each at 10% p.a. flat. Find the down payment.</p>
 <blockquote>
 <p>Let down payment = D, so P = 18,000 − D</p>
-<p>TI = P × 10 × 15 / (100 × 12) = P × 150/1200 = P/8</p>
-<p>Each instalment = (P + P/8) / 15 = (9P/8) / 15 = 9P/120 = 3P/40</p>
+<p>TI = P × 10 × \(\dfrac{15}{100 \times  12}\) = P × \(\dfrac{150}{1200}\) = \(\dfrac{P}{8}\)</p>
+<p>Each instalment = \(\dfrac{P + P/8}{15}\) = \(\dfrac{ 1 }{15}\) = \(\dfrac{9P}{120}\) = \(\dfrac{3P}{40}\)</p>
 <p>Given instalment = 1,150:</p>
-<p>3P/40 = 1,150 ⇒ P = 1,150 × 40/3 = 46,000/3 ≈ 15,333 (messy)</p>
+<p>\(\dfrac{3P}{40}\) = 1,150 ⇒ P = 1,150 × \(\dfrac{40}{3}\) = 46,\(\dfrac{000}{3}\) ≈ 15,333 (messy)</p>
 <p>Better approach: use total paid in instalments.</p>
 <p>Total in instalments = 15 × 1,150 = ₹17,250</p>
-<p>This must equal P + TI = P + P/8 = 9P/8</p>
-<p>9P/8 = 17,250 ⇒ P = 17,250 × 8/9 = 138,000/9 = ₹15,333 (still not clean)</p>
+<p>This must equal P + TI = P + \(\dfrac{P}{8}\) = \(\dfrac{9P}{8}\)</p>
+<p>\(\dfrac{9P}{8}\) = 17,250 ⇒ P = 17,250 × \(\dfrac{8}{9}\) = 138,\(\dfrac{000}{9}\) = ₹15,333 (still not clean)</p>
 </blockquote>
 <table>
 <colgroup>
@@ -535,17 +535,17 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <tr class="even">
 <td><p>When the down payment is the unknown, it is usually easier to work with:</p>
 <p>Down Payment = Cash Price − P</p>
-<p>Find P from: n × instalment = P × (1 + R×n / 1200)</p></td>
+<p>Find P from: n × instalment = P × (1 + R×\(\dfrac{n}{1200}\))</p></td>
 </tr>
 </tbody>
 </table>
 <p>Clean example: Cash price = ₹20,000. 12 monthly instalments at 10% p.a. flat, each = ₹1,650. Find down payment.</p>
 <blockquote>
 <p>Total in instalments = 12 × 1,650 = ₹19,800</p>
-<p>TI = P × 10 × 12 / (100 × 12) = P/10</p>
-<p>P + P/10 = 19,800 ⇒ 11P/10 = 19,800 ⇒ P = ₹18,000</p>
+<p>TI = P × 10 × \(\dfrac{12}{100 \times  12}\) = \(\dfrac{P}{10}\)</p>
+<p>P + \(\dfrac{P}{10}\) = 19,800 ⇒ \(\dfrac{11P}{10}\) = 19,800 ⇒ P = ₹18,000</p>
 <p>Down payment = 20,000 − 18,000 = ₹2,000</p>
-<p>Verify: TI = 18000/10 = 1,800; instalment = (18000+1800)/12 = 19800/12 = 1,650 ✔</p>
+<p>Verify: TI = \(\dfrac{18000}{10}\) = 1,800; instalment = \(\dfrac{18000+1800}{12}\) = \(\dfrac{19800}{12}\) = 1,650 ✔</p>
 </blockquote>
 <table>
 <colgroup>
@@ -559,14 +559,14 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 </table>
 <p><strong>3.6 Quarterly Instalments</strong></p>
 <p>When instalments are paid quarterly (every 3 months), adjust the formula:</p>
-<p>TI = P × R × n / (100 × 4) (divide by 4 instead of 12, since 4 quarters per year)</p>
-<p>R = TI × 400 / (P × n)</p>
+<p>TI = P × R × \(\dfrac{n}{100 \times  4}\) (divide by 4 instead of 12, since 4 quarters per year)</p>
+<p>R = TI × \(\dfrac{400}{P \times  n}\)</p>
 <p>Example: Cash price = ₹12,000. Down payment = ₹3,000. 4 quarterly instalments at 12% p.a. flat. Find each instalment.</p>
 <blockquote>
 <p>P = 12,000 − 3,000 = ₹9,000</p>
 <p>T = 4 quarters = 1 year</p>
-<p>TI = 9,000 × 12 × 1 / 100 = ₹1,080</p>
-<p>Each quarterly instalment = (9,000 + 1,080) / 4 = 10,080 / 4 = ₹2,520</p>
+<p>TI = 9,000 × 12 × \(\dfrac{1}{100}\) = ₹1,080</p>
+<p>Each quarterly instalment = \(\dfrac{9,000 + 1,080}{4}\) = 10,\(\dfrac{080}{4}\) = ₹2,520</p>
 <p>Verify: Total = 3,000 + 4×2,520 = 3,000 + 10,080 = ₹13,080</p>
 <p>Extra = 13,080 − 12,000 = ₹1,080 ✔</p>
 </blockquote>
@@ -613,7 +613,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <p>= 19,200 − 18,000 = ₹1,200</p>
 <p>✔ Verify: Principal = 18,000 − 3,000 = 15,000</p>
 <p>Total interest paid = 1,200</p>
-<p>Rate check: R = 1200×1200/(15000×6) = 1440000/90000 = 16% p.a.</p>
+<p>Rate check: R = 1200×\(\dfrac{1200}{15000\times 6}\) = \(\dfrac{1440000}{90000}\) = 16% p.a.</p>
 </blockquote></td>
 </tr>
 </tbody>
@@ -634,11 +634,11 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <p>Step 2: P = 14,400 − 0 = ₹14,400</p>
 <p>Step 3: Total paid = 12 × 1,320 = ₹15,840</p>
 <p>Step 4: Total Interest TI = 15,840 − 14,400 = ₹1,440</p>
-<p>Step 5: R = TI × 1200 / (P × n)</p>
-<p>= 1,440 × 1200 / (14,400 × 12)</p>
-<p>= 1,728,000 / 172,800</p>
+<p>Step 5: R = TI × \(\dfrac{1200}{P \times  n}\)</p>
+<p>= 1,440 × \(\dfrac{1200}{14,400 \times  12}\)</p>
+<p>= 1,728,\(\dfrac{000}{172}\),800</p>
 <p>= 10% per annum</p>
-<p>✔ Verify: TI = 14400×10×12/(100×12) = 14400×10/100 = 1,440 ✔</p>
+<p>✔ Verify: TI = 14400×10×\(\dfrac{12}{100\times 12}\) = 14400×\(\dfrac{10}{100}\) = 1,440 ✔</p>
 </blockquote></td>
 </tr>
 </tbody>
@@ -657,8 +657,8 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <blockquote>
 <p>Step 1: C=15,000, D=3,000, n=12, R=12%</p>
 <p>Step 2: P = 15,000 − 3,000 = ₹12,000</p>
-<p>Step 3: TI = 12,000 × 12 × 12 / (100 × 12) = 12,000 × 12 / 100 = ₹1,440</p>
-<p>(a) Each instalment = (12,000 + 1,440) / 12 = 13,440 / 12 = ₹1,120</p>
+<p>Step 3: TI = 12,000 × 12 × \(\dfrac{12}{100 \times  12}\) = 12,000 × \(\dfrac{12}{100}\) = ₹1,440</p>
+<p>(a) Each instalment = \(\dfrac{12,000 + 1,440}{12}\) = 13,\(\dfrac{440}{12}\) = ₹1,120</p>
 <p>(b) Total cost = Down payment + 12×instalment</p>
 <p>= 3,000 + 12×1,120 = 3,000 + 13,440 = ₹16,440</p>
 <p>(c) Extra paid = 16,440 − 15,000 = ₹1,440</p>
@@ -681,10 +681,10 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <blockquote>
 <p>Step 1: C=36,000, D=6,000, n=15, R=10%</p>
 <p>Step 2: P = 36,000 − 6,000 = ₹30,000</p>
-<p>Step 3: TI = 30,000 × 10 × 15 / (100 × 12)</p>
-<p>= 30,000 × 150 / 1200</p>
+<p>Step 3: TI = 30,000 × 10 × \(\dfrac{15}{100 \times  12}\)</p>
+<p>= 30,000 × \(\dfrac{150}{1200}\)</p>
 <p>= 30,000 × 0.125 = ₹3,750</p>
-<p>Step 4: Each instalment = (30,000 + 3,750) / 15 = 33,750 / 15 = ₹2,250</p>
+<p>Step 4: Each instalment = \(\dfrac{30,000 + 3,750}{15}\) = 33,\(\dfrac{750}{15}\) = ₹2,250</p>
 <p>Step 5: Total paid = 6,000 + 15×2,250 = 6,000 + 33,750 = ₹39,750</p>
 <p>Extra = 39,750 − 36,000 = ₹3,750 ✔</p>
 </blockquote></td>
@@ -707,11 +707,11 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <p>Step 2: P = 8,000 − 2,000 = ₹6,000</p>
 <p>Step 3: Total instalment payments = 6×1,100 = ₹6,600</p>
 <p>Step 4: TI = 6,600 − 6,000 = ₹600</p>
-<p>Step 5: R = TI × 1200 / (P × n)</p>
-<p>= 600 × 1200 / (6,000 × 6)</p>
-<p>= 720,000 / 36,000</p>
+<p>Step 5: R = TI × \(\dfrac{1200}{P \times  n}\)</p>
+<p>= 600 × \(\dfrac{1200}{6,000 \times  6}\)</p>
+<p>= 720,\(\dfrac{000}{36}\),000</p>
 <p>= 20% per annum</p>
-<p>✔ Verify: TI = 6000×20×6/(100×12) = 6000×120/1200 = 600 ✔</p>
+<p>✔ Verify: TI = 6000×20×\(\dfrac{6}{100\times 12}\) = 6000×\(\dfrac{120}{1200}\) = 600 ✔</p>
 </blockquote></td>
 </tr>
 </tbody>
@@ -730,13 +730,13 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <blockquote>
 <p>Step 1: C=20,000, n=12, each instalment=1,650, R=10%</p>
 <p>Step 2: Let P = outstanding balance (unknown), D = down payment</p>
-<p>Step 3: TI = P × 10 × 12 / (100 × 12) = P/10</p>
-<p>Step 4: Total in instalments = (P + TI) = P + P/10 = 11P/10</p>
-<p>12 instalments of 1,650 each: 11P/10 = 12 × 1,650 = 19,800</p>
-<p>P = 19,800 × 10/11 = ₹18,000</p>
+<p>Step 3: TI = P × 10 × \(\dfrac{12}{100 \times  12}\) = \(\dfrac{P}{10}\)</p>
+<p>Step 4: Total in instalments = (P + TI) = P + \(\dfrac{P}{10}\) = \(\dfrac{11P}{10}\)</p>
+<p>12 instalments of 1,650 each: \(\dfrac{11P}{10}\) = 12 × 1,650 = 19,800</p>
+<p>P = 19,800 × \(\dfrac{10}{11}\) = ₹18,000</p>
 <p>Step 5: Down payment = C − P = 20,000 − 18,000 = ₹2,000</p>
-<p>✔ Verify: TI = 18000/10 = 1,800</p>
-<p>Each instalment = (18000+1800)/12 = 19800/12 = 1,650 ✔</p>
+<p>✔ Verify: TI = \(\dfrac{18000}{10}\) = 1,800</p>
+<p>Each instalment = \(\dfrac{18000+1800}{12}\) = \(\dfrac{19800}{12}\) = 1,650 ✔</p>
 </blockquote></td>
 </tr>
 </tbody>
@@ -756,8 +756,8 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <p>Step 1: C=4,800, D=600, n=4 quarters, R=12%</p>
 <p>Step 2: P = 4,800 − 600 = ₹4,200</p>
 <p>Step 3: T = 4 quarters = 1 year</p>
-<p>TI = 4,200 × 12 × 1 / 100 = ₹504</p>
-<p>Step 4: Each instalment = (4,200 + 504) / 4 = 4,704 / 4 = ₹1,176</p>
+<p>TI = 4,200 × 12 × \(\dfrac{1}{100}\) = ₹504</p>
+<p>Step 4: Each instalment = \(\dfrac{4,200 + 504}{4}\) = 4,\(\dfrac{704}{4}\) = ₹1,176</p>
 <p>✔ Verify: Total = 600 + 4×1,176 = 600 + 4,704 = ₹5,304</p>
 <p>Extra = 5,304 − 4,800 = 504 ✔</p>
 </blockquote></td>
@@ -780,8 +780,8 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <p>Step 2: P = 24,000 − 4,000 = ₹20,000</p>
 <p>Step 3: Total paid in instalments = 20 × 1,200 = ₹24,000</p>
 <p>Step 4: TI = 24,000 − 20,000 = ₹4,000</p>
-<p>Step 5: R = 4,000 × 1200 / (20,000 × 20)</p>
-<p>= 4,800,000 / 400,000</p>
+<p>Step 5: R = 4,000 × \(\dfrac{1200}{20,000 \times  20}\)</p>
+<p>= 4,800,\(\dfrac{000}{400}\),000</p>
 <p>= 12% per annum</p>
 <p>Total instalment price = 4,000 + 24,000 = ₹28,000</p>
 <p>Extra paid = 28,000 − 24,000 = ₹4,000 (16.67% of cash price)</p>
@@ -804,12 +804,12 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <p><strong>Solution:</strong></p>
 <blockquote>
 <p>SCHEME A: D=6,000, P=24,000, n=12, R=15%</p>
-<p>TI₁ = 24000×15×12/(100×12) = 24000×15/100 = ₹3,600</p>
-<p>Instalment = (24000+3600)/12 = 27600/12 = ₹2,300</p>
+<p>TI₁ = 24000×15×\(\dfrac{12}{100\times 12}\) = 24000×\(\dfrac{15}{100}\) = ₹3,600</p>
+<p>Instalment = \(\dfrac{24000+3600}{12}\) = \(\dfrac{27600}{12}\) = ₹2,300</p>
 <p>Total A = 6000 + 12×2300 = 6000 + 27600 = ₹33,600</p>
 <p>SCHEME B: D=3,000, P=27,000, n=18, R=12%</p>
-<p>TI₂ = 27000×12×18/(100×12) = 27000×18/100 = ₹4,860</p>
-<p>Instalment = (27000+4860)/18 = 31860/18 = ₹1,770</p>
+<p>TI₂ = 27000×12×\(\dfrac{18}{100\times 12}\) = 27000×\(\dfrac{18}{100}\) = ₹4,860</p>
+<p>Instalment = \(\dfrac{27000+4860}{18}\) = \(\dfrac{31860}{18}\) = ₹1,770</p>
 <p>Total B = 3000 + 18×1770 = 3000 + 31860 = ₹34,860</p>
 <p>✔ Scheme A costs ₹33,600 and Scheme B costs ₹34,860.</p>
 <p>Scheme A is cheaper by ₹1,260 overall.</p>
@@ -831,9 +831,9 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <blockquote>
 <p>Step 1: C = 3,60,000, D = 20% of 3,60,000 = ₹72,000</p>
 <p>Step 2: P = 3,60,000 − 72,000 = ₹2,88,000</p>
-<p>Step 3: TI = 2,88,000 × 12 × 24 / (100 × 12)</p>
-<p>= 2,88,000 × 24 / 100 = ₹69,120</p>
-<p>Step 4: Each instalment = (2,88,000 + 69,120) / 24 = 3,57,120 / 24 = ₹14,880</p>
+<p>Step 3: TI = 2,88,000 × 12 × \(\dfrac{24}{100 \times  12}\)</p>
+<p>= 2,88,000 × \(\dfrac{24}{100}\) = ₹69,120</p>
+<p>Step 4: Each instalment = \(\dfrac{2,88,000 + 69,120}{24}\) = 3,57,\(\dfrac{120}{24}\) = ₹14,880</p>
 <p>✔ Verify: Total = 72,000 + 24×14,880 = 72,000 + 3,57,120 = ₹4,29,120</p>
 <p>Extra = 4,29,120 − 3,60,000 = ₹69,120 ✔</p>
 </blockquote></td>
@@ -856,8 +856,8 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <p>Note: Half-yearly means 2 periods per year</p>
 <p>Step 2: P = 75,000 − 15,000 = ₹60,000</p>
 <p>Step 3: T = 10 half-years = 5 years</p>
-<p>TI = 60,000 × 8 × 5 / 100 = ₹24,000</p>
-<p>Step 4: Each instalment = (60,000 + 24,000) / 10 = 84,000 / 10 = ₹8,400</p>
+<p>TI = 60,000 × 8 × \(\dfrac{5}{100}\) = ₹24,000</p>
+<p>Step 4: Each instalment = \(\dfrac{60,000 + 24,000}{10}\) = 84,\(\dfrac{000}{10}\) = ₹8,400</p>
 <p>✔ Verify: Total = 15,000 + 10×8,400 = 15,000 + 84,000 = ₹99,000</p>
 <p>Extra = 99,000 − 75,000 = 24,000 ✔</p>
 </blockquote></td>
@@ -880,8 +880,8 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <p>Step 2: P = 18,000 − 4,500 = ₹13,500</p>
 <p>Step 3: Total in instalments = 9×1,600 = ₹14,400</p>
 <p>Step 4: TI = 14,400 − 13,500 = ₹900</p>
-<p>Step 5: R = 900 × 1200 / (13,500 × 9)</p>
-<p>= 1,080,000 / 121,500</p>
+<p>Step 5: R = 900 × \(\dfrac{1200}{13,500 \times  9}\)</p>
+<p>= 1,080,\(\dfrac{000}{121}\),500</p>
 <p>= 8.89% per annum ≈ 8₈₉⁄⁹₉ %</p>
 <p>Total instalment price = 4,500 + 14,400 = ₹18,900</p>
 <p>Saving by paying cash = 18,900 − 18,000 = ₹900</p>
@@ -893,31 +893,31 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 </section><section class="pane" id="p3"><h2 class="sec">NIOS Terminal Exercise — Every Question Solved</h2><p><strong>All 20 questions of the official NIOS Terminal Exercise (Lesson 9), solved step by step.</strong> Every answer was checked by calculation.</p>
 <p>The NIOS answer key has problems in four places: - <strong>Q6</strong> and <strong>Q14:</strong> the key is wrong. - <strong>Q15:</strong> the key’s ₹220 doesn’t match its own method. - <strong>Q16:</strong> the question has a misprint.</p>
 <p>Each one is marked below.</p>
-<p><strong>Method for monthly instalments (simple interest)</strong> — this is the method the NIOS chapter uses: - Balance B = cash price − cash down payment. - Interest I = (total of the instalments) − B. - The interest is charged on the money still owed each month. If there are n instalments of x each, the amounts owed for one month each are B, B − x, B − 2x, … up to n terms. Their total P is the “principal for one month”. - Rate R% per year satisfies I = P × R/(100 × 12).</p>
+<p><strong>Method for monthly instalments (simple interest)</strong> — this is the method the NIOS chapter uses: - Balance B = cash price − cash down payment. - Interest I = (total of the instalments) − B. - The interest is charged on the money still owed each month. If there are n instalments of x each, the amounts owed for one month each are B, B − x, B − 2x, … up to n terms. Their total P is the “principal for one month”. - Rate R% per year satisfies I = P × \(\dfrac{R}{100 \times  12}\).</p>
 <p><strong>Method for compound interest:</strong> the cash price equals the down payment plus the present value of each instalment. An instalment paid k periods later is worth x ÷ (1 + r)ᵏ today.</p>
 <h3 id="q1.-cash-2600-or-1000-down-3-monthly-instalments-of-550.-find-the-rate.">Q1. Cash ₹2600, or ₹1000 down + 3 monthly instalments of ₹550. Find the rate.</h3>
 <ul>
 <li>B = 1600. I = 3 × 550 − 1600 = 50</li>
 <li>P = 1600 + 1050 + 500 = 3150</li>
-<li>R = 50 × 1200/3150 = <strong>19 1/21 %</strong></li>
+<li>R = 50 × \(\dfrac{1200}{3150}\) = <strong>19 \(\dfrac{1}{21}\) %</strong></li>
 </ul>
 <h3 id="q2.-cash-8000-or-3200-down-5-1000.-find-the-rate.">Q2. Cash ₹8000, or ₹3200 down + 5 × ₹1000. Find the rate.</h3>
 <ul>
 <li>B = 4800. I = 5000 − 4800 = 200</li>
 <li>P = 4800 + 3800 + 2800 + 1800 + 800 = 14000</li>
-<li>R = 200 × 1200/14000 = <strong>17 1/7 %</strong></li>
+<li>R = 200 × \(\dfrac{1200}{14000}\) = <strong>17 \(\dfrac{1}{7}\) %</strong></li>
 </ul>
 <h3 id="q3.-cash-2000-or-500-down-4-400.-find-the-rate.">Q3. Cash ₹2000, or ₹500 down + 4 × ₹400. Find the rate.</h3>
 <ul>
 <li>B = 1500. I = 1600 − 1500 = 100</li>
 <li>P = 1500 + 1100 + 700 + 300 = 3600</li>
-<li>R = 100 × 1200/3600 = <strong>33⅓ %</strong></li>
+<li>R = 100 × \(\dfrac{1200}{3600}\) = <strong>33⅓ %</strong></li>
 </ul>
 <h3 id="q4.-cash-7500-or-2000-down-6-1000.-find-the-rate.">Q4. Cash ₹7500, or ₹2000 down + 6 × ₹1000. Find the rate.</h3>
 <ul>
 <li>B = 5500. I = 500</li>
 <li>P = 5500 + 4500 + 3500 + 2500 + 1500 + 500 = 18000</li>
-<li>R = 500 × 1200/18000 = <strong>33⅓ %</strong></li>
+<li>R = 500 × \(\dfrac{1200}{18000}\) = <strong>33⅓ %</strong></li>
 </ul>
 <h3 id="q5.-cash-7000-or-1900-down-6-equal-monthly-instalments.-interest-is-2½-per-month.-find-each-instalment.">Q5. Cash ₹7000, or ₹1900 down + 6 equal monthly instalments. Interest is 2½% per month. Find each instalment.</h3>
 <ul>
@@ -927,7 +927,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 </ul>
 <h3 id="q6.-cash-1000-or-650-down-5-monthly-instalments-at-18-p.a.-find-each-instalment.">Q6. Cash ₹1000, or ₹650 down + 5 monthly instalments at 18% p.a. Find each instalment.</h3>
 <ul>
-<li><p>B = 350. Monthly rate = 18/1200 = 0.015</p></li>
+<li><p>B = 350. Monthly rate = \(\dfrac{18}{1200}\) = 0.015</p></li>
 <li><p>P = 5 × 350 − 10x = 1750 − 10x</p></li>
 <li><p>5x − 350 = 0.015 × (1750 − 10x) → 5.15x = 376.25 → <strong>x ≈ ₹73.06</strong></p>
 <blockquote>
@@ -937,26 +937,26 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <h3 id="q7.-price-14000.-7200-down-then-1400-monthly-at-12-p.a.-find-the-number-of-instalments.">Q7. Price ₹14,000. ₹7200 down, then ₹1400 monthly at 12% p.a. Find the number of instalments.</h3>
 <ul>
 <li>B = 6800. Monthly rate = 0.01. Let the number of instalments be n.</li>
-<li>1400n − 6800 = 0.01 × [6800n − 1400 × n(n − 1)/2]</li>
-<li>This simplifies to 7n² + 1325n − 6800 = 0 → (n − 5)(7n + 1360) = 0 → <strong>n = 5</strong></li>
+<li>1400n − 6800 = 0.01 × [6800n − 1400 × n\(\dfrac{n - 1}{2}\)]</li>
+<li>This simplifies to \(7n^{2}\) + 1325n − 6800 = 0 → (n − 5)(7n + 1360) = 0 → <strong>n = 5</strong></li>
 </ul>
 <h3 id="q8.-cash-30000-or-15000-down-4-monthly-instalments-at-33⅓-p.a.-find-each-instalment.">Q8. Cash ₹30,000, or ₹15,000 down + 4 monthly instalments at 33⅓% p.a. Find each instalment.</h3>
 <ul>
-<li>B = 15000. Monthly rate = 1/36</li>
+<li>B = 15000. Monthly rate = \(\dfrac{1}{36}\)</li>
 <li>P = 60000 − 6x</li>
-<li>4x − 15000 = (60000 − 6x)/36 → 144x − 540000 = 60000 − 6x → 150x = 600000 → <strong>x = ₹4000</strong></li>
+<li>4x − 15000 = \(\dfrac{60000 - 6x}{36}\) → 144x − 540000 = 60000 − 6x → 150x = 600000 → <strong>x = ₹4000</strong></li>
 </ul>
 <h3 id="q9.-cash-200000-or-100000-down-5-21000.-find-the-rate.">Q9. Cash ₹2,00,000, or ₹1,00,000 down + 5 × ₹21,000. Find the rate.</h3>
 <ul>
 <li>B = 100000. I = 105000 − 100000 = 5000</li>
 <li>P = 100000 + 79000 + 58000 + 37000 + 16000 = 290000</li>
-<li>R = 5000 × 1200/290000 = <strong>20.69% ≈ 20.7%</strong></li>
+<li>R = 5000 × \(\dfrac{1200}{290000}\) = <strong>20.69% ≈ 20.7%</strong></li>
 </ul>
 <h3 id="q10.-cash-3575-or-1600-down-420-per-month-for-5-months.-find-the-rate.">Q10. Cash ₹3575, or ₹1600 down + ₹420 per month for 5 months. Find the rate.</h3>
 <ul>
 <li>B = 1975. I = 2100 − 1975 = 125</li>
 <li>P = 1975 + 1555 + 1135 + 715 + 295 = 5675</li>
-<li>R = 125 × 1200/5675 = <strong>26.43%</strong></li>
+<li>R = 125 × \(\dfrac{1200}{5675}\) = <strong>26.43%</strong></li>
 </ul>
 <h3 id="q11.-cash-1000-or-300-down-5-monthly-instalments-at-18-p.a.-find-each-instalment.">Q11. Cash ₹1000, or ₹300 down + 5 monthly instalments at 18% p.a. Find each instalment.</h3>
 <ul>
@@ -975,10 +975,10 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 </ul>
 <h3 id="q14.-cash-970-or-210-down-3-monthly-instalments-at-16-p.a.-find-each-instalment.">Q14. Cash ₹970, or ₹210 down + 3 monthly instalments at 16% p.a. Find each instalment.</h3>
 <ul>
-<li><p>B = 760. Monthly rate = 16/1200 = 1/75. P = 2280 − 3x</p></li>
-<li><p>3x − 760 = (2280 − 3x)/75 → 225x − 57000 = 2280 − 3x → 228x = 59280 → <strong>x = ₹260</strong></p>
+<li><p>B = 760. Monthly rate = \(\dfrac{16}{1200}\) = \(\dfrac{1}{75}\). P = 2280 − 3x</p></li>
+<li><p>3x − 760 = \(\dfrac{2280 - 3x}{75}\) → 225x − 57000 = 2280 − 3x → 228x = 59280 → <strong>x = ₹260</strong></p>
 <blockquote>
-<p><strong>Note:</strong> the NIOS key prints “₹366 (approx)”. That can’t be right: 3 × 366 = ₹1098, which is far more than the ₹760 owed plus a little interest. The correct instalment is <strong>₹260</strong>. Check: 3 × 260 = 780, so the interest is 20, and 20 = 1560 × 16/1200 ✓.</p>
+<p><strong>Note:</strong> the NIOS key prints “₹366 (approx)”. That can’t be right: 3 × 366 = ₹1098, which is far more than the ₹760 owed plus a little interest. The correct instalment is <strong>₹260</strong>. Check: 3 × 260 = 780, so the interest is 20, and 20 = 1560 × \(\dfrac{16}{1200}\) ✓.</p>
 </blockquote></li>
 </ul>
 <h3 id="q15.-cash-970-or-350-down-3-monthly-instalments-at-24-p.a.-find-each-instalment.">Q15. Cash ₹970, or ₹350 down + 3 monthly instalments at 24% p.a. Find each instalment.</h3>
@@ -992,30 +992,30 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <h3 id="q16.-2750-down-3-equal-half-yearly-instalments-of-331.-interest-is-20-p.a.-compounded-half-yearly.-find-the-cash-price.">Q16. ₹2750 down + 3 equal half-yearly instalments of ₹331. Interest is 20% p.a. compounded half-yearly. Find the cash price.</h3>
 <ul>
 <li><p>The rate per half-year is 10%.</p></li>
-<li><p>Cash price = 2750 + 331/1.1 + 331/1.1² + 331/1.1³ = 2750 + 300.91 + 273.55 + 248.69 = <strong>₹3573.15</strong></p>
+<li><p>Cash price = 2750 + \(\dfrac{331}{1.1}\) + \(\dfrac{331}{1}\).\(1^{2}\) + \(\dfrac{331}{1}\).\(1^{3}\) = 2750 + 300.91 + 273.55 + 248.69 = <strong>₹3573.15</strong></p>
 <blockquote>
-<p><strong>Note (misprint in the question):</strong> the NIOS key prints ₹6060. That matches instalments of <strong>₹1331</strong>, not ₹331: 1331/1.1 + 1331/1.21 + 1331/1.331 = 1210 + 1100 + 1000 = 3310, and 2750 + 3310 = <strong>6060</strong>. So the question should say ₹1331. With ₹331 as printed, the answer is ₹3573.15.</p>
+<p><strong>Note (misprint in the question):</strong> the NIOS key prints ₹6060. That matches instalments of <strong>₹1331</strong>, not ₹331: \(\dfrac{1331}{1.1}\) + \(\dfrac{1331}{1.21}\) + \(\dfrac{1331}{1.331}\) = 1210 + 1100 + 1000 = 3310, and 2750 + 3310 = <strong>6060</strong>. So the question should say ₹1331. With ₹331 as printed, the answer is ₹3573.15.</p>
 </blockquote></li>
 </ul>
 <h3 id="q17.-a-flat-costs-200000-cash-or-67600-down-3-equal-half-yearly-instalments-at-20-p.a.-compounded-half-yearly.-find-each-instalment.">Q17. A flat costs ₹2,00,000 cash, or ₹67,600 down + 3 equal half-yearly instalments at 20% p.a. compounded half-yearly. Find each instalment.</h3>
 <ul>
 <li>Balance = 132400. The rate per half-year is 10%.</li>
-<li>x(1/1.1 + 1/1.21 + 1/1.331) = 132400 → x × 2.48685 = 132400 → <strong>x = ₹53,240</strong></li>
+<li>x(\(\dfrac{1}{1.1}\) + \(\dfrac{1}{1.21}\) + \(\dfrac{1}{1.331}\)) = 132400 → x × 2.48685 = 132400 → <strong>x = ₹53,240</strong></li>
 </ul>
 <h3 id="q18.-11000-down-2-annual-instalments-of-6250-at-25-compounded-annually.-find-the-cash-price.">Q18. ₹11,000 down + 2 annual instalments of ₹6250 at 25% compounded annually. Find the cash price.</h3>
 <ul>
-<li>6250/1.25 + 6250/1.5625 = 5000 + 4000 = 9000</li>
+<li>\(\dfrac{6250}{1.25}\) + \(\dfrac{6250}{1.5625}\) = 5000 + 4000 = 9000</li>
 <li>Cash price = 11000 + 9000 = <strong>₹20,000</strong></li>
 </ul>
 <h3 id="q19.-cash-78600-or-25640-down-3-quarterly-instalments-at-20-p.a.-compounded-quarterly.-find-each-instalment.">Q19. Cash ₹78,600, or ₹25,640 down + 3 quarterly instalments at 20% p.a. compounded quarterly. Find each instalment.</h3>
 <ul>
 <li>Balance = 52960. The rate per quarter is 5%.</li>
-<li>x(1/1.05 + 1/1.05² + 1/1.05³) = 52960 → x × 2.72325 = 52960 → <strong>x ≈ ₹19,447.37</strong> (the NIOS key rounds this to ₹19,448)</li>
+<li>x(\(\dfrac{1}{1.05}\) + \(\dfrac{1}{1}\).\(05^{2}\) + \(\dfrac{1}{1}\).\(05^{3}\)) = 52960 → x × 2.72325 = 52960 → <strong>x ≈ ₹19,447.37</strong> (the NIOS key rounds this to ₹19,448)</li>
 </ul>
 <h3 id="q20.-cash-3000000-or-1031600-down-3-quarterly-instalments-at-10-p.a.-compounded-quarterly.-find-each-instalment-and-the-total-interest.">Q20. Cash ₹30,00,000, or ₹10,31,600 down + 3 quarterly instalments at 10% p.a. compounded quarterly. Find each instalment and the total interest.</h3>
 <ul>
 <li>Balance = 19,68,400. The rate per quarter is 2.5%.</li>
-<li>x(1/1.025 + 1/1.025² + 1/1.025³) = 1968400 → <strong>x = ₹6,89,210</strong></li>
+<li>x(\(\dfrac{1}{1.025}\) + \(\dfrac{1}{1}\).\(025^{2}\) + \(\dfrac{1}{1}\).\(025^{3}\)) = 1968400 → <strong>x = ₹6,89,210</strong></li>
 <li>Total paid = 1031600 + 3 × 689210 = 30,99,230. Total interest = 30,99,230 − 30,00,000 = <strong>₹99,230</strong></li>
 </ul>
 <h2 class="sec">Intext Exercises — Nios Textbook Solutions</h2>
@@ -1040,8 +1040,8 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <p><strong>Solution:</strong></p>
 <blockquote>
 <p>P = 2,400 − 400 = ₹2,000</p>
-<p>TI = 2000×10×8/(100×12) = 2000×80/1200 = ₹133.33</p>
-<p>Each instalment = (2000+133.33)/8 = 2133.33/8 = ₹266.67 (approx ₹267)</p>
+<p>TI = 2000×10×\(\dfrac{8}{100\times 12}\) = 2000×\(\dfrac{80}{1200}\) = ₹133.33</p>
+<p>Each instalment = \(\dfrac{2000+133.33}{8}\) = \(\dfrac{2133.33}{8}\) = ₹266.67 (approx ₹267)</p>
 </blockquote>
 <table>
 <colgroup>
@@ -1059,7 +1059,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <p>P = 1800−300 = ₹1,500</p>
 <p>Total paid in instalments = 6×270 = ₹1,620</p>
 <p>TI = 1620−1500 = ₹120</p>
-<p>R = 120×1200/(1500×6) = 144000/9000 = 16% p.a.</p>
+<p>R = 120×\(\dfrac{1200}{1500\times 6}\) = \(\dfrac{144000}{9000}\) = 16% p.a.</p>
 </blockquote>
 <table>
 <colgroup>
@@ -1075,11 +1075,11 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <p><strong>Q1. Cash price = ₹12,000. 10 monthly instalments of ₹1,320 each at 10% p.a. flat. Find down payment.</strong></p>
 <p><strong>Solution:</strong></p>
 <blockquote>
-<p>TI = P×10×10/(100×12) = P×100/1200 = P/12</p>
-<p>Total instalments = P + P/12 = 13P/12 = 10×1320 = 13,200</p>
-<p>P = 13,200×12/13 = 158,400/13 ≈ ₹12,184.6 (not clean)</p>
+<p>TI = P×10×\(\dfrac{10}{100\times 12}\) = P×\(\dfrac{100}{1200}\) = \(\dfrac{P}{12}\)</p>
+<p>Total instalments = P + \(\dfrac{P}{12}\) = \(\dfrac{13P}{12}\) = 10×1320 = 13,200</p>
+<p>P = 13,200×\(\dfrac{12}{13}\) = 158,\(\dfrac{400}{13}\) ≈ ₹12,184.6 (not clean)</p>
 <p>Try clean version: 12 instalments of ₹1,100 at 10%</p>
-<p>13P/12 → no, for n=12: P+P/10=11P/10=12×1100=13200 ⇒ P=12000</p>
+<p>\(\dfrac{13P}{12}\) → no, for n=12: P+\(\dfrac{P}{10}\)=\(\dfrac{11P}{10}\)=12×1100=13200 ⇒ P=12000</p>
 <p>Down payment = 0? That means no down payment. Verified.</p>
 </blockquote>
 <table>
@@ -1098,8 +1098,8 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <blockquote>
 <p>P = 12,000−3,000 = ₹9,000</p>
 <p>T = 4 quarters = 1 year</p>
-<p>TI = 9000×12×1/100 = ₹1,080</p>
-<p>Each instalment = (9000+1080)/4 = 10080/4 = ₹2,520</p>
+<p>TI = 9000×12×\(\dfrac{1}{100}\) = ₹1,080</p>
+<p>Each instalment = \(\dfrac{9000+1080}{4}\) = \(\dfrac{10080}{4}\) = ₹2,520</p>
 <p>Verify: Total = 3000+4×2520 = 3000+10080 = ₹13,080</p>
 <p>Extra = 13080−12000 = 1080 ✔</p>
 </blockquote>
@@ -1152,7 +1152,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 </tr>
 </tbody>
 </table>
-<div class="pq" data-ans="P=2000; TI=2000×15×8/(100×12)=2000×120/1200=₹200; Inst=(2000+200)/8=₹275."><textarea placeholder="Write your final answer here"></textarea><button class="psub">Submit</button><div class="pres"></div><div class="pans" hidden><b>Answer:</b> P=2000; TI=2000×15×8/(100×12)=2000×120/1200=₹200; Inst=(2000+200)/8=₹275.</div></div>
+<div class="pq" data-ans="P=2000; TI=2000×15×8/(100×12)=2000×120/1200=₹200; Inst=(2000+200)/8=₹275."><textarea placeholder="Write your final answer here"></textarea><button class="psub">Submit</button><div class="pres"></div><div class="pans" hidden><b>Answer:</b> P=2000; TI=2000×15×\(\dfrac{8}{100\times 12}\)=2000×\(\dfrac{120}{1200}\)=₹200; Inst=\(\dfrac{2000+200}{8}\)=₹275.</div></div>
 <table>
 <colgroup>
 <col style="width: 100%" />
@@ -1164,7 +1164,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 </tr>
 </tbody>
 </table>
-<div class="pq" data-ans="TI=12×330−3600=3960−3600=₹360. R=360×1200/(3600×12)=432000/43200=10% p.a."><textarea placeholder="Write your final answer here"></textarea><button class="psub">Submit</button><div class="pres"></div><div class="pans" hidden><b>Answer:</b> TI=12×330−3600=3960−3600=₹360. R=360×1200/(3600×12)=432000/43200=10% p.a.</div></div>
+<div class="pq" data-ans="TI=12×330−3600=3960−3600=₹360. R=360×1200/(3600×12)=432000/43200=10% p.a."><textarea placeholder="Write your final answer here"></textarea><button class="psub">Submit</button><div class="pres"></div><div class="pans" hidden><b>Answer:</b> TI=12×330−3600=3960−3600=₹360. R=360×\(\dfrac{1200}{3600\times 12}\)=\(\dfrac{432000}{43200}\)=10% p.a.</div></div>
 <table>
 <colgroup>
 <col style="width: 100%" />
@@ -1176,7 +1176,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 </tr>
 </tbody>
 </table>
-<div class="pq" data-ans="P=7500; TI=7500×10×6/(100×12)=7500×60/1200=₹375; Inst=(7500+375)/6=7875/6=₹1312.50."><textarea placeholder="Write your final answer here"></textarea><button class="psub">Submit</button><div class="pres"></div><div class="pans" hidden><b>Answer:</b> P=7500; TI=7500×10×6/(100×12)=7500×60/1200=₹375; Inst=(7500+375)/6=7875/6=₹1312.50.</div></div>
+<div class="pq" data-ans="P=7500; TI=7500×10×6/(100×12)=7500×60/1200=₹375; Inst=(7500+375)/6=7875/6=₹1312.50."><textarea placeholder="Write your final answer here"></textarea><button class="psub">Submit</button><div class="pres"></div><div class="pans" hidden><b>Answer:</b> P=7500; TI=7500×10×\(\dfrac{6}{100\times 12}\)=7500×\(\dfrac{60}{1200}\)=₹375; Inst=\(\dfrac{7500+375}{6}\)=\(\dfrac{7875}{6}\)=₹1312.50.</div></div>
 <table>
 <colgroup>
 <col style="width: 100%" />
@@ -1188,7 +1188,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 </tr>
 </tbody>
 </table>
-<div class="pq" data-ans="P=2250; Total inst=6×420=2520; TI=270; R=270×1200/(2250×6)=324000/13500=24% p.a."><textarea placeholder="Write your final answer here"></textarea><button class="psub">Submit</button><div class="pres"></div><div class="pans" hidden><b>Answer:</b> P=2250; Total inst=6×420=2520; TI=270; R=270×1200/(2250×6)=324000/13500=24% p.a.</div></div>
+<div class="pq" data-ans="P=2250; Total inst=6×420=2520; TI=270; R=270×1200/(2250×6)=324000/13500=24% p.a."><textarea placeholder="Write your final answer here"></textarea><button class="psub">Submit</button><div class="pres"></div><div class="pans" hidden><b>Answer:</b> P=2250; Total inst=6×420=2520; TI=270; R=270×\(\dfrac{1200}{2250\times 6}\)=\(\dfrac{324000}{13500}\)=24% p.a.</div></div>
 <p><strong>B. Finding Instalment</strong></p>
 <table>
 <colgroup>
@@ -1201,7 +1201,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 </tr>
 </tbody>
 </table>
-<div class="pq" data-ans="P=20000; TI=20000×12×12/(100×12)=20000×12/100=₹2400; Inst=(20000+2400)/12=22400/12=₹1866.67."><textarea placeholder="Write your final answer here"></textarea><button class="psub">Submit</button><div class="pres"></div><div class="pans" hidden><b>Answer:</b> P=20000; TI=20000×12×12/(100×12)=20000×12/100=₹2400; Inst=(20000+2400)/12=22400/12=₹1866.67.</div></div>
+<div class="pq" data-ans="P=20000; TI=20000×12×12/(100×12)=20000×12/100=₹2400; Inst=(20000+2400)/12=22400/12=₹1866.67."><textarea placeholder="Write your final answer here"></textarea><button class="psub">Submit</button><div class="pres"></div><div class="pans" hidden><b>Answer:</b> P=20000; TI=20000×12×\(\dfrac{12}{100\times 12}\)=20000×\(\dfrac{12}{100}\)=₹2400; Inst=\(\dfrac{20000+2400}{12}\)=\(\dfrac{22400}{12}\)=₹1866.67.</div></div>
 <table>
 <colgroup>
 <col style="width: 100%" />
@@ -1213,7 +1213,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 </tr>
 </tbody>
 </table>
-<div class="pq" data-ans="Down=7500; P=22500; TI=22500×10×24/(100×12)=22500×240/1200=₹4500; Inst=(22500+4500)/24=27000/24=₹1125."><textarea placeholder="Write your final answer here"></textarea><button class="psub">Submit</button><div class="pres"></div><div class="pans" hidden><b>Answer:</b> Down=7500; P=22500; TI=22500×10×24/(100×12)=22500×240/1200=₹4500; Inst=(22500+4500)/24=27000/24=₹1125.</div></div>
+<div class="pq" data-ans="Down=7500; P=22500; TI=22500×10×24/(100×12)=22500×240/1200=₹4500; Inst=(22500+4500)/24=27000/24=₹1125."><textarea placeholder="Write your final answer here"></textarea><button class="psub">Submit</button><div class="pres"></div><div class="pans" hidden><b>Answer:</b> Down=7500; P=22500; TI=22500×10×\(\dfrac{24}{100\times 12}\)=22500×\(\dfrac{240}{1200}\)=₹4500; Inst=\(\dfrac{22500+4500}{24}\)=\(\dfrac{27000}{24}\)=₹1125.</div></div>
 <table>
 <colgroup>
 <col style="width: 100%" />
@@ -1225,7 +1225,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 </tr>
 </tbody>
 </table>
-<div class="pq" data-ans="P=50000; TI=50000×12×24/(100×12)=50000×24/100=₹12000; Inst=62000/24=₹2583.33. Total=10000+62000=₹72000."><textarea placeholder="Write your final answer here"></textarea><button class="psub">Submit</button><div class="pres"></div><div class="pans" hidden><b>Answer:</b> P=50000; TI=50000×12×24/(100×12)=50000×24/100=₹12000; Inst=62000/24=₹2583.33. Total=10000+62000=₹72000.</div></div>
+<div class="pq" data-ans="P=50000; TI=50000×12×24/(100×12)=50000×24/100=₹12000; Inst=62000/24=₹2583.33. Total=10000+62000=₹72000."><textarea placeholder="Write your final answer here"></textarea><button class="psub">Submit</button><div class="pres"></div><div class="pans" hidden><b>Answer:</b> P=50000; TI=50000×12×\(\dfrac{24}{100\times 12}\)=50000×\(\dfrac{24}{100}\)=₹12000; Inst=\(\dfrac{62000}{24}\)=₹2583.33. Total=10000+62000=₹72000.</div></div>
 <p><strong>C. Finding Rate of Interest</strong></p>
 <table>
 <colgroup>
@@ -1238,7 +1238,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 </tr>
 </tbody>
 </table>
-<div class="pq" data-ans="TI=12×675−7200=8100−7200=₹900. R=900×1200/(7200×12)=1080000/86400=12.5% p.a."><textarea placeholder="Write your final answer here"></textarea><button class="psub">Submit</button><div class="pres"></div><div class="pans" hidden><b>Answer:</b> TI=12×675−7200=8100−7200=₹900. R=900×1200/(7200×12)=1080000/86400=12.5% p.a.</div></div>
+<div class="pq" data-ans="TI=12×675−7200=8100−7200=₹900. R=900×1200/(7200×12)=1080000/86400=12.5% p.a."><textarea placeholder="Write your final answer here"></textarea><button class="psub">Submit</button><div class="pres"></div><div class="pans" hidden><b>Answer:</b> TI=12×675−7200=8100−7200=₹900. R=900×\(\dfrac{1200}{7200\times 12}\)=\(\dfrac{1080000}{86400}\)=12.5% p.a.</div></div>
 <table>
 <colgroup>
 <col style="width: 100%" />
@@ -1250,7 +1250,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 </tr>
 </tbody>
 </table>
-<div class="pq" data-ans="P=15000; TI=15×1200−15000=18000−15000=₹3000. R=3000×1200/(15000×15)=3600000/225000=16% p.a."><textarea placeholder="Write your final answer here"></textarea><button class="psub">Submit</button><div class="pres"></div><div class="pans" hidden><b>Answer:</b> P=15000; TI=15×1200−15000=18000−15000=₹3000. R=3000×1200/(15000×15)=3600000/225000=16% p.a.</div></div>
+<div class="pq" data-ans="P=15000; TI=15×1200−15000=18000−15000=₹3000. R=3000×1200/(15000×15)=3600000/225000=16% p.a."><textarea placeholder="Write your final answer here"></textarea><button class="psub">Submit</button><div class="pres"></div><div class="pans" hidden><b>Answer:</b> P=15000; TI=15×1200−15000=18000−15000=₹3000. R=3000×\(\dfrac{1200}{15000\times 15}\)=\(\dfrac{3600000}{225000}\)=16% p.a.</div></div>
 <table>
 <colgroup>
 <col style="width: 100%" />
@@ -1262,7 +1262,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 </tr>
 </tbody>
 </table>
-<div class="pq" data-ans="P=50000−8000=42000; Total inst=24×2400=57600; TI=57600−42000=15600; R=15600×1200/(42000×24)=18720000/1008000=18.57%≈18.6% p.a."><textarea placeholder="Write your final answer here"></textarea><button class="psub">Submit</button><div class="pres"></div><div class="pans" hidden><b>Answer:</b> P=50000−8000=42000; Total inst=24×2400=57600; TI=57600−42000=15600; R=15600×1200/(42000×24)=18720000/1008000=18.57%≈18.6% p.a.</div></div>
+<div class="pq" data-ans="P=50000−8000=42000; Total inst=24×2400=57600; TI=57600−42000=15600; R=15600×1200/(42000×24)=18720000/1008000=18.57%≈18.6% p.a."><textarea placeholder="Write your final answer here"></textarea><button class="psub">Submit</button><div class="pres"></div><div class="pans" hidden><b>Answer:</b> P=50000−8000=42000; Total inst=24×2400=57600; TI=57600−42000=15600; R=15600×\(\dfrac{1200}{42000\times 24}\)=\(\dfrac{18720000}{1008000}\)=18.57%≈18.6% p.a.</div></div>
 <p><strong>D. Finding Down Payment or Number of Instalments</strong></p>
 <table>
 <colgroup>
@@ -1275,7 +1275,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 </tr>
 </tbody>
 </table>
-<div class="pq" data-ans="P+P/10=12×1650=19800. 11P/10=19800. P=18000. Down=18000−18000=₹0. Check: P=18000, TI=1800, inst=19800/12=1650 ✔"><textarea placeholder="Write your final answer here"></textarea><button class="psub">Submit</button><div class="pres"></div><div class="pans" hidden><b>Answer:</b> P+P/10=12×1650=19800. 11P/10=19800. P=18000. Down=18000−18000=₹0. Check: P=18000, TI=1800, inst=19800/12=1650 ✔</div></div>
+<div class="pq" data-ans="P+P/10=12×1650=19800. 11P/10=19800. P=18000. Down=18000−18000=₹0. Check: P=18000, TI=1800, inst=19800/12=1650 ✔"><textarea placeholder="Write your final answer here"></textarea><button class="psub">Submit</button><div class="pres"></div><div class="pans" hidden><b>Answer:</b> P+\(\dfrac{P}{10}\)=12×1650=19800. \(\dfrac{11P}{10}\)=19800. P=18000. Down=18000−18000=₹0. Check: P=18000, TI=1800, inst=\(\dfrac{19800}{12}\)=1650 ✔</div></div>
 <table>
 <colgroup>
 <col style="width: 100%" />
@@ -1287,7 +1287,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 </tr>
 </tbody>
 </table>
-<div class="pq" data-ans="P=4800. TI=4800×10×n/(100×12)=40n. P+TI=4800+40n=550n. 510n=4800. n≈9.4... Try: P=4800,R=10%: P+P×n/120=n×inst. 4800+40n=550n ⇒ 510n=4800 ⇒ n≈10 (approx). For exact: use ₹540/inst: 4800+40n=540n ⇒ 500n=4800 ⇒ n=9.6. Try n=10, inst=(4800+400)/10=₹520."><textarea placeholder="Write your final answer here"></textarea><button class="psub">Submit</button><div class="pres"></div><div class="pans" hidden><b>Answer:</b> P=4800. TI=4800×10×n/(100×12)=40n. P+TI=4800+40n=550n. 510n=4800. n≈9.4... Try: P=4800,R=10%: P+P×n/120=n×inst. 4800+40n=550n ⇒ 510n=4800 ⇒ n≈10 (approx). For exact: use ₹540/inst: 4800+40n=540n ⇒ 500n=4800 ⇒ n=9.6. Try n=10, inst=(4800+400)/10=₹520.</div></div>
+<div class="pq" data-ans="P=4800. TI=4800×10×n/(100×12)=40n. P+TI=4800+40n=550n. 510n=4800. n≈9.4... Try: P=4800,R=10%: P+P×n/120=n×inst. 4800+40n=550n ⇒ 510n=4800 ⇒ n≈10 (approx). For exact: use ₹540/inst: 4800+40n=540n ⇒ 500n=4800 ⇒ n=9.6. Try n=10, inst=(4800+400)/10=₹520."><textarea placeholder="Write your final answer here"></textarea><button class="psub">Submit</button><div class="pres"></div><div class="pans" hidden><b>Answer:</b> P=4800. TI=4800×10×\(\dfrac{n}{100\times 12}\)=40n. P+TI=4800+40n=550n. 510n=4800. n≈9.4... Try: P=4800,R=10%: P+P×\(\dfrac{n}{120}\)=n×inst. 4800+40n=550n ⇒ 510n=4800 ⇒ n≈10 (approx). For exact: use ₹540/inst: 4800+40n=540n ⇒ 500n=4800 ⇒ n=9.6. Try n=10, inst=\(\dfrac{4800+400}{10}\)=₹520.</div></div>
 <table>
 <colgroup>
 <col style="width: 100%" />
@@ -1299,7 +1299,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 </tr>
 </tbody>
 </table>
-<div class="pq" data-ans="A: P=20000; TI=20000×15/100=3000; Total=6000+23000=₹29000. B: P=24000; TI=24000×10×24/1200=4800; Total=2000+28800=₹30800. Scheme A costs less by ₹1800."><textarea placeholder="Write your final answer here"></textarea><button class="psub">Submit</button><div class="pres"></div><div class="pans" hidden><b>Answer:</b> A: P=20000; TI=20000×15/100=3000; Total=6000+23000=₹29000. B: P=24000; TI=24000×10×24/1200=4800; Total=2000+28800=₹30800. Scheme A costs less by ₹1800.</div></div>
+<div class="pq" data-ans="A: P=20000; TI=20000×15/100=3000; Total=6000+23000=₹29000. B: P=24000; TI=24000×10×24/1200=4800; Total=2000+28800=₹30800. Scheme A costs less by ₹1800."><textarea placeholder="Write your final answer here"></textarea><button class="psub">Submit</button><div class="pres"></div><div class="pans" hidden><b>Answer:</b> A: P=20000; TI=20000×\(\dfrac{15}{100}\)=3000; Total=6000+23000=₹29000. B: P=24000; TI=24000×10×\(\dfrac{24}{1200}\)=4800; Total=2000+28800=₹30800. Scheme A costs less by ₹1800.</div></div>
 <p><strong>E. Mixed / Word Problems</strong></p>
 <table>
 <colgroup>
@@ -1312,7 +1312,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 </tr>
 </tbody>
 </table>
-<div class="pq" data-ans="Cash: saves 20×500=₹10,000 plus needs ₹2,000 more (borrows or manages). Instalment: P=10000; TI=10000×10×20/1200=₹1667. Total=2000+(10000+1667)=₹13,667. Extra over cash=₹1,667."><textarea placeholder="Write your final answer here"></textarea><button class="psub">Submit</button><div class="pres"></div><div class="pans" hidden><b>Answer:</b> Cash: saves 20×500=₹10,000 plus needs ₹2,000 more (borrows or manages). Instalment: P=10000; TI=10000×10×20/1200=₹1667. Total=2000+(10000+1667)=₹13,667. Extra over cash=₹1,667.</div></div>
+<div class="pq" data-ans="Cash: saves 20×500=₹10,000 plus needs ₹2,000 more (borrows or manages). Instalment: P=10000; TI=10000×10×20/1200=₹1667. Total=2000+(10000+1667)=₹13,667. Extra over cash=₹1,667."><textarea placeholder="Write your final answer here"></textarea><button class="psub">Submit</button><div class="pres"></div><div class="pans" hidden><b>Answer:</b> Cash: saves 20×500=₹10,000 plus needs ₹2,000 more (borrows or manages). Instalment: P=10000; TI=10000×10×\(\dfrac{20}{1200}\)=₹1667. Total=2000+(10000+1667)=₹13,667. Extra over cash=₹1,667.</div></div>
 <table>
 <colgroup>
 <col style="width: 100%" />
@@ -1324,7 +1324,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 </tr>
 </tbody>
 </table>
-<div class="pq" data-ans="Down=24000; P=96000; T=8 half-years=4 years; TI=96000×8×4/100=₹30720; Inst=(96000+30720)/8=126720/8=₹15840."><textarea placeholder="Write your final answer here"></textarea><button class="psub">Submit</button><div class="pres"></div><div class="pans" hidden><b>Answer:</b> Down=24000; P=96000; T=8 half-years=4 years; TI=96000×8×4/100=₹30720; Inst=(96000+30720)/8=126720/8=₹15840.</div></div>
+<div class="pq" data-ans="Down=24000; P=96000; T=8 half-years=4 years; TI=96000×8×4/100=₹30720; Inst=(96000+30720)/8=126720/8=₹15840."><textarea placeholder="Write your final answer here"></textarea><button class="psub">Submit</button><div class="pres"></div><div class="pans" hidden><b>Answer:</b> Down=24000; P=96000; T=8 half-years=4 years; TI=96000×8×\(\dfrac{4}{100}\)=₹30720; Inst=\(\dfrac{96000+30720}{8}\)=\(\dfrac{126720}{8}\)=₹15840.</div></div>
 <table>
 <colgroup>
 <col style="width: 100%" />
@@ -1336,7 +1336,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 </tr>
 </tbody>
 </table>
-<div class="pq" data-ans="P+TI=12×inst. Also Total=18000=3600+12×inst ⇒ 12×inst=14400 ⇒ inst=1200. TI=P×15/100 (for 12 months). P+P×15/100=14400 ⇒ P×115/100=14400 ⇒ P=12521.74... try: P×(1+15/100)=14400 ⇒ P=14400/1.15=₹12522. Cash price=3600+12522=₹16122."><textarea placeholder="Write your final answer here"></textarea><button class="psub">Submit</button><div class="pres"></div><div class="pans" hidden><b>Answer:</b> P+TI=12×inst. Also Total=18000=3600+12×inst ⇒ 12×inst=14400 ⇒ inst=1200. TI=P×15/100 (for 12 months). P+P×15/100=14400 ⇒ P×115/100=14400 ⇒ P=12521.74... try: P×(1+15/100)=14400 ⇒ P=14400/1.15=₹12522. Cash price=3600+12522=₹16122.</div></div>
+<div class="pq" data-ans="P+TI=12×inst. Also Total=18000=3600+12×inst ⇒ 12×inst=14400 ⇒ inst=1200. TI=P×15/100 (for 12 months). P+P×15/100=14400 ⇒ P×115/100=14400 ⇒ P=12521.74... try: P×(1+15/100)=14400 ⇒ P=14400/1.15=₹12522. Cash price=3600+12522=₹16122."><textarea placeholder="Write your final answer here"></textarea><button class="psub">Submit</button><div class="pres"></div><div class="pans" hidden><b>Answer:</b> P+TI=12×inst. Also Total=18000=3600+12×inst ⇒ 12×inst=14400 ⇒ inst=1200. TI=P×\(\dfrac{15}{100}\) (for 12 months). P+P×\(\dfrac{15}{100}\)=14400 ⇒ P×\(\dfrac{115}{100}\)=14400 ⇒ P=12521.74... try: P×(1+\(\dfrac{15}{100}\))=14400 ⇒ P=\(\dfrac{14400}{1.15}\)=₹12522. Cash price=3600+12522=₹16122.</div></div>
 <h2 class="sec">Extra Solved Questions</h2>
 <p><strong>T.E. Q1. A microwave oven costs ₹18,000 cash. Under an instalment scheme: ₹3,000 down and 15 monthly instalments of ₹1,150 each at 10% p.a. flat. Verify by finding the rate from the given data.</strong></p>
 <p><strong>Solution:</strong></p>
@@ -1344,10 +1344,10 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <p>P = 18000−3000 = ₹15,000</p>
 <p>Total in instalments = 15×1150 = ₹17,250</p>
 <p>TI = 17250−15000 = ₹2,250</p>
-<p>R = 2250×1200/(15000×15) = 2,700,000/225,000 = 12% p.a.</p>
+<p>R = 2250×\(\dfrac{1200}{15000\times 15}\) = 2,700,\(\dfrac{000}{225}\),000 = 12% p.a.</p>
 <p>Cross-check with given R=10%:</p>
-<p>TI at 10% = 15000×10×15/(100×12) = 15000×150/1200 = ₹1,875</p>
-<p>Instalment at 10% = (15000+1875)/15 = 16875/15 = ₹1,125</p>
+<p>TI at 10% = 15000×10×\(\dfrac{15}{100\times 12}\) = 15000×\(\dfrac{150}{1200}\) = ₹1,875</p>
+<p>Instalment at 10% = \(\dfrac{15000+1875}{15}\) = \(\dfrac{16875}{15}\) = ₹1,125</p>
 <p>BUT given instalment is ₹1,150, which gives rate = 12% not 10%.</p>
 <p>Conclusion: actual rate charged is 12%, not 10% as stated in the scheme description.</p>
 </blockquote>
@@ -1367,7 +1367,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <p>P = 24000−4000 = ₹20,000</p>
 <p>Total instalments = 20×1200 = ₹24,000</p>
 <p>TI = 24000−20000 = ₹4,000</p>
-<p>R = 4000×1200/(20000×20) = 4,800,000/400,000 = 12% p.a.</p>
+<p>R = 4000×\(\dfrac{1200}{20000\times 20}\) = 4,800,\(\dfrac{000}{400}\),000 = 12% p.a.</p>
 </blockquote>
 <table>
 <colgroup>
@@ -1384,8 +1384,8 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <blockquote>
 <p>P = 120000−30000 = ₹90,000</p>
 <p>n = 6 half-yearly instalments = 3 years</p>
-<p>TI = 90000×10×3/100 = ₹27,000</p>
-<p>Each instalment = (90000+27000)/6 = 117000/6 = ₹19,500</p>
+<p>TI = 90000×10×\(\dfrac{3}{100}\) = ₹27,000</p>
+<p>Each instalment = \(\dfrac{90000+27000}{6}\) = \(\dfrac{117000}{6}\) = ₹19,500</p>
 <p>Verify: Total = 30000+6×19500 = 30000+117000 = ₹1,47,000</p>
 <p>Extra = 147000−120000 = 27000 ✔</p>
 </blockquote>
@@ -1403,8 +1403,8 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <p><strong>Solution:</strong></p>
 <blockquote>
 <p>P = 16800−2800 = ₹14,000</p>
-<p>TI = 14000×15×12/(100×12) = 14000×15/100 = ₹2,100</p>
-<p>Each instalment = (14000+2100)/12 = 16100/12 = ₹1,341.67</p>
+<p>TI = 14000×15×\(\dfrac{12}{100\times 12}\) = 14000×\(\dfrac{15}{100}\) = ₹2,100</p>
+<p>Each instalment = \(\dfrac{14000+2100}{12}\) = \(\dfrac{16100}{12}\) = ₹1,341.67</p>
 <p>Total instalment price = 2800+12×1341.67 = 2800+16100 = ₹18,900</p>
 <p>Cash is ₹16,800; Instalment is ₹18,900.</p>
 <p>CASH IS CHEAPER by ₹2,100.</p>
@@ -1423,18 +1423,18 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <p><strong>Solution:</strong></p>
 <blockquote>
 <p>P = 3600−600 = ₹3,000</p>
-<p>TI = 3000×20×n/(100×12) = 3000×20n/1200 = 50n</p>
+<p>TI = 3000×20×\(\dfrac{n}{100\times 12}\) = 3000×\(\dfrac{20n}{1200}\) = 50n</p>
 <p>Total in instalments = n×330</p>
 <p>P + TI = n×330</p>
 <p>3000 + 50n = 330n</p>
 <p>3000 = 280n</p>
-<p>n = 3000/280 = 10.71 (not whole number, so let’s check)</p>
+<p>n = \(\dfrac{3000}{280}\) = 10.71 (not whole number, so let’s check)</p>
 <p>Adjust: Try ₹325/instalment: 3000+50n=325n ⇒ 3000=275n ⇒ n=10.9. Still not whole.</p>
 <p>Standard clean version: R=10%: TI=25n; 3000+25n=330n; 3000=305n; n≈10 (approx)</p>
-<p>At n=10: instalment = (3000+250)/10 = ₹325. Not ₹330.</p>
-<p>At n=12, R=10%: TI=3000×10×12/1200=300; inst=(3300)/12=275. Not 330.</p>
+<p>At n=10: instalment = \(\dfrac{3000+250}{10}\) = ₹325. Not ₹330.</p>
+<p>At n=12, R=10%: TI=3000×10×\(\dfrac{12}{1200}\)=300; inst=\(\dfrac{3300}{12}\)=275. Not 330.</p>
 <p>For exact answer: Given instalment=330, n=12: TI=12×330-3000=3960-3000=960</p>
-<p>R=960×1200/(3000×12)=1152000/36000=32%. Perhaps problem intends n=10, R=10%, inst=325.</p>
+<p>R=960×\(\dfrac{1200}{3000\times 12}\)=\(\dfrac{1152000}{36000}\)=32%. Perhaps problem intends n=10, R=10%, inst=325.</p>
 <p>Using n=12, inst=330: R=32%. ANSWER: n=12 instalments at 32% p.a.</p>
 </blockquote>
 <table>
@@ -1509,7 +1509,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <td><strong>Answer:</strong></td>
 </tr>
 <tr class="even">
-<td>R% p.a. = Total Interest × 1200 / (P × n), where P = outstanding balance, n = number of monthly instalments.</td>
+<td>R% p.a. = Total Interest × \(\dfrac{1200}{P \times  n}\), where P = outstanding balance, n = number of monthly instalments.</td>
 </tr>
 </tbody>
 </table>
@@ -1542,8 +1542,8 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <td><strong>Solution:</strong></td>
 </tr>
 <tr class="even">
-<td><p>P = 3000; TI = 3000×20×6/(100×12) = 3000×120/1200 = ₹300</p>
-<p>Instalment = (3000+300)/6 = ₹550</p>
+<td><p>P = 3000; TI = 3000×20×\(\dfrac{6}{100\times 12}\) = 3000×\(\dfrac{120}{1200}\) = ₹300</p>
+<p>Instalment = \(\dfrac{3000+300}{6}\) = ₹550</p>
 <p>Verify: Total=600+3300=₹3,900; Extra=₹300 ✔</p></td>
 </tr>
 </tbody>
@@ -1561,7 +1561,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 </tr>
 <tr class="even">
 <td><p>TI = 18×1600 − 24000 = 28800−24000 = ₹4800</p>
-<p>R = 4800×1200/(24000×18) = 5,760,000/432,000 = 13.33% p.a.</p></td>
+<p>R = 4800×\(\dfrac{1200}{24000\times 18}\) = 5,760,\(\dfrac{000}{432}\),000 = 13.33% p.a.</p></td>
 </tr>
 </tbody>
 </table>
@@ -1570,16 +1570,16 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <p><strong>Full Solution:</strong></p>
 <p><strong>Scheme A:</strong></p>
 <blockquote>
-<p>P₁ = 24000−4000 = ₹20,000</p>
-<p>TI₁ = 20000×12×20/(100×12) = 20000×20/100 = ₹4,000</p>
-<p>Each instalment = (20000+4000)/20 = 24000/20 = ₹1,200</p>
+<p>\(P_{1}\) = 24000−4000 = ₹20,000</p>
+<p>TI₁ = 20000×12×\(\dfrac{20}{100\times 12}\) = 20000×\(\dfrac{20}{100}\) = ₹4,000</p>
+<p>Each instalment = \(\dfrac{20000+4000}{20}\) = \(\dfrac{24000}{20}\) = ₹1,200</p>
 <p>Total cost A = 4000 + 20×1200 = 4000 + 24000 = ₹28,000</p>
 </blockquote>
 <p><strong>Scheme B:</strong></p>
 <blockquote>
-<p>P₂ = 24000−6000 = ₹18,000</p>
-<p>TI₂ = 18000×15×12/(100×12) = 18000×15/100 = ₹2,700</p>
-<p>Each instalment = (18000+2700)/12 = 20700/12 = ₹1,725</p>
+<p>\(P_{2}\) = 24000−6000 = ₹18,000</p>
+<p>TI₂ = 18000×15×\(\dfrac{12}{100\times 12}\) = 18000×\(\dfrac{15}{100}\) = ₹2,700</p>
+<p>Each instalment = \(\dfrac{18000+2700}{12}\) = \(\dfrac{20700}{12}\) = ₹1,725</p>
 <p>Total cost B = 6000 + 12×1725 = 6000 + 20700 = ₹26,700</p>
 <p>✔ Scheme A total = ₹28,000; Scheme B total = ₹26,700</p>
 <p>SCHEME B IS CHEAPER by ₹28,000 − ₹26,700 = ₹1,300</p>
@@ -1604,11 +1604,11 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <p>P = 22000−4000 = ₹18,000</p>
 <p>n = 15 monthly instalments</p>
 <p>R = 10% p.a. flat</p>
-<p>TI = 18000×10×15/(100×12)</p>
-<p>= 18000×150/1200</p>
+<p>TI = 18000×10×\(\dfrac{15}{100\times 12}\)</p>
+<p>= 18000×\(\dfrac{150}{1200}\)</p>
 <p>= 18000×0.125</p>
 <p>= ₹2,250</p>
-<p>Each instalment = (18000 + 2250)/15 = 20250/15 = ₹1,350</p>
+<p>Each instalment = \(\dfrac{18000 + 2250}{15}\) = \(\dfrac{20250}{15}\) = ₹1,350</p>
 <p>Total instalment price = 4000 + 15×1350 = 4000 + 20250 = ₹24,250</p>
 <p>Extra paid = 24250 − 22000 = ₹2,250</p>
 <p>✔ Verify: Extra = TI = ₹2,250 ✔</p>
@@ -1633,9 +1633,9 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <tbody>
 <tr class="odd">
 <td><p><strong>✗ WRONG</strong></p>
-<p>CP=₹10,000, Down=₹2,000. TI=10000×R×n/1200</p></td>
+<p>CP=₹10,000, Down=₹2,000. TI=10000×R×\(\dfrac{n}{1200}\)</p></td>
 <td><p><strong>✓ CORRECT</strong></p>
-<p>P=CP−Down=₹8,000. TI=8000×R×n/1200. Interest is on the OUTSTANDING balance, not the full cash price.</p>
+<p>P=CP−Down=₹8,000. TI=8000×R×\(\dfrac{n}{1200}\). Interest is on the OUTSTANDING balance, not the full cash price.</p>
 <p>Why: Always find P=C−D first. Interest is charged only on what is still owed.</p></td>
 </tr>
 </tbody>
@@ -1649,9 +1649,9 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <tbody>
 <tr class="odd">
 <td><p><strong>✗ WRONG</strong></p>
-<p>Instalment = (Down Payment + TI)/n</p></td>
+<p>Instalment = \(\dfrac{Down Payment + TI}{n}\)</p></td>
 <td><p><strong>✓ CORRECT</strong></p>
-<p>Instalment = (P + TI)/n. Down payment has already been paid. Instalments cover only P + TI.</p>
+<p>Instalment = \(\dfrac{P + TI}{n}\). Down payment has already been paid. Instalments cover only P + TI.</p>
 <p>Why: The down payment is paid upfront. Instalments cover only the outstanding balance P plus interest TI.</p></td>
 </tr>
 </tbody>
@@ -1665,9 +1665,9 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <tbody>
 <tr class="odd">
 <td><p><strong>✗ WRONG</strong></p>
-<p>Quarterly instalments: R = TI×1200/(P×n)</p></td>
+<p>Quarterly instalments: R = TI×\(\dfrac{1200}{P\times n}\)</p></td>
 <td><p><strong>✓ CORRECT</strong></p>
-<p>Quarterly: R = TI×400/(P×n). Monthly uses 1200 (=100×12); quarterly uses 400 (=100×4).</p>
+<p>Quarterly: R = TI×\(\dfrac{400}{P\times n}\). Monthly uses 1200 (=100×12); quarterly uses 400 (=100×4).</p>
 <p>Why: Monthly ⇒ 1200 | Quarterly ⇒ 400 | Half-yearly ⇒ 200 | Annually ⇒ 100</p></td>
 </tr>
 </tbody>
@@ -1699,8 +1699,8 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <td><p><strong>✗ WRONG</strong></p>
 <p>6 half-yearly instalments ⇒ T=6 years</p></td>
 <td><p><strong>✓ CORRECT</strong></p>
-<p>6 half-yearly ⇒ 6/2 = 3 years. Always convert instalments to years correctly.</p>
-<p>Why: Monthly: T = n/12 years | Quarterly: T = n/4 years | Half-yearly: T = n/2 years</p></td>
+<p>6 half-yearly ⇒ \(\dfrac{6}{2}\) = 3 years. Always convert instalments to years correctly.</p>
+<p>Why: Monthly: T = \(\dfrac{n}{12}\) years | Quarterly: T = \(\dfrac{n}{4}\) years | Half-yearly: T = \(\dfrac{n}{2}\) years</p></td>
 </tr>
 </tbody>
 </table>
@@ -1713,9 +1713,9 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <tbody>
 <tr class="odd">
 <td><p><strong>✗ WRONG</strong></p>
-<p>P=₹10,000, TI=₹1,200, n=12. Instalment=10000/12=₹833.33</p></td>
+<p>P=₹10,000, TI=₹1,200, n=12. Instalment=\(\dfrac{10000}{12}\)=₹833.33</p></td>
 <td><p><strong>✓ CORRECT</strong></p>
-<p>Instalment = (P+TI)/n = (10000+1200)/12 = 11200/12 = ₹933.33</p>
+<p>Instalment = \(\dfrac{P+TI}{n}\) = \(\dfrac{10000+1200}{12}\) = \(\dfrac{11200}{12}\) = ₹933.33</p>
 <p>Why: Each instalment repays both a part of the principal AND the interest. Always divide (P+TI) by n.</p></td>
 </tr>
 </tbody>
@@ -1760,27 +1760,27 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <tr class="even">
 <td>2</td>
 <td>Total Interest (monthly)</td>
-<td>TI = P×R×n/(100×12)</td>
+<td>TI = P×R×\(\dfrac{n}{100\times 12}\)</td>
 </tr>
 <tr class="odd">
 <td>3</td>
 <td>Total Interest (quarterly)</td>
-<td>TI = P×R×n/(100×4)</td>
+<td>TI = P×R×\(\dfrac{n}{100\times 4}\)</td>
 </tr>
 <tr class="even">
 <td>4</td>
 <td>Each Instalment</td>
-<td>= (P + TI) / n</td>
+<td>= \(\dfrac{P + TI}{n}\)</td>
 </tr>
 <tr class="odd">
 <td>5</td>
 <td>Rate (monthly)</td>
-<td>R = TI×1200 / (P×n)</td>
+<td>R = TI×\(\dfrac{1200}{P\times n}\)</td>
 </tr>
 <tr class="even">
 <td>6</td>
 <td>Rate (quarterly)</td>
-<td>R = TI×400 / (P×n)</td>
+<td>R = TI×\(\dfrac{400}{P\times n}\)</td>
 </tr>
 <tr class="odd">
 <td>7</td>
@@ -1815,9 +1815,9 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <tr class="even">
 <td><p>MASTER FORMULAS:</p>
 <p>P = Cash Price − Down Payment</p>
-<p>TI (monthly) = P × R × n / (100 × 12)</p>
-<p>Each instalment = (P + TI) / n</p>
-<p>R (monthly) = TI × 1200 / (P × n)</p>
+<p>TI (monthly) = P × R × \(\dfrac{n}{100 \times  12}\)</p>
+<p>Each instalment = \(\dfrac{P + TI}{n}\)</p>
+<p>R (monthly) = TI × \(\dfrac{1200}{P \times  n}\)</p>
 <p>Extra paid = Total Instalment Price − Cash Price</p>
 <p>REMEMBER: Instalment price &gt; Cash price (always)</p>
 <p>Higher down payment ⇒ lower P ⇒ lower TI ⇒ lower each instalment</p></td>
@@ -1850,7 +1850,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <p><strong>A1. MCQ (1 mark each):</strong></p>
 <ol start="48" type="1">
 <li><p>P in instalment buying is: (A)Cash Price (B)Instalment amount (C)Cash Price − Down Payment (D)Down Payment</p></li>
-<li><p>Rate formula for monthly instalments is: (A)TI/(P×n)×100 (B)TI×1200/(P×n) (C)P×n/(TI×100) (D)TI×n/(P×100)</p></li>
+<li><p>Rate formula for monthly instalments is: (A)T\(\dfrac{I}{P\times n}\)×100 (B)TI×\(\dfrac{1200}{P\times n}\) (C)P×\(\dfrac{n}{TI\times 100}\) (D)TI×\(\dfrac{n}{P\times 100}\)</p></li>
 <li><p>CP=₹8,000, Down=₹1,000, 6 monthly instalments, R=10%. TI=? (A)₹250 (B)₹350 (C)₹400 (D)₹450</p></li>
 <li><p>Extra paid = ? (A)Total instalments − P (B)Total Instalment Price − Cash Price (C)Down Payment (D)TI − P</p></li>
 <li><p>Higher down payment leads to: (A)higher interest (B)lower instalment (C)same total (D)higher rate</p></li>
@@ -1858,7 +1858,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <p><strong>A2. Fill in Blanks (1 mark each):</strong></p>
 <ol start="53" type="1">
 <li><p>Total Instalment Price = Down Payment + ___</p></li>
-<li><p>TI (monthly) = P × R × n / (100 × ___)</p></li>
+<li><p>TI (monthly) = P × R × \(\dfrac{n}{100 \times  \underline{\hspace{1.2em}}}\)</p></li>
 <li><p>For quarterly instalments: R = TI × ___ / (P × n)</p></li>
 <li><p>Outstanding balance = ___ − Down Payment</p></li>
 <li><p>Higher R and more instalments mean ___ total cost.</p></li>
@@ -1867,9 +1867,9 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <ol start="58" type="1">
 <li><p>Instalment price is always less than cash price. [T/F]</p></li>
 <li><p>Flat rate interest is on the reducing balance. [T/F]</p></li>
-<li><p>R=TI×1200/(P×n) is for monthly instalments. [T/F]</p></li>
+<li><p>R=TI×\(\dfrac{1200}{P\times n}\) is for monthly instalments. [T/F]</p></li>
 <li><p>Paying more down payment reduces total interest. [T/F]</p></li>
-<li><p>Half-yearly: T = n/2 years. [T/F]</p></li>
+<li><p>Half-yearly: T = \(\dfrac{n}{2}\) years. [T/F]</p></li>
 </ol>
 <p><strong>Section B — Short Answer [10 Marks]</strong></p>
 <p><strong>B1 (2 marks): Cash price = ₹16,200. Down = ₹3,600. 9 monthly instalments at 10% p.a. flat. Find TI and each instalment.</strong></p>
@@ -1898,7 +1898,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <tbody>
 <tr class="odd">
 <td><strong>✓</strong></td>
-<td><strong>Answer:</strong> P=12600; TI=12600×10×9/(100×12)=12600×90/1200=₹945; Each=(12600+945)/9=13545/9=₹1505.</td>
+<td><strong>Answer:</strong> P=12600; TI=12600×10×\(\dfrac{9}{100\times 12}\)=12600×\(\dfrac{90}{1200}\)=₹945; Each=\(\dfrac{12600+945}{9}\)=\(\dfrac{13545}{9}\)=₹1505.</td>
 </tr>
 </tbody>
 </table>
@@ -1927,7 +1927,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <tbody>
 <tr class="odd">
 <td><strong>✓</strong></td>
-<td><strong>Answer:</strong> TI=12×2850−30000=34200−30000=₹4200. R=4200×1200/(30000×12)=5040000/360000=14% p.a.</td>
+<td><strong>Answer:</strong> TI=12×2850−30000=34200−30000=₹4200. R=4200×\(\dfrac{1200}{30000\times 12}\)=\(\dfrac{5040000}{360000}\)=14% p.a.</td>
 </tr>
 </tbody>
 </table>
@@ -1956,7 +1956,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <tbody>
 <tr class="odd">
 <td><strong>✓</strong></td>
-<td><strong>Answer:</strong> P+P/10=12×1200=14400 ⇒ 11P/10=14400 ⇒ P=₹13090.9... Not clean. With P=13200: TI=1320; inst=(13200+1320)/12=1210. Not quite. For inst=1200: P=13091 approx. Perhaps try 10 instalments: P+P×10/120=10×1200=12000 ⇒ P(1+1/12)=12000 ⇒ P=12000×12/13=₹11077.</td>
+<td><strong>Answer:</strong> P+\(\dfrac{P}{10}\)=12×1200=14400 ⇒ \(\dfrac{11P}{10}\)=14400 ⇒ P=₹13090.9... Not clean. With P=13200: TI=1320; inst=\(\dfrac{13200+1320}{12}\)=1210. Not quite. For inst=1200: P=13091 approx. Perhaps try 10 instalments: P+P×\(\dfrac{10}{120}\)=10×1200=12000 ⇒ P(1+\(\dfrac{1}{12}\))=12000 ⇒ P=12000×\(\dfrac{12}{13}\)=₹11077.</td>
 </tr>
 </tbody>
 </table>
@@ -1986,7 +1986,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <tbody>
 <tr class="odd">
 <td><strong>✓</strong></td>
-<td><strong>Answer:</strong> n=15; P+TI=22500; TI=P×12×15/(100×12)=P×15/100=0.15P; P+0.15P=1.15P=22500; P=₹19565 approx. Cash price=P=₹19,565.</td>
+<td><strong>Answer:</strong> n=15; P+TI=22500; TI=P×12×\(\dfrac{15}{100\times 12}\)=P×\(\dfrac{15}{100}\)=0.15P; P+0.15P=1.15P=22500; P=₹19565 approx. Cash price=P=₹19,565.</td>
 </tr>
 </tbody>
 </table>
@@ -2016,7 +2016,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <tbody>
 <tr class="odd">
 <td><strong>✓</strong></td>
-<td><strong>Answer:</strong> Down=4800; P=19200; TI=19200×12×24/(100×12)=19200×24/100=₹4608; Each=(19200+4608)/24=23808/24=₹992.</td>
+<td><strong>Answer:</strong> Down=4800; P=19200; TI=19200×12×\(\dfrac{24}{100\times 12}\)=19200×\(\dfrac{24}{100}\)=₹4608; Each=\(\dfrac{19200+4608}{24}\)=\(\dfrac{23808}{24}\)=₹992.</td>
 </tr>
 </tbody>
 </table>
@@ -2053,7 +2053,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <tbody>
 <tr class="odd">
 <td><strong>✓</strong></td>
-<td><strong>Answer:</strong> X: P=24000; TI=24000×10×24/1200=4800; Inst=28800/24=1200; Total=4800+24×1200=4800+28800=₹33600. Y: P=19200; TI=19200×12×12/1200=2304; Inst=(19200+2304)/12=21504/12=1792; Total=9600+12×1792=9600+21504=₹31104. Scheme Y costs ₹31,104 vs X=₹33,600. SCHEME Y is cheaper by ₹2,496.</td>
+<td><strong>Answer:</strong> X: P=24000; TI=24000×10×\(\dfrac{24}{1200}\)=4800; Inst=\(\dfrac{28800}{24}\)=1200; Total=4800+24×1200=4800+28800=₹33600. Y: P=19200; TI=19200×12×\(\dfrac{12}{1200}\)=2304; Inst=\(\dfrac{19200+2304}{12}\)=\(\dfrac{21504}{12}\)=1792; Total=9600+12×1792=9600+21504=₹31104. Scheme Y costs ₹31,104 vs X=₹33,600. SCHEME Y is cheaper by ₹2,496.</td>
 </tr>
 </tbody>
 </table>
@@ -2087,7 +2087,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <tbody>
 <tr class="odd">
 <td><strong>✓</strong></td>
-<td><strong>Answer:</strong> Quarterly: P=60000; T=5/4=1.25yr; TI=60000×8×1.25/100=₹6000; Each=(60000+6000)/5=₹13200; Total=15000+5×13200=15000+66000=₹81000. Monthly equivalent: same TI=6000, P=60000, n=15; R=6000×1200/(60000×15)=7200000/900000=8% p.a. (Same rate, different period breakdown.)</td>
+<td><strong>Answer:</strong> Quarterly: P=60000; T=\(\dfrac{5}{4}\)=1.25yr; TI=60000×8×\(\dfrac{1.25}{100}\)=₹6000; Each=\(\dfrac{60000+6000}{5}\)=₹13200; Total=15000+5×13200=15000+66000=₹81000. Monthly equivalent: same TI=6000, P=60000, n=15; R=6000×\(\dfrac{1200}{60000\times 15}\)=\(\dfrac{7200000}{900000}\)=8% p.a. (Same rate, different period breakdown.)</td>
 </tr>
 </tbody>
 </table>
@@ -2121,7 +2121,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <tbody>
 <tr class="odd">
 <td><strong>✓</strong></td>
-<td><strong>Answer:</strong> Cash Price(C): Full price if paid immediately=₹20,000. Down Payment(D): Initial upfront payment=₹4,000. Outstanding Balance(P)=C−D=₹16,000 (amount on which interest is charged). Total Instalment Price=D+n×each inst. Example: R=10%,n=12; TI=16000×10/100=1600; inst=17600/12≈1467; Total=4000+12×1467=₹21,604. Extra=21604−20000=₹1,604.</td>
+<td><strong>Answer:</strong> Cash Price(C): Full price if paid immediately=₹20,000. Down Payment(D): Initial upfront payment=₹4,000. Outstanding Balance(P)=C−D=₹16,000 (amount on which interest is charged). Total Instalment Price=D+n×each inst. Example: R=10%,n=12; TI=16000×\(\dfrac{10}{100}\)=1600; inst=\(\dfrac{17600}{12}\)≈1467; Total=4000+12×1467=₹21,604. Extra=21604−20000=₹1,604.</td>
 </tr>
 </tbody>
 </table>
@@ -2134,7 +2134,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <td><strong>Section A Answers</strong></td>
 </tr>
 <tr class="even">
-<td><p>A1: C | B | B(TI=7000×10×6/1200=350) | B | B</p>
+<td><p>A1: C | B | B(TI=7000×10×\(\dfrac{6}{1200}\)=350) | B | B</p>
 <p>A2: n×instalment | 12 | 400 | Cash Price | higher</p>
 <p>A3: F | F | T | T | T</p></td>
 </tr>
@@ -2162,13 +2162,13 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <li><p>Which always holds? (A)Inst. price &lt; cash price (B)Inst. price = cash price (C)Inst. price &gt; cash price (D)none</p></li>
 <li><p>Rate formula for half-yearly: R = TI × ___ / (P × n): (A)1200 (B)400 (C)200 (D)100</p></li>
 <li><p>Outstanding balance = Cash Price − ___</p></li>
-<li><p>Each instalment = (___ + TI) / n</p></li>
+<li><p>Each instalment = \(\dfrac{\underline{\hspace{1.2em}} + TI}{n}\)</p></li>
 <li><p>Extra paid = Total Instalment Price − ___</p></li>
 <li><p>Monthly rate multiplier in denominator of TI formula: ___</p></li>
 <li><p>5 half-yearly instalments ⇒ T = ___ years</p></li>
 <li><p>Interest in flat rate scheme is on reducing balance. [T/F]</p></li>
 <li><p>Down payment reduces outstanding balance. [T/F]</p></li>
-<li><p>R=TI×1200/(P×n) is for quarterly. [T/F]</p></li>
+<li><p>R=TI×\(\dfrac{1200}{P\times n}\) is for quarterly. [T/F]</p></li>
 <li><p>Instalment price includes interest. [T/F]</p></li>
 <li><p>Zero down payment means P = Cash Price. [T/F]</p></li>
 </ol>
@@ -2198,7 +2198,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <tbody>
 <tr class="odd">
 <td><strong>✓</strong></td>
-<td><strong>Answer:</strong> TI=12×990−10800=11880−10800=₹1080. R=1080×1200/(10800×12)=1296000/129600=10% p.a.</td>
+<td><strong>Answer:</strong> TI=12×990−10800=11880−10800=₹1080. R=1080×\(\dfrac{1200}{10800\times 12}\)=\(\dfrac{1296000}{129600}\)=10% p.a.</td>
 </tr>
 </tbody>
 </table>
@@ -2227,7 +2227,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <tbody>
 <tr class="odd">
 <td><strong>✓</strong></td>
-<td><strong>Answer:</strong> P=36000; TI=36000×10×24/1200=7200; Each=(36000+7200)/24=43200/24=₹1800.</td>
+<td><strong>Answer:</strong> P=36000; TI=36000×10×\(\dfrac{24}{1200}\)=7200; Each=\(\dfrac{36000+7200}{24}\)=\(\dfrac{43200}{24}\)=₹1800.</td>
 </tr>
 </tbody>
 </table>
@@ -2256,7 +2256,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <tbody>
 <tr class="odd">
 <td><strong>✓</strong></td>
-<td><strong>Answer:</strong> P=8400; Total=4×2310=9240; TI=9240−8400=840; R=840×400/(8400×4)=336000/33600=10% p.a.</td>
+<td><strong>Answer:</strong> P=8400; Total=4×2310=9240; TI=9240−8400=840; R=840×\(\dfrac{400}{8400\times 4}\)=\(\dfrac{336000}{33600}\)=10% p.a.</td>
 </tr>
 </tbody>
 </table>
@@ -2286,7 +2286,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <tbody>
 <tr class="odd">
 <td><strong>✓</strong></td>
-<td><strong>Answer:</strong> Total in instalments=26400−4400=22000; Each=22000/12=₹1833.33. P=24000−4400=19600; TI=22000−19600=2400; R=2400×1200/(19600×12)=2880000/235200=12.24%≈12.24% p.a.</td>
+<td><strong>Answer:</strong> Total in instalments=26400−4400=22000; Each=\(\dfrac{22000}{12}\)=₹1833.33. P=24000−4400=19600; TI=22000−19600=2400; R=2400×\(\dfrac{1200}{19600\times 12}\)=\(\dfrac{2880000}{235200}\)=12.24%≈12.24% p.a.</td>
 </tr>
 </tbody>
 </table>
@@ -2318,7 +2318,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <tbody>
 <tr class="odd">
 <td><strong>✓</strong></td>
-<td><strong>Answer:</strong> Total≤₹20000; D+n×inst≤20000. P+TI=12×inst. TI=P/10. 1.1P/12=inst. D+1.1P=≤20000. Also D+P=18000 ⇒ P=18000−D. D+1.1(18000−D)≤20000 ⇒ D+19800−1.1D≤20000 ⇒ −0.1D≤200 ⇒ D≥2000. Min down payment=₹2,000.</td>
+<td><strong>Answer:</strong> Total≤₹20000; D+n×inst≤20000. P+TI=12×inst. TI=\(\dfrac{P}{10}\). 1.1P/12=inst. D+1.1P=≤20000. Also D+P=18000 ⇒ P=18000−D. D+1.1(18000−D)≤20000 ⇒ D+19800−1.1D≤20000 ⇒ −0.1D≤200 ⇒ D≥2000. Min down payment=₹2,000.</td>
 </tr>
 </tbody>
 </table>
@@ -2353,7 +2353,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <tbody>
 <tr class="odd">
 <td><strong>✓</strong></td>
-<td><strong>Answer:</strong> Offer 1: P=60000; TI=60000×12×24/1200=14400; Inst=74400/24=3100; Total=12000+74400=₹86400. Offer 2: P=54000; TI=54000×15×12/1200=8100; Inst=62100/12=5175; Total=18000+62100=₹80100. Offer 2 is cheaper by ₹6300.</td>
+<td><strong>Answer:</strong> Offer 1: P=60000; TI=60000×12×\(\dfrac{24}{1200}\)=14400; Inst=\(\dfrac{74400}{24}\)=3100; Total=12000+74400=₹86400. Offer 2: P=54000; TI=54000×15×\(\dfrac{12}{1200}\)=8100; Inst=\(\dfrac{62100}{12}\)=5175; Total=18000+62100=₹80100. Offer 2 is cheaper by ₹6300.</td>
 </tr>
 </tbody>
 </table>
@@ -2387,7 +2387,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <tbody>
 <tr class="odd">
 <td><strong>✓</strong></td>
-<td><strong>Answer:</strong> (a) P=40000; TI=40000×10×40/1200=40000×400/1200=₹13333. (b) Each=(40000+13333)/40=53333/40=₹1333. (c) Total=8000+40×1333=8000+53333=₹61333. (d) Saving=61333−48000=₹13333.</td>
+<td><strong>Answer:</strong> (a) P=40000; TI=40000×10×\(\dfrac{40}{1200}\)=40000×\(\dfrac{400}{1200}\)=₹13333. (b) Each=\(\dfrac{40000+13333}{40}\)=\(\dfrac{53333}{40}\)=₹1333. (c) Total=8000+40×1333=8000+53333=₹61333. (d) Saving=61333−48000=₹13333.</td>
 </tr>
 </tbody>
 </table>
@@ -2421,7 +2421,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <tbody>
 <tr class="odd">
 <td><strong>✓</strong></td>
-<td><strong>Answer:</strong> P=6000−600=5400. TI=P×R×n/(100×4)=5400×12×n/400=162n. Total paid=n×1386=P+TI=5400+162n. 1386n−1224n... wait: n×1386=5400+162n ⇒ 1224n=5400 ⇒ n=5400/1224=4.41... not whole. Try inst=₹1377: n×1377=5400+162n ⇒ 1215n=5400 ⇒ n=4.44. Try ₹1350: n×1350=5400+162n ⇒ 1188n=5400 ⇒ n=4.54. For n=4: inst=(5400+648)/4=6048/4=₹1512. For n=6: TI=972; inst=(5400+972)/6=6372/6=₹1062. Answer: n=4 gives ₹1512 each, n=6 gives ₹1062 each. ₹1386 is between these.</td>
+<td><strong>Answer:</strong> P=6000−600=5400. TI=P×R×\(\dfrac{n}{100\times 4}\)=5400×12×\(\dfrac{n}{400}\)=162n. Total paid=n×1386=P+TI=5400+162n. 1386n−1224n... wait: n×1386=5400+162n ⇒ 1224n=5400 ⇒ n=\(\dfrac{5400}{1224}\)=4.41... not whole. Try inst=₹1377: n×1377=5400+162n ⇒ 1215n=5400 ⇒ n=4.44. Try ₹1350: n×1350=5400+162n ⇒ 1188n=5400 ⇒ n=4.54. For n=4: inst=\(\dfrac{5400+648}{4}\)=\(\dfrac{6048}{4}\)=₹1512. For n=6: TI=972; inst=\(\dfrac{5400+972}{6}\)=\(\dfrac{6372}{6}\)=₹1062. Answer: n=4 gives ₹1512 each, n=6 gives ₹1062 each. ₹1386 is between these.</td>
 </tr>
 </tbody>
 </table>
@@ -2455,7 +2455,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <tbody>
 <tr class="odd">
 <td><strong>✓</strong></td>
-<td><strong>Answer:</strong> Flat rate uses original principal P for ALL periods. As each instalment is paid, the actual outstanding balance reduces. If R=10% flat and n=12: effective rate≈18-20%. Example: P=₹12000, R=10% flat, TI=₹1200. Average balance= P/2=6000 (since it reduces from 12000 to 0). Effective rate=(1200×100)/(6000×1)=20% p.a. on average balance. Flat rate appears lower but effective rate (reducing balance) is roughly double the flat rate for monthly instalments.</td>
+<td><strong>Answer:</strong> Flat rate uses original principal P for ALL periods. As each instalment is paid, the actual outstanding balance reduces. If R=10% flat and n=12: effective rate≈18-20%. Example: P=₹12000, R=10% flat, TI=₹1200. Average balance= \(\dfrac{P}{2}\)=6000 (since it reduces from 12000 to 0). Effective rate=\(\dfrac{1200\times 100}{6000\times 1}\)=20% p.a. on average balance. Flat rate appears lower but effective rate (reducing balance) is roughly double the flat rate for monthly instalments.</td>
 </tr>
 </tbody>
 </table>
@@ -2468,7 +2468,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <td><strong>Part I Answers</strong></td>
 </tr>
 <tr class="even">
-<td><p>MCQ: B | B(4) | C(TI=10000×12×10/1200=1000) | C | C(200)</p>
+<td><p>MCQ: B | B(4) | C(TI=10000×12×\(\dfrac{10}{1200}\)=1000) | C | C(200)</p>
 <p>FIB: Down Payment | P | Cash Price | 12 | 2.5 years</p>
 <p>T/F: F | T | F(for monthly) | T | T</p></td>
 </tr>

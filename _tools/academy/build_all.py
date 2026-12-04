@@ -126,7 +126,7 @@ for n in range(1, 27):
 
 # proper maths typesetting (KaTeX) — SAMPLE lessons first; widen MATH_LESSONS after approval
 from mathify import mathify, KATEX
-MATH_LESSONS = [1, 23]
+MATH_LESSONS = list(range(1, 27))
 for n in MATH_LESSONS:
     p = pathlib.Path(OUT) / ('lesson-%02d.html' % n)
     h = p.read_text()
