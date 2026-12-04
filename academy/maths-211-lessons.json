@@ -100,9 +100,7 @@
   "module": "Module 3 · Geometry",
   "status": "built",
   "quiz": 10,
-  "issues": [
-   "terminal exercise NOT yet matched to official NIOS"
-  ]
+  "issues": []
  },
  "16": {
   "title": "Angles in a Circle and Cyclic Quadrilateral",
