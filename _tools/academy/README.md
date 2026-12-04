@@ -50,3 +50,4 @@ Firebase project: quad-academy-by-osh (Google account quadacademy4@gmail.com), F
 - L18 Constructions WRITTEN 4 Dec (check-values computed for every construction). ALL 26 LESSONS BUILT; all 26 pages tested (no broken images, no JS errors, 10-question quiz each).
 - WORKSHEETS: engine + ws_1_6.py in _tools/academy/worksheets/ (answers computed by sympy). ws-01..06 BUILT & TESTED (phone + A4 PDF: 2 question pages + key page). Links on lesson pages + index section.
 - ws-07..12 BUILT & TESTED 4 Dec.
+- ws-13..19 BUILT & TESTED 4 Dec.
