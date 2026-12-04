@@ -43,3 +43,4 @@ Firebase project: quad-academy-by-osh (Google account quadacademy4@gmail.com), F
 - Quiz-key warnings for L19 Q9 and L20 Q1,Q3,Q4,Q7,Q8 checked by hand on 4 Dec: all keys correct (the warning reads the working text, not the option). False positives.
 - L21 quiz Q10 warning checked 4 Dec: key 4× is correct (false positive).
 - L12 Concurrent Lines WRITTEN 4 Dec from official NIOS Chapter-12 (source: _tools/academy/written/l12/lesson12.md + figs.py → docx in /home/claude/src/g211/211/). All numbers checked; 5 accurate diagrams; phone render tested. build_all.py now also updates the course index.
+- L24 sections 5–14 WRITTEN 4 Dec (official intext CYP 24.1–24.5 solved; NIOS key errors: CYP24.2 Q5 counts 230–250=6, 270–290=1, total 28; CYP24.3 Q2 146 not 140). Pie chart/ogive marked extra. Source _tools/academy/written/l24/.

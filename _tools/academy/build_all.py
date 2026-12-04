@@ -28,7 +28,7 @@ L = {
  21:("Surface Area and Volume of Solid Figures",ME,"NIOS_Math211_Lesson17_SurfaceAreasVolumes.docx"),
  22:("Introduction to Trigonometry",T,"NIOS_Math211_Lesson18_Trigonometry.docx"),
  23:("Trigonometric Ratios of Some Special Angles",T,None),
- 24:("Data and their Representation",ST,"NIOS_Math211_Lesson24_DataRepresentation.docx"),
+ 24:("Data and their Representation",ST,"NIOS_Math211_Lesson24_DataRepresentation_full.docx"),
  25:("Measures of Central Tendency",ST,"NIOS_Math211_Lesson19_Statistics.docx"),
  26:("Introduction to Probability",ST,"NIOS_Math211_Lesson20_Probability.docx"),
 }
