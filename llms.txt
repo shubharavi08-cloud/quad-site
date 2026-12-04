@@ -27,6 +27,11 @@
 - [Free revision PDFs](https://quadacademy.org/free/): free CBSE Class 10 Maths and Science complete chapter guides and revision notes for every chapter, mind maps, solutions books (linked from each chapter video) and board-pattern mock tests with answer keys; no sign-up
 - [QUAD Blog](https://quadacademy.org/blog/): free articles with real CBSE Class 10 board questions solved step by step, common mistakes and study plans
 
+
+## QUAD Academy by OSH (self-study NIOS courses)
+- [NIOS AI Assistant course (672) preparation](https://quadacademy.org/academy/ai-assistant/): 46 English video lessons on Python, NumPy, pandas, charts and machine learning, 166 auto-checked Coding Lab tasks, quizzes, a project guide and timed Paper 1, Paper 2 and practical mocks; ₹999 for 12 months; enrolment opening soon (pre-register free)
+- [NIOS AI Assistant course guide](https://quadacademy.org/academy/ai-assistant/guide/): eligibility, syllabus hours, 350-mark exam pattern, official study material and registration steps on voc.nios.ac.in
+- [OSH Coding Lab](https://quadacademy.org/osh/coding-lab/): free in-browser Python practice for the course
 ## Links
 - [Board Boost page](https://quadacademy.org/board-boost/): batches, timetable, fees, FAQ
 - [₹49 Masterclass page](https://quadacademy.org/masterclass/): dates, what you get, how to book
