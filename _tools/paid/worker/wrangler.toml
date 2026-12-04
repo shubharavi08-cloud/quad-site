@@ -6,4 +6,4 @@ FIREBASE_PROJECT = "quad-academy-by-osh"
 ALLOWED_ORIGIN = "https://quadacademy.org"
 [[kv_namespaces]]
 binding = "KV"
-id = "38959348f2aef6a2b3625de336dcaaed"
+id = "3c928e4ff73a417daed6f021e12f1d73"
