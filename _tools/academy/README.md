@@ -48,3 +48,4 @@ Firebase project: quad-academy-by-osh (Google account quadacademy4@gmail.com), F
 - L17 Secants & Tangents WRITTEN 4 Dec. NIOS issues: CYP17.2 Q1 4.3→4.5; TE Q4 figure 30° vs lengths; TE Q6 misprint ∠ABC→∠BAC.
 - L23 Special Angles WRITTEN 4 Dec. NIOS key errors: CYP23.1 Q1(iii) printed expr = 4−2√2 not 0; TE Q1(iii) 10/33 not 40/121; TE Q8 866 m not 433 m.
 - L18 Constructions WRITTEN 4 Dec (check-values computed for every construction). ALL 26 LESSONS BUILT; all 26 pages tested (no broken images, no JS errors, 10-question quiz each).
+- WORKSHEETS: engine + ws_1_6.py in _tools/academy/worksheets/ (answers computed by sympy). ws-01..06 BUILT & TESTED (phone + A4 PDF: 2 question pages + key page). Links on lesson pages + index section.

@@ -47,3 +47,19 @@ for n, r in report.items():
         h = re.sub(r'<div class="les off"><span class="no">%d</span><span class="t">([^<]*)</span><span class="st">Being written</span></div>' % n,
                    r'<a class="les" href="lesson-%02d.html"><span class="no">%d</span><span class="t">\1</span><span class="st" data-n="%d">Open →</span></a>' % (n, n, n), h)
 idx.write_text(h)
+# worksheet links (lesson pages + index section), idempotent
+WS = pathlib.Path(OUT) / 'worksheets'
+have = sorted(int(p.stem[3:]) for p in WS.glob('ws-*.html')) if WS.exists() else []
+for n in have:
+    lp = pathlib.Path(OUT) / f'lesson-{n:02d}.html'
+    if lp.exists():
+        t = lp.read_text()
+        if 'worksheets/ws-' not in t:
+            t = t.replace('<a href="./">← Maths 211</a>', f'<a href="./">← Maths 211</a> <a href="worksheets/ws-{n:02d}.html" style="margin-left:10px;background:#f2b705;color:#123;padding:3px 10px;border-radius:14px;text-decoration:none;font-weight:700">📝 Worksheet</a>', 1)
+            lp.write_text(t)
+h = idx.read_text()
+h = re.sub(r'<section id="ws">.*?</section>', '', h, flags=re.S)
+if have:
+    tiles = ''.join(f'<a class="les" href="worksheets/ws-{n:02d}.html"><span class="no">{n}</span><span class="t">{L[n][0]}</span><span class="st">Print →</span></a>' for n in have)
+    h = h.replace('</main>', f'<section id="ws"><h2>📝 Printable worksheets</h2><div class="list">{tiles}</div></section></main>', 1)
+idx.write_text(h)
