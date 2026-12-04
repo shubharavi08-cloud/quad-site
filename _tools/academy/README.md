@@ -54,3 +54,4 @@ Firebase project: quad-academy-by-osh (Google account quadacademy4@gmail.com), F
 - ws-20..26 BUILT & TESTED 4 Dec — all 26 worksheets done.
 - Lesson videos (YouTube OSH channel) added to L1, L2, L5, L22 — 4 Dec.
 - Practice tab: answers hidden until Submit; auto-mark (exact/numeric, in order; ≈ ±0.06) else self-mark; score saved per lesson. 417 questions, 26 lessons. TESTED 11 cases, 0 false marks — 4 Dec.
+- Maths typesetting (KaTeX: stacked fractions, full-bar roots, powers) SAMPLE on L1 + L23, 0 render errors — 4 Dec. Roll out to all after sample check.

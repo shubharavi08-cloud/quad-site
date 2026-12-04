@@ -43,7 +43,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 .btn{border:0;border-radius:10px;padding:8px 14px;font:700 16px Rubik;cursor:pointer;background:var(--yellow);color:#2a1d05}
 .done{margin:26px 0;text-align:center}
 </style>
-</head>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css"><script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script><script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" onload="renderMathInElement(document.body,{delimiters:[{left:'\\(',right:'\\)',display:false}],throwOnError:false,ignoredTags:['script','style','textarea','noscript']})"></script><style>.katex{font-size:1.12em}</style></head>
 <body>
 <header class="top">
   <img src="../../../quad_logo.jpg" alt="QUAD"><a href="./">← Maths 211</a> <a href="worksheets/ws-23.html" style="margin-left:10px;background:#f2b705;color:#123;padding:3px 10px;border-radius:14px;text-decoration:none;font-weight:700">📝 Worksheet</a>
@@ -125,40 +125,40 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <tr class="odd">
 <td>sin θ</td>
 <td>0</td>
-<td>1/2</td>
-<td>1/√2</td>
-<td>√3/2</td>
+<td>\(\dfrac{1}{2}\)</td>
+<td>\(\dfrac{1}{\sqrt{2}}\)</td>
+<td>\(\dfrac{\sqrt{3}}{2}\)</td>
 <td>1</td>
 </tr>
 <tr class="even">
 <td>cos θ</td>
 <td>1</td>
-<td>√3/2</td>
-<td>1/√2</td>
-<td>1/2</td>
+<td>\(\dfrac{\sqrt{3}}{2}\)</td>
+<td>\(\dfrac{1}{\sqrt{2}}\)</td>
+<td>\(\dfrac{1}{2}\)</td>
 <td>0</td>
 </tr>
 <tr class="odd">
 <td>tan θ</td>
 <td>0</td>
-<td>1/√3</td>
+<td>\(\dfrac{1}{\sqrt{3}}\)</td>
 <td>1</td>
-<td>√3</td>
+<td>\(\sqrt{3}\)</td>
 <td>not defined</td>
 </tr>
 <tr class="even">
 <td>cot θ</td>
 <td>not defined</td>
-<td>√3</td>
+<td>\(\sqrt{3}\)</td>
 <td>1</td>
-<td>1/√3</td>
+<td>\(\dfrac{1}{\sqrt{3}}\)</td>
 <td>0</td>
 </tr>
 <tr class="odd">
 <td>sec θ</td>
 <td>1</td>
-<td>2/√3</td>
-<td>√2</td>
+<td>\(\dfrac{2}{\sqrt{3}}\)</td>
+<td>\(\sqrt{2}\)</td>
 <td>2</td>
 <td>not defined</td>
 </tr>
@@ -166,25 +166,25 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <td>cosec θ</td>
 <td>not defined</td>
 <td>2</td>
-<td>√2</td>
-<td>2/√3</td>
+<td>\(\sqrt{2}\)</td>
+<td>\(\dfrac{2}{\sqrt{3}}\)</td>
 <td>1</td>
 </tr>
 </tbody>
 </table>
-<p><strong>Memory trick:</strong> sin values for 0°, 30°, 45°, 60°, 90° are √0/2, √1/2, √2/2, √3/2, √4/2. Cos is the same list backwards. tan = sin ÷ cos.</p>
-<p><strong>Useful decimals:</strong> √3 ≈ 1.732 and √2 ≈ 1.414.</p>
+<p><strong>Memory trick:</strong> sin values for 0°, 30°, 45°, 60°, 90° are \(\dfrac{\sqrt{0}}{2}\), \(\dfrac{\sqrt{1}}{2}\), \(\dfrac{\sqrt{2}}{2}\), \(\dfrac{\sqrt{3}}{2}\), \(\dfrac{\sqrt{4}}{2}\). Cos is the same list backwards. tan = sin ÷ cos.</p>
+<p><strong>Useful decimals:</strong> \(\sqrt{3}\) ≈ 1.732 and \(\sqrt{2}\) ≈ 1.414.</p>
 <h2 class="sec">Concept Explanation (Step-By-Step)</h2>
 <p><strong>3.1 Where the values come from</strong></p>
 <p><img src="img/l23/rId20.png" style="width:5.83333in;height:2.84264in" alt="Special triangles for 30°, 45° and 60°" /></p>
 <p>Special triangles for 30°, 45° and 60°</p>
 <ul>
-<li><strong>45°:</strong> cut a square of side 1 along its diagonal. The diagonal = √2. So sin 45° = cos 45° = 1/√2 and tan 45° = 1.</li>
-<li><strong>30° and 60°:</strong> cut an equilateral triangle of side 2 in half. The height = √(4 − 1) = √3. So sin 30° = 1/2, cos 30° = √3/2, sin 60° = √3/2, cos 60° = 1/2.</li>
+<li><strong>45°:</strong> cut a square of side 1 along its diagonal. The diagonal = \(\sqrt{2}\). So sin 45° = cos 45° = \(\dfrac{1}{\sqrt{2}}\) and tan 45° = 1.</li>
+<li><strong>30° and 60°:</strong> cut an equilateral triangle of side 2 in half. The height = \(\sqrt{4 − 1}\) = \(\sqrt{3}\). So sin 30° = \(\dfrac{1}{2}\), cos 30° = \(\dfrac{\sqrt{3}}{2}\), sin 60° = \(\dfrac{\sqrt{3}}{2}\), cos 60° = \(\dfrac{1}{2}\).</li>
 <li><strong>0° and 90°:</strong> as the angle shrinks to 0°, the opposite side shrinks to 0, so sin 0° = 0 and cos 0° = 1. At 90° it is the other way round.</li>
 </ul>
 <p><strong>3.2 Finding angles</strong></p>
-<p>If sin(A + B) = 1, then A + B = 90°. If cos(A − B) = √3/2, then A − B = 30°. Solve the two equations together.</p>
+<p>If sin(A + B) = 1, then A + B = 90°. If cos(A − B) = \(\dfrac{\sqrt{3}}{2}\), then A − B = 30°. Solve the two equations together.</p>
 <p><strong>3.3 Heights and distances</strong></p>
 <p><img src="img/l23/rId23.png" style="width:5.78in;height:3.86in" alt="Angle of elevation and angle of depression" /></p>
 <p>Angle of elevation and angle of depression</p>
@@ -196,27 +196,27 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <li>Angle of elevation from A to T = angle of depression from T to A (alternate angles).</li>
 </ol>
 </section><section class="pane" id="p2"><h2 class="sec">Worked Examples (12 Fully Solved)</h2>
-<p><strong>Example 1.</strong> Evaluate sin²60° + cos²45°.</p>
+<p><strong>Example 1.</strong> Evaluate \(\sin ^{2}60^{\circ}\) + \(\cos ^{2}45^{\circ}\).</p>
 <blockquote>
-<p>3/4 + 1/2 = <strong>5/4</strong>.</p>
+<p>\(\dfrac{3}{4}\) + \(\dfrac{1}{2}\) = <strong>\(\dfrac{5}{4}\)</strong>.</p>
 </blockquote>
-<p><strong>Example 2.</strong> Evaluate 4 cos²60° + 4 sin²45° − sin²30°.</p>
+<p><strong>Example 2.</strong> Evaluate 4 \(\cos ^{2}60^{\circ}\) + 4 \(\sin ^{2}45^{\circ}\) − \(\sin ^{2}30^{\circ}\).</p>
 <blockquote>
-<p>4(1/4) + 4(1/2) − 1/4 = 1 + 2 − 1/4 = <strong>11/4</strong>.</p>
+<p>4(\(\dfrac{1}{4}\)) + 4(\(\dfrac{1}{2}\)) − \(\dfrac{1}{4}\) = 1 + 2 − \(\dfrac{1}{4}\) = <strong>\(\dfrac{11}{4}\)</strong>.</p>
 </blockquote>
-<p><strong>Example 3.</strong> Verify that cos²60° − sin²60° = −cos 60°.</p>
+<p><strong>Example 3.</strong> Verify that \(\cos ^{2}60^{\circ}\) − \(\sin ^{2}60^{\circ}\) = −cos 60°.</p>
 <blockquote>
-<p>LHS = 1/4 − 3/4 = −1/2. RHS = −1/2. ✓</p>
+<p>LHS = \(\dfrac{1}{4}\) − \(\dfrac{3}{4}\) = −\(\dfrac{1}{2}\). RHS = −\(\dfrac{1}{2}\). ✓</p>
 </blockquote>
-<p><strong>Example 4.</strong> If A = 30°, verify that sin 2A = 2 tan A/(1 + tan²A).</p>
+<p><strong>Example 4.</strong> If A = 30°, verify that sin 2A = 2 tan \(\dfrac{A}{1 + \tan ^{2}A}\).</p>
 <blockquote>
-<p>LHS = sin 60° = √3/2. RHS = (2/√3)/(1 + 1/3) = (2/√3)(3/4) = √3/2. ✓</p>
+<p>LHS = sin 60° = \(\dfrac{\sqrt{3}}{2}\). RHS = \(\dfrac{\frac{2}{\sqrt{3}}}{1 + \frac{1}{3}}\) = (\(\dfrac{2}{\sqrt{3}}\))(\(\dfrac{3}{4}\)) = \(\dfrac{\sqrt{3}}{2}\). ✓</p>
 </blockquote>
 <p><strong>Example 5.</strong> Find cos 75° using cos(A + B) = cos A cos B − sin A sin B.</p>
 <blockquote>
-<p>cos 75° = cos 45° cos 30° − sin 45° sin 30° = (√3 − 1)/(2√2).</p>
+<p>cos 75° = cos 45° cos 30° − sin 45° sin 30° = \(\dfrac{\sqrt{3} - 1}{2\sqrt{2}}\).</p>
 </blockquote>
-<p><strong>Example 6.</strong> sin(A − B) = 1/2 and cos(A + B) = 1/2. Find A and B.</p>
+<p><strong>Example 6.</strong> sin(A − B) = \(\dfrac{1}{2}\) and cos(A + B) = \(\dfrac{1}{2}\). Find A and B.</p>
 <blockquote>
 <p>A − B = 30° and A + B = 60°. Adding: A = <strong>45°</strong>, B = <strong>15°</strong>.</p>
 </blockquote>
@@ -226,136 +226,136 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 </blockquote>
 <p><strong>Example 8.</strong> In ΔPQR, right-angled at Q, PQ = 5 cm and ∠R = 30°. Find QR and PR.</p>
 <blockquote>
-<p>tan 30° = PQ/QR → QR = 5√3 cm. sin 30° = PQ/PR → <strong>PR = 10 cm</strong>.</p>
+<p>tan 30° = PQ/QR → QR = \(5\sqrt{3}\) cm. sin 30° = PQ/PR → <strong>PR = 10 cm</strong>.</p>
 </blockquote>
 <p><strong>Example 9.</strong> A ladder makes 60° with the ground, and its foot is 3 m from the wall. Find its length.</p>
 <blockquote>
-<p>cos 60° = 3/L → <strong>L = 6 m</strong>.</p>
+<p>cos 60° = \(\dfrac{3}{L}\) → <strong>L = 6 m</strong>.</p>
 </blockquote>
 <p><strong>Example 10.</strong> From 50 m away, the top of a tower is seen at 60°. Find the height.</p>
 <blockquote>
-<p>h = 50 tan 60° = 50√3 ≈ <strong>86.6 m</strong>.</p>
+<p>h = 50 tan 60° = \(50\sqrt{3}\) ≈ <strong>86.6 m</strong>.</p>
 </blockquote>
 <p><strong>Example 11.</strong> From a point, a tower’s top is at 45°. After walking 40 m towards it, the angle is 60°. Find the height.</p>
 <blockquote>
-<p>h/tan 45° − h/tan 60° = 40 → h(1 − 1/√3) = 40 → h = 40√3/(√3 − 1) ≈ <strong>94.64 m</strong>.</p>
+<p>h/tan 45° − h/tan 60° = 40 → h(1 − \(\dfrac{1}{\sqrt{3}}\)) = 40 → h = \(\dfrac{40\sqrt{3}}{\sqrt{3} - 1}\) ≈ <strong>94.64 m</strong>.</p>
 </blockquote>
-<p><strong>Example 12.</strong> Two points P and Q are a and b from the foot of a tower, and the elevations of its top are complementary. Prove that the height = √(ab).</p>
+<p><strong>Example 12.</strong> Two points P and Q are a and b from the foot of a tower, and the elevations of its top are complementary. Prove that the height = \(\sqrt{ab}\).</p>
 <blockquote>
-<p>tan α = h/a and tan(90° − α) = cot α = h/b. Multiply: 1 = h²/(ab), so <strong>h = √(ab)</strong>.</p>
+<p>tan α = h/a and tan(90° − α) = cot α = h/b. Multiply: 1 = \(h^{2}\)/(ab), so <strong>h = \(\sqrt{ab}\)</strong>.</p>
 </blockquote>
 </section><section class="pane" id="p3"><h2 class="sec">NIOS Terminal Exercise — Every Question Solved</h2><p><strong>All 15 questions of the official NIOS Terminal Exercise (Lesson 23), solved step by step.</strong> Every answer was checked by calculation. Two answers in the NIOS key are wrong, Q1(iii) and Q8; both are marked below.</p>
 <h3 id="q1.-find-the-values.">Q1. Find the values.</h3>
 <ul>
 <li><ol type="i">
-<li>4(1/4) + 4(1/2) − 1/4 = <strong>11/4</strong></li>
+<li>4(\(\dfrac{1}{4}\)) + 4(\(\dfrac{1}{2}\)) − \(\dfrac{1}{4}\) = <strong>\(\dfrac{11}{4}\)</strong></li>
 </ol></li>
 <li><ol start="2" type="i">
-<li>1/2 − 1 + 3(1 + 1/3) = −1/2 + 4 = <strong>7/2</strong></li>
+<li>\(\dfrac{1}{2}\) − 1 + 3(1 + \(\dfrac{1}{3}\)) = −\(\dfrac{1}{2}\) + 4 = <strong>\(\dfrac{7}{2}\)</strong></li>
 </ol></li>
 <li><ol start="3" type="i">
-<li>Numerator: 5(1/4) + 1/2 − 4(1/3) = 15/12 + 6/12 − 16/12 = 5/12. Denominator: 2(1/4)(3/4) + 1 = 3/8 + 1 = 11/8.</li>
+<li>Numerator: 5(\(\dfrac{1}{4}\)) + \(\dfrac{1}{2}\) − 4(\(\dfrac{1}{3}\)) = \(\dfrac{15}{12}\) + \(\dfrac{6}{12}\) − \(\dfrac{16}{12}\) = \(\dfrac{5}{12}\). Denominator: 2(\(\dfrac{1}{4}\))(\(\dfrac{3}{4}\)) + 1 = \(\dfrac{3}{8}\) + 1 = \(\dfrac{11}{8}\).</li>
 </ol>
 <ul>
-<li>Value = (5/12) × (8/11) = <strong>10/33</strong></li>
+<li>Value = (\(\dfrac{5}{12}\)) × (\(\dfrac{8}{11}\)) = <strong>\(\dfrac{10}{33}\)</strong></li>
 </ul>
 <blockquote>
-<p><strong>Note:</strong> the NIOS key prints 40/121, which is wrong. The correct value is <strong>10/33</strong>.</p>
+<p><strong>Note:</strong> the NIOS key prints \(\dfrac{40}{121}\), which is wrong. The correct value is <strong>\(\dfrac{10}{33}\)</strong>.</p>
 </blockquote></li>
 <li><ol start="4" type="i">
-<li>1/(2/√3 + 2) = √3/(2 + 2√3) = <strong>√3/(2(√3 + 1))</strong> (= (3 − √3)/4)</li>
+<li>\(\dfrac{1}{\frac{2}{\sqrt{3}} + 2}\) = \(\dfrac{\sqrt{3}}{2 + 2\sqrt{3}}\) = <strong>\(\sqrt{3}\)/(2(\(\sqrt{3}\) + 1))</strong> (= \(\dfrac{3 - \sqrt{3}}{4}\))</li>
 </ol></li>
 </ul>
 <h3 id="q2.-prove.">Q2. Prove.</h3>
 <ul>
 <li><ol type="i">
-<li>2(3) − 2(1/4) − (3/4)(1/2) − 4(4/3) = 6 − 1/2 − 3/8 − 16/3 = (144 − 12 − 9 − 128)/24 = <strong>−5/24</strong> ✓</li>
+<li>2(3) − 2(\(\dfrac{1}{4}\)) − (\(\dfrac{3}{4}\))(\(\dfrac{1}{2}\)) − 4(\(\dfrac{4}{3}\)) = 6 − \(\dfrac{1}{2}\) − \(\dfrac{3}{8}\) − \(\dfrac{16}{3}\) = \(\dfrac{144 - 12 - 9 - 128}{24}\) = <strong>−\(\dfrac{5}{24}\)</strong> ✓</li>
 </ol></li>
 <li><ol start="2" type="i">
-<li>2(1/4) + 2(3) − 5(1/2) = 1/2 + 6 − 5/2 = <strong>4</strong> ✓</li>
+<li>2(\(\dfrac{1}{4}\)) + 2(3) − 5(\(\dfrac{1}{2}\)) = \(\dfrac{1}{2}\) + 6 − \(\dfrac{5}{2}\) = <strong>4</strong> ✓</li>
 </ol></li>
 <li><ol start="3" type="i">
-<li>LHS = (1/2)(1/√2) + (√3/2)(1/√2) = (1 + √3)/(2√2). RHS = (1/√2)(√3/2) + (1/√2)(1/2) = (√3 + 1)/(2√2). <strong>Equal</strong> ✓</li>
+<li>LHS = (\(\dfrac{1}{2}\))(\(\dfrac{1}{\sqrt{2}}\)) + (\(\dfrac{\sqrt{3}}{2}\))(\(\dfrac{1}{\sqrt{2}}\)) = \(\dfrac{1 + \sqrt{3}}{2\sqrt{2}}\). RHS = (\(\dfrac{1}{\sqrt{2}}\))(\(\dfrac{\sqrt{3}}{2}\)) + (\(\dfrac{1}{\sqrt{2}}\))(\(\dfrac{1}{2}\)) = \(\dfrac{\sqrt{3} + 1}{2\sqrt{2}}\). <strong>Equal</strong> ✓</li>
 </ol></li>
 <li><ol start="4" type="i">
-<li>LHS = (√3 × 1/√3 − 1)/(√3 + 1/√3) = 0/(4/√3) = 0 = <strong>cot 90°</strong> ✓</li>
+<li>LHS = \(\dfrac{\sqrt{3} × \frac{1}{\sqrt{3}} - 1}{\sqrt{3} + \frac{1}{\sqrt{3}}}\) = \(\dfrac{0}{\frac{4}{\sqrt{3}}}\) = 0 = <strong>cot 90°</strong> ✓</li>
 </ol></li>
 </ul>
 <h3 id="q3.-θ-30-verify.">Q3. θ = 30°: verify.</h3>
 <ul>
 <li><ol type="i">
-<li>sin 60° = √3/2 and 2(1/2)(√3/2) = √3/2 ✓</li>
+<li>sin 60° = \(\dfrac{\sqrt{3}}{2}\) and 2(\(\dfrac{1}{2}\))(\(\dfrac{\sqrt{3}}{2}\)) = \(\dfrac{\sqrt{3}}{2}\) ✓</li>
 </ol></li>
 <li><ol start="2" type="i">
-<li>cos 60° = 1/2 and 1 − 2(1/4) = 1/2 ✓</li>
+<li>cos 60° = \(\dfrac{1}{2}\) and 1 − 2(\(\dfrac{1}{4}\)) = \(\dfrac{1}{2}\) ✓</li>
 </ol></li>
 <li><ol start="3" type="i">
-<li>tan 60° = √3 and 2(1/√3)/(1 − 1/3) = (2/√3)(3/2) = √3 ✓</li>
+<li>tan 60° = \(\sqrt{3}\) and 2\(\dfrac{\frac{1}{\sqrt{3}}}{1 - \frac{1}{3}}\) = (\(\dfrac{2}{\sqrt{3}}\))(\(\dfrac{3}{2}\)) = \(\sqrt{3}\) ✓</li>
 </ol></li>
 </ul>
 <h3 id="q4.-a-60-b-30-verify.">Q4. A = 60°, B = 30°: verify.</h3>
 <ul>
 <li><ol type="i">
-<li>sin 90° = 1, but sin 60° + sin 30° = (√3 + 1)/2 ≈ 1.37. They are <strong>not equal</strong> ✓</li>
+<li>sin 90° = 1, but sin 60° + sin 30° = \(\dfrac{\sqrt{3} + 1}{2}\) ≈ 1.37. They are <strong>not equal</strong> ✓</li>
 </ol></li>
 <li><ol start="2" type="i">
-<li>(√3/2)(√3/2) + (1/2)(1/2) = 1 = sin 90° ✓</li>
+<li>(\(\dfrac{\sqrt{3}}{2}\))(\(\dfrac{\sqrt{3}}{2}\)) + (\(\dfrac{1}{2}\))(\(\dfrac{1}{2}\)) = 1 = sin 90° ✓</li>
 </ol></li>
 <li><ol start="3" type="i">
-<li>cos 30° = √3/2 and (1/2)(√3/2) + (√3/2)(1/2) = √3/2 ✓</li>
+<li>cos 30° = \(\dfrac{\sqrt{3}}{2}\) and (\(\dfrac{1}{2}\))(\(\dfrac{\sqrt{3}}{2}\)) + (\(\dfrac{\sqrt{3}}{2}\))(\(\dfrac{1}{2}\)) = \(\dfrac{\sqrt{3}}{2}\) ✓</li>
 </ol></li>
 <li><ol start="4" type="i">
-<li>cos 90° = 0 and (1/2)(√3/2) − (√3/2)(1/2) = 0 ✓</li>
+<li>cos 90° = 0 and (\(\dfrac{1}{2}\))(\(\dfrac{\sqrt{3}}{2}\)) − (\(\dfrac{\sqrt{3}}{2}\))(\(\dfrac{1}{2}\)) = 0 ✓</li>
 </ol></li>
 <li><ol start="22" type="a">
-<li>√(1 − 1/4)/(1/2) = (√3/2)(2) = √3 = tan 60° ✓</li>
+<li>√\(\dfrac{1 - \frac{1}{4}}{\frac{1}{2}}\) = (\(\dfrac{\sqrt{3}}{2}\))(2) = \(\sqrt{3}\) = tan 60° ✓</li>
 </ol></li>
 </ul>
 <h3 id="q5.-find-cos-15-using-cosa-b.">Q5. Find cos 15° using cos(A − B).</h3>
 <ul>
-<li>cos 15° = cos(45° − 30°) = (1/√2)(√3/2) + (1/√2)(1/2) = <strong>(√3 + 1)/(2√2)</strong></li>
+<li>cos 15° = cos(45° − 30°) = (\(\dfrac{1}{\sqrt{2}}\))(\(\dfrac{\sqrt{3}}{2}\)) + (\(\dfrac{1}{\sqrt{2}}\))(\(\dfrac{1}{2}\)) = <strong>\(\dfrac{\sqrt{3} + 1}{2\sqrt{2}}\)</strong></li>
 </ul>
-<h3 id="q6.-sina-b-1-and-cosa-b-32.-find-a-and-b.">Q6. sin(A + B) = 1 and cos(A − B) = √3/2. Find A and B.</h3>
+<h3 id="q6.-sina-b-1-and-cosa-b-32.-find-a-and-b.">Q6. sin(A + B) = 1 and cos(A − B) = \(\dfrac{\sqrt{3}}{2}\). Find A and B.</h3>
 <ul>
 <li>A + B = 90° and A − B = 30° → <strong>A = 60°, B = 30°</strong></li>
 </ul>
 <h3 id="q7.-from-40-m-away-the-top-and-bottom-of-a-flagstaff-on-a-building-are-seen-at-60-and-45.-find-the-buildings-height-and-the-flagstaffs-length.">Q7. From 40 m away, the top and bottom of a flagstaff on a building are seen at 60° and 45°. Find the building’s height and the flagstaff’s length.</h3>
 <ul>
 <li>Building: h = 40 tan 45° = <strong>40 m</strong></li>
-<li>Top of the flagstaff: 40 tan 60° = 40√3 ≈ 69.28 m → flagstaff = 40√3 − 40 ≈ <strong>29.28 m</strong></li>
+<li>Top of the flagstaff: 40 tan 60° = \(40\sqrt{3}\) ≈ 69.28 m → flagstaff = \(40\sqrt{3}\) − 40 ≈ <strong>29.28 m</strong></li>
 </ul>
 <h3 id="q8.-from-the-top-of-a-hill-two-consecutive-kilometre-stones-due-east-are-seen-at-depressions-of-60-and-30.-find-the-height-of-the-hill.">Q8. From the top of a hill, two consecutive kilometre stones due east are seen at depressions of 60° and 30°. Find the height of the hill.</h3>
 <ul>
-<li><p>Let the height be h. The nearer stone is at h/tan 60° = h/√3. The farther stone is at h/tan 30° = h√3.</p></li>
-<li><p>The stones are 1 km apart: h√3 − h/√3 = 1000 → h(2/√3) = 1000 → h = 500√3 ≈ <strong>866 m</strong></p>
+<li><p>Let the height be h. The nearer stone is at h/tan 60° = \(\dfrac{h}{\sqrt{3}}\). The farther stone is at h/tan 30° = h\(\sqrt{3}\).</p></li>
+<li><p>The stones are 1 km apart: h\(\sqrt{3}\) − \(\dfrac{h}{\sqrt{3}}\) = 1000 → h(\(\dfrac{2}{\sqrt{3}}\)) = 1000 → h = \(500\sqrt{3}\) ≈ <strong>866 m</strong></p>
 <blockquote>
-<p><strong>Note:</strong> the NIOS key prints 433 m. That is half the correct answer. With the stones 1 km apart, <strong>h ≈ 866 m</strong>. Check: 866 × √3 = 1500, 866/√3 = 500, and 1500 − 500 = 1000 ✓.</p>
+<p><strong>Note:</strong> the NIOS key prints 433 m. That is half the correct answer. With the stones 1 km apart, <strong>h ≈ 866 m</strong>. Check: 866 × \(\sqrt{3}\) = 1500, \(\dfrac{866}{\sqrt{3}}\) = 500, and 1500 − 500 = 1000 ✓.</p>
 </blockquote></li>
 </ul>
 <h3 id="q9.-from-the-top-of-a-7-m-building-a-cable-towers-top-is-at-60-elevation-and-its-foot-at-45-depression.-find-the-towers-height.">Q9. From the top of a 7 m building, a cable tower’s top is at 60° elevation and its foot at 45° depression. Find the tower’s height.</h3>
 <ul>
-<li>Distance = 7/tan 45° = 7 m. Height above the building = 7 tan 60° = 7√3</li>
-<li>Tower = 7 + 7√3 ≈ <strong>19.12 m</strong></li>
+<li>Distance = 7/tan 45° = 7 m. Height above the building = 7 tan 60° = \(7\sqrt{3}\)</li>
+<li>Tower = 7 + \(7\sqrt{3}\) ≈ <strong>19.12 m</strong></li>
 </ul>
 <h3 id="q10.-a-boats-angle-of-depression-changes-from-30-to-60-in-10-minutes.-how-long-until-it-reaches-the-shore">Q10. A boat’s angle of depression changes from 30° to 60° in 10 minutes. How long until it reaches the shore?</h3>
 <ul>
-<li>Let the tower’s height be h. The distances are h√3 (at 30°) and h/√3 (at 60°).</li>
-<li>Distance covered = h√3 − h/√3 = 2h/√3 in 10 min. Distance left = h/√3, which is half of that.</li>
+<li>Let the tower’s height be h. The distances are h\(\sqrt{3}\) (at 30°) and \(\dfrac{h}{\sqrt{3}}\) (at 60°).</li>
+<li>Distance covered = h\(\sqrt{3}\) − \(\dfrac{h}{\sqrt{3}}\) = 2h/\(\sqrt{3}\) in 10 min. Distance left = \(\dfrac{h}{\sqrt{3}}\), which is half of that.</li>
 <li>Time left = <strong>5 minutes</strong></li>
 </ul>
 <h3 id="q11.-two-boats-on-opposite-sides-of-a-lighthouse-see-its-top-at-30-and-45-and-they-are-100-m-apart.-find-the-height.">Q11. Two boats on opposite sides of a lighthouse see its top at 30° and 45°, and they are 100 m apart. Find the height.</h3>
 <ul>
-<li>h/tan 30° + h/tan 45° = 100 → h(√3 + 1) = 100 → h = 100/(√3 + 1) ≈ <strong>36.6 m</strong></li>
+<li>h/tan 30° + h/tan 45° = 100 → h(\(\sqrt{3}\) + 1) = 100 → h = \(\dfrac{100}{\sqrt{3} + 1}\) ≈ <strong>36.6 m</strong></li>
 </ul>
-<h3 id="q12.-the-shadow-is-453-m-longer-when-the-sun-is-at-30-than-at-60.-find-the-towers-height.">Q12. The shadow is 45√3 m longer when the sun is at 30° than at 60°. Find the tower’s height.</h3>
+<h3 id="q12.-the-shadow-is-453-m-longer-when-the-sun-is-at-30-than-at-60.-find-the-towers-height.">Q12. The shadow is \(45\sqrt{3}\) m longer when the sun is at 30° than at 60°. Find the tower’s height.</h3>
 <ul>
-<li>h√3 − h/√3 = 45√3 → h(2/√3) = 45√3 → <strong>h = 67.5 m</strong></li>
+<li>h\(\sqrt{3}\) − \(\dfrac{h}{\sqrt{3}}\) = \(45\sqrt{3}\) → h(\(\dfrac{2}{\sqrt{3}}\)) = \(45\sqrt{3}\) → <strong>h = 67.5 m</strong></li>
 </ul>
 <h3 id="q13.-two-towers-are-80-m-apart.-from-the-top-of-the-160-m-tower-the-top-of-the-first-is-seen-at-a-30-depression.-find-the-first-towers-height.">Q13. Two towers are 80 m apart. From the top of the 160 m tower, the top of the first is seen at a 30° depression. Find the first tower’s height.</h3>
 <ul>
-<li>Height difference = 80 tan 30° = 80/√3 ≈ 46.19 m → first tower = 160 − 46.19 ≈ <strong>113.8 m</strong></li>
+<li>Height difference = 80 tan 30° = \(\dfrac{80}{\sqrt{3}}\) ≈ 46.19 m → first tower = 160 − 46.19 ≈ <strong>113.8 m</strong></li>
 </ul>
-<h3 id="q14.-from-a-window-10-m-high-the-top-and-foot-of-the-opposite-house-are-at-60-elevation-and-45-depression-3-1.73.-find-the-houses-height.">Q14. From a window 10 m high, the top and foot of the opposite house are at 60° elevation and 45° depression (√3 = 1.73). Find the house’s height.</h3>
+<h3 id="q14.-from-a-window-10-m-high-the-top-and-foot-of-the-opposite-house-are-at-60-elevation-and-45-depression-3-1.73.-find-the-houses-height.">Q14. From a window 10 m high, the top and foot of the opposite house are at 60° elevation and 45° depression (\(\sqrt{3}\) = 1.73). Find the house’s height.</h3>
 <ul>
 <li>Street width = 10/tan 45° = 10 m. Height above the window = 10 tan 60° = 17.3 m</li>
 <li>House = 10 + 17.3 = <strong>27.3 m</strong></li>
@@ -363,52 +363,52 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <h3 id="q15.-a-1.6-m-statue-stands-on-a-pedestal.-from-a-point-on-the-ground-the-statues-top-is-at-60-and-the-pedestals-top-at-45.-find-the-pedestals-height.">Q15. A 1.6 m statue stands on a pedestal. From a point on the ground, the statue’s top is at 60° and the pedestal’s top at 45°. Find the pedestal’s height.</h3>
 <ul>
 <li>Let the pedestal be h. Distance = h/tan 45° = h.</li>
-<li>(h + 1.6)/h = tan 60° = √3 → h(√3 − 1) = 1.6 → h = 1.6/(√3 − 1) = 0.8(√3 + 1) ≈ <strong>2.19 m</strong></li>
+<li>\(\dfrac{h + 1.6}{h}\) = tan 60° = \(\sqrt{3}\) → h(\(\sqrt{3}\) − 1) = 1.6 → h = \(\dfrac{1.6}{\sqrt{3} - 1}\) = 0.8(\(\sqrt{3}\) + 1) ≈ <strong>2.19 m</strong></li>
 </ul>
 <h2 class="sec">Intext Exercises — Nios Textbook Solutions</h2>
 <p><strong>Check Your Progress 23.1</strong></p>
 <p><strong>Q1. Evaluate.</strong></p>
 <ol type="i">
-<li>3/4 + 1/2 = <strong>5/4</strong></li>
-<li>2(1/4) − 2(1/2) + 3 = <strong>5/2</strong></li>
-<li>4(3/4) + 3(1/3) − 8 sin²45° cos 45° = 3 + 1 − 8(1/2)(1/√2) = <strong>4 − 2√2</strong> (about 1.17)</li>
+<li>\(\dfrac{3}{4}\) + \(\dfrac{1}{2}\) = <strong>\(\dfrac{5}{4}\)</strong></li>
+<li>2(\(\dfrac{1}{4}\)) − 2(\(\dfrac{1}{2}\)) + 3 = <strong>\(\dfrac{5}{2}\)</strong></li>
+<li>4(\(\dfrac{3}{4}\)) + 3(\(\dfrac{1}{3}\)) − 8 \(\sin ^{2}45^{\circ}\) cos 45° = 3 + 1 − 8(\(\dfrac{1}{2}\))(\(\dfrac{1}{\sqrt{2}}\)) = <strong>4 − \(2\sqrt{2}\)</strong> (about 1.17)</li>
 </ol>
 <blockquote>
-<p><strong>Note:</strong> the NIOS key prints 0. That would be correct only if the last term were 8 sin 45° cos 45° (= 4). For the expression as printed, the value is 4 − 2√2.</p>
+<p><strong>Note:</strong> the NIOS key prints 0. That would be correct only if the last term were 8 sin 45° cos 45° (= 4). For the expression as printed, the value is 4 − \(2\sqrt{2}\).</p>
 </blockquote>
 <ol start="4" type="i">
-<li>4(1/16 + 1/16) − 3(1/2 − 1) = 1/2 + 3/2 = <strong>2</strong></li>
-<li>(1/2) + (2/1) − 5/2 = <strong>0</strong></li>
-<li>(5/4 + 16/3 − 1)/1 = <strong>67/12</strong></li>
+<li>4(\(\dfrac{1}{16}\) + \(\dfrac{1}{16}\)) − 3(\(\dfrac{1}{2}\) − 1) = \(\dfrac{1}{2}\) + \(\dfrac{3}{2}\) = <strong>2</strong></li>
+<li>(\(\dfrac{1}{2}\)) + (\(\dfrac{2}{1}\)) − \(\dfrac{5}{2}\) = <strong>0</strong></li>
+<li>\(\dfrac{\frac{5}{4} + \frac{16}{3} - 1}{1}\) = <strong>\(\dfrac{67}{12}\)</strong></li>
 </ol>
 <p><strong>Q2. Verify.</strong></p>
 <ol type="i">
-<li>8 × (1/2) × 1 × 1 × 2 × √3 = 8√3 ✓</li>
-<li>1/3 + 1/4 + 1/4 + 1/3 = 7/6 ✓</li>
-<li>1/4 − 3/4 = −1/2 = −cos 60° ✓</li>
-<li>4(1/16 + 1/16) − 3(1/2 − 1) = 2 ✓</li>
-<li>(√3 − 1/√3)/(1 + 1) = (2/√3)/2 = 1/√3 = tan 30° ✓</li>
+<li>8 × (\(\dfrac{1}{2}\)) × 1 × 1 × 2 × \(\sqrt{3}\) = \(8\sqrt{3}\) ✓</li>
+<li>\(\dfrac{1}{3}\) + \(\dfrac{1}{4}\) + \(\dfrac{1}{4}\) + \(\dfrac{1}{3}\) = \(\dfrac{7}{6}\) ✓</li>
+<li>\(\dfrac{1}{4}\) − \(\dfrac{3}{4}\) = −\(\dfrac{1}{2}\) = −cos 60° ✓</li>
+<li>4(\(\dfrac{1}{16}\) + \(\dfrac{1}{16}\)) − 3(\(\dfrac{1}{2}\) − 1) = 2 ✓</li>
+<li>\(\dfrac{\sqrt{3} - \frac{1}{\sqrt{3}}}{1 + 1}\) = \(\dfrac{\frac{2}{\sqrt{3}}}{2}\) = \(\dfrac{1}{\sqrt{3}}\) = tan 30° ✓</li>
 </ol>
 <p><strong>Q3. A = 30°: verify.</strong></p>
 <ol type="i">
-<li>sin 60° = √3/2 and 2(1/√3)/(4/3) = √3/2 ✓</li>
-<li>cos 60° = 1/2 and (1 − 1/3)/(1 + 1/3) = 1/2 ✓</li>
-<li>cos 90° = 0 and 4(3√3/8) − 3(√3/2) = 0 ✓</li>
+<li>sin 60° = \(\dfrac{\sqrt{3}}{2}\) and 2\(\dfrac{\frac{1}{\sqrt{3}}}{\frac{4}{3}}\) = \(\dfrac{\sqrt{3}}{2}\) ✓</li>
+<li>cos 60° = \(\dfrac{1}{2}\) and \(\dfrac{1 - \frac{1}{3}}{1 + \frac{1}{3}}\) = \(\dfrac{1}{2}\) ✓</li>
+<li>cos 90° = 0 and 4(\(\dfrac{3\sqrt{3}}{8}\)) − 3(\(\dfrac{\sqrt{3}}{2}\)) = 0 ✓</li>
 </ol>
 <p><strong>Q4. A = 60°, B = 30°: verify.</strong></p>
 <ol type="i">
-<li>sin 90° = 1 and (√3/2)(√3/2) + (1/2)(1/2) = 1 ✓</li>
-<li>tan 30° = 1/√3 and (√3 − 1/√3)/(1 + 1) = 1/√3 ✓</li>
+<li>sin 90° = 1 and (\(\dfrac{\sqrt{3}}{2}\))(\(\dfrac{\sqrt{3}}{2}\)) + (\(\dfrac{1}{2}\))(\(\dfrac{1}{2}\)) = 1 ✓</li>
+<li>tan 30° = \(\dfrac{1}{\sqrt{3}}\) and \(\dfrac{\sqrt{3} - \frac{1}{\sqrt{3}}}{1 + 1}\) = \(\dfrac{1}{\sqrt{3}}\) ✓</li>
 </ol>
-<p><strong>Q5.</strong> cos 60° = 2cos²30° − 1 → cos²30° = 3/4 → <strong>cos 30° = √3/2</strong>, and <strong>sin 30° = 1/2</strong>.</p>
-<p><strong>Q6.</strong> <strong>cos 75° = (√3 − 1)/(2√2)</strong> (Example 5).</p>
+<p><strong>Q5.</strong> cos 60° = 2\(\cos ^{2}30^{\circ}\) − 1 → \(\cos ^{2}30^{\circ}\) = \(\dfrac{3}{4}\) → <strong>cos 30° = \(\dfrac{\sqrt{3}}{2}\)</strong>, and <strong>sin 30° = \(\dfrac{1}{2}\)</strong>.</p>
+<p><strong>Q6.</strong> <strong>cos 75° = \(\dfrac{\sqrt{3} - 1}{2\sqrt{2}}\)</strong> (Example 5).</p>
 <p><strong>Q7.</strong> <strong>A = 45°, B = 15°</strong> (Example 6).</p>
 <p><strong>Q8.</strong> A + 2B = 60° and A + 4B = 90° → 2B = 30° → <strong>B = 15°, A = 30°</strong>.</p>
-<p><strong>Q9.</strong> <strong>QR = 5√3 cm, PR = 10 cm</strong> (Example 8).</p>
-<p><strong>Q10.</strong> sin C = AB/AC = 6/12 = 1/2 → <strong>∠C = 30°, ∠A = 60°</strong>.</p>
-<p><strong>Q11.</strong> sin A cos B + cos A sin B = (1/2)(0) + (√3/2)(1) = <strong>√3/2</strong>.</p>
+<p><strong>Q9.</strong> <strong>QR = \(5\sqrt{3}\) cm, PR = 10 cm</strong> (Example 8).</p>
+<p><strong>Q10.</strong> sin C = AB/AC = \(\dfrac{6}{12}\) = \(\dfrac{1}{2}\) → <strong>∠C = 30°, ∠A = 60°</strong>.</p>
+<p><strong>Q11.</strong> sin A cos B + cos A sin B = (\(\dfrac{1}{2}\))(0) + (\(\dfrac{\sqrt{3}}{2}\))(1) = <strong>\(\dfrac{\sqrt{3}}{2}\)</strong>.</p>
 <p><strong>Q12.</strong> <strong>x = 10°</strong> (Example 7).</p>
-<p><strong>Q13.</strong> sec 30° = 2/√3 → <strong>(C)</strong>. <strong>Q14.</strong> sin 2A = 2 sin A holds when A = 0° → <strong>(B)</strong>. <strong>Q15.</strong> 2√3/(1 + 3) = √3/2 = sin 60° → <strong>(A)</strong>.</p>
+<p><strong>Q13.</strong> sec 30° = \(\dfrac{2}{\sqrt{3}}\) → <strong>(C)</strong>. <strong>Q14.</strong> sin 2A = 2 sin A holds when A = 0° → <strong>(B)</strong>. <strong>Q15.</strong> \(\dfrac{2\sqrt{3}}{1 + 3}\) = \(\dfrac{\sqrt{3}}{2}\) = sin 60° → <strong>(A)</strong>.</p>
 <p><strong>Check Your Progress 23.2</strong></p>
 <table>
 <colgroup>
@@ -431,12 +431,12 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 </tr>
 <tr class="even">
 <td>2</td>
-<td>h = 50 tan 60° = 50√3</td>
+<td>h = 50 tan 60° = \(50\sqrt{3}\)</td>
 <td><strong>86.6 m</strong></td>
 </tr>
 <tr class="odd">
 <td>3</td>
-<td>h = 150 tan 30° = 150/√3</td>
+<td>h = 150 tan 30° = \(\dfrac{150}{\sqrt{3}}\)</td>
 <td><strong>86.6 m</strong></td>
 </tr>
 <tr class="even">
@@ -451,27 +451,27 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 </tr>
 <tr class="even">
 <td>6</td>
-<td>tan θ = 100√3/100 = √3</td>
+<td>tan θ = \(\dfrac{100\sqrt{3}}{100}\) = \(\sqrt{3}\)</td>
 <td><strong>60°</strong></td>
 </tr>
 <tr class="odd">
 <td>7</td>
-<td>broken part l, standing part 12 − l, with sin 60° = (12 − l)/l → l = 12/(1 + √3/2) = 6.43</td>
+<td>broken part l, standing part 12 − l, with sin 60° = \(\dfrac{12 - l}{l}\) → l = \(\dfrac{12}{1 + \frac{\sqrt{3}}{2}}\) = 6.43</td>
 <td><strong>5.57 m</strong> above the ground</td>
 </tr>
 <tr class="even">
 <td>8</td>
-<td>standing part 10, broken part 10√2</td>
+<td>standing part 10, broken part \(10\sqrt{2}\)</td>
 <td><strong>24.14 m</strong></td>
 </tr>
 <tr class="odd">
 <td>9</td>
-<td>h(1 − 1/√3) = 40</td>
+<td>h(1 − \(\dfrac{1}{\sqrt{3}}\)) = 40</td>
 <td><strong>94.64 m</strong></td>
 </tr>
 <tr class="even">
 <td>10</td>
-<td>80/tan 30° + 80/tan 60° = 80√3 + 80/√3</td>
+<td>80/tan 30° + 80/tan 60° = \(80\sqrt{3}\) + \(\dfrac{80}{\sqrt{3}}\)</td>
 <td><strong>184.75 m</strong></td>
 </tr>
 <tr class="odd">
@@ -491,38 +491,38 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 </tr>
 <tr class="even">
 <td>14</td>
-<td>distance moved = 1000(√3 − 1/√3) = 1154.7 m in 10 s</td>
+<td>distance moved = 1000(\(\sqrt{3}\) − \(\dfrac{1}{\sqrt{3}}\)) = 1154.7 m in 10 s</td>
 <td><strong>≈ 415.7 km/h</strong></td>
 </tr>
 <tr class="odd">
 <td>15</td>
-<td>d = 50/tan 60° = 50/√3; building = d tan 30° = 50/3</td>
+<td>d = 50/tan 60° = \(\dfrac{50}{\sqrt{3}}\); building = d tan 30° = \(\dfrac{50}{3}\)</td>
 <td><strong>16.67 m</strong></td>
 </tr>
 </tbody>
 </table>
 <p>(For Q11, the NIOS key gives only the tower’s height. The distance is 34.64 m.)</p>
 </section><section class="pane" id="p4"><style>.pq{margin:6px 0 16px}.pq textarea{width:100%;min-height:64px;font:18px/1.4 Rubik,sans-serif;padding:8px;border:2px solid #cfd8dc;border-radius:10px;box-sizing:border-box}.pq button{font:600 16px Rubik,sans-serif;border:0;border-radius:18px;padding:6px 14px;margin:6px 6px 0 0;cursor:pointer}.pq .psub{background:#139fb3;color:#fff}.pq .py{background:#2e8b57;color:#fff}.pq .pn{background:#b5462b;color:#fff}.pq .pres{font-size:17px;margin-top:6px}.pq .ok{color:#2e8b57;font-weight:700}.pq .no{color:#b5462b;font-weight:700}.pq .pans{background:#eef8f3;border-left:5px solid #2e8b57;padding:8px 10px;border-radius:8px;margin-top:6px;font-size:17px}.pscore{position:sticky;top:0;z-index:5;background:#fff8e1;border:2px solid #f2b705;border-radius:12px;padding:8px 12px;margin:8px 0;font:600 18px Rubik,sans-serif}.pscore .preset{background:#123;color:#fff;border:0;border-radius:14px;padding:3px 10px;margin-left:6px;font-size:14px}</style><h2 class="sec">Practice Exercises</h2>
-<ol type="1"><li>Evaluate 2 sin²45° + 3 cos²30° − tan²60°.<div class="pq" data-ans="1 + 9/4 − 3 = 1/4"><textarea placeholder="Write your final answer here"></textarea><button class="psub">Submit</button><div class="pres"></div><div class="pans" hidden><b>Answer:</b> 1 + 9/4 − 3 = 1/4</div></div></li><li>Evaluate (sin 30° + cos 60°)/(tan 45°).<div class="pq" data-ans="1"><textarea placeholder="Write your final answer here"></textarea><button class="psub">Submit</button><div class="pres"></div><div class="pans" hidden><b>Answer:</b> 1</div></div></li><li>sin(A + B) = √3/2 and cos(A − B) = 1. Find A and B.<div class="pq" data-ans="A + B = 60° and A − B = 0°, so A = B = 30°"><textarea placeholder="Write your final answer here"></textarea><button class="psub">Submit</button><div class="pres"></div><div class="pans" hidden><b>Answer:</b> A + B = 60° and A − B = 0°, so A = B = 30°</div></div></li><li>A kite string 60 m long makes 30° with the ground. Find the kite’s height.<div class="pq" data-ans="30 m"><textarea placeholder="Write your final answer here"></textarea><button class="psub">Submit</button><div class="pres"></div><div class="pans" hidden><b>Answer:</b> 30 m</div></div></li><li>The shadow of a 10 m pole is 10√3 m. Find the sun’s altitude.<div class="pq" data-ans="tan θ = 1/√3, so 30°"><textarea placeholder="Write your final answer here"></textarea><button class="psub">Submit</button><div class="pres"></div><div class="pans" hidden><b>Answer:</b> tan θ = 1/√3, so 30°</div></div></li><li>From the top of a 30 m cliff, a boat is seen at a depression of 45°. How far is the boat?<div class="pq" data-ans="30 m"><textarea placeholder="Write your final answer here"></textarea><button class="psub">Submit</button><div class="pres"></div><div class="pans" hidden><b>Answer:</b> 30 m</div></div></li></ol>
+<ol type="1"><li>Evaluate 2 \(\sin ^{2}45^{\circ}\) + 3 \(\cos ^{2}30^{\circ}\) − \(\tan ^{2}60^{\circ}\).<div class="pq" data-ans="1 + 9/4 − 3 = 1/4"><textarea placeholder="Write your final answer here"></textarea><button class="psub">Submit</button><div class="pres"></div><div class="pans" hidden><b>Answer:</b> 1 + \(\dfrac{9}{4}\) − 3 = \(\dfrac{1}{4}\)</div></div></li><li>Evaluate \(\dfrac{\sin  30^{\circ} + \cos  60^{\circ}}{\tan  45^{\circ}}\).<div class="pq" data-ans="1"><textarea placeholder="Write your final answer here"></textarea><button class="psub">Submit</button><div class="pres"></div><div class="pans" hidden><b>Answer:</b> 1</div></div></li><li>sin(A + B) = \(\dfrac{\sqrt{3}}{2}\) and cos(A − B) = 1. Find A and B.<div class="pq" data-ans="A + B = 60° and A − B = 0°, so A = B = 30°"><textarea placeholder="Write your final answer here"></textarea><button class="psub">Submit</button><div class="pres"></div><div class="pans" hidden><b>Answer:</b> A + B = 60° and A − B = 0°, so A = B = 30°</div></div></li><li>A kite string 60 m long makes 30° with the ground. Find the kite’s height.<div class="pq" data-ans="30 m"><textarea placeholder="Write your final answer here"></textarea><button class="psub">Submit</button><div class="pres"></div><div class="pans" hidden><b>Answer:</b> 30 m</div></div></li><li>The shadow of a 10 m pole is \(10\sqrt{3}\) m. Find the sun’s altitude.<div class="pq" data-ans="tan θ = 1/√3, so 30°"><textarea placeholder="Write your final answer here"></textarea><button class="psub">Submit</button><div class="pres"></div><div class="pans" hidden><b>Answer:</b> tan θ = \(\dfrac{1}{\sqrt{3}}\), so 30°</div></div></li><li>From the top of a 30 m cliff, a boat is seen at a depression of 45°. How far is the boat?<div class="pq" data-ans="30 m"><textarea placeholder="Write your final answer here"></textarea><button class="psub">Submit</button><div class="pres"></div><div class="pans" hidden><b>Answer:</b> 30 m</div></div></li></ol>
 <h2 class="sec">Extra Solved Questions</h2>
 <p>(See the NIOS exercises tab.)</p>
 <h2 class="sec">Short Answer</h2>
 <p><strong>Q1. Derive sin 30° and cos 30°.</strong></p>
 <blockquote>
-<p>Halve an equilateral triangle of side 2. The height is √3. The angle at the top is 30°, the side opposite it is 1, and the hypotenuse is 2. So sin 30° = 1/2 and cos 30° = √3/2.</p>
+<p>Halve an equilateral triangle of side 2. The height is \(\sqrt{3}\). The angle at the top is 30°, the side opposite it is 1, and the hypotenuse is 2. So sin 30° = \(\dfrac{1}{2}\) and cos 30° = \(\dfrac{\sqrt{3}}{2}\).</p>
 </blockquote>
-<p><strong>Q2. sin(A + B) = 1 and cos(A − B) = √3/2. Find A and B.</strong></p>
+<p><strong>Q2. sin(A + B) = 1 and cos(A − B) = \(\dfrac{\sqrt{3}}{2}\). Find A and B.</strong></p>
 <blockquote>
 <p>A + B = 90° and A − B = 30° → <strong>A = 60°, B = 30°</strong>.</p>
 </blockquote>
 <h2 class="sec">Long Answer (5 Marks Each)</h2>
-<p><strong>Q1. The shadow of a tower is 45√3 m longer when the sun is at 30° than when it is at 60°. Find the height.</strong></p>
+<p><strong>Q1. The shadow of a tower is \(45\sqrt{3}\) m longer when the sun is at 30° than when it is at 60°. Find the height.</strong></p>
 <blockquote>
-<p>h/tan 30° − h/tan 60° = 45√3 → h(√3 − 1/√3) = 45√3 → h(2/√3) = 45√3 → <strong>h = 67.5 m</strong>.</p>
+<p>h/tan 30° − h/tan 60° = \(45\sqrt{3}\) → h(\(\sqrt{3}\) − \(\dfrac{1}{\sqrt{3}}\)) = \(45\sqrt{3}\) → h(\(\dfrac{2}{\sqrt{3}}\)) = \(45\sqrt{3}\) → <strong>h = 67.5 m</strong>.</p>
 </blockquote>
 <p><strong>Q2. From the top of a 7 m building, a tower’s top is at 60° elevation and its foot at 45° depression. Find the tower’s height.</strong></p>
 <blockquote>
-<p>Distance = 7/tan 45° = 7 m. The extra height above the building = 7 tan 60° = 7√3. Tower = 7 + 7√3 ≈ <strong>19.12 m</strong>.</p>
+<p>Distance = 7/tan 45° = 7 m. The extra height above the building = 7 tan 60° = \(7\sqrt{3}\). Tower = 7 + \(7\sqrt{3}\) ≈ <strong>19.12 m</strong>.</p>
 </blockquote>
 <script src="assets/practice.js" defer></script></section><section class="pane" id="p5"><div id="quiz"></div></section><section class="pane" id="p6"><h2 class="sec">Common Mistakes</h2>
 <table>
@@ -538,8 +538,8 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 </thead>
 <tbody>
 <tr class="odd">
-<td>sin 60° = 1/2</td>
-<td>sin 60° = √3/2; it is <strong>cos</strong> 60° that equals 1/2</td>
+<td>sin 60° = \(\dfrac{1}{2}\)</td>
+<td>sin 60° = \(\dfrac{\sqrt{3}}{2}\); it is <strong>cos</strong> 60° that equals \(\dfrac{1}{2}\)</td>
 </tr>
 <tr class="even">
 <td>tan 90° = 1</td>
@@ -557,35 +557,35 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 </table>
 <h2 class="sec">Quick Revision Sheet</h2>
 <ul>
-<li>sin: 0, 1/2, 1/√2, √3/2, 1. cos is the same list reversed. tan = sin/cos.</li>
+<li>sin: 0, \(\dfrac{1}{2}\), \(\dfrac{1}{\sqrt{2}}\), \(\dfrac{\sqrt{3}}{2}\), 1. cos is the same list reversed. tan = sin/cos.</li>
 <li>Elevation (looking up) = depression (looking down) for the same pair of points.</li>
 <li>tan θ = height/distance. Two angles → two equations → subtract the distances.</li>
-<li>√3 ≈ 1.732.</li>
+<li>\(\sqrt{3}\) ≈ 1.732.</li>
 </ul>
 </section><section class="pane" id="p7"><h2 class="sec">Unit Test — Lesson 23</h2>
 <p>Time: 40 minutes · Marks: 25</p>
 <ol type="1">
 <li>Write the values of sin, cos and tan of 60°. (2)</li>
-<li>Evaluate sin²45° − tan²45° + 3(sin²90° + tan²30°). (2)</li>
-<li>sin(A + B) = 1 and cos(A − B) = √3/2. Find A and B. (3)</li>
+<li>Evaluate \(\sin ^{2}45^{\circ}\) − \(\tan ^{2}45^{\circ}\) + 3(\(\sin ^{2}90^{\circ}\) + \(\tan ^{2}30^{\circ}\)). (2)</li>
+<li>sin(A + B) = 1 and cos(A − B) = \(\dfrac{\sqrt{3}}{2}\). Find A and B. (3)</li>
 <li>Find cos 15° using cos(A − B). (3)</li>
 <li>From 40 m away, the top and bottom of a flagstaff on a building are seen at 60° and 45°. Find the building’s height and the flagstaff’s length. (5)</li>
 <li>A man on a tower sees a boat’s depression change from 30° to 60° in 10 minutes. How long until it reaches the shore? (5)</li>
-<li>Prove that a tower’s height = √(ab) when the elevations from a and b are complementary. (5)</li>
+<li>Prove that a tower’s height = \(\sqrt{ab}\) when the elevations from a and b are complementary. (5)</li>
 </ol>
-<p><strong>Answers:</strong> 1) √3/2, 1/2, √3 2) 7/2 3) A = 60°, B = 30° 4) (√3 + 1)/(2√2) 5) 40 m and 40(√3 − 1) ≈ 29.28 m 6) 5 minutes 7) see Example 12</p>
+<p><strong>Answers:</strong> 1) \(\dfrac{\sqrt{3}}{2}\), \(\dfrac{1}{2}\), \(\sqrt{3}\) 2) \(\dfrac{7}{2}\) 3) A = 60°, B = 30° 4) \(\dfrac{\sqrt{3} + 1}{2\sqrt{2}}\) 5) 40 m and 40(\(\sqrt{3}\) − 1) ≈ 29.28 m 6) 5 minutes 7) see Example 12</p>
 <h2 class="sec">Full Exam Practice Paper</h2>
 <p>Time: 1 hour · Marks: 40</p>
 <ol type="1">
 <li>Find tan 30° × cot 60°. (1)</li>
 <li>Evaluate cot 45°/(sec 30° + cosec 30°). (2)</li>
-<li>Prove that 2 sin²30° + 2 tan²60° − 5 cos²45° = 4. (3)</li>
+<li>Prove that 2 \(\sin ^{2}30^{\circ}\) + 2 \(\tan ^{2}60^{\circ}\) − 5 \(\cos ^{2}45^{\circ}\) = 4. (3)</li>
 <li>If A = 60° and B = 30°, verify that sin(A + B) ≠ sin A + sin B. (3)</li>
 <li>Two boats on opposite sides of a lighthouse see its top at 30° and 45°, and they are 100 m apart. Find the height. (5)</li>
 <li>Two towers are 80 m apart. From the top of the 160 m tower, the top of the other is at a 30° depression. Find its height. (5)</li>
-<li>From a window 10 m up, the top and foot of the opposite house are at 60° elevation and 45° depression. Find the height of the house (√3 = 1.73). (5)</li>
+<li>From a window 10 m up, the top and foot of the opposite house are at 60° elevation and 45° depression. Find the height of the house (\(\sqrt{3}\) = 1.73). (5)</li>
 </ol>
-<p><strong>Answers:</strong> 1) 1/3 2) √3/(2(√3 + 1)) = (3 − √3)/4 3) 1/2 + 6 − 5/2 = 4 4) sin 90° = 1, but √3/2 + 1/2 ≈ 1.37 5) h(√3 + 1) = 100, so h ≈ 36.6 m 6) 160 − 80/√3 ≈ 113.8 m 7) 10 + 10√3 ≈ 27.3 m</p>
+<p><strong>Answers:</strong> 1) \(\dfrac{1}{3}\) 2) \(\sqrt{3}\)/(2(\(\sqrt{3}\) + 1)) = \(\dfrac{3 - \sqrt{3}}{4}\) 3) \(\dfrac{1}{2}\) + 6 − \(\dfrac{5}{2}\) = 4 4) sin 90° = 1, but \(\dfrac{\sqrt{3}}{2}\) + \(\dfrac{1}{2}\) ≈ 1.37 5) h(\(\sqrt{3}\) + 1) = 100, so h ≈ 36.6 m 6) 160 − \(\dfrac{80}{\sqrt{3}}\) ≈ 113.8 m 7) 10 + \(10\sqrt{3}\) ≈ 27.3 m</p>
 </section>
 <div class="done"><button class="btn" id="mark">✅ Mark this lesson as done</button></div>
 </main>

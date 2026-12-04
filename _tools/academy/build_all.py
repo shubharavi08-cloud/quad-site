@@ -123,3 +123,14 @@ for n in range(1, 27):
         s = PCSS + s + '<script src="assets/practice.js" defer></script>'
         h = h[:m.start()] + m.group(1) + s + m.group(3) + h[m.end():]
         p.write_text(h)
+
+# proper maths typesetting (KaTeX) — SAMPLE lessons first; widen MATH_LESSONS after approval
+from mathify import mathify, KATEX
+MATH_LESSONS = [1, 23]
+for n in MATH_LESSONS:
+    p = pathlib.Path(OUT) / ('lesson-%02d.html' % n)
+    h = p.read_text()
+    if 'katex.min.css' in h: continue
+    b0 = h.find('<body'); b1 = h.find('>', b0) + 1
+    h = h[:b1] + mathify(h[b1:])
+    p.write_text(h.replace('</head>', KATEX + '</head>', 1))
