@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>AI Assistant Course · QUAD Academy by OSH</title>
+<meta name="theme-color" content="#0f3b40">
+<link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;700;800;900&family=Gochi+Hand&display=swap" rel="stylesheet">
+<style>
+:root{--wall:#f7f2e7;--ink:#0f3b40;--ink2:#4d6466;--yellow:#ffd21f;--teal:#139fb3;--board:#14231d;--chalk:#f4efe2;--line:#e3d9c4}
+*{box-sizing:border-box}
+body{margin:0;background:var(--wall);color:var(--ink);font:18px/1.5 Rubik,system-ui,sans-serif}
+.top{display:flex;align-items:center;gap:10px;padding:10px 16px;background:#fff;border-bottom:1px solid var(--line)}
+.top img{height:40px;border-radius:8px}.top b{font:800 19px Rubik}.top small{display:block;font-size:13px;color:var(--ink2)}.top .sp{flex:1}
+.btn{border:0;border-radius:10px;padding:10px 16px;font:700 17px Rubik;cursor:pointer;background:var(--yellow);color:#2a1d05;box-shadow:0 2px 0 #c9a200;text-decoration:none;display:inline-flex;align-items:center;gap:6px}
+.btn.ghost{background:#fff;border:1.5px solid var(--line);box-shadow:none;color:var(--ink)}
+.btn.teal{background:var(--teal);color:#fff;box-shadow:0 2px 0 #0d7584}
+.wrap{max-width:520px;margin:0 auto;padding:18px 16px 60px}
+.hero{background:radial-gradient(120% 90% at 80% 0%,#1f4a3c 0%,var(--board) 60%);color:var(--chalk);border-radius:20px;padding:24px 20px;margin-bottom:16px}
+.hero h1{font:900 30px/1.1 Rubik;margin:0 0 6px}.hero h1 span{color:var(--yellow)}.hero p{margin:0;font-size:18px;color:#e9e3cf}
+.card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:18px;margin-bottom:14px;box-shadow:0 6px 16px #0f3b4012}
+.card h2{font:800 22px Rubik;margin:0 0 6px}.card p{margin:6px 0 12px;color:var(--ink2)}
+.price{font:900 30px Rubik}.price small{font:500 15px Rubik;color:var(--ink2)}
+input{width:100%;font:18px Rubik;padding:11px 12px;border:1.5px solid var(--line);border-radius:10px;margin:6px 0 10px}
+.msg{font-size:16px;color:var(--ink2)}.err{color:#b3261e}
+.bar{display:flex;gap:8px;align-items:center;padding:8px 12px;background:#0f3b40;color:#fff;font:600 15px Rubik}
+.bar a,.bar button{color:#fff;background:#ffffff1f;border:0;border-radius:8px;padding:6px 12px;font:700 15px Rubik;text-decoration:none;cursor:pointer}
+.bar .sp{flex:1}
+.more{max-width:900px;margin:30px auto;padding:16px;font-family:Rubik,system-ui,sans-serif}
+.more h2{font:800 24px Rubik;margin:0 0 10px;color:#0f3b40}
+.more .g{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:12px}
+.more .c{background:#fff;border:1px solid #e3d9c4;border-radius:16px;padding:14px;color:#0f3b40}
+.more .c b{display:block;font-size:19px}.more .c span{font-size:15px;color:#4d6466}
+.more a.btn{margin-top:10px;background:#ffd21f;color:#2a1d05;border-radius:10px;padding:10px 16px;font:700 17px Rubik;text-decoration:none;display:inline-block}
+</style>
+</head>
+<body>
+<header class="top">
+  <img src="../../../quad_logo.jpg" alt="QUAD Academy logo">
+  <div><b>QUAD Academy</b><small>by OurSchoolHouse</small></div>
+  <div class="sp"></div>
+  <a class="btn ghost" href="../../">All courses</a>
+</header>
+<div class="wrap" id="app">
+  <div class="hero"><h1>AI Assistant <span>Course</span></h1><p>Your lessons, Python practice and mock tests, in one place.</p></div>
+  <div class="card" id="box"><p class="msg">Loading…</p></div>
+</div>
+<script src="../../courses.js"></script>
+<script type="module">
+import { initializeApp } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-app.js";
+import { getAuth, GoogleAuthProvider, signInWithPopup, onAuthStateChanged, signOut, isSignInWithEmailLink, sendSignInLinkToEmail, signInWithEmailLink } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-auth.js";
+import { firebaseConfig } from "../../firebase-config.js";
+import { myCourses, lessonHtml, buy } from "../../paid.js";
+
+const COURSE = "nios-ai-assistant";
+const app = initializeApp(firebaseConfig), auth = getAuth(app);
+const box = document.getElementById("box");
+const show = h => { box.innerHTML = h; };
+const esc = s => String(s).replace(/[<>&"]/g, c => ({ "<": "&lt;", ">": "&gt;", "&": "&amp;", '"': "&quot;" }[c]));
+
+function signInCard(note) {
+  show(`<h2>Sign in to start</h2><p>Use the email you will pay with. One payment belongs to one account.</p>
+    <button class="btn teal" id="g">Continue with Google</button>
+    <p class="msg" style="margin-top:14px">No Google account? Get a sign-in link by email (works with any email).</p>
+    <input id="em" type="email" placeholder="your email" autocomplete="email"><button class="btn ghost" id="lk">Email me a link</button>
+    <p class="msg ${note ? "err" : ""}" id="n">${note || ""}</p>`);
+  document.getElementById("g").onclick = () => signInWithPopup(auth, new GoogleAuthProvider()).catch(() => signInCard("Sign-in was cancelled. Please try again."));
+  document.getElementById("lk").onclick = async () => {
+    const e = document.getElementById("em").value.trim(); if (!e) return;
+    try { await sendSignInLinkToEmail(auth, e, { url: location.href.split("#")[0], handleCodeInApp: true }); localStorage.setItem("qa_email", e); document.getElementById("n").textContent = "Link sent. Open it on this phone or computer."; }
+    catch (x) { document.getElementById("n").className = "msg err"; document.getElementById("n").textContent = "Could not send the link. Please use Google sign-in or try again."; }
+  };
+}
+
+async function openCourse(user) {
+  show(`<p class="msg">Opening your course…</p>`);
+  let key, vids = {};
+  try { key = (await lessonHtml(user, COURSE, 1)).trim(); }
+  catch (e) { if (e.message === "PAY") return payCard(user); if (e.message === "SIGNED_OUT") return show(`<h2>Signed in on another device</h2><p>Your account works on 2 devices. Reload this page to use this one.</p><button class="btn teal" onclick="location.reload()">Reload</button>`); throw e; }
+  try { const t = JSON.parse(await lessonHtml(user, COURSE, 2)); if (t && !t.error) for (const k in t) if (/^[\w-]{11}$/.test(t[k])) vids[k] = "https://www.youtube-nocookie.com/embed/" + t[k] + "?rel=0&modestbranding=1"; } catch (e) {}
+  const buf = Uint8Array.from(atob((await (await fetch("course.enc?v=" + Date.now())).text()).trim()), c => c.charCodeAt(0));
+  const k = await crypto.subtle.importKey("raw", Uint8Array.from(atob(key), c => c.charCodeAt(0)), "AES-GCM", false, ["decrypt"]);
+  let html = new TextDecoder().decode(await crypto.subtle.decrypt({ name: "AES-GCM", iv: buf.slice(0, 12) }, k, buf.slice(12)));
+  const open = [].concat(window.QA_COURSES || []).filter(c => c.status === "open" && c.id !== COURSE).slice(0, 6);
+  const more = `<div class="more"><h2>More courses</h2><div class="g">${open.map(c => `<div class="c"><b>${c.emoji || ""} ${esc(c.title)}</b><span>${esc(c.level)} · ₹${c.price}</span></div>`).join("") || `<div class="c"><b>More NIOS courses are on the way</b><span>See what is open and what is coming.</span></div>`}</div><a class="btn" href="../../../">See all courses</a></div>`;
+  const bar = `<div class="bar"><a href="../../../">‹ QUAD Academy</a><div class="sp"></div><span>${esc(user.email || "")}</span></div>`;
+  const wm = `<div style="position:fixed;inset:0;pointer-events:none;z-index:99;display:flex;align-items:center;justify-content:center;opacity:.06;font:700 28px sans-serif;transform:rotate(-24deg);color:#000">${esc(user.email || "")}</div>`;
+  html = html.replace("<head>", `<head><script>window.__VIDEOS=${JSON.stringify(vids).replace(/</g, "\\u003c")};<\/script>`)
+             .replace(/<body[^>]*>/, m => m + bar).replace("</body>", more + wm + "</body>");
+  document.open(); document.write(html); document.close();
+}
+
+function payCard(user) {
+  show(`<h2>Enrol in the AI Assistant Course</h2><p>46 video lessons, Python practice, quizzes and mock tests.</p>
+    <div class="price">₹999 <small>for 12 months</small></div><p class="msg">Signed in as ${esc(user.email)}. Pay with the same email. Access starts at once.</p>
+    <button class="btn teal" id="b">Pay ₹999</button> <button class="btn ghost" id="o">Sign out</button><p class="msg" id="n"></p>`);
+  document.getElementById("o").onclick = () => signOut(auth);
+  document.getElementById("b").onclick = async () => {
+    const n = document.getElementById("n"); n.className = "msg";
+    try { await buy(user, COURSE); n.textContent = "Payment received. Unlocking…";
+      for (let i = 0; i < 20; i++) { const r = await myCourses(user); if ((r.enrolments || []).some(x => x.course === COURSE && x.active)) return openCourse(user); await new Promise(r => setTimeout(r, 1500)); }
+      n.textContent = "Payment is being confirmed. Reload this page in a minute.";
+    } catch (e) { n.className = "msg err"; n.textContent = e.message === "closed" ? "Payment window closed." : "Payment could not start. Please try again."; }
+  };
+}
+
+(async () => {
+  if (isSignInWithEmailLink(auth, location.href)) {
+    let e = localStorage.getItem("qa_email") || prompt("Confirm your email to finish signing in");
+    try { await signInWithEmailLink(auth, e, location.href); history.replaceState(null, "", location.pathname); } catch (x) {}
+  }
+  onAuthStateChanged(auth, async u => {
+    if (!u) return signInCard();
+    try { const r = await myCourses(u); const ok = (r.enrolments || []).some(x => x.course === COURSE && x.active); ok ? openCourse(u) : payCard(u); }
+    catch (e) { show(`<h2>Could not connect</h2><p class="msg err">Check your internet and reload.</p>`); }
+  });
+})();
+</script>
+</body>
+</html>
