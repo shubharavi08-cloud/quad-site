@@ -1,0 +1,2946 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Lesson 6: Quadratic Equations · NIOS Maths 211 · QUAD Academy</title>
+<meta name="theme-color" content="#0f3b40">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;700;800;900&family=Gochi+Hand&display=swap" rel="stylesheet">
+<style>
+:root{--wall:#f7f2e7;--ink:#0f3b40;--ink2:#4d6466;--yellow:#ffd21f;--teal:#139fb3;--coral:#ff6b4f;--green:#2f9b5c;--board:#14231d;--line:#e3d9c4}
+*{box-sizing:border-box}
+body{margin:0;background:var(--wall);color:var(--ink);font:18px/1.6 Rubik,system-ui,sans-serif}
+.top{display:flex;align-items:center;gap:10px;padding:8px 14px;background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:6}
+.top img{height:36px;border-radius:8px}.top a{text-decoration:none;color:var(--ink);font-weight:700;font-size:16px}
+.top .sp{flex:1}.prog{font-size:14px;font-weight:700;color:var(--green)}
+.hero{background:radial-gradient(120% 90% at 85% 0%,#1f4a3c,var(--board) 65%);color:#f4efe2;padding:22px 16px 20px}
+.hero .k{font-family:"Gochi Hand",cursive;color:var(--yellow);font-size:21px}
+.hero h1{margin:2px 0 6px;font:900 clamp(26px,5.5vw,40px)/1.1 Rubik}
+.hero .m{font-size:16px;opacity:.85}
+.tabs{display:flex;gap:6px;overflow-x:auto;padding:10px 12px;background:#fff;border-bottom:1px solid var(--line);position:sticky;top:53px;z-index:5;scrollbar-width:none}
+.tab{flex:none;border:1.5px solid var(--line);background:#fff;border-radius:99px;padding:7px 14px;font:700 16px Rubik;color:var(--ink);cursor:pointer}
+.tab.on{background:var(--yellow);border-color:#e0b800}
+main{max-width:860px;margin:0 auto;padding:14px 14px 90px}
+.pane{display:none}.pane.on{display:block}
+h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;border-left:6px solid var(--teal);border-radius:8px}
+.pane p{margin:10px 0}
+.pane table{width:100%;border-collapse:collapse;margin:12px 0;background:#fff;border-radius:12px;overflow:hidden;display:block;overflow-x:auto;font-size:17px}
+.pane td,.pane th{border:1px solid var(--line);padding:8px 10px;vertical-align:top}
+.pane th,.pane thead td{background:#eaf6f8;font-weight:700}
+.pane table:has(td:only-child) td{background:#fffbe6;border-color:#f0d97a}
+.pane img{max-width:100%;height:auto}
+.pane strong{color:#0a2e33}
+.qcard{background:#fff;border:1px solid var(--line);border-radius:16px;padding:14px;margin:12px 0;box-shadow:0 4px 12px #0f3b400f}
+.qcard .qn{font-size:14px;font-weight:700;color:var(--teal)}
+.qcard .qt{font-size:19px;font-weight:600;margin:4px 0 10px}
+.opt{display:block;width:100%;text-align:left;border:1.5px solid var(--line);background:#fff;border-radius:12px;padding:10px 12px;margin:6px 0;font:500 18px Rubik;color:var(--ink);cursor:pointer}
+.opt b{display:inline-block;width:28px;color:var(--teal)}
+.opt.right{background:#e6f6ec;border-color:var(--green)}.opt.wrong{background:#ffecea;border-color:var(--coral)}
+.why{display:none;font-size:16px;background:#f3f8f6;border-radius:10px;padding:8px 12px;margin-top:8px}
+.score{position:sticky;bottom:10px;background:var(--ink);color:#fff;border-radius:14px;padding:10px 16px;font-weight:700;font-size:18px;display:flex;gap:10px;align-items:center;justify-content:space-between}
+.btn{border:0;border-radius:10px;padding:8px 14px;font:700 16px Rubik;cursor:pointer;background:var(--yellow);color:#2a1d05}
+.done{margin:26px 0;text-align:center}
+</style>
+</head>
+<body>
+<header class="top">
+  <img src="../../../quad_logo.jpg" alt="QUAD"><a href="./">← Maths 211</a>
+  <div class="sp"></div><span class="prog" id="prog"></span>
+</header>
+<section class="hero">
+  <div class="k">NIOS Maths 211 · Lesson 6</div>
+  <h1>Quadratic Equations</h1>
+  <div class="m">Module 1 · Algebra</div>
+</section>
+<nav class="tabs"><button class="tab on" data-t="0">🌟 Start here</button><button class="tab" data-t="1">📘 Learn</button><button class="tab" data-t="2">✍️ Examples</button><button class="tab" data-t="3">📗 Textbook answers</button><button class="tab" data-t="4">🏋️ Practice</button><button class="tab" data-t="5">🎯 Quiz</button><button class="tab" data-t="6">⚡ Revise</button><button class="tab" data-t="7">📝 Tests</button></nav>
+<main>
+<section class="pane on" id="p0"><h2 class="sec">Before you begin</h2><p>NIOS Secondary Course</p>
+<p><strong>MATHEMATICS (211)</strong></p>
+<p><strong>Study Guide &amp; Practice Workbook</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>LESSON 6</strong></p>
+<p><strong>QUADRATIC EQUATIONS</strong></p>
+<p>Module I · Algebra</p>
+<p>★ EXAM Lesson — Quadratic Formula Must Be Memorised Word-for-Word</p></td>
+</tr>
+</tbody>
+</table>
+<p><strong>OurSchoolHouse Study Guide | ourschoolhouse.online</strong></p>
+<p>Complete Lesson · All Intext Solutions · Terminal Exercise Solutions · Practice Papers · Unit Tests</p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>🌟 BEFORE YOU BEGIN — A Gentle Guide for Homeschool Learners</strong></p>
+<p>Lesson 6: Quadratic Equations | Read this page FIRST, before anything else!</p>
+<p>Quadratic equations appear wherever something is SQUARED: area, projectile motion, profit maximisation, optics. The word 'quadratic' comes from 'quadratus' (Latin for square). Every quadratic has at most two solutions, and the discriminant tells you how many before you even solve it. Mastering this lesson is essential for NIOS exams — at least one question on quadratics appears every year.</p></td>
+</tr>
+</tbody>
+</table>
+<p><strong>PART A · What Every Symbol and Notation in This Lesson Means</strong></p>
+<p>Mathematics has its own language of symbols. Once you know what they mean, the subject stops looking foreign. Every symbol used in this lesson is explained below in plain language:</p>
+<table>
+<colgroup>
+<col style="width: 19%" />
+<col style="width: 44%" />
+<col style="width: 35%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th><strong>Symbol / Notation</strong></th>
+<th><strong>What It Means — In Plain English</strong></th>
+<th><strong>How to Say It Aloud (Example)</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>ax²+bx+c=0</strong></td>
+<td>Standard form of a quadratic equation — degree 2</td>
+<td>2x²+5x−3=0 | a=2, b=5, c=−3</td>
+</tr>
+<tr class="even">
+<td><strong>a, b, c</strong></td>
+<td>Coefficients of the quadratic: a≠0 (must not be zero)</td>
+<td>a=leading coeff; b=middle; c=constant term</td>
+</tr>
+<tr class="odd">
+<td><strong>Roots</strong></td>
+<td>The VALUES of x that make the equation TRUE</td>
+<td>If x=2 satisfies x²−5x+6=0: 4−10+6=0 ✔ So x=2 is a root</td>
+</tr>
+<tr class="even">
+<td><strong>α, β</strong></td>
+<td>Greek letters used to name the two roots</td>
+<td>Read: 'alpha' and 'beta' | α+β=−b/a, αβ=c/a</td>
+</tr>
+<tr class="odd">
+<td><strong>Discriminant</strong></td>
+<td>D = b²−4ac — determines the NATURE of roots</td>
+<td>D&gt;0: two real roots | D=0: one real root | D&lt;0: no real roots</td>
+</tr>
+<tr class="even">
+<td><strong>Factorisation</strong></td>
+<td>Split ax²+bx+c into two linear factors and equate each to zero</td>
+<td>x²−5x+6=(x−2)(x−3)=0 ⇒ x=2 or x=3</td>
+</tr>
+<tr class="odd">
+<td><strong>Completing the square</strong></td>
+<td>Make one side a perfect square by adding and subtracting (b/2a)²</td>
+<td>x²+6x+9=(x+3)² — used to derive the quadratic formula</td>
+</tr>
+<tr class="even">
+<td><strong>Quadratic formula</strong></td>
+<td>Direct formula for any quadratic: x=(−b±√(b²−4ac))/(2a)</td>
+<td>Valid for ALL quadratics; use when factorisation is not obvious</td>
+</tr>
+<tr class="odd">
+<td><strong>Nature of roots</strong></td>
+<td>Whether roots are real/equal/unequal; rational/irrational</td>
+<td>Determined by the discriminant D=b²−4ac</td>
+</tr>
+<tr class="even">
+<td><strong>Sum of roots</strong></td>
+<td>α+β = −b/a</td>
+<td>For x²−5x+6=0: sum=5, product=6</td>
+</tr>
+<tr class="odd">
+<td><strong>Product of roots</strong></td>
+<td>αβ = c/a</td>
+<td>Both from Vieta's Formulas</td>
+</tr>
+<tr class="even">
+<td><strong>Parabola</strong></td>
+<td>Graph of y=ax²+bx+c — a U-shape (or inverted U)</td>
+<td>Roots are where the parabola CROSSES the x-axis</td>
+</tr>
+</tbody>
+</table>
+<p><strong>PART B · What You Should Already Know — Checklist</strong></p>
+<p>Tick what you are comfortable with. Unticked boxes are just your learning plan — not a reason to stop!</p>
+<p>☐ I can expand brackets: (x−2)(x−3)=x²−5x+6</p>
+<p>☐ I can factorise quadratics: x²+5x+6=(x+2)(x+3)</p>
+<p>☐ I know the identity (a+b)²=a²+2ab+b² (Lesson 4)</p>
+<p>☐ I can solve linear equations (Lesson 5)</p>
+<p>☐ I know what a square root is: √25=5</p>
+<p>☐ I am comfortable with fractions and negative numbers</p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>If Several Boxes are Unticked...</strong></td>
+</tr>
+<tr class="even">
+<td>That is completely fine! Go back and read the relevant earlier lesson when you feel stuck. You do NOT need to master everything before beginning this lesson. Every expert started exactly where you are now.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>PART C · How to Read These Mathematical Expressions Aloud</strong></p>
+<p>Read every expression OUT LOUD as you study. Your brain understands spoken language faster than symbols. Here is how to say each key expression in this lesson:</p>
+<table>
+<colgroup>
+<col style="width: 34%" />
+<col style="width: 65%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>x²−5x+6=0</strong></td>
+<td>Say: x squared minus five x plus six equals zero</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 34%" />
+<col style="width: 65%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>ax²+bx+c=0</strong></td>
+<td>Say: a x squared plus b x plus c equals zero (standard form)</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 34%" />
+<col style="width: 65%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>D=b²−4ac</strong></td>
+<td>Say: D equals b squared minus four a c (the discriminant)</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 34%" />
+<col style="width: 65%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>x=−b±√(b²−4ac) / 2a</strong></td>
+<td>Say: x equals negative b, plus or minus root of (b squared minus 4ac), all over 2a</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 34%" />
+<col style="width: 65%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>α+β=−b/a</strong></td>
+<td>Say: alpha plus beta equals negative b over a</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 34%" />
+<col style="width: 65%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>αβ=c/a</strong></td>
+<td>Say: alpha times beta equals c over a</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 34%" />
+<col style="width: 65%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>x=(−b+√D)/2a and x=(−b−√D)/2a</strong></td>
+<td>Say: Two roots using the formula with + and − signs</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>PART D · How to Use This OurSchoolHouse Study Guide</strong></td>
+</tr>
+<tr class="even">
+<td><p>Step ① Read this 'Before You Begin' page completely first, every single lesson.</p>
+<p>Step ② Read Section 1 (Overview) — understand the big picture before diving into details.</p>
+<p>Step ③ Study Section 2 (Key Concepts) — say every formula aloud. Write it out by hand.</p>
+<p>Step ④ Work through Section 3 (Concept Explanation) with pen and paper beside you.</p>
+<p>Step ⑤ Do Section 4 (Worked Examples): cover the solution, try yourself, then check.</p>
+<p>Step ⑥ Complete Section 7 Practice Exercises — Part A only at first, then B, then C.</p>
+<p>Step ⑦ Attempt Section 13 (Unit Test) under timed conditions after finishing everything else.</p>
+<p>GOLDEN RULE: Never just read. Always write. Your hand is how your brain truly learns.</p></td>
+</tr>
+</tbody>
+</table>
+</section><section class="pane" id="p1"><h2 class="sec">Lesson Overview</h2>
+<p><strong>1.1 Introduction</strong></p>
+<p>A quadratic equation is a polynomial equation of degree 2 in one variable, written in standard form as ax² + bx + c = 0, where a, b, c are real numbers and a ≠ 0. The solutions (roots) of a quadratic can be found by three methods: factorisation, completing the square, or the quadratic formula.</p>
+<p>The quadratic formula, derived by completing the square, works for ALL quadratic equations and is the most important formula in this lesson. The discriminant D = b² − 4ac instantly reveals the nature of roots without solving.</p>
+<p><strong>1.2 Real-Life Applications</strong></p>
+<ul>
+<li><p>Projectile motion: height h = ut − ½gt² is a quadratic in t. 'When does it hit the ground?' → solve h=0</p></li>
+<li><p>Area: 'A rectangle has perimeter 50m and area 150m². Find dimensions.' → quadratic</p></li>
+<li><p>Profit: Revenue = price × quantity; optimising profit gives a quadratic</p></li>
+<li><p>Optics: Lens formula and focal length calculations use quadratics</p></li>
+<li><p>Speed: 'A train increases speed by 5km/h and covers 60km in 1hr less.' → quadratic</p></li>
+</ul>
+<p><strong>1.3 Learning Objectives</strong></p>
+<ol type="1">
+<li><p>Identify and write quadratic equations in standard form</p></li>
+<li><p>Solve by factorisation (splitting the middle term)</p></li>
+<li><p>Solve by completing the square</p></li>
+<li><p>Derive and apply the quadratic formula</p></li>
+<li><p>Compute the discriminant and determine nature of roots</p></li>
+<li><p>Apply Vieta's formulas for sum and product of roots</p></li>
+<li><p>Form a quadratic given its roots</p></li>
+<li><p>Solve word problems leading to quadratic equations</p></li>
+</ol>
+<h2 class="sec">Key Concepts Summary</h2>
+<p><strong>2.1 The Quadratic Formula</strong></p>
+<p><span class="math inline">$\frac{\sqrt{}}{}$</span></p>
+<p>This formula gives BOTH roots: one using + and one using −.</p>
+<p><strong>2.2 Discriminant and Nature of Roots</strong></p>
+<table>
+<colgroup>
+<col style="width: 24%" />
+<col style="width: 33%" />
+<col style="width: 41%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th><strong>Value of D = b²−4ac</strong></th>
+<th><strong>Nature of Roots</strong></th>
+<th><strong>Geometric Meaning</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>D &gt; 0</td>
+<td>Two distinct real roots (may be rational or irrational)</td>
+<td>Parabola crosses x-axis at TWO points</td>
+</tr>
+<tr class="even">
+<td>D = 0</td>
+<td>Two equal real roots (one repeated root)</td>
+<td>Parabola TOUCHES x-axis at ONE point (vertex on x-axis)</td>
+</tr>
+<tr class="odd">
+<td>D &lt; 0</td>
+<td>No real roots (roots are complex/imaginary)</td>
+<td>Parabola does NOT touch or cross the x-axis</td>
+</tr>
+<tr class="even">
+<td>D &gt; 0 and D is a perfect square</td>
+<td>Two distinct RATIONAL roots</td>
+<td>Factors can be found by inspection</td>
+</tr>
+</tbody>
+</table>
+<p><strong>2.3 Vieta's Formulas</strong></p>
+<table>
+<colgroup>
+<col style="width: 23%" />
+<col style="width: 29%" />
+<col style="width: 46%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th><strong>Relation</strong></th>
+<th><strong>Formula</strong></th>
+<th><strong>Example: x²−5x+6=0 (roots 2,3)</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Sum of roots</td>
+<td>α + β = −b/a</td>
+<td>2+3=5=−(−5)/1 ✔</td>
+</tr>
+<tr class="even">
+<td>Product of roots</td>
+<td>αβ = c/a</td>
+<td>2×3=6=6/1 ✔</td>
+</tr>
+<tr class="odd">
+<td>Sum of squares</td>
+<td>α²+β² = (α+β)²−2αβ</td>
+<td>=25−12=13 ✔</td>
+</tr>
+<tr class="even">
+<td>Difference of roots</td>
+<td>|α−β| = √D/|a| = √[(b²−4ac)]/|a|</td>
+<td>√[(25−24)]/1=1 ✔</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>📐 FORMULA BOX</strong></td>
+</tr>
+<tr class="even">
+<td><p>STANDARD FORM: ax² + bx + c = 0 where a ≠ 0</p>
+<p>QUADRATIC FORMULA: x = (−b ± √(b²−4ac)) / (2a)</p>
+<p>DISCRIMINANT: D = b² − 4ac</p>
+<p>D &gt; 0 ⇒ Two distinct real roots</p>
+<p>D = 0 ⇒ Two equal (repeated) real roots [x = −b/(2a)]</p>
+<p>D &lt; 0 ⇒ No real roots</p>
+<p>VIETA'S FORMULAS (for ax²+bx+c=0 with roots α, β):</p>
+<p>Sum: α + β = −b/a</p>
+<p>Product: αβ = c/a</p>
+<p>FORMING EQUATION FROM ROOTS:</p>
+<p>x² − (sum of roots)x + (product of roots) = 0</p>
+<p>x² − (α+β)x + αβ = 0</p>
+<p>COMPLETING THE SQUARE: ax²+bx+c=0</p>
+<p>Step 1: Divide by a: x² + (b/a)x + c/a = 0</p>
+<p>Step 2: Move constant: x² + (b/a)x = −c/a</p>
+<p>Step 3: Add (b/2a)² to both sides</p>
+<p>Step 4: LHS = (x + b/2a)² = (b²−4ac)/(4a²)</p>
+<p>Step 5: Take square root both sides and solve for x</p></td>
+</tr>
+</tbody>
+</table>
+<h2 class="sec">Concept Explanation (Step-By-Step)</h2>
+<p><strong>3.1 Recognising a Quadratic Equation</strong></p>
+<p>An equation is quadratic if:</p>
+<ul>
+<li><p>The variable has degree 2 (highest power is 2)</p></li>
+<li><p>It can be written as ax² + bx + c = 0 with a ≠ 0</p></li>
+<li><p>It has at most TWO roots</p></li>
+</ul>
+<table>
+<colgroup>
+<col style="width: 29%" />
+<col style="width: 16%" />
+<col style="width: 54%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th><strong>Expression</strong></th>
+<th><strong>Quadratic?</strong></th>
+<th><strong>Reason</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>x² − 5x + 6 = 0</td>
+<td>YES</td>
+<td>Degree 2, a=1≠0</td>
+</tr>
+<tr class="even">
+<td>3x² = 7</td>
+<td>YES</td>
+<td>Rewrite as 3x²−7=0</td>
+</tr>
+<tr class="odd">
+<td>(x+2)(x−3) = 0</td>
+<td>YES</td>
+<td>Expands to x²−x−6=0</td>
+</tr>
+<tr class="even">
+<td>x + 5 = 0</td>
+<td>NO</td>
+<td>Degree 1 (linear)</td>
+</tr>
+<tr class="odd">
+<td>x³ + x² = 0</td>
+<td>NO</td>
+<td>Degree 3 (cubic)</td>
+</tr>
+<tr class="even">
+<td>1/x + x = 3</td>
+<td>NO†</td>
+<td>Simplifies to x²−3x+1=0 if multiplied by x † then quadratic</td>
+</tr>
+</tbody>
+</table>
+<p><strong>3.2 Method 1: Factorisation</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>STEP-BY-STEP: Factorisation Method</strong></td>
+</tr>
+<tr class="even">
+<td><p>Step 1: Write equation in standard form ax²+bx+c=0.</p>
+<p>Step 2: Find two numbers p and q such that p+q=b and p×q=ac.</p>
+<p>Step 3: Split the middle term: ax²+px+qx+c.</p>
+<p>Step 4: Group and factorise.</p>
+<p>Step 5: Set each factor equal to zero and solve.</p>
+<p>Step 6: VERIFY by substituting both roots back.</p></td>
+</tr>
+</tbody>
+</table>
+<p>Example: Solve 6x² − 7x − 3 = 0</p>
+<blockquote>
+<p>a=6, b=−7, c=−3. Product ac=6×(−3)=−18.</p>
+<p>Find p,q: p+q=−7 and p×q=−18. Try: 2+(−9)=−7 ✔ and 2×(−9)=−18 ✔</p>
+<p>Split: 6x² + 2x − 9x − 3</p>
+<p>Group: 2x(3x+1) − 3(3x+1) = (2x−3)(3x+1)</p>
+<p>Set each to zero: 2x−3=0 ⇒ x=3/2; 3x+1=0 ⇒ x=−1/3</p>
+<p>Verify: 6(9/4)−7(3/2)−3 = 27/2−21/2−3 = 3−3=0 ✔</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓ Answer: x = 3/2 or x = −1/3</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>3.3 Method 2: Completing the Square</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>STEP-BY-STEP: Completing the Square</strong></td>
+</tr>
+<tr class="even">
+<td><p>Step 1: Ensure coefficient of x² is 1 (divide by a if needed).</p>
+<p>Step 2: Move the constant term to the right side.</p>
+<p>Step 3: Add the square of half the x-coefficient to BOTH sides.</p>
+<p>[Add (b/2)^² to both sides]</p>
+<p>Step 4: Left side is now a perfect square: (x + b/2)²</p>
+<p>Step 5: Take square root of both sides (remember ±).</p>
+<p>Step 6: Solve for x.</p></td>
+</tr>
+</tbody>
+</table>
+<p>Example: Solve x² − 4x − 12 = 0 by completing the square.</p>
+<blockquote>
+<p>Step 1: Coefficient of x² is already 1.</p>
+<p>Step 2: Move constant: x² − 4x = 12</p>
+<p>Step 3: Half of −4 is −2; (−2)²=4. Add 4 to both sides:</p>
+<p>x² − 4x + 4 = 12 + 4 = 16</p>
+<p>Step 4: LHS = (x−2)² = 16</p>
+<p>Step 5: Take square root: x−2 = ±4</p>
+<p>Step 6: x = 2+4 = 6 or x = 2−4 = −2</p>
+<p>Verify: 36−24−12=0 ✔; 4+8−12=0 ✔</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓ Answer: x = 6 or x = −2</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>3.4 Method 3: Quadratic Formula (Most Important)</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>THE QUADRATIC FORMULA</strong></td>
+</tr>
+<tr class="even">
+<td><p>For ax²+bx+c=0: x = (−b ± √(b²−4ac)) / (2a)</p>
+<p>MEMORISE THIS EXACTLY — say it aloud 10 times:</p>
+<p>'x equals MINUS b, PLUS OR MINUS, SQUARE ROOT OF b-squared MINUS 4ac, ALL OVER 2a'</p>
+<p>STEP-BY-STEP APPLICATION:</p>
+<p>Step 1: Write equation in standard form. Identify a, b, c.</p>
+<p>Step 2: Calculate D = b²−4ac (the discriminant).</p>
+<p>Step 3: If D&lt;0, write 'no real roots'. If D≥0, continue.</p>
+<p>Step 4: Substitute into formula: x = (−b ± √D) / (2a)</p>
+<p>Step 5: Simplify both roots (+ and − separately).</p>
+<p>Step 6: VERIFY both values in the original equation.</p></td>
+</tr>
+</tbody>
+</table>
+<p>Example: Solve 3x² − 5x − 2 = 0 using the quadratic formula.</p>
+<blockquote>
+<p>Step 1: a=3, b=−5, c=−2</p>
+<p>Step 2: D = b²−4ac = (−5)²−4(3)(−2) = 25+24 = 49</p>
+<p>Step 3: D=49&gt;0 ⇒ two distinct real roots</p>
+<p>Step 4: x = (5 ± √49) / (2×3) = (5 ± 7) / 6</p>
+<p>Step 5: x = (5+7)/6 = 12/6 = 2 or x = (5−7)/6 = −2/6 = −1/3</p>
+<p>Verify: 3(4)−5(2)−2=12−10−2=0 ✔; 3(1/9)−5(−1/3)−2=1/3+5/3−2=0 ✔</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓ Answer: x = 2 or x = −1/3</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>3.5 Discriminant and Nature of Roots</strong></p>
+<p><img src="img/l06/ea64ee274d5fb16f984c61a84227c24290c57798.png" style="width:3.4375in;height:3.33333in" /></p>
+<p>The diagram shows how the value of D determines where the parabola y=ax²+bx+c sits relative to the x-axis.</p>
+<p>Example: Without solving, find the nature of roots of 2x² − 3x + 5 = 0.</p>
+<blockquote>
+<p>D = (−3)² − 4(2)(5) = 9 − 40 = −31</p>
+<p>D &lt; 0 ⇒ NO REAL ROOTS. The parabola does not cross the x-axis.</p>
+</blockquote>
+<p><strong>3.6 Vieta's Formulas — Sum and Product of Roots</strong></p>
+<p>If α and β are the roots of ax²+bx+c=0, then by expanding a(x−α)(x−β)=0:</p>
+<p><span class="math inline">$\frac{}{}\frac{}{}$</span></p>
+<p><strong>3.7 Forming a Quadratic Given Its Roots</strong></p>
+<p>If the roots are α and β, the quadratic is:</p>
+<p><span class="math inline"></span></p>
+<p>Example: Form the equation with roots 3 and −5.</p>
+<blockquote>
+<p>Sum = 3+(−5) = −2; Product = 3×(−5) = −15</p>
+<p>Equation: x² − (−2)x + (−15) = 0 ⇒ x² + 2x − 15 = 0</p>
+<p>Verify: (x+5)(x−3)=x²+2x−15 ✔; roots are −5 and 3 ✔</p>
+</blockquote>
+</section><section class="pane" id="p2"><h2 class="sec">Worked Examples (12 Fully Solved)</h2>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Study Strategy</strong></td>
+</tr>
+<tr class="even">
+<td>Attempt every example yourself first. Show all intermediate steps. VERIFY both roots.</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Basic 1</strong></td>
+</tr>
+<tr class="even">
+<td><p><strong>Problem: Solve by factorisation: x² − 5x − 14 = 0</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>Find p, q: p+q=−5 and p×q=−14.</p>
+<p>Try: 2+(−7)=−5 ✔ and 2×(−7)=−14 ✔</p>
+<p>x² + 2x − 7x − 14 = x(x+2) − 7(x+2) = (x−7)(x+2)</p>
+<p>(x−7)(x+2) = 0</p>
+<p>x = 7 or x = −2</p>
+<p>Verify: 49−35−14=0 ✔; 4+10−14=0 ✔</p>
+</blockquote></td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Basic 2</strong></td>
+</tr>
+<tr class="even">
+<td><p><strong>Problem: Solve by factorisation: 2x² + 7x + 3 = 0</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>a=2, b=7, c=3. Product ac=6.</p>
+<p>Find p,q: p+q=7 and p×q=6. Try: 1+6=7 ✔ and 1×6=6 ✔</p>
+<p>2x² + x + 6x + 3 = x(2x+1) + 3(2x+1) = (x+3)(2x+1)</p>
+<p>x = −3 or x = −1/2</p>
+<p>Verify: 2(9)+7(−3)+3=18−21+3=0 ✔; 2(1/4)+7(−1/2)+3=1/2−7/2+3=0 ✔</p>
+</blockquote></td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Standard 3</strong></td>
+</tr>
+<tr class="even">
+<td><p><strong>Problem: Solve by completing the square: 2x² − 4x − 6 = 0</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>Step 1: Divide by 2: x² − 2x − 3 = 0</p>
+<p>Step 2: Move constant: x² − 2x = 3</p>
+<p>Step 3: Half of −2 is −1; (−1)²=1. Add 1 to both sides:</p>
+<p>x² − 2x + 1 = 3 + 1 = 4</p>
+<p>Step 4: (x−1)² = 4</p>
+<p>Step 5: x−1 = ±2</p>
+<p>Step 6: x = 1+2 = 3 or x = 1−2 = −1</p>
+<p>Verify: 2(9)−4(3)−6=18−12−6=0 ✔; 2(1)−4(−1)−6=2+4−6=0 ✔</p>
+</blockquote></td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Standard 4</strong></td>
+</tr>
+<tr class="even">
+<td><p><strong>Problem: Solve by completing the square: 3x² + 10x + 3 = 0</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>Step 1: Divide by 3: x² + (10/3)x + 1 = 0</p>
+<p>Step 2: x² + (10/3)x = −1</p>
+<p>Step 3: Half of 10/3 is 5/3; (5/3)² = 25/9. Add 25/9:</p>
+<p>x² + (10/3)x + 25/9 = −1 + 25/9 = −9/9 + 25/9 = 16/9</p>
+<p>Step 4: (x + 5/3)² = 16/9</p>
+<p>Step 5: x + 5/3 = ±4/3</p>
+<p>Step 6: x = −5/3 + 4/3 = −1/3 or x = −5/3 − 4/3 = −9/3 = −3</p>
+<p>Verify: 3(1/9)+10(−1/3)+3=1/3−10/3+3=0 ✔; 3(9)+10(−3)+3=27−30+3=0 ✔</p>
+</blockquote></td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Standard 5</strong></td>
+</tr>
+<tr class="even">
+<td><p><strong>Problem: Solve using the quadratic formula: 2x² − 7x + 3 = 0</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>a=2, b=−7, c=3</p>
+<p>D = b²−4ac = 49−24 = 25</p>
+<p>D = 25 &gt; 0 ⇒ two distinct real roots</p>
+<p>x = (7 ± √25) / (2×2) = (7 ± 5) / 4</p>
+<p>x₁ = (7+5)/4 = 12/4 = 3</p>
+<p>x₂ = (7−5)/4 = 2/4 = 1/2</p>
+<p>Verify: 2(9)−7(3)+3=18−21+3=0 ✔; 2(1/4)−7(1/2)+3=1/2−7/2+3=0 ✔</p>
+</blockquote></td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Standard 6</strong></td>
+</tr>
+<tr class="even">
+<td><p><strong>Problem: Find the nature of roots WITHOUT solving: (i) 4x²−4x+1=0 (ii) x²+x+2=0 (iii) 2x²−5x−3=0</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>(i) 4x²−4x+1=0: a=4,b=−4,c=1</p>
+<p>D=16−16=0 ⇒ Equal real roots (x=−1×(−4)/(2×4)=4/8=1/2). Both roots = 1/2</p>
+<p>(ii) x²+x+2=0: a=1,b=1,c=2</p>
+<p>D=1−8=−7&lt;0 ⇒ NO real roots</p>
+<p>(iii) 2x²−5x−3=0: a=2,b=−5,c=−3</p>
+<p>D=25+24=49&gt;0 and 49=7² (perfect square) ⇒ Two distinct RATIONAL roots</p>
+</blockquote></td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Standard 7</strong></td>
+</tr>
+<tr class="even">
+<td><p><strong>Problem: The roots of x² − px + q = 0 are 4 and 5. Find p and q.</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>Using Vieta's formulas:</p>
+<p>Sum of roots: 4 + 5 = 9 = p/1 ⇒ p = 9</p>
+<p>Product of roots: 4 × 5 = 20 = q/1 ⇒ q = 20</p>
+<p>Check: x²−9x+20=0; Discriminant=81−80=1&gt;0; roots=(9±1)/2=5 and 4 ✔</p>
+<p>✔ p = 9, q = 20</p>
+</blockquote></td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Exam-Level 8</strong></td>
+</tr>
+<tr class="even">
+<td><p><strong>Problem: If α and β are roots of 3x²−5x+2=0, find: (i)α+β (ii)αβ (iii)α²+β² (iv)1/α+1/β</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>From Vieta's: α+β=5/3 and αβ=2/3</p>
+<p>(i) α+β = 5/3 ✔</p>
+<p>(ii) αβ = 2/3 ✔</p>
+<p>(iii) α²+β² = (α+β)² − 2αβ = 25/9 − 4/3 = 25/9 − 12/9 = 13/9 ✔</p>
+<p>(iv) 1/α + 1/β = (α+β)/(αβ) = (5/3)/(2/3) = 5/2 ✔</p>
+</blockquote></td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Standard 9</strong></td>
+</tr>
+<tr class="even">
+<td><p><strong>Problem: Form a quadratic equation with roots (2+√3) and (2−√3).</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>Sum of roots = (2+√3) + (2−√3) = 4</p>
+<p>Product of roots = (2+√3)(2−√3) = 4 − 3 = 1 [difference of squares]</p>
+<p>Equation: x² − (sum)x + (product) = 0</p>
+<p>x² − 4x + 1 = 0</p>
+<p>Verify: D = 16−4=12&gt;0; roots=(4±2√3)/2=2±√3 ✔</p>
+</blockquote></td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Exam-Level 10</strong></td>
+</tr>
+<tr class="even">
+<td><p><strong>Problem: WORD PROBLEM: The product of two consecutive positive integers is 306. Find them.</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>Step 1: Let the integers be n and n+1.</p>
+<p>Step 2: Form equation: n(n+1) = 306</p>
+<p>n² + n − 306 = 0</p>
+<p>Step 3: Find D: 1+4(306) = 1+1224 = 1225 = 35²</p>
+<p>Step 4: n = (−1 ± 35)/2</p>
+<p>n = 34/2 = 17 or n = −36/2 = −18 (rejected, not positive)</p>
+<p>Step 5: n = 17, n+1 = 18</p>
+<p>Verify: 17×18 = 306 ✔</p>
+<p>✔ The consecutive integers are 17 and 18.</p>
+</blockquote></td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Exam-Level 11</strong></td>
+</tr>
+<tr class="even">
+<td><p><strong>Problem: WORD PROBLEM: A train travels 360 km at a uniform speed. If the speed were 5 km/h more, it would take 1 hour less. Find the speed.</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>Step 1: Let speed = x km/h. Time at speed x = 360/x hours.</p>
+<p>Step 2: At speed (x+5): time = 360/(x+5)</p>
+<p>Step 3: Time difference = 1 hour:</p>
+<p>360/x − 360/(x+5) = 1</p>
+<p>Step 4: Multiply through by x(x+5):</p>
+<p>360(x+5) − 360x = x(x+5)</p>
+<p>1800 = x² + 5x</p>
+<p>x² + 5x − 1800 = 0</p>
+<p>Step 5: D = 25 + 7200 = 7225 = 85²</p>
+<p>x = (−5 ± 85)/2</p>
+<p>x = 80/2 = 40 or x = −90/2 (rejected, speed must be positive)</p>
+<p>Verify: 360/40=9hrs; 360/45=8hrs; difference=1hr ✔</p>
+<p>✔ Speed = 40 km/h</p>
+</blockquote></td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Exam-Level 12</strong></td>
+</tr>
+<tr class="even">
+<td><p><strong>Problem: For what value of k does kx² − 6x + 1 = 0 have equal roots?</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>Condition for equal roots: D = 0</p>
+<p>D = b² − 4ac = 36 − 4(k)(1) = 36 − 4k</p>
+<p>Set D = 0: 36 − 4k = 0 ⇒ 4k = 36 ⇒ k = 9</p>
+<p>Verify with k=9: 9x²−6x+1=0</p>
+<p>D=36−36=0 ✔</p>
+<p>Equal roots: x = 6/(2×9) = 6/18 = 1/3</p>
+<p>Check: 9(1/9)−6(1/3)+1=1−2+1=0 ✔</p>
+<p>✔ k = 9; equal roots both = 1/3</p>
+</blockquote></td>
+</tr>
+</tbody>
+</table>
+</section><section class="pane" id="p3"><h2 class="sec">Intext Exercises — Nios Textbook Solutions</h2>
+<p><strong>Check Your Progress 6.1 — Solving by Factorisation</strong></p>
+<p><strong>Q1. Solve by factorisation:</strong></p>
+<p>(a) x²+7x+12=0 (b) x²−10x+21=0 (c) 2x²+x∕3=0 (d) x²=3(2x+9)</p>
+<p><strong>(a) x²+7x+12=0</strong></p>
+<blockquote>
+<p>p+q=7, pq=12: p=3, q=4</p>
+<p>(x+3)(x+4)=0 ⇒ x=−3 or x=−4</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓ Answer: x = −3 or −4</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>(b) x²−10x+21=0</strong></p>
+<blockquote>
+<p>p+q=−10, pq=21: p=−3, q=−7</p>
+<p>(x−3)(x−7)=0 ⇒ x=3 or x=7</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓ Answer: x = 3 or 7</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>(c) 2x²+x−53=0</strong></p>
+<blockquote>
+<p>ac=−6; p+q=1, pq=−6: p=3, q=−2</p>
+<p>2x²+3x−2x−3=x(2x+3)−1(2x+3)=(x−1)(2x+3)</p>
+<p>x=1 or x=−3/2</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓ Answer: x = 1 or −3/2</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>(d) x²=3(2x+9) ⇒ x²−6x−27=0</strong></p>
+<blockquote>
+<p>p+q=−6, pq=−27: p=3, q=−9</p>
+<p>(x+3)(x−9)=0 ⇒ x=−3 or x=9</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓ Answer: x = −3 or 9</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Check Your Progress 6.2 — Completing the Square</strong></p>
+<p><strong>Q1. Solve by completing the square: (a) x²−4x−5=0 (b) 2x²+5x+2=0</strong></p>
+<p><strong>(a) x²−4x−5=0</strong></p>
+<blockquote>
+<p>x²−4x=5; add 4: (x−2)²=9; x−2=±3; x=5 or x=−1</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓ Answer: x = 5 or −1</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>(b) 2x²+5x+2=0</strong></p>
+<blockquote>
+<p>Divide by 2: x²+(5/2)x+1=0</p>
+<p>x²+(5/2)x=−1; add (5/4)²=25/16: (x+5/4)²=25/16−1=9/16</p>
+<p>x+5/4=±3/4; x=−5/4+3/4=−1/2 or x=−5/4−3/4=−8/4=−2</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓ Answer: x = −1/2 or −2</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Check Your Progress 6.3 — Quadratic Formula</strong></p>
+<p><strong>Q1. Solve using formula: (a) x²−5x+6=0 (b) 3x²+2x−1=0 (c) x²+4x+5=0</strong></p>
+<p><strong>(a) x²−5x+6=0</strong></p>
+<blockquote>
+<p>D=25−24=1; x=(5±1)/2; x=3 or x=2</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓ Answer: x = 3 or 2</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>(b) 3x²+2x−1=0</strong></p>
+<blockquote>
+<p>D=4+12=16; x=(−2±4)/6; x=2/6=1/3 or x=−6/6=−1</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓ Answer: x = 1/3 or −1</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>(c) x²+4x+5=0</strong></p>
+<blockquote>
+<p>D=16−20=−4&lt;0 ⇒ No real roots</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓ Answer: No real roots (D &lt; 0)</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Check Your Progress 6.4 — Discriminant and Roots</strong></p>
+<p><strong>Q1. Without solving, find nature of roots:</strong></p>
+<p>(a) 2x²−4x+3=0 (b) x²−6x+9=0 (c) 3x²+4x−2=0</p>
+<p><strong>Solutions:</strong></p>
+<blockquote>
+<p>(a) D=16−24=−8&lt;0 ⇒ No real roots</p>
+<p>(b) D=36−36=0 ⇒ Equal roots (x=3)</p>
+<p>(c) D=16+24=40&gt;0 ⇒ Two distinct real roots (irrational, since 40 not a perfect square)</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓ Answer: (a) No real (b) Equal (c) Two distinct real</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Check Your Progress 6.5 — Sum and Product of Roots</strong></p>
+<p><strong>Q1. For 5x²−3x+2=0, find (a)α+β (b)αβ (c)α²+β²</strong></p>
+<p><strong>Solutions:</strong></p>
+<blockquote>
+<p>(a) α+β = 3/5</p>
+<p>(b) αβ = 2/5</p>
+<p>(c) α²+β² = (α+β)²−2αβ = 9/25−4/5 = 9/25−20/25 = −11/25</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓ Answer: (a)3/5 (b)2/5 (c)−11/25</strong></td>
+</tr>
+</tbody>
+</table>
+<h2 class="sec">Terminal Exercise — Complete Solutions</h2>
+<p><strong>T.E. Q1. Solve: (x+3)/(x−2) + (x−3)/(x+2) = 4, x≠2,−2</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>Multiply both sides by (x−2)(x+2):</p>
+<p>(x+3)(x+2) + (x−3)(x−2) = 4(x²−4)</p>
+<p>(x²+5x+6) + (x²−5x+6) = 4x²−16</p>
+<p>2x²+12 = 4x²−16</p>
+<p>2x² = 28 ⇒ x²=14 ⇒ x=±√14</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓ Answer: x = √14 or −√14</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>T.E. Q2. For what k does x²+2(k+1)x+k²=0 have equal roots?</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>Equal roots: D=0</p>
+<p>D=4(k+1)²−4k²=0</p>
+<p>4[(k+1)²−k²]=0</p>
+<p>(k+1+k)(k+1−k)=0</p>
+<p>(2k+1)(1)=0 ⇒ k=−1/2</p>
+<p>Verify: x²+2(−1/2+1)x+1/4=x²+x+1/4=(x+1/2)²=0 ✔</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓ Answer: k = −1/2</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>T.E. Q3. If roots of 3x²+7x−6=0 are α and β, find α³+β³ and α´+β´.</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>By Vieta's: α+β=−7/3 and αβ=−6/3=−2</p>
+<p>α²+β²=(α+β)²−2αβ=49/9+4=49/9+36/9=85/9</p>
+<p>α³+β³=(α+β)(α²−αβ+β²)=(−7/3)(85/9+2)=(−7/3)(103/9)=−721/27</p>
+<p>α´+β´=(α²+β²)²−2(αβ)²=(85/9)²−2(4)=7225/81−8=7225/81−648/81=6577/81</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓ Answer: α³+β³=−721/27 | α´+β´=6577/81</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>T.E. Q4. A rectangular garden has perimeter 88m and area 420m². Find its dimensions.</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>Let length=l, breadth=b.</p>
+<p>2(l+b)=88 ⇒ l+b=44 ⇒ l=44−b</p>
+<p>Area: b(44−b)=420 ⇒ 44b−b²=420 ⇒ b²−44b+420=0</p>
+<p>D=1936−1680=256=16²</p>
+<p>b=(44±16)/2; b=30 or b=14</p>
+<p>If b=30: l=14; if b=14: l=30. Same rectangle.</p>
+<p>Verify: 2(30+14)=88 ✔; 30×14=420 ✔</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓ Answer: Length=30m, Breadth=14m (or vice versa)</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>T.E. Q5. Show that x²+bx+c=0 has rational roots when b²−4c is a perfect square.</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>The roots are x=(−b±√(b²−4c))/2.</p>
+<p>If b²−4c=k² for some integer k, then √(b²−4c)=k (rational).</p>
+<p>Then x=(−b±k)/2.</p>
+<p>Since b and k are integers, −b+k and −b−k are integers.</p>
+<p>Dividing by 2 gives rational numbers.</p>
+<p>Therefore both roots are rational. ✔</p>
+</blockquote>
+</section><section class="pane" id="p4"><h2 class="sec">Practice Exercises</h2>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Instructions</strong></td>
+</tr>
+<tr class="even">
+<td>Write ALL working in the dotted space. Check answer ONLY after attempting. Two roots must be shown.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>A. Basic Practice — Factorisation</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q1. Solve by factorisation: x²−7x+12=0</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> p+q=−7, pq=12: p=−4, q=−3. (x−4)(x−3)=0. x=4 or x=3.</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q2. Solve: x²+5x−6=0</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> (x+6)(x−1)=0. x=−6 or x=1.</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q3. Solve: 4x²−4x+1=0</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> D=16−16=0. Equal roots: x=4/8=1/2 (double root).</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q4. Solve: 3x²+5x−2=0</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> ac=−6; p+q=5, pq=−6: p=6, q=−1. (3x−1)(x+2)=0. x=1/3 or x=−2.</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q5. Solve: 6x²+x−1=0</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> ac=−6; p+q=1, pq=−6: p=3, q=−2. (2x+1)(3x−1)=0. x=−1/2 or x=1/3.</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q6. Solve: x(x−6)=−9</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> x²−6x+9=0; (x−3)²=0; x=3 (equal roots).</td>
+</tr>
+</tbody>
+</table>
+<p><strong>B. Completing the Square</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q7. Solve x²−6x+5=0 by completing the square.</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> x²−6x=−5; add 9: (x−3)²=4; x−3=±2; x=5 or x=1.</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q8. Solve 2x²−4x−6=0 by completing the square.</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> Divide by 2: x²−2x−3=0. x²−2x=3; add 1: (x−1)²=4; x=3 or x=−1.</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q9. Solve x²+8x+7=0 by completing the square.</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> x²+8x=−7; add 16: (x+4)²=9; x+4=±3; x=−1 or x=−7.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>C. Quadratic Formula</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q10. Use formula to solve: x²−4x−5=0</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> a=1,b=−4,c=−5. D=16+20=36. x=(4±6)/2. x=5 or x=−1.</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q11. Use formula: 2x²+3x−5=0</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> D=9+40=49. x=(−3±7)/4. x=1 or x=−5/2.</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q12. Use formula: x²+x+1=0 (check for real roots first).</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> D=1−4=−3&lt;0. NO real roots. The equation has no real solution.</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q13. Use formula: 3x²−2√3 x+1=0</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> a=3,b=−2√3,c=1. D=12−12=0. Equal roots: x=2√3/(6)=√3/3=1/√3.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>D. Discriminant and Vieta's</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q14. Find k so that x²−4x+k=0 has equal roots.</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> D=16−4k=0 ⇒ k=4.</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q15. If α,β are roots of 2x²−6x+1=0, find α²+β².</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> α+β=3, αβ=1/2. α²+β²=9−1=8.</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q16. Form the quadratic with roots 4 and −7.</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> Sum=−3, Product=−28. Equation: x²+3x−28=0.</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q17. Form the quadratic with roots (3+2√2) and (3−2√2).</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> Sum=6, Product=9−8=1. Equation: x²−6x+1=0.</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q18. For roots to be real, find range of k: x²−2kx+9=0.</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> D≥0: 4k²−36≥0 ⇒ k²≥9 ⇒ k≥3 or k≤−3.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>E. Word Problems</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q19. Two numbers differ by 5. Their product is 84. Find them.</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> x(x+5)=84 ⇒ x²+5x−84=0. D=25+336=361=19². x=7 or x=−12. Numbers: 7,12 (or −12,−7).</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q20. Hypotenuse of a right triangle is 25cm; legs differ by 5. Find the legs.</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> Let legs be x and x+5. x²+(x+5)²=625. 2x²+10x−600=0 ⇒ x²+5x−300=0. D=25+1200=1225=35². x=(−5+35)/2=15. Legs=15cm and 20cm.</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q21. A two-digit number: sum of digits=9, product of number and its reverse=2430. Find number.</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> Let tens=x, units=9−x. Number=10x+(9−x)=9x+9. Reverse=10(9−x)+x=90−9x. (9x+9)(90−9x)=2430. 81(x+1)(10−x)=2430. (x+1)(10−x)=30. 10x−x²+10−x=30. x²−9x+20=0. (x−4)(x−5)=0. x=4: number=45; x=5: number=54. Both valid.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>F. HOTS</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q22. If one root of x²+px+q=0 is twice the other, prove p²=9q.</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> Roots: α and 2α. Sum: 3α=−p ⇒ α=−p/3. Product: 2α²=q ⇒ 2(p/3)²=q ⇒ 2p²/9=q ⇒ p²=9q/2. Hmm, let me redo: 2α²=q; α=−p/3; 2p²/9=q; p²=9q/2. This gives p²=9q/2, not 9q. Wait: roots are α and 2α. Product=2α²=q. Sum=3α=−p, so α=−p/3. Sub: 2(−p/3)²=q ⇒ 2p²/9=q ⇒ p²=9q/2. The correct result is 2p²=9q.</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q23. Solve: √(x+1)+√(x−1)=√(4x−1)</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> Square both sides: (x+1)+(x−1)+2√(x²−1)=4x−1. 2x+2√(x²−1)=4x−1. 2√(x²−1)=2x−1. Square: 4(x²−1)=(2x−1)²=4x²−4x+1. 4x²−4=4x²−4x+1. 4x=5. x=5/4. Check: √(9/4)+√(1/4)=3/2+1/2=2; √(4²5/4−1)=√4=2 ✔</td>
+</tr>
+</tbody>
+</table>
+<h2 class="sec">Short Answer</h2>
+<p><strong>A. 1-Mark Questions</strong></p>
+<ol start="37" type="1">
+<li><p>State the quadratic formula.</p></li>
+</ol>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Answer:</strong></td>
+</tr>
+<tr class="even">
+<td>x = (−b ± √(b²−4ac)) / (2a) where a ≠ 0</td>
+</tr>
+</tbody>
+</table>
+<ol start="38" type="1">
+<li><p>Write the condition for a quadratic to have no real roots.</p></li>
+</ol>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Answer:</strong></td>
+</tr>
+<tr class="even">
+<td>b²−4ac &lt; 0 (discriminant D is negative)</td>
+</tr>
+</tbody>
+</table>
+<ol start="39" type="1">
+<li><p>Find the product of roots of 2x²−3x+7=0.</p></li>
+</ol>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Answer:</strong></td>
+</tr>
+<tr class="even">
+<td>αβ = c/a = 7/2</td>
+</tr>
+</tbody>
+</table>
+<ol start="40" type="1">
+<li><p>Is x=2 a root of x²−4=0?</p></li>
+</ol>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Answer:</strong></td>
+</tr>
+<tr class="even">
+<td>p(2)=4−4=0 ✔ YES, x=2 is a root.</td>
+</tr>
+</tbody>
+</table>
+<ol start="41" type="1">
+<li><p>Form a quadratic with roots 0 and 5.</p></li>
+</ol>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Answer:</strong></td>
+</tr>
+<tr class="even">
+<td>Sum=5, Product=0. Equation: x²−5x=0 or x(x−5)=0.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>B. 2-Mark Questions</strong></p>
+<ol start="42" type="1">
+<li><p>Solve 9x²−6x+1=0. State the type of roots.</p></li>
+</ol>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Solution:</strong></td>
+</tr>
+<tr class="even">
+<td><p>D=36−36=0. Equal roots. x=6/18=1/3.</p>
+<p>Both roots = 1/3 (repeated). Type: equal real roots.</p></td>
+</tr>
+</tbody>
+</table>
+<ol start="43" type="1">
+<li><p>For 3x²−2x+k=0, find k if the product of roots is 2.</p></li>
+</ol>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Solution:</strong></td>
+</tr>
+<tr class="even">
+<td>Product = c/a = k/3 = 2 ⇒ k = 6</td>
+</tr>
+</tbody>
+</table>
+<ol start="44" type="1">
+<li><p>Find k if (k−1)x²+4x+1=0 has equal roots.</p></li>
+</ol>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Solution:</strong></td>
+</tr>
+<tr class="even">
+<td><p>D=16−4(k−1)=0. 16−4k+4=0. 4k=20. k=5.</p>
+<p>Verify: 4x²+4x+1=(2x+1)²=0 ✔. Root x=−1/2 (double).</p></td>
+</tr>
+</tbody>
+</table>
+<h2 class="sec">Long Answer (5 Marks Each)</h2>
+<p><strong>Q1. (5 marks) Derive the quadratic formula by completing the square for ax²+bx+c=0.</strong></p>
+<p><strong>Full Derivation:</strong></p>
+<blockquote>
+<p>Step 1: ax²+bx+c=0. Divide by a (a≠0):</p>
+<p>x² + (b/a)x + c/a = 0</p>
+<p>Step 2: Move constant to right:</p>
+<p>x² + (b/a)x = −c/a</p>
+<p>Step 3: Complete the square. Half of b/a = b/(2a). Square it = b²/(4a²).</p>
+<p>Add b²/(4a²) to both sides:</p>
+<p>x² + (b/a)x + b²/(4a²) = b²/(4a²) − c/a</p>
+<p>Step 4: LHS is now a perfect square:</p>
+<p>(x + b/(2a))² = b²/(4a²) − 4ac/(4a²)</p>
+<p>(x + b/(2a))² = (b² − 4ac)/(4a²)</p>
+<p>Step 5: Take square root of both sides:</p>
+<p>x + b/(2a) = ±√(b²−4ac) / (2a)</p>
+<p>Step 6: Solve for x:</p>
+<p>x = −b/(2a) ± √(b²−4ac) / (2a)</p>
+<p>x = (−b ± √(b²−4ac)) / (2a) ✔ Proved.</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓ Answer: Quadratic formula derived: x = (−b ± √(b²−4ac)) / (2a)</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Q2. (5 marks) If α and β are roots of 2x²−7x+3=0, find: α²+β², (α−β)², α³+β³, and 1/α+1/β.</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>By Vieta's: α+β = 7/2 and αβ = 3/2</p>
+<p>α²+β² = (α+β)² − 2αβ = 49/4 − 3 = 49/4 − 12/4 = 37/4</p>
+<p>(α−β)² = (α+β)² − 4αβ = 49/4 − 6 = 49/4 − 24/4 = 25/4</p>
+<p>|α−β| = 5/2</p>
+<p>α³+β³ = (α+β)(α²−αβ+β²) = (7/2)(37/4 − 3/2)</p>
+<p>= (7/2)(37/4 − 6/4) = (7/2)(31/4) = 217/8</p>
+<p>1/α + 1/β = (α+β)/(αβ) = (7/2)/(3/2) = 7/3</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓ Answer: α²+β²=37/4 | (α−β)²=25/4 | α³+β³=217/8 | 1/α+1/β=7/3</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Q3. (5 marks) A motorboat takes 1 hour more to go 36 km upstream than downstream. If stream speed is 3 km/h, find the boat's speed in still water.</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>Step 1: Let boat speed in still water = x km/h.</p>
+<p>Step 2: Upstream speed = x−3; Downstream speed = x+3.</p>
+<p>Step 3: Time difference = 1 hour:</p>
+<p>36/(x−3) − 36/(x+3) = 1</p>
+<p>Step 4: Multiply by (x−3)(x+3):</p>
+<p>36(x+3) − 36(x−3) = (x−3)(x+3)</p>
+<p>36x+108 − 36x+108 = x²−9</p>
+<p>216 = x²−9</p>
+<p>x² = 225 ⇒ x = 15 (reject x=−15, speed must be positive)</p>
+<p>Step 5: VERIFY: Upstream=12 km/h, time=3hr; Downstream=18 km/h, time=2hr; difference=1hr ✔</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓ Answer: Speed of boat in still water = 15 km/h</strong></td>
+</tr>
+</tbody>
+</table>
+</section><section class="pane" id="p5"><div id="quiz"></div></section><section class="pane" id="p6"><h2 class="sec">Common Mistakes — Learn From Errors</h2>
+<p><strong>Mistake 1: Forgetting the ± sign in the square root</strong></p>
+<table>
+<colgroup>
+<col style="width: 48%" />
+<col style="width: 51%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✗ WRONG</strong></p>
+<p>x²=9 ⇒ x=3</p></td>
+<td><p><strong>✓ CORRECT</strong></p>
+<p>x²=9 ⇒ x=±3 (BOTH +3 and −3)</p>
+<p>Why: Square root always gives TWO values: positive and negative. Always write ±.</p></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Mistake 2: Wrong identification of a, b, c (not in standard form first)</strong></p>
+<table>
+<colgroup>
+<col style="width: 48%" />
+<col style="width: 51%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✗ WRONG</strong></p>
+<p>For 3x²=5x−2: a=3, b=5, c=2</p></td>
+<td><p><strong>✓ CORRECT</strong></p>
+<p>Rearrange to 3x²−5x+2=0 FIRST. Then a=3, b=−5, c=2.</p>
+<p>Why: Always write in standard form ax²+bx+c=0 before identifying a, b, c.</p></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Mistake 3: Computing D=b²−4ac incorrectly with negative b</strong></p>
+<table>
+<colgroup>
+<col style="width: 48%" />
+<col style="width: 51%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✗ WRONG</strong></p>
+<p>For x²+4x+3=0: D=4²−4(1)(3)=16−12=4 (BUT mistaking b as −4)</p></td>
+<td><p><strong>✓ CORRECT</strong></p>
+<p>b=+4 (positive). D=16−12=4. Roots=(−4±2)/2=−1 or −3 ✔.</p>
+<p>Why: Always look at the sign of b IN THE STANDARD FORM. Then substitute carefully.</p></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Mistake 4: Sum of roots = b/a (missing the negative sign)</strong></p>
+<table>
+<colgroup>
+<col style="width: 48%" />
+<col style="width: 51%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✗ WRONG</strong></p>
+<p>Sum of roots of 2x²−3x+1=0 is 3/2</p></td>
+<td><p><strong>✓ CORRECT</strong></p>
+<p>Sum of roots = −b/a = −(−3)/2 = +3/2. The formula IS −b/a.</p>
+<p>Why: The formula is −b/a (with the minus sign). For 2x²−3x+1=0: −(−3)/2=3/2 ✔.</p></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Mistake 5: Forming equation as x²+(sum)x+(product)=0 instead of x²−(sum)x+(product)=0</strong></p>
+<table>
+<colgroup>
+<col style="width: 48%" />
+<col style="width: 51%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✗ WRONG</strong></p>
+<p>Roots 3 and 4: equation is x²+7x+12=0</p></td>
+<td><p><strong>✓ CORRECT</strong></p>
+<p>Sum=7, product=12. Equation: x²−7x+12=0. The middle term is NEGATIVE sum!</p>
+<p>Why: x²−(α+β)x+αβ=0. MINUS the sum. Test: (x−3)(x−4)=x²−7x+12 ✔.</p></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Mistake 6: D&gt;0 but stating roots are irrational without checking if D is a perfect square</strong></p>
+<table>
+<colgroup>
+<col style="width: 48%" />
+<col style="width: 51%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✗ WRONG</strong></p>
+<p>D=25 ⇒ irrational roots</p></td>
+<td><p><strong>✓ CORRECT</strong></p>
+<p>D=25=5² (perfect square!) ⇒ rational roots.</p>
+<p>Why: Always check if D is a perfect square. If yes, roots are RATIONAL. If not, irrational.</p></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Mistake 7: Not verifying both roots in the original equation</strong></p>
+<table>
+<colgroup>
+<col style="width: 48%" />
+<col style="width: 51%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✗ WRONG</strong></p>
+<p>Found x=3; satisfied Eq. Done.</p></td>
+<td><p><strong>✓ CORRECT</strong></p>
+<p>Both roots must be found AND both verified. A computational error may be hiding.</p>
+<p>Why: Always find both roots using + and − in the formula. Verify each in the original equation.</p></td>
+</tr>
+</tbody>
+</table>
+<h2 class="sec">Quick Revision Sheet</h2>
+<p><strong>The 10 Things You Must Know</strong></p>
+<table>
+<colgroup>
+<col style="width: 4%" />
+<col style="width: 23%" />
+<col style="width: 72%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th><strong>#</strong></th>
+<th><strong>Key Point</strong></th>
+<th><strong>Formula or Rule</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1</td>
+<td>Standard form</td>
+<td>ax²+bx+c=0 with a≠0</td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td>Quadratic formula</td>
+<td>x=(−b±√D)/2a where D=b²−4ac</td>
+</tr>
+<tr class="odd">
+<td>3</td>
+<td>Discriminant</td>
+<td>D=b²−4ac tells nature of roots</td>
+</tr>
+<tr class="even">
+<td>4</td>
+<td>D&gt;0</td>
+<td>Two distinct real roots</td>
+</tr>
+<tr class="odd">
+<td>5</td>
+<td>D=0</td>
+<td>Two equal (repeated) real roots: x=−b/2a</td>
+</tr>
+<tr class="even">
+<td>6</td>
+<td>D&lt;0</td>
+<td>No real roots</td>
+</tr>
+<tr class="odd">
+<td>7</td>
+<td>Sum of roots</td>
+<td>α+β=−b/a</td>
+</tr>
+<tr class="even">
+<td>8</td>
+<td>Product of roots</td>
+<td>αβ=c/a</td>
+</tr>
+<tr class="odd">
+<td>9</td>
+<td>Form equation from roots</td>
+<td>x²−(sum)x+(product)=0</td>
+</tr>
+<tr class="even">
+<td>10</td>
+<td>Always verify</td>
+<td>Substitute BOTH roots into ORIGINAL equation</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>📐 FORMULA BOX</strong></td>
+</tr>
+<tr class="even">
+<td><p>THE MOST IMPORTANT LINE IN THIS LESSON:</p>
+<p>x = (−b ± √(b²−4ac)) / (2a)</p>
+<p>Derived by completing the square for ax²+bx+c=0.</p>
+<p>MEMORISE IT EXACTLY. Say it aloud: 'minus b, plus or minus root D, over two a'</p>
+<p>DISCRIMINANT DECISION TREE:</p>
+<p>Compute D = b²−4ac</p>
+<p>• D &lt; 0 ⇒ STOP. No real roots.</p>
+<p>• D = 0 ⇒ One root: x = −b/(2a)</p>
+<p>• D &gt; 0 ⇒ Two roots: x = (−b±√D)/(2a)</p>
+<p>• If D is a perfect square: roots are RATIONAL</p>
+<p>• If D is not a perfect square: roots are IRRATIONAL</p></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Fast Practice (2 minutes each)</strong></p>
+<ol start="45" type="1">
+<li><p>D for x²−6x+9=0? [Answer: 36−36=0. Equal roots.]</p></li>
+<li><p>Sum of roots of 3x²+5x−2=0? [Answer: −5/3]</p></li>
+<li><p>Form equation with roots 2 and −5. [Answer: x²+3x−10=0]</p></li>
+<li><p>Solve 2x²−8=0. [Answer: x²=4; x=±2]</p></li>
+<li><p>For equal roots, k in x²+2kx+9=0? [Answer: k²=9; k=±3]</p></li>
+</ol>
+</section><section class="pane" id="p7"><h2 class="sec">Unit Test — Lesson 6</h2>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Instructions</strong></td>
+</tr>
+<tr class="even">
+<td>Time: 1 Hour | Marks: 40 | Show ALL working | OSH Study Guide — NIOS Mathematics 211</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Section A — Objective [15 Marks]</strong></p>
+<p><strong>A1. MCQ (1 mark each):</strong></p>
+<ol start="50" type="1">
+<li><p>D of 2x²−3x+1=0 is: (A)1 (B)9 (C)−7 (D)17</p></li>
+<li><p>Roots of x²−2x∔8=0: (A)4,−12 (B)12,−4 (C)−6,8 (D)−4,12</p></li>
+<li><p>Sum of roots of 5x²+3x−2=0: (A)3/5 (B)−3/5 (C)−2/5 (D)2/5</p></li>
+<li><p>For no real roots: (A)D≥0 (B)D=0 (C)D&lt;0 (D)D&gt;0</p></li>
+<li><p>If one root of x²−kx+6=0 is 2, the other is: (A)3 (B)4 (C)6 (D)12</p></li>
+</ol>
+<p><strong>A2. Fill in Blanks (1 mark each):</strong></p>
+<ol start="55" type="1">
+<li><p>Product of roots of 7x²−5x+3=0 is ___</p></li>
+<li><p>Quadratic with roots −2 and 5 is ___</p></li>
+<li><p>Equal roots condition is D = ___</p></li>
+<li><p>For 3x²−2x+1=0: α+β=___ and αβ=___</p></li>
+<li><p>√(b²−4ac) is called the ___</p></li>
+</ol>
+<p><strong>A3. True or False (1 mark each):</strong></p>
+<ol start="60" type="1">
+<li><p>x²+1=0 has real roots. [T/F]</p></li>
+<li><p>(x−2)²=0 has equal roots. [T/F]</p></li>
+<li><p>For x²−px+q=0: p=α+β and q=αβ. [T/F]</p></li>
+<li><p>D=9 means the roots are irrational. [T/F]</p></li>
+<li><p>The quadratic formula always gives two different roots. [T/F]</p></li>
+</ol>
+<p><strong>Section B — Short Answer [10 Marks]</strong></p>
+<p><strong>B1 (2 marks): Solve by factorisation: 6x²+11x−10=0</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Work here:</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> ac=−60; p+q=11,pq=−60: p=15,q=−4. (2x−1)(3x+10)=0. x=1/2 or x=−10/3</td>
+</tr>
+</tbody>
+</table>
+<p><strong>B2 (2 marks): Find nature of roots: 5x²−6x+2=0</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Work here:</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> D=36−40=−4&lt;0. No real roots.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>B3 (2 marks): Form a quadratic with roots (3+√5) and (3−√5).</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Work here:</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> Sum=6, Product=9−5=4. Equation: x²−6x+4=0</td>
+</tr>
+</tbody>
+</table>
+<p><strong>B4 (2 marks): For x²+(p+1)x+p=0 to always have real roots, find p.</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Work here:</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> D=(p+1)²−4p=p²+2p+1−4p=p²−2p+1=(p−1)²≥0 always. All real p work.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>B5 (2 marks): If α,β are roots of x²−5x+7=0, find 1/α+1/β.</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Work here:</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> α+β=5, αβ=7. 1/α+1/β=(α+β)/αβ=5/7</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Section C — Long Answer [15 Marks]</strong></p>
+<p><strong>C1 (5 marks): Solve 3x²−5x+2=0 by all three methods: factorisation, completing the square, and formula.</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>All three methods with full working:</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> Factorise: ac=6; p+q=−5,pq=6: p=−3,q=−2. (3x−2)(x−1)=0. x=2/3 or x=1. Comp.sq.: divide by 3: x²−5x/3+2/3=0. x²−5x/3=−2/3. Add (5/6)²=25/36: (x−5/6)²=25/36−2/3=25/36−24/36=1/36. x−5/6=±1/6. x=1 or x=4/6=2/3. Formula: D=25−24=1. x=(5±1)/6. x=1 or x=2/3. All three agree ✔</td>
+</tr>
+</tbody>
+</table>
+<p><strong>C2 (5 marks): The sum of ages of a father and his two sons is 56 years. The father is thrice as old as his elder son; the elder is 4 years older than the younger. Find all ages.</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Work here:</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> Let younger son=x. Elder=x+4. Father=3(x+4). Sum: x+(x+4)+3(x+4)=56. x+x+4+3x+12=56. 5x+16=56. 5x=40. x=8. Elder=12, Father=36. Verify: 8+12+36=56 ✔; 36=3×12 ✔; 12=8+4 ✔. NOTE: This is linear; typical NIOS problem given here for completeness.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>C3 (5 marks): Prove that if roots of ax²+bx+c=0 are reciprocals of each other, then a=c. Illustrate with an example.</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Proof + example:</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> If roots are α and 1/α: Product=α×1/α=1=c/a. Therefore a=c. ✔ Example: 3x²−4x+3=0. Product=3/3=1 ✔. Roots: D=16−36=−20&lt;0. Complex roots (reciprocals of each other in complex plane). Better: 2x²−5x+2=0. Product=2/2=1 ✔. Roots: D=25−16=9. x=(5±3)/4: x=2 or x=1/2. Indeed 1/2 is reciprocal of 2. ✔</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Section A Answers</strong></td>
+</tr>
+<tr class="even">
+<td><p>A1: A(1) D(12,−4... wait: x²−2x−48=0: D=4+192=196=14²; x=(2±14)/2=8 or −6) | B(−3/5) | C(D&lt;0) | A(x=2: 4−2k+6=0⇒k=5; other root=k−2=3)</p>
+<p>A2: 3/7 | x²−3x−10=0 | 0 | 2/3 and 1/3 | square root of the discriminant</p>
+<p>A3: F | T | T | F(D=9=3² is a perfect square ⇒ rational!) | F(if D=0, equal roots)</p></td>
+</tr>
+</tbody>
+</table>
+<h2 class="sec">Full Exam Practice Paper</h2>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>NIOS-Style Paper — Lesson 6: Quadratic Equations</strong></td>
+</tr>
+<tr class="even">
+<td>Time: 1h 15min | Marks: 50 | All steps must be shown | OSH Study Guide</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Part I — Objective [15 marks]</strong></p>
+<ol start="65" type="1">
+<li><p>For D=49, roots are: (A)irrational (B)rational distinct (C)equal (D)non-real</p></li>
+<li><p>x²−6x+9=0 is a: (A)perfect square equation (B)sum of cubes (C)difference of squares (D)cubic</p></li>
+<li><p>If α+β=5 and αβ=6, the equation is: (A)x²+5x+6=0 (B)x²−5x+6=0 (C)x²−6x+5=0 (D)x²+6x+5=0</p></li>
+<li><p>Completing the square for x²+6x: add ___ (A)3 (B)6 (C)9 (D)36</p></li>
+<li><p>For 4x²+4x+1=0: (A)two real distinct (B)no real (C)equal real (D)rational distinct</p></li>
+<li><p>Solve x²=9. x=___</p></li>
+<li><p>If one root of x²−7x+k=0 is 3, find k.___</p></li>
+<li><p>Sum of roots of px²+qx+r=0 is ___</p></li>
+<li><p>For equal roots, b²−4ac=___</p></li>
+<li><p>Equation with roots ±2√3 is ___</p></li>
+<li><p>Every quadratic has exactly 2 real roots. [T/F]</p></li>
+<li><p>If c=0 in ax²+bx+c=0, one root is always 0. [T/F]</p></li>
+<li><p>Quadratic formula is valid only when D≥0. [T/F]</p></li>
+<li><p>The parabola y=ax²+bx+c opens upward when a&lt;0. [T/F]</p></li>
+<li><p>A quadratic can have exactly one real root. [T/F]</p></li>
+</ol>
+<p><strong>Part II — Short Answer [15 marks]</strong></p>
+<p><strong>Q6 (3): Solve 2x²−5x−3=0 by the quadratic formula.</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Work here:</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> a=2,b=−5,c=−3. D=25+24=49. x=(5±7)/4. x=3 or x=−1/2.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Q7 (3): For 3x²−4x+1=0, verify that sum=4/3 and product=1/3 after finding roots.</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Work here:</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> D=16−12=4. x=(4±2)/6: x=1 or x=1/3. Sum=1+1/3=4/3 ✔; Product=1×1/3=1/3 ✔</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Q8 (3): Find k if x²−2(k+1)x+k²=0 has equal roots.</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Work here:</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> D=4(k+1)²−4k²=0. 4(k²+2k+1−k²)=0. 4(2k+1)=0. k=−1/2.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Q9 (3): The longer side of a right triangle exceeds the shorter by 2cm. Hypotenuse=10cm. Find sides.</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Work here:</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> Let shorter=x. Longer=x+2. x²+(x+2)²=100. 2x²+4x−96=0. x²+2x−48=0. (x+8)(x−6)=0. x=6. Sides: 6, 8, 10. ✔</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Q10 (3): α,β are roots of 4x²−4x+1=0. Find α²+β² and (α−β)².</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Work here:</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> α+β=1, αβ=1/4. D=0: equal roots=1/2. α²+β²=1−1/2=1/2. (α−β)²=1−1=0.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Part III — Long Answer [20 marks]</strong></p>
+<p><strong>Q11 (5): A plane travels 600km. If its speed were 200km/h more, it would take 30 minutes less. Find speed.</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Full working:</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> Let speed=x. 600/x−600/(x+200)=1/2. 600(x+200−x)=x(x+200)/2. 600×200=x(x+200)/2. 240000=x²/2+100x. x²+200x−480000=0. D=40000+1920000=1960000=1400². x=(−200+1400)/2=600km/h. Verify: 600/600=1hr; 600/800=0.75hr; diff=0.25hr=15min... hmm. Let me recheck: should be 30 min = 1/2 hour. 600/x−600/(x+200)=1/2. Multiply by 2x(x+200): 1200(x+200)−1200x=x(x+200). 240000=x²+200x. x²+200x−240000=0. D=40000+960000=1000000. x=(−200+1000)/2=400km/h. Verify: 600/400=1.5hr; 600/600=1hr; diff=0.5hr=30min ✔</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Q12 (5): If α and β are roots of px²+qx+r=0 (p≠0), prove that α³+β³=−q(q²−3pr)/p³.</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Full proof:</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> α+β=−q/p, αβ=r/p. α²+β²=(α+β)²−2αβ=q²/p²−2r/p=(q²−2pr)/p². α³+β³=(α+β)(α²−αβ+β²)=(−q/p)[(q²−2pr)/p²−r/p]=(−q/p)[(q²−2pr−rp)/p²]=(−q/p)[(q²−3pr)/p²]=−q(q²−3pr)/p³ ✔</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Q13 (5): Solve graphically (describe): x²−5x+6=0. Sketch y=x²−5x+6 and identify roots.</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Describe the parabola and identify x-intercepts:</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> y=x²−5x+6=(x−2)(x−3). Vertex at x=5/2=2.5; y=6.25−12.5+6=−0.25. Parabola opens upward. Crosses x-axis at x=2 and x=3. Roots are x=2 and x=3. Table: x=0,y=6; x=2,y=0; x=2.5,y=−0.25 (minimum); x=3,y=0; x=5,y=6.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Q14 (5): Two pipes fill a tank in 6 hours and 8 hours respectively. A drain pipe empties it in 12 hours. If all three are open, in how many time is the tank filled?</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Work here:</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> In 1 hour: pipe1 fills 1/6, pipe2 fills 1/8, drain empties 1/12. Net in 1 hour=1/6+1/8−1/12. LCM=24: 4/24+3/24−2/24=5/24. Tank fills in 24/5=4.8 hours. NOTE: This is a linear problem (work-rate), included as a bonus. No quadratic needed here.</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Part I Answers</strong></td>
+</tr>
+<tr class="even">
+<td><p>MCQ: B(rational distinct, D=49=7²) | A | B(x²−5x+6) | C(add 9=(3)²) | C</p>
+<p>FIB: ±3 | k=12 | −q/p | 0 | x²−12=0</p>
+<p>T/F: F | T | F(formula works for D&lt;0 too, just no real roots) | F(opens up when a&gt;0) | T(when D=0)</p></td>
+</tr>
+</tbody>
+</table>
+</section>
+<div class="done"><button class="btn" id="mark">✅ Mark this lesson as done</button></div>
+</main>
+<script>
+const QUIZ = [{"q": "Which is the standard form of a quadratic?", "o": {"A": "ax+b=0", "B": "ax²+bx+c=0", "C": "ax³+bx=0", "D": "a/x+b=0"}, "a": "B", "w": "ax²+bx+c=0 is the standard form. a≠0 required."}, {"q": "Roots of x²−5x+6=0 are:", "o": {"A": "2,3", "B": "−2,−3", "C": "2,−3", "D": "−2,3"}, "a": "A", "w": "(x−2)(x−3)=0. Verify: 4−10+6=0 ✔; 9−15+6=0 ✔"}, {"q": "If D=0, the roots are:", "o": {"A": "unreal", "B": "distinct rational", "C": "equal real", "D": "distinct irrational"}, "a": "C", "w": "D=0 gives (x−(−b/2a))²=0 ⇒ both roots = −b/2a (equal and real)"}, {"q": "For 3x²−2x+5=0, the value of a+b+c is:", "o": {"A": "6", "B": "−10", "C": "10", "D": "−6"}, "a": "A", "w": "a+b+c=3+(−2)+5=6. Note: 'a+b+c' is p(1) for p(x)=ax²+bx+c."}, {"q": "Sum of roots of 2x²−6x+3=0 is:", "o": {"A": "3", "B": "−3", "C": "3/2", "D": "−3/2"}, "a": "C", "w": "Sum=−b/a=−(−6)/2=3. But sum = −b/a = 6/2 = 3."}, {"q": "Product of roots of 5x²+3x−2=0 is:", "o": {"A": "3/5", "B": "−3/5", "C": "−2/5", "D": "2/5"}, "a": "C", "w": "αβ=c/a=−2/5."}, {"q": "Discriminant of x²+4x+4=0 is:", "o": {"A": "0", "B": "16", "C": "−16", "D": "8"}, "a": "A", "w": "D=16−16=0."}, {"q": "Quadratic with roots 3 and −2 is:", "o": {"A": "x²+x−6=0", "B": "x²−x−6=0", "C": "x²−x+6=0", "D": "x²+x+6=0"}, "a": "B", "w": "Sum=3+(−2)=1; Product=3×(−2)=−6. Eq: x²−x−6=0."}, {"q": "For kx²+2x+1=0 to have real roots:", "o": {"A": "k≥1", "B": "k≤0", "C": "k≤1", "D": "k≤1 and k≠0"}, "a": "C", "w": "For real roots: D≥0: 4−4k≥0 ⇒ k≤1. Also k≠0 (quadratic)."}, {"q": "If roots of x²−px+q=0 are α and β, then α²+β²=:", "o": {"A": "p²−2q", "B": "p²+2q", "C": "p²−q", "D": "2p²−q"}, "a": "A", "w": "α²+β²=(α+β)²−2αβ=p²−2q."}];
+const LESSON = 6;
+document.querySelectorAll('.tab').forEach(t => t.onclick = () => {
+  document.querySelectorAll('.tab,.pane').forEach(e => e.classList.remove('on'));
+  t.classList.add('on'); document.getElementById('p' + t.dataset.t).classList.add('on');
+  window.scrollTo({top: 0, behavior: 'smooth'});
+});
+// Quiz
+const qbox = document.getElementById('quiz'); let right = 0, answered = 0;
+if (qbox && QUIZ.length) {
+  qbox.innerHTML = '<p>Tap the answer you think is right. You will see the correct answer and why.</p>' + QUIZ.map((q, i) => `
+    <div class="qcard" data-i="${i}"><div class="qn">Question ${i + 1} of ${QUIZ.length}</div><div class="qt">${q.q}</div>
+    ${Object.entries(q.o).map(([k, v]) => `<button class="opt" data-k="${k}"><b>${k}</b>${v}</button>`).join('')}
+    <div class="why"><b>Answer ${q.a}.</b> ${q.w}</div></div>`).join('') +
+    '<div class="score"><span id="sc">Score: 0 / ' + QUIZ.length + '</span><button class="btn" id="again">Try again</button></div>';
+  qbox.addEventListener('click', e => {
+    const o = e.target.closest('.opt'); if (!o) return; const card = o.closest('.qcard'); if (card.dataset.done) return;
+    const q = QUIZ[card.dataset.i]; card.dataset.done = 1; answered++;
+    card.querySelectorAll('.opt').forEach(b => { if (b.dataset.k === q.a) b.classList.add('right'); });
+    if (o.dataset.k === q.a) right++; else o.classList.add('wrong');
+    card.querySelector('.why').style.display = 'block';
+    document.getElementById('sc').textContent = `Score: ${right} / ${QUIZ.length}`;
+    if (answered === QUIZ.length) try { localStorage.setItem('qa211-quiz-' + LESSON, right + '/' + QUIZ.length); } catch (_) {}
+  });
+  qbox.addEventListener('click', e => { if (e.target.id === 'again') location.reload(); });
+}
+// Progress (saved on this device; account sync comes with paid enrolment)
+const key = 'qa211-done-' + LESSON;
+const showDone = () => { let d = false; try { d = localStorage.getItem(key) === '1'; } catch (_) {} document.getElementById('prog').textContent = d ? '✓ Done' : ''; document.getElementById('mark').textContent = d ? '✓ Lesson done' : '✅ Mark this lesson as done'; };
+document.getElementById('mark').onclick = () => { try { localStorage.setItem(key, '1'); } catch (_) {} showDone(); };
+showDone();
+</script>
+</body>
+</html>

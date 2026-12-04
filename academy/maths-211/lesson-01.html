@@ -1,0 +1,3341 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Lesson 1: Number Systems · NIOS Maths 211 · QUAD Academy</title>
+<meta name="theme-color" content="#0f3b40">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;700;800;900&family=Gochi+Hand&display=swap" rel="stylesheet">
+<style>
+:root{--wall:#f7f2e7;--ink:#0f3b40;--ink2:#4d6466;--yellow:#ffd21f;--teal:#139fb3;--coral:#ff6b4f;--green:#2f9b5c;--board:#14231d;--line:#e3d9c4}
+*{box-sizing:border-box}
+body{margin:0;background:var(--wall);color:var(--ink);font:18px/1.6 Rubik,system-ui,sans-serif}
+.top{display:flex;align-items:center;gap:10px;padding:8px 14px;background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:6}
+.top img{height:36px;border-radius:8px}.top a{text-decoration:none;color:var(--ink);font-weight:700;font-size:16px}
+.top .sp{flex:1}.prog{font-size:14px;font-weight:700;color:var(--green)}
+.hero{background:radial-gradient(120% 90% at 85% 0%,#1f4a3c,var(--board) 65%);color:#f4efe2;padding:22px 16px 20px}
+.hero .k{font-family:"Gochi Hand",cursive;color:var(--yellow);font-size:21px}
+.hero h1{margin:2px 0 6px;font:900 clamp(26px,5.5vw,40px)/1.1 Rubik}
+.hero .m{font-size:16px;opacity:.85}
+.tabs{display:flex;gap:6px;overflow-x:auto;padding:10px 12px;background:#fff;border-bottom:1px solid var(--line);position:sticky;top:53px;z-index:5;scrollbar-width:none}
+.tab{flex:none;border:1.5px solid var(--line);background:#fff;border-radius:99px;padding:7px 14px;font:700 16px Rubik;color:var(--ink);cursor:pointer}
+.tab.on{background:var(--yellow);border-color:#e0b800}
+main{max-width:860px;margin:0 auto;padding:14px 14px 90px}
+.pane{display:none}.pane.on{display:block}
+h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;border-left:6px solid var(--teal);border-radius:8px}
+.pane p{margin:10px 0}
+.pane table{width:100%;border-collapse:collapse;margin:12px 0;background:#fff;border-radius:12px;overflow:hidden;display:block;overflow-x:auto;font-size:17px}
+.pane td,.pane th{border:1px solid var(--line);padding:8px 10px;vertical-align:top}
+.pane th,.pane thead td{background:#eaf6f8;font-weight:700}
+.pane table:has(td:only-child) td{background:#fffbe6;border-color:#f0d97a}
+.pane img{max-width:100%;height:auto}
+.pane strong{color:#0a2e33}
+.qcard{background:#fff;border:1px solid var(--line);border-radius:16px;padding:14px;margin:12px 0;box-shadow:0 4px 12px #0f3b400f}
+.qcard .qn{font-size:14px;font-weight:700;color:var(--teal)}
+.qcard .qt{font-size:19px;font-weight:600;margin:4px 0 10px}
+.opt{display:block;width:100%;text-align:left;border:1.5px solid var(--line);background:#fff;border-radius:12px;padding:10px 12px;margin:6px 0;font:500 18px Rubik;color:var(--ink);cursor:pointer}
+.opt b{display:inline-block;width:28px;color:var(--teal)}
+.opt.right{background:#e6f6ec;border-color:var(--green)}.opt.wrong{background:#ffecea;border-color:var(--coral)}
+.why{display:none;font-size:16px;background:#f3f8f6;border-radius:10px;padding:8px 12px;margin-top:8px}
+.score{position:sticky;bottom:10px;background:var(--ink);color:#fff;border-radius:14px;padding:10px 16px;font-weight:700;font-size:18px;display:flex;gap:10px;align-items:center;justify-content:space-between}
+.btn{border:0;border-radius:10px;padding:8px 14px;font:700 16px Rubik;cursor:pointer;background:var(--yellow);color:#2a1d05}
+.done{margin:26px 0;text-align:center}
+</style>
+</head>
+<body>
+<header class="top">
+  <img src="../../../quad_logo.jpg" alt="QUAD"><a href="./">← Maths 211</a>
+  <div class="sp"></div><span class="prog" id="prog"></span>
+</header>
+<section class="hero">
+  <div class="k">NIOS Maths 211 · Lesson 1</div>
+  <h1>Number Systems</h1>
+  <div class="m">Module 1 · Algebra</div>
+</section>
+<nav class="tabs"><button class="tab on" data-t="0">🌟 Start here</button><button class="tab" data-t="1">📘 Learn</button><button class="tab" data-t="2">✍️ Examples</button><button class="tab" data-t="3">📗 Textbook answers</button><button class="tab" data-t="4">🏋️ Practice</button><button class="tab" data-t="5">🎯 Quiz</button><button class="tab" data-t="6">⚡ Revise</button><button class="tab" data-t="7">📝 Tests</button></nav>
+<main>
+<section class="pane on" id="p0"><h2 class="sec">Before you begin</h2><p>NIOS Secondary Course</p>
+<p><strong>MATHEMATICS (211)</strong></p>
+<p><strong>Study Guide &amp; Practice Workbook</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>LESSON 1</strong></p>
+<p><strong>NUMBER SYSTEMS</strong></p>
+<p>Module I · Algebra</p>
+<p>★ TMA Lesson — Foundation for ALL future mathematics</p></td>
+</tr>
+</tbody>
+</table>
+<p><strong>OurSchoolHouse Study Guide | ourschoolhouse.online</strong></p>
+<p>Complete Lesson · All Intext Solutions · Terminal Exercise Solutions · Practice Papers · Unit Tests</p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>🌟 BEFORE YOU BEGIN — A Gentle Guide for Homeschool Learners</strong></p>
+<p>Lesson 1: Number Systems | Read this page FIRST, before anything else!</p>
+<p>You have been using numbers since childhood — counting fingers, telling time, handling money. This lesson gives those everyday numbers their proper mathematical names, organises them into a family tree, and shows you how they all connect. If you can count and do basic sums, you are ready to begin. Take a deep breath and enjoy the journey!</p></td>
+</tr>
+</tbody>
+</table>
+<p><strong>PART A · What Every Symbol and Notation in This Lesson Means</strong></p>
+<p>Mathematics has its own language of symbols. Once you know what they mean, the subject stops looking foreign. Every symbol used in this lesson is explained below in plain language:</p>
+<table>
+<colgroup>
+<col style="width: 19%" />
+<col style="width: 44%" />
+<col style="width: 35%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th><strong>Symbol / Notation</strong></th>
+<th><strong>What It Means — In Plain English</strong></th>
+<th><strong>How to Say It Aloud (Example)</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>N</strong></td>
+<td>Set of Natural Numbers — counting numbers starting from 1</td>
+<td>N = {1, 2, 3, 4, ...} | Read: 'the set N'</td>
+</tr>
+<tr class="even">
+<td><strong>W</strong></td>
+<td>Set of Whole Numbers — natural numbers plus zero</td>
+<td>W = {0, 1, 2, 3, ...} | Read: 'the set W'</td>
+</tr>
+<tr class="odd">
+<td><strong>Z</strong></td>
+<td>Set of Integers — all whole numbers and their negatives</td>
+<td>Z = {...,−2,−1, 0, 1, 2,...} | Z from German 'Zahlen' = numbers</td>
+</tr>
+<tr class="even">
+<td><strong>Q</strong></td>
+<td>Set of Rational Numbers — numbers of the form p/q</td>
+<td>Read: 'the set Q' | Q from 'Quotient'</td>
+</tr>
+<tr class="odd">
+<td><strong>R</strong></td>
+<td>Set of Real Numbers — all numbers on the number line</td>
+<td>R covers all rationals PLUS all irrationals</td>
+</tr>
+<tr class="even">
+<td><strong>{}</strong></td>
+<td>Curly braces denote a SET — a collection of numbers</td>
+<td>{1, 2, 3} is a set with three elements</td>
+</tr>
+<tr class="odd">
+<td><strong>...</strong></td>
+<td>Ellipsis (three dots) — means the pattern continues forever</td>
+<td>{1, 2, 3, ...} = counting never stops</td>
+</tr>
+<tr class="even">
+<td><strong>∈</strong></td>
+<td>Belongs to / is a member of a set</td>
+<td>3 ∈ N means '3 belongs to N' | Read: 'three is in N'</td>
+</tr>
+<tr class="odd">
+<td><strong>∉</strong></td>
+<td>Does NOT belong to a set</td>
+<td>−5 ∉ N means '−5 is not a natural number'</td>
+</tr>
+<tr class="even">
+<td><strong>⊂</strong></td>
+<td>Is a SUBSET of (every element of left is also in right)</td>
+<td>N ⊂ W means 'every natural number is also a whole number'</td>
+</tr>
+<tr class="odd">
+<td><strong>p/q</strong></td>
+<td>A fraction — p is numerator (top), q is denominator (bottom)</td>
+<td>3/4 means 3 out of 4 equal parts | q must NEVER equal zero</td>
+</tr>
+<tr class="even">
+<td><strong>√</strong></td>
+<td>Square root — what number times itself gives this?</td>
+<td>√9 = 3 because 3×3 = 9 | Read: 'root' or 'square root of'</td>
+</tr>
+<tr class="odd">
+<td><strong>π (pi)</strong></td>
+<td>Special irrational number ≈ 3.14159...</td>
+<td>Used in circle formulas. Cannot be written as a fraction — ever.</td>
+</tr>
+<tr class="even">
+<td><strong>|a|</strong></td>
+<td>Absolute value — distance of a from zero (always ≥0)</td>
+<td>|−5| = 5 | |3| = 3 | Read: 'mod a' or 'absolute value of a'</td>
+</tr>
+</tbody>
+</table>
+<p><strong>PART B · What You Should Already Know — Checklist</strong></p>
+<p>Tick what you are comfortable with. Unticked boxes are just your learning plan — not a reason to stop!</p>
+<p>☐ I can count: 1, 2, 3... and I know these are called Natural Numbers</p>
+<p>☐ I can add, subtract, multiply and divide simple whole numbers</p>
+<p>☐ I understand what a fraction is (e.g., 1/2 = one of two equal parts)</p>
+<p>☐ I know the difference between positive and negative numbers</p>
+<p>☐ I have seen a number line before (numbers arranged left to right in order)</p>
+<p>☐ I know that 4 × 4 = 16, so the square root of 16 is 4</p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>If Several Boxes are Unticked...</strong></td>
+</tr>
+<tr class="even">
+<td>That is completely fine! Go back and read the relevant earlier lesson when you feel stuck. You do NOT need to master everything before beginning this lesson. Every expert started exactly where you are now.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>PART C · How to Read These Mathematical Expressions Aloud</strong></p>
+<p>Read every expression OUT LOUD as you study. Your brain understands spoken language faster than symbols. Here is how to say each key expression in this lesson:</p>
+<table>
+<colgroup>
+<col style="width: 34%" />
+<col style="width: 65%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>N = {1, 2, 3, ...}</strong></td>
+<td>Say: The set N equals: one, two, three, and so on forever</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 34%" />
+<col style="width: 65%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>N ⊂ W</strong></td>
+<td>Say: N is a subset of W — every natural number is also a whole number</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 34%" />
+<col style="width: 65%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>3 ∈ Q</strong></td>
+<td>Say: Three belongs to Q — three is rational because 3 = 3/1</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 34%" />
+<col style="width: 65%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>p/q, q ≠ 0</strong></td>
+<td>Say: p over q, where q is not equal to zero</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 34%" />
+<col style="width: 65%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>√2 is irrational</strong></td>
+<td>Say: Root two is irrational — cannot be written as a fraction</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 34%" />
+<col style="width: 65%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>−5 ∉ N</strong></td>
+<td>Say: Negative five does NOT belong to N — not a natural number</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 34%" />
+<col style="width: 65%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>0.333... = 1/3</strong></td>
+<td>Say: Zero point three repeating EQUALS one-third — exactly equal</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>PART D · How to Use This OurSchoolHouse Study Guide</strong></td>
+</tr>
+<tr class="even">
+<td><p>Step ① Read this 'Before You Begin' page completely first, every single lesson.</p>
+<p>Step ② Read Section 1 (Overview) — understand the big picture before diving into details.</p>
+<p>Step ③ Study Section 2 (Key Concepts) — say every formula aloud. Write it out by hand.</p>
+<p>Step ④ Work through Section 3 (Concept Explanation) with pen and paper beside you.</p>
+<p>Step ⑤ Do Section 4 (Worked Examples): cover the solution, try yourself, then check.</p>
+<p>Step ⑥ Complete Section 7 Practice Exercises — Part A only at first, then B, then C.</p>
+<p>Step ⑦ Attempt Section 13 (Unit Test) under timed conditions after finishing everything else.</p>
+<p>GOLDEN RULE: Never just read. Always write. Your hand is how your brain truly learns.</p></td>
+</tr>
+</tbody>
+</table>
+</section><section class="pane" id="p1"><h2 class="sec">Lesson Overview</h2>
+<p><strong>1.1 Introduction</strong></p>
+<p>Numbers are the foundation of all mathematics. In this lesson, we explore the complete hierarchy of number systems — from the simplest counting numbers to the vast universe of real numbers. Understanding this hierarchy is essential for all higher mathematical reasoning.</p>
+<p>The number system has evolved over thousands of years. Ancient civilisations used natural numbers for counting. Merchants needed fractions. Scientists needed negative numbers. Geometers discovered that not all lengths can be expressed as fractions — giving birth to irrational numbers. Today, all these systems live together under the umbrella of 'Real Numbers'.</p>
+<p><strong>1.2 Real-Life Applications</strong></p>
+<ul>
+<li><p>Temperature: −10°C uses integers (negative in winter, positive in summer)</p></li>
+<li><p>Bank balance: −1500 (overdrawn) uses negative integers; 3/4 of salary uses rationals</p></li>
+<li><p>Diagonal of a 1m × 1m square = √2 m — an irrational length appearing in everyday construction</p></li>
+<li><p>GPS coordinates use decimal real numbers to pinpoint location</p></li>
+<li><p>Music: frequency ratios between notes use rational numbers</p></li>
+<li><p>The value π (pi) used in every circle calculation is irrational</p></li>
+</ul>
+<p><strong>1.3 Learning Objectives</strong></p>
+<p>By the end of this lesson, you will be able to:</p>
+<ol type="1">
+<li><p>Identify and classify numbers into N, W, Z, Q, and R</p></li>
+<li><p>Represent rational and irrational numbers on a number line</p></li>
+<li><p>Find rational numbers between any two given rational numbers</p></li>
+<li><p>Convert recurring decimals into p/q fraction form</p></li>
+<li><p>Determine whether a fraction gives a terminating or non-terminating decimal</p></li>
+<li><p>Apply all five properties of real numbers (closure, commutative, associative, distributive, identity, inverse)</p></li>
+<li><p>Prove that specific numbers such as √2, √3 are irrational</p></li>
+</ol>
+<h2 class="sec">Key Concepts Summary</h2>
+<p><strong>2.1 The Number System Hierarchy</strong></p>
+<p><img src="img/l01/13c8ef67545ebf12bf76c76524f8069ad3480d2c.png" style="width:4.16667in;height:3.02083in" /></p>
+<table>
+<colgroup>
+<col style="width: 23%" />
+<col style="width: 9%" />
+<col style="width: 38%" />
+<col style="width: 28%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th><strong>Number Set</strong></th>
+<th><strong>Symbol</strong></th>
+<th><strong>Definition</strong></th>
+<th><strong>Examples</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Natural Numbers</td>
+<td>N</td>
+<td>Counting numbers starting from 1</td>
+<td>1, 2, 3, 4, 100, ...</td>
+</tr>
+<tr class="even">
+<td>Whole Numbers</td>
+<td>W</td>
+<td>Natural numbers including 0</td>
+<td>0, 1, 2, 3, 4, ...</td>
+</tr>
+<tr class="odd">
+<td>Integers</td>
+<td>Z</td>
+<td>Positive, negative whole numbers and zero</td>
+<td>..., −3, −2, −1, 0, 1, 2, 3, ...</td>
+</tr>
+<tr class="even">
+<td>Rational Numbers</td>
+<td>Q</td>
+<td>Numbers of the form p/q; p,q ∈ Z, q ≠ 0</td>
+<td>1/2, −3/4, 0.25, 5, 0.333...</td>
+</tr>
+<tr class="odd">
+<td>Irrational Numbers</td>
+<td>Q'</td>
+<td>Non-terminating, non-repeating decimals</td>
+<td>√2, √3, π, e, 0.10110111...</td>
+</tr>
+<tr class="even">
+<td>Real Numbers</td>
+<td>R</td>
+<td>All rational and irrational numbers combined</td>
+<td>All of the above</td>
+</tr>
+</tbody>
+</table>
+<p><strong>2.2 Subset Relationships</strong></p>
+<p>The sets form a nested hierarchy:</p>
+<p><span class="math inline"></span></p>
+<p>This means: Every natural number is a whole number; every whole number is an integer; every integer is a rational number; every rational number is a real number. But NOT the other way around.</p>
+<p><strong>2.3 Properties of Real Numbers</strong></p>
+<table>
+<colgroup>
+<col style="width: 25%" />
+<col style="width: 37%" />
+<col style="width: 37%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th><strong>Property</strong></th>
+<th><strong>For Addition (a + b)</strong></th>
+<th><strong>For Multiplication (a × b)</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Closure</td>
+<td>a + b ∈ R</td>
+<td>a × b ∈ R</td>
+</tr>
+<tr class="even">
+<td>Commutative</td>
+<td>a + b = b + a</td>
+<td>a × b = b × a</td>
+</tr>
+<tr class="odd">
+<td>Associative</td>
+<td>(a+b)+c = a+(b+c)</td>
+<td>(a×b)×c = a×(b×c)</td>
+</tr>
+<tr class="even">
+<td>Identity</td>
+<td>a + 0 = a (0 is additive identity)</td>
+<td>a × 1 = a (1 is multiplicative identity)</td>
+</tr>
+<tr class="odd">
+<td>Inverse</td>
+<td>a + (−a) = 0</td>
+<td>a × (1/a) = 1, a ≠ 0</td>
+</tr>
+<tr class="even">
+<td>Distributive</td>
+<td>a(b + c) = ab + ac</td>
+<td>(same — connects + and ×)</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>📐 FORMULA BOX</strong></td>
+</tr>
+<tr class="even">
+<td><p>KEY FORMULAS AND FACTS — LESSON 1:</p>
+<p>1. Rational number form: p/q where p, q are integers and q ≠ 0</p>
+<p>2. Mean method (1 rational between a and b): (a + b) / 2</p>
+<p>3. n rationals between a and b: a + r×(b−a)/(n+1) for r = 1, 2, 3, ..., n</p>
+<p>4. Terminating decimal → rational | Non-term. repeating → rational | Non-term. non-repeating → irrational</p>
+<p>5. Denominator test: p/q terminates ⇔ q has only factors 2 and/or 5</p>
+<p>6. Rational + Irrational = Irrational (always)</p>
+<p>7. Non-zero Rational × Irrational = Irrational (always)</p>
+<p>8. Product of two irrationals CAN be rational: √2 × √2 = 2</p>
+<p>9. |a| = a if a ≥ 0; |a| = −a if a &lt; 0 (absolute value)</p></td>
+</tr>
+</tbody>
+</table>
+<h2 class="sec">Concept Explanation (Step-By-Step)</h2>
+<p><strong>3.1 Natural Numbers (N)</strong></p>
+<p>Natural numbers are the numbers we use for counting: 1, 2, 3, 4, 5, ...</p>
+<p>They are infinite (no largest natural number exists). They are closed under addition and multiplication, but NOT under subtraction (3 − 5 = −2, not in N) or division (3 ÷ 5 = 0.6, not in N).</p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Quick Facts about N</strong></td>
+</tr>
+<tr class="even">
+<td><p>Smallest natural number: 1</p>
+<p>Largest natural number: DOES NOT EXIST (infinite set)</p>
+<p>N = {1, 2, 3, 4, 5, ...}</p>
+<p>Closed under: addition and multiplication</p>
+<p>NOT closed under: subtraction and division</p></td>
+</tr>
+</tbody>
+</table>
+<p><strong>3.2 Whole Numbers (W)</strong></p>
+<p>Whole numbers = Natural numbers + the number zero.</p>
+<p>W = {0, 1, 2, 3, 4, 5, ...}</p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Quick Facts about W</strong></td>
+</tr>
+<tr class="even">
+<td><p>Smallest whole number: 0 (zero is the only new addition)</p>
+<p>Zero is the ADDITIVE IDENTITY: a + 0 = a for all real a</p>
+<p>W = N ∪ {0} meaning N ⊂ W</p>
+<p>Every natural number is a whole number, but 0 is NOT a natural number</p></td>
+</tr>
+</tbody>
+</table>
+<p><strong>3.3 Integers (Z)</strong></p>
+<p>Integers include all whole numbers and their negatives.</p>
+<p>Z = {..., −5, −4, −3, −2, −1, 0, 1, 2, 3, 4, 5, ...}</p>
+<p><img src="img/l01/8f84b448ecc5815413adedc9d2a7434552a8b762.png" style="width:4.0625in;height:0.9375in" /></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Quick Facts about Z</strong></td>
+</tr>
+<tr class="even">
+<td><p>Positive integers: 1, 2, 3, ... (same as natural numbers)</p>
+<p>Negative integers: −1, −2, −3, ...</p>
+<p>Zero: neither positive nor negative</p>
+<p>Closed under: addition, subtraction, multiplication</p>
+<p>NOT closed under: division (7 ÷ 2 = 3.5, not an integer)</p></td>
+</tr>
+</tbody>
+</table>
+<p><strong>3.4 Rational Numbers (Q)</strong></p>
+<p>A rational number is any number expressible as p/q, where p and q are integers and q ≠ 0.</p>
+<p>Examples: 3/4, −7/2, 5 (= 5/1), 0 (= 0/1), −0.6 (= −3/5), 0.333... (= 1/3)</p>
+<p><strong>Types of decimal representations:</strong></p>
+<table>
+<colgroup>
+<col style="width: 25%" />
+<col style="width: 34%" />
+<col style="width: 26%" />
+<col style="width: 13%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th><strong>Type</strong></th>
+<th><strong>Definition</strong></th>
+<th><strong>Examples</strong></th>
+<th><strong>Rational?</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Terminating</td>
+<td>Decimal ends (stops)</td>
+<td>1/4=0.25; 3/8=0.375; 7/20=0.35</td>
+<td>YES</td>
+</tr>
+<tr class="even">
+<td>Non-terminating repeating</td>
+<td>Goes on forever with a pattern</td>
+<td>1/3=0.333...; 2/11=0.181818...</td>
+<td>YES</td>
+</tr>
+<tr class="odd">
+<td>Non-terminating non-repeating</td>
+<td>Goes on forever, no pattern</td>
+<td>√2=1.41421...; π=3.14159...</td>
+<td>NO (Irrational)</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Terminating Decimal Test</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>RULE: When does p/q (in lowest terms) terminate?</strong></td>
+</tr>
+<tr class="even">
+<td><p>A fraction p/q in lowest terms (fully simplified) gives a TERMINATING decimal</p>
+<p><strong>if and only if the denominator q has NO prime factors other than 2 and 5.</strong></p>
+<p>Check: factorise q. If only 2's and 5's appear → terminates. Any other prime → does NOT terminate.</p>
+<p>Examples:</p>
+<p>3/8: 8 = 2³ → Only factor is 2 → TERMINATES (= 0.375)</p>
+<p>5/12: 12 = 2² × 3 → Factor 3 present → NON-TERMINATING (= 0.4166...)</p>
+<p>7/25: 25 = 5² → Only factor is 5 → TERMINATES (= 0.28)</p></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Converting Repeating Decimal to p/q Form — The Method</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>STEP-BY-STEP METHOD</strong></td>
+</tr>
+<tr class="even">
+<td><p>Step 1: Let x = the repeating decimal</p>
+<p>Step 2: Multiply by 10ⁿ where n = number of digits in the repeating block</p>
+<p>Step 3: Subtract the original equation from the multiplied one</p>
+<p>Step 4: The repeating part cancels → solve for x</p>
+<p>Step 5: Simplify the fraction</p>
+<p>Step 6: VERIFY by dividing to check you get the original decimal</p></td>
+</tr>
+</tbody>
+</table>
+<p>Example: Convert 0.363636... to p/q form:</p>
+<blockquote>
+<p>Step 1: Let x = 0.363636...</p>
+<p>Step 2: Repeating block '36' has 2 digits → multiply by 10² = 100</p>
+<p>100x = 36.363636...</p>
+<p>Step 3: Subtract x from 100x:</p>
+<p>100x − x = 36.363636... − 0.363636...</p>
+<p>99x = 36</p>
+<p>Step 4: x = 36/99 = 4/11</p>
+<p>Step 5: Check: 4 ÷ 11 = 0.363636... ✔</p>
+</blockquote>
+<p><strong>3.5 Irrational Numbers</strong></p>
+<p>A number that CANNOT be expressed as p/q (integers p, q; q ≠ 0) is called IRRATIONAL.</p>
+<p>Their decimal expansions are non-terminating AND non-repeating.</p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>⚠️ IMPORTANT</strong></td>
+</tr>
+<tr class="even">
+<td><p>√n is irrational whenever n is a positive integer that is NOT a perfect square.</p>
+<p>Perfect squares: 1, 4, 9, 16, 25, 36, 49, 64, 81, 100, ...</p>
+<p>So √2, √3, √5, √6, √7, √8, √10, ... are ALL irrational</p>
+<p>But √4=2 (rational), √9=3 (rational), √25=5 (rational)</p></td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Key Results for Irrational Numbers</strong></td>
+</tr>
+<tr class="even">
+<td><p>Rational + Irrational = ALWAYS irrational [e.g., 3 + √2 is irrational]</p>
+<p>Non-zero Rational × Irrational = ALWAYS irrational [e.g., 5√3 is irrational]</p>
+<p>Irrational × Irrational = CAN be rational [√2 × √2 = 2]</p>
+<p>Irrational + Irrational = CAN be rational [√2 + (−√2) = 0]</p>
+<p>22/7 ≈ π but 22/7 ≠ π [22/7 is rational; π is irrational]</p></td>
+</tr>
+</tbody>
+</table>
+<p><strong>3.6 Finding Rational Numbers Between Two Rationals</strong></p>
+<p><strong>Method 1 — The Mean Method (find ONE rational number between a and b)</strong></p>
+<p>The arithmetic mean (average) of two rational numbers always lies between them:</p>
+<p><span class="math inline">$\frac{}{}$</span></p>
+<p>Example: Find one rational between 1/3 and 1/2.</p>
+<blockquote>
+<p>Mean = (1/3 + 1/2) ÷ 2 = (2/6 + 3/6) ÷ 2 = (5/6) ÷ 2 = 5/12</p>
+<p>Check: 1/3 = 4/12 &lt; 5/12 &lt; 6/12 = 1/2 ✔</p>
+</blockquote>
+<p><strong>Method 2 — Equivalent Fractions (find MANY rationals between a and b)</strong></p>
+<p>Convert a and b to equivalent fractions with a larger denominator, then list fractions between them.</p>
+<p>Example: Find 4 rationals between 1/5 and 1/4.</p>
+<blockquote>
+<p>We need at least 4 numbers, so multiply denominators by (4+1) = 5:</p>
+<p>1/5 = 5/25 and 1/4 = not needed — use 1/5 = 20/100 and 1/4 = 25/100</p>
+<p>Wait — simpler: 1/5 = 8/40 and 1/4 = 10/40</p>
+<p>Four rationals between 8/40 and 10/40: 9/40 is only one...</p>
+<p>Better: 1/5 = 100/500 and 1/4 = 125/500</p>
+<p>Four rationals: 101/500, 105/500, 110/500, 115/500</p>
+<p>Or simply: 21/100, 22/100, 23/100, 24/100 (checking: 0.20 &lt; 0.21...0.24 &lt; 0.25 ✔)</p>
+</blockquote>
+<p><strong>3.7 Representing Numbers on the Number Line</strong></p>
+<p>Every real number corresponds to exactly one point on the number line. Every point corresponds to exactly one real number. This is called the REAL NUMBER LINE.</p>
+<p>To represent √2 on the number line:</p>
+<ol start="8" type="1">
+<li><p>Draw a unit square (each side = 1 unit) with one corner at origin O</p></li>
+<li><p>The diagonal = √(1² + 1²) = √2 (by Pythagoras)</p></li>
+<li><p>Using a compass, transfer this length to the number line</p></li>
+<li><p>The point marked is exactly √2 from origin</p></li>
+</ol>
+</section><section class="pane" id="p2"><h2 class="sec">Worked Examples (12 Fully Solved)</h2>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>How to Study These Examples</strong></td>
+</tr>
+<tr class="even">
+<td><p>Read each solution step-by-step. Then COVER IT and try the problem yourself on rough paper.</p>
+<p>Every step is shown — no skipping. In NIOS exams, steps earn marks, not just the answer.</p>
+<p>After the worked examples, Section 7 has practice questions with workout spaces for you to try.</p></td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Basic 1</strong></td>
+</tr>
+<tr class="even">
+<td><p><strong>Problem: Classify: −7, 0, 3/5, √5, 4.5, √9, π, 0.252525...</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>Go through each number and check which sets it belongs to:</p>
+<p>−7: Integer (and also rational: −7/1)</p>
+<p>0: Whole number, Integer, Rational (0/1)</p>
+<p>3/5: Rational (already in p/q form; p=3, q=5)</p>
+<p>√5: Irrational (5 is NOT a perfect square)</p>
+<p>4.5: Rational (= 9/2; terminating decimal)</p>
+<p>√9: = 3, which is Natural, Whole, Integer, Rational</p>
+<p>π: Irrational (3.14159... non-terminating, non-repeating)</p>
+<p>0.252525...: Rational (non-terminating but REPEATING = 25/99)</p>
+</blockquote></td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Basic 2</strong></td>
+</tr>
+<tr class="even">
+<td><p><strong>Problem: Convert 0.636363... into p/q form. Verify your answer.</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>Step 1: Let x = 0.636363...</p>
+<p>Step 2: The repeating block is '63' (2 digits) → multiply by 10² = 100</p>
+<p>100x = 63.636363...</p>
+<p>Step 3: Subtract original equation from multiplied equation:</p>
+<p>100x − x = 63.636363... − 0.636363...</p>
+<p>99x = 63</p>
+<p>Step 4: x = 63/99 = 7/11 (divide numerator and denominator by 9)</p>
+<p>Step 5: Verification: 7 ÷ 11 = 0.636363... ✔</p>
+</blockquote></td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Standard 3</strong></td>
+</tr>
+<tr class="even">
+<td><p><strong>Problem: Convert 0.2545454... to p/q form. [Note: only '54' repeats, not the '2']</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>Step 1: Let x = 0.254545...</p>
+<p>Step 2: Move the non-repeating part past the decimal → multiply by 10:</p>
+<p>10x = 2.54545...</p>
+<p>Step 3: Repeating block '54' has 2 digits → multiply by 10² = 100:</p>
+<p>1000x = 254.5454...</p>
+<p>Step 4: Subtract: 1000x − 10x = 254.5454... − 2.5454...</p>
+<p>990x = 252</p>
+<p>Step 5: x = 252/990 = 14/55 (divide by 18)</p>
+<p>Verification: 14 ÷ 55 = 0.254545... ✔</p>
+</blockquote></td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Standard 4</strong></td>
+</tr>
+<tr class="even">
+<td><p><strong>Problem: Find THREE rational numbers between 1/5 and 1/4.</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>Step 1: We need at least 3 numbers between 1/5 and 1/4.</p>
+<p>Convert to decimals: 1/5 = 0.20 and 1/4 = 0.25</p>
+<p>Step 2: Find equivalent fractions with denominator 100:</p>
+<p>1/5 = 20/100 and 1/4 = 25/100</p>
+<p>Step 3: Rationals between 20/100 and 25/100:</p>
+<p>21/100, 22/100, 23/100 (all between 0.20 and 0.25)</p>
+<p>Step 4: Simplify if possible: 21/100, 11/50, 23/100</p>
+<p>Verification: 0.20 &lt; 0.21 &lt; 0.22 &lt; 0.23 &lt; 0.25 ✔</p>
+</blockquote></td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Standard 5</strong></td>
+</tr>
+<tr class="even">
+<td><p><strong>Problem: State and justify: 'The product of two irrational numbers is always irrational.' True or False?</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>Statement: FALSE</p>
+<p>Justification with counterexamples:</p>
+<p>Example 1: √2 × √2 = (√2)² = 2 (rational!)</p>
+<p>Example 2: √3 × √3 = 3 (rational!)</p>
+<p>Example 3: √2 × √3 = √6 (irrational)</p>
+<p>Conclusion: The product of two irrationals CAN be rational OR irrational.</p>
+<p>The statement is FALSE.</p>
+</blockquote></td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Exam-Level 6</strong></td>
+</tr>
+<tr class="even">
+<td><p><strong>Problem: Show that (5 − √3) is irrational, given that √3 is irrational.</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>Method: Proof by Contradiction</p>
+<p>Step 1: Assume, on the contrary, that (5 − √3) is rational.</p>
+<p>Step 2: Then (5 − √3) = p/q for some integers p, q with q ≠ 0.</p>
+<p>Step 3: Rearranging: √3 = 5 − p/q = (5q − p)/q</p>
+<p>Step 4: Since p, q are integers, (5q − p)/q is a rational number.</p>
+<p>So √3 would be rational — a CONTRADICTION (since √3 is irrational).</p>
+<p>Step 5: Our assumption was wrong.</p>
+<p>Therefore, (5 − √3) is irrational. [Proved ✔]</p>
+</blockquote></td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Standard 7</strong></td>
+</tr>
+<tr class="even">
+<td><p><strong>Problem: Verify distributive property a(b+c) = ab+ac for a=2/3, b=−1/4, c=5/6.</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>LHS: a(b + c) = (2/3)(−1/4 + 5/6)</p>
+<p>Find b + c first: −1/4 + 5/6</p>
+<p>LCM of 4 and 6 = 12</p>
+<p>= −3/12 + 10/12 = 7/12</p>
+<p>LHS = (2/3)(7/12) = 14/36 = 7/18</p>
+<p>RHS: ab + ac = (2/3)(−1/4) + (2/3)(5/6)</p>
+<p>= −2/12 + 10/18</p>
+<p>= −1/6 + 5/9</p>
+<p>LCM of 6 and 9 = 18</p>
+<p>= −3/18 + 10/18 = 7/18</p>
+<p>LHS = RHS = 7/18 ✔ Distributive property verified.</p>
+</blockquote></td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Basic 8</strong></td>
+</tr>
+<tr class="even">
+<td><p><strong>Problem: Insert 5 rational numbers between 2 and 3.</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>Method: Use equivalent fractions by multiplying denominator by (5+1) = 6.</p>
+<p>Step 1: Write 2 = 12/6 and 3 = 18/6</p>
+<p>Step 2: Integers between 12/6 and 18/6: 13/6, 14/6, 15/6, 16/6, 17/6</p>
+<p>Step 3: Simplify where possible: 13/6, 7/3, 5/2, 8/3, 17/6</p>
+<p>Verification: 12/6 &lt; 13/6 &lt; 14/6 &lt; 15/6 &lt; 16/6 &lt; 17/6 &lt; 18/6</p>
+<p>i.e., 2 &lt; 13/6 &lt; 7/3 &lt; 5/2 &lt; 8/3 &lt; 17/6 &lt; 3 ✔</p>
+</blockquote></td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Standard 9</strong></td>
+</tr>
+<tr class="even">
+<td><p><strong>Problem: Without actual division, determine if 13/64 has a terminating decimal. If yes, find it.</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>Step 1: Check if 13/64 is in lowest terms.</p>
+<p>GCD(13, 64): 13 is prime. 64 = 2⁶. GCD = 1. Already in lowest terms.</p>
+<p>Step 2: Factorise the denominator.</p>
+<p>64 = 2⁶ (prime factorisation: only the prime 2 appears)</p>
+<p>Step 3: Apply the test.</p>
+<p>Denominator has ONLY factors of 2 (no 3, no 5, no 7, nothing else).</p>
+<p>Therefore: 13/64 is a TERMINATING decimal.</p>
+<p>Step 4: Convert to verify.</p>
+<p>13/64 = 13 × 5⁶ / (2⁶ × 5⁶) = 13 × 15625 / 10⁶ = 203125 / 1000000</p>
+<p>= 0.203125 ✔ (terminates!)</p>
+</blockquote></td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Exam-Level 10</strong></td>
+</tr>
+<tr class="even">
+<td><p><strong>Problem: PROOF: √2 is irrational. [NIOS Exam Favourite — Learn This Perfectly]</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>Method: Proof by Contradiction</p>
+<p>Step 1: Assume √2 is rational.</p>
+<p>Then √2 = p/q where p, q are integers, q ≠ 0, and GCD(p,q) = 1.</p>
+<p>(This means the fraction is already in lowest terms.)</p>
+<p>Step 2: Square both sides: 2 = p²/q²</p>
+<p>Rearranging: p² = 2q²</p>
+<p>Step 3: Since 2q² is even → p² is even.</p>
+<p>[Key fact: If p² is even, then p itself must be even.]</p>
+<p>So p = 2m for some integer m.</p>
+<p>Step 4: Substitute p = 2m into p² = 2q²:</p>
+<p>(2m)² = 2q² ⇒ 4m² = 2q² ⇒ q² = 2m²</p>
+<p>So q² is even → q is even.</p>
+<p>Step 5: Both p and q are even → GCD(p,q) ≥ 2.</p>
+<p>This CONTRADICTS our assumption that GCD(p,q) = 1.</p>
+<p>Step 6: Our assumption in Step 1 was wrong.</p>
+<p>Therefore, √2 is irrational. [Proved ✔]</p>
+</blockquote></td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Standard 11</strong></td>
+</tr>
+<tr class="even">
+<td><p><strong>Problem: Find the value of: (a) |−7| + |3| (b) |x − 3| when x = 1 (c) |x − 3| when x = 5</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>(a) |−7| + |3|</p>
+<p>|−7| = 7 (absolute value is always positive)</p>
+<p>|3| = 3</p>
+<p>Sum = 7 + 3 = 10 ✔</p>
+<p>(b) |x − 3| when x = 1:</p>
+<p>|1 − 3| = |−2| = 2 ✔</p>
+<p>(c) |x − 3| when x = 5:</p>
+<p>|5 − 3| = |2| = 2 ✔</p>
+<p>Interpretation: |x − 3| measures the DISTANCE between x and 3 on the number line.</p>
+<p>Both x=1 and x=5 are 2 units away from 3, so both give |x−3|=2.</p>
+</blockquote></td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Exam-Level 12</strong></td>
+</tr>
+<tr class="even">
+<td><p><strong>Problem: Simplify: (√5 + √3)(√5 − √3). State whether the result is rational or irrational.</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>Use the identity: (a + b)(a − b) = a² − b²</p>
+<p>Here a = √5 and b = √3</p>
+<p>(√5 + √3)(√5 − √3) = (√5)² − (√3)² = 5 − 3 = 2</p>
+<p>The result is 2, which is a RATIONAL number.</p>
+<p>(√5 + √3) and (√5 − √3) are called CONJUGATE SURDS.</p>
+<p>Key insight: The product of conjugate surds is ALWAYS rational.</p>
+</blockquote></td>
+</tr>
+</tbody>
+</table>
+</section><section class="pane" id="p3"><h2 class="sec">Intext Exercises — Nios Textbook Solutions</h2>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>About This Section</strong></td>
+</tr>
+<tr class="even">
+<td><p>These are the 'Check Your Progress' exercises from inside the NIOS Lesson 1 textbook.</p>
+<p>Try EVERY question on your own FIRST. Then check the full solution below.</p>
+<p>If your answer differs, trace each step to find where you went wrong.</p>
+<p>Understanding your error is more valuable than just getting the right answer!</p></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Check Your Progress 1.1 — Classifying Numbers</strong></p>
+<p><strong>Q1. Which of the following are natural numbers?</strong></p>
+<p>−3, 0, 7, 15, −1/2, 4.5, 100</p>
+<p><strong>Complete Solution:</strong></p>
+<p>Natural numbers = positive counting numbers: {1, 2, 3, ...}</p>
+<blockquote>
+<p>7: YES — a natural number</p>
+<p>15: YES — a natural number</p>
+<p>100: YES — a natural number</p>
+<p>−3: NO — negative integer, not a natural number</p>
+<p>0: NO — a whole number but NOT a natural number</p>
+<p>−1/2: NO — a rational number, not a natural number</p>
+<p>4.5: NO — a decimal, not a natural number</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓ Answer: Natural numbers from the list: 7, 15, 100</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Q2. Which of the following are rational numbers?</strong></p>
+<p>√4, √7, −5, 2/3, 0, √(9/4), π, 3.14</p>
+<p><strong>Complete Solution:</strong></p>
+<blockquote>
+<p>√4 = 2 = 2/1 → YES, rational</p>
+<p>√7 → Irrational (7 is not a perfect square)</p>
+<p>−5 = −5/1 → YES, rational</p>
+<p>2/3 → YES, rational (already in p/q form)</p>
+<p>0 = 0/1 → YES, rational</p>
+<p>√(9/4) = √9/√4 = 3/2 → YES, rational (both perfect squares)</p>
+<p>π → Irrational (3.14159... non-terminating, non-repeating)</p>
+<p>3.14 = 314/100 = 157/50 → YES, rational (terminating decimal)</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓ Answer: Rational: √4, −5, 2/3, 0, √(9/4), 3.14 | Irrational: √7, π</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Q3. State whether terminating (T) or non-terminating (NT):</strong></p>
+<p>(a) 7/8 (b) 5/12 (c) 11/25 (d) 17/6</p>
+<p><strong>Complete Solution:</strong></p>
+<p>RULE: Terminating ⇔ denominator (in lowest terms) has ONLY factors 2 and/or 5.</p>
+<blockquote>
+<p>(a) 7/8: 8 = 2³. Only factor is 2. → TERMINATING (7/8 = 0.875)</p>
+<p>(b) 5/12: 12 = 2² × 3. Factor 3 is present! → NON-TERMINATING (5/12 = 0.4166...)</p>
+<p>(c) 11/25: 25 = 5². Only factor is 5. → TERMINATING (11/25 = 0.44)</p>
+<p>(d) 17/6: 6 = 2 × 3. Factor 3 is present! → NON-TERMINATING (17/6 = 2.8333...)</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓ Answer: (a) Terminating (b) Non-terminating (c) Terminating (d) Non-terminating</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Check Your Progress 1.2 — Properties of Rational Numbers</strong></p>
+<p><strong>Q1. Verify the distributive property a(b+c) = ab+ac for a=1/2, b=1/3, c=1/4.</strong></p>
+<p><strong>Complete Solution:</strong></p>
+<p>LHS: a(b+c) = (1/2)(1/3 + 1/4)</p>
+<blockquote>
+<p>1/3 + 1/4 = 4/12 + 3/12 = 7/12</p>
+<p>LHS = (1/2)(7/12) = 7/24</p>
+</blockquote>
+<p>RHS: ab + ac = (1/2)(1/3) + (1/2)(1/4)</p>
+<blockquote>
+<p>= 1/6 + 1/8 = 4/24 + 3/24 = 7/24</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓ Answer: LHS = RHS = 7/24. Distributive property verified. ✔</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Q2. Find the additive inverse and multiplicative inverse of: (a) −3/7 (b) 5/9</strong></p>
+<p><strong>Complete Solution:</strong></p>
+<p>DEFINITION: Additive inverse of a is −a (because a + (−a) = 0)</p>
+<p>DEFINITION: Multiplicative inverse of a is 1/a (because a × 1/a = 1)</p>
+<p>(a) For −3/7:</p>
+<blockquote>
+<p>Additive inverse: −(−3/7) = 3/7 [Check: −3/7 + 3/7 = 0 ✔]</p>
+<p>Multiplicative inverse: 1/(−3/7) = −7/3 [Check: (−3/7)×(−7/3) = 21/21 = 1 ✔]</p>
+</blockquote>
+<p>(b) For 5/9:</p>
+<blockquote>
+<p>Additive inverse: −5/9 [Check: 5/9 + (−5/9) = 0 ✔]</p>
+<p>Multiplicative inverse: 9/5 [Check: (5/9)×(9/5) = 1 ✔]</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓ Answer: (a) Additive: 3/7; Multiplicative: −7/3 | (b) Additive: −5/9; Multiplicative: 9/5</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Q3. Insert two rational numbers between 1/2 and 2/3.</strong></p>
+<p><strong>Complete Solution:</strong></p>
+<blockquote>
+<p>Step 1: Convert to a common denominator.</p>
+<p>LCM of 2 and 3 = 6. 1/2 = 3/6 and 2/3 = 4/6</p>
+<p>Only 3.5/6 lies between them — not an integer numerator.</p>
+<p>Step 2: Use larger denominator: 1/2 = 9/18 and 2/3 = 12/18</p>
+<p>Step 3: Integers between 9 and 12 (in /18): 10 and 11</p>
+<p>So: 10/18 = 5/9 and 11/18 (already in lowest terms)</p>
+<p>Verification: 1/2 = 9/18 &lt; 10/18 &lt; 11/18 &lt; 12/18 = 2/3 ✔</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓ Answer: Two rationals between 1/2 and 2/3: 5/9 and 11/18</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Check Your Progress 1.3 — Irrational Numbers</strong></p>
+<p><strong>Q1. Identify which are irrational:</strong></p>
+<p>√3, √4, √11, √(25/9), 3π, 22/7, 0.101001000...</p>
+<p><strong>Complete Solution:</strong></p>
+<blockquote>
+<p>√3: IRRATIONAL (3 is not a perfect square)</p>
+<p>√4 = 2: RATIONAL</p>
+<p>√11: IRRATIONAL (11 is not a perfect square)</p>
+<p>√(25/9) = 5/3: RATIONAL (25 and 9 are both perfect squares)</p>
+<p>3π: IRRATIONAL (rational × irrational = irrational)</p>
+<p>22/7: RATIONAL (in p/q form) — NOTE: 22/7 ≈ π but 22/7 ≠ π</p>
+<p>0.101001000...: IRRATIONAL (non-terminating, non-repeating pattern)</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓ Answer: Irrational: √3, √11, 3π, 0.101001000...</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Q2. State True or False with justification:</strong></p>
+<p>(a) Every irrational number is a real number.</p>
+<p>(b) Every real number is irrational.</p>
+<p>(c) Sum of two irrationals is always irrational.</p>
+<p><strong>Complete Solution:</strong></p>
+<blockquote>
+<p>(a) TRUE — Real numbers = Rationals ∪ Irrationals. All irrationals are real.</p>
+<p>(b) FALSE — Real numbers include BOTH rationals and irrationals. Example: 3 is real but rational.</p>
+<p>(c) FALSE — Counterexample: (√2) + (−√2) = 0, which is rational.</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓ Answer: (a) True (b) False (c) False</strong></td>
+</tr>
+</tbody>
+</table>
+<h2 class="sec">Terminal Exercise — Complete Solutions</h2>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>About the Terminal Exercise</strong></td>
+</tr>
+<tr class="even">
+<td><p>The Terminal Exercise appears at the end of Lesson 1 in the official NIOS textbook.</p>
+<p>All 7 questions are solved below with complete step-by-step working.</p>
+<p>These questions represent exam-level difficulty — practise them thoroughly.</p></td>
+</tr>
+</tbody>
+</table>
+<p><strong>T.E. Q1. Express in p/q form (p and q integers, q ≠ 0):</strong></p>
+<p>(i) 0.8 (ii) 0.46 (iii) 0.121212... (iv) 1.63333... (v) 0.001</p>
+<p><strong>Complete Solutions:</strong></p>
+<p>(i) 0.8 = 8/10 = 4/5</p>
+<p>(ii) 0.46 = 46/100 = 23/50</p>
+<p>(iii) 0.121212... (block '12' repeats, 2 digits):</p>
+<blockquote>
+<p>Let x = 0.1212...; 100x = 12.1212...; 99x = 12; x = 12/99 = 4/33</p>
+</blockquote>
+<p>(iv) 1.63333... (only '3' repeats, 1 digit; '16' is the non-repeating part):</p>
+<blockquote>
+<p>Let x = 1.6333...; 10x = 16.333...; 100x = 163.333...</p>
+<p>100x − 10x = 163.333... − 16.333...; 90x = 147; x = 147/90 = 49/30</p>
+</blockquote>
+<p>(v) 0.001 = 1/1000</p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓ Answer: (i) 4/5 (ii) 23/50 (iii) 4/33 (iv) 49/30 (v) 1/1000</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>T.E. Q2. Show that the following are irrational:</strong></p>
+<p>(i) 1/√2 (ii) 7√5 (iii) √3 + √5</p>
+<p><strong>Solution (i): 1/√2</strong></p>
+<blockquote>
+<p>Assume 1/√2 is rational = p/q (q ≠ 0).</p>
+<p>Then √2 = q/p, meaning √2 is rational — CONTRADICTION (since √2 is irrational).</p>
+<p>Therefore 1/√2 is irrational. ✔</p>
+</blockquote>
+<p><strong>Solution (ii): 7√5</strong></p>
+<blockquote>
+<p>Assume 7√5 is rational = p/q.</p>
+<p>Then √5 = p/(7q), meaning √5 is rational — CONTRADICTION.</p>
+<p>Therefore 7√5 is irrational. ✔</p>
+</blockquote>
+<p><strong>Solution (iii): √3 + √5</strong></p>
+<blockquote>
+<p>Assume √3 + √5 is rational = r.</p>
+<p>Square both sides: (√3 + √5)² = r²</p>
+<p>3 + 2√15 + 5 = r²</p>
+<p>2√15 = r² − 8</p>
+<p>√15 = (r² − 8)/2 = rational</p>
+<p>But √15 is irrational (15 is not a perfect square) — CONTRADICTION.</p>
+<p>Therefore √3 + √5 is irrational. ✔</p>
+</blockquote>
+<p><strong>T.E. Q3. State T or F with reasons:</strong></p>
+<p>(i) Sum of two rationals is always rational. (ii) Product of non-zero rational and irrational is always irrational. (iii) √2/3 is rational. (iv) 0 is not a rational number.</p>
+<p><strong>Solutions:</strong></p>
+<blockquote>
+<p>(i) TRUE. p/q + r/s = (ps+rq)/(qs) which is in p/q form. Closure property.</p>
+<p>(ii) TRUE. If a ≠ 0 is rational and b is irrational, assume ab = rational = p/q.</p>
+<p>Then b = p/(aq) = rational. CONTRADICTION. So ab is irrational.</p>
+<p>(iii) FALSE. √2 is irrational; √2/3 = (1/3)×√2 = (non-zero rational)×(irrational) = irrational.</p>
+<p>(iv) FALSE. 0 = 0/1 is in p/q form with p=0, q=1. So 0 IS rational.</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓ Answer: (i) True (ii) True (iii) False (iv) False</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>T.E. Q4. Find four rational numbers between 3/7 and 5/7.</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>Step 1: We need 4 rationals between 3/7 and 5/7.</p>
+<p>Step 2: Multiply numerator and denominator by (4+1) = 5:</p>
+<p>3/7 = 15/35 and 5/7 = 25/35</p>
+<p>Step 3: Rationals between 15/35 and 25/35: 16/35, 17/35, 18/35, 19/35</p>
+<p>Verification: 15 &lt; 16 &lt; 17 &lt; 18 &lt; 19 &lt; 25 (all over 35) ✔</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓ Answer: Four rationals between 3/7 and 5/7: 16/35, 17/35, 18/35, 19/35</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>T.E. Q5. Does 29/343 have a terminating decimal? Justify using prime factorisation.</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>Step 1: Factorise 343: 343 = 7 × 49 = 7 × 7 × 7 = 7³</p>
+<p>Step 2: Prime factors of 343: only 7</p>
+<p>Step 3: Apply the test: denominator has a prime factor (7) other than 2 or 5.</p>
+<p>Conclusion: 29/343 is a NON-TERMINATING REPEATING decimal. NOT terminating.</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓ Answer: Non-terminating (denominator 343 = 7³ has factor 7, not 2 or 5)</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>T.E. Q6. Find the decimal expansion of 1/7 and identify the type.</strong></p>
+<p><strong>Solution (long division):</strong></p>
+<blockquote>
+<p>1 ÷ 7 = 0.142857142857...</p>
+<p>Working: 1.0000000 ÷ 7:</p>
+<p>7 into 10: once (1), remainder 3</p>
+<p>7 into 30: four times (4), remainder 2</p>
+<p>7 into 20: twice (2), remainder 6</p>
+<p>7 into 60: eight times (8), remainder 4</p>
+<p>7 into 40: five times (5), remainder 5</p>
+<p>7 into 50: seven times (7), remainder 1 ← same as start → repeats</p>
+<p>1/7 = 0.̅142857̅ (dots over 1 and 7 indicate repeating block)</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓ Answer: 1/7 = 0.142857142857... = Non-terminating Repeating (period length = 6)</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>T.E. Q7. PROOF: Prove that √3 is irrational.</strong></p>
+<p><strong>Solution (Proof by Contradiction):</strong></p>
+<blockquote>
+<p>Step 1: Assume √3 is rational.</p>
+<p>Then √3 = p/q where GCD(p,q) = 1 and q ≠ 0.</p>
+<p>Step 2: Square both sides: 3 = p²/q² ⇒ p² = 3q²</p>
+<p>Step 3: p² is divisible by 3 ⇒ p is divisible by 3</p>
+<p>[If 3|p², then 3|p. Proof: if p = 3k+1, p²=9k²+6k+1 (remainder 1); if p=3k+2, p² has remainder 1. Only p=3k gives p² divisible by 3.]</p>
+<p>Step 4: Let p = 3k. Then (3k)² = 3q² ⇒ 9k² = 3q² ⇒ q² = 3k²</p>
+<p>Step 5: q² is divisible by 3 ⇒ q is divisible by 3.</p>
+<p>Step 6: Both p and q divisible by 3 ⇒ GCD(p,q) ≥ 3. CONTRADICTION.</p>
+<p>Step 7: Our assumption was wrong. Therefore √3 is irrational. [Proved ✔]</p>
+</blockquote>
+</section><section class="pane" id="p4"><h2 class="sec">Practice Exercises</h2>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>How to Use This Section</strong></td>
+</tr>
+<tr class="even">
+<td><p>Each question has a TRY IT YOURSELF box with dotted lines for your working.</p>
+<p>Write your full solution in the dotted space provided.</p>
+<p>Only check the Answer box AFTER you have attempted the question.</p>
+<p>Section A = Basic (start here). B = Intermediate. C = Higher Level. D = HOTS.</p>
+<p>Show ALL steps on the dotted lines. Correct working = full marks in NIOS.</p></td>
+</tr>
+</tbody>
+</table>
+<p><strong>A. Basic Practice — Workout Questions</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q1. Classify each: −8, 0, 5/3, √16, 0.5, √6, π, 0.454545... (Write: Natural / Whole / Integer / Rational / Irrational for each)</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> −8=Integer/Rational; 0=Whole/Integer/Rational; 5/3=Rational; √16=2=Natural/Rational; 0.5=Rational; √6=Irrational; π=Irrational; 0.4545...=Rational(=5/11)</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q2. Convert 0.7777... to p/q form. Show all steps.</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> Let x=0.777...; 10x=7.777...; 9x=7; x=7/9</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q3. Is 3/250 a terminating decimal? Justify using prime factorisation of 250.</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> 250=2×5³. Only factors 2 and 5. YES, terminating. (3/250 = 0.012)</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q4. Write the additive and multiplicative inverse of: (a) 5/8 (b) −3</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> (a) Additive: −5/8; Multiplicative: 8/5 | (b) Additive: 3; Multiplicative: −1/3</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q5. Insert THREE rational numbers between −1/3 and 1/4. Show your method.</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> Use common denom 24: −1/3=−8/24; 1/4=6/24. Three rationals: −5/24, 0, 3/24=1/8 (or: −7/24, −5/24, 1/24)</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q6. Without dividing, decide if each terminates: (a) 7/40 (b) 11/30 (c) 9/125 (d) 14/35</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> (a) 40=2³×5 → TERMINATES (b) 30=2×3×5 → NON-TERM (c) 125=5³ → TERMINATES (d) 14/35=2/5 → TERMINATES</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q7. Is the product 2√3 × 5√3 rational or irrational? Find the value.</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> 2√3×5√3 = 10×(√3)² = 10×3 = 30. RATIONAL.</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q8. State the property used in each: (a) −5×1=−5 (b) 3+(4+5)=(3+4)+5 (c) 2×(3+4)=6+8</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> (a) Multiplicative Identity (a×1=a) (b) Associativity of addition (c) Distributive property</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q9. Write two IRRATIONAL numbers between 1 and 2. Justify they are irrational.</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> √2≈1.414... (2 not a perfect square → irrational); √3≈1.732... (3 not a perfect square → irrational)</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q10. Is 22/7 equal to π? Explain clearly.</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> NO. 22/7=3.142857... (rational, terminating pattern). π=3.14159... (irrational, no pattern). They are close but NOT equal.</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q11. Convert 5.2181818... to p/q form. [Hint: '18' repeats, '52' does not]</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> x=5.2181818...; 10x=52.1818...; 1000x=5218.1818...; 990x=5166; x=5166/990=287/55</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q12. A student says '√9 is irrational because 9 is under the root sign.' Is she correct? Why?</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> NO. √9=3 which is a natural number (and rational). √n is irrational ONLY if n is not a perfect square. 9=3² IS a perfect square.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>B. Intermediate Practice</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q13. Prove that √5 is irrational. Use the same method as the proof for √2.</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> Assume √5=p/q (GCD=1). Then p²=5q² ⇒ 5|p² ⇒ 5|p ⇒ p=5k ⇒ 25k²=5q² ⇒ q²=5k² ⇒ 5|q. Both divisible by 5 → contradicts GCD=1.</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q14. Show that 3+2√5 is irrational.</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> Assume rational=r. Then 2√5=r−3 ⇒ √5=(r−3)/2=rational. But √5 is irrational. CONTRADICTION. So 3+2√5 is irrational.</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q15. Find 5 rational numbers between 1/7 and 2/7.</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> 1/7=8/56; 2/7=16/56. Five rationals: 9/56, 10/56=5/28, 11/56, 12/56=3/14, 13/56</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q16. Verify: (a+b)² = (a−b)² + 4ab using a=√5, b=√3.</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> LHS:(a+b)²=(√5+√3)²=5+2√15+3=8+2√15. RHS:(a−b)²+4ab=(5−2√15+3)+4(√5)(√3)=8−2√15+4√15=8+2√15. LHS=RHS ✔</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q17. Without solving, determine: Are there any rational numbers between √2 and √3? Justify.</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> YES. √2≈1.414 and √3≈1.732. Many rationals exist between them, e.g., 3/2=1.5. Between any two distinct real numbers there are infinitely many rationals.</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q18. Is the set of irrational numbers closed under addition? Give reason with example.</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> NO. Example: √2+(−√2)=0 (rational). Sum of two irrationals CAN be rational. NOT closed under addition.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>C. Higher-Level Practice</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q19. If a+b√2 = 4+3√2, find a and b.</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> Equate rational parts: a=4. Equate irrational parts: b=3.</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q20. Prove that (a+b)(a−b) = a²−b² is rational if a=√p, b=√q (p,q positive integers).</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> (a+b)(a−b)=a²−b²=p−q, which is an integer (and hence rational) since p,q are positive integers. ✔</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q21. If x=3−2√2, find x+1/x.</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> 1/x=1/(3−2√2)=(3+2√2)/((3−2√2)(3+2√2))=(3+2√2)/(9−8)=3+2√2. So x+1/x=(3−2√2)+(3+2√2)=6.</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q22. Arrange in ascending order: −√3, −1, √2, 2, 0, −1/2</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> √3≈1.732, so −√3≈−1.732. √2≈1.414. Order: −√3 &lt; −1 &lt; −1/2 &lt; 0 &lt; √2 &lt; 2</td>
+</tr>
+</tbody>
+</table>
+<p><strong>D. HOTS — Higher Order Thinking</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q23. Is there a LARGEST rational number less than 1? Justify your answer.</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> NO. For any rational r&lt;1, the mean (r+1)/2 is rational and r&lt;(r+1)/2&lt;1. So there is always a larger rational still less than 1. Infinitely many exist.</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q24. Two students disagree: Ram says √2+√2=√4=2. Leela says √2+√2=2√2. Who is correct?</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> Leela is correct. √2+√2=2√2 (add like terms). 2√2≈2.828 (irrational). Ram incorrectly combined under the radical: √2+√2≠√(2+2).</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q25. Prove: 0.999... = 1 exactly (not approximately).</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> Let x=0.999...; 10x=9.999...; 10x−x=9; 9x=9; x=1. Therefore 0.999...=1 exactly.</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q26. Between 0 and 1, how many irrational numbers exist? Justify.</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> INFINITELY MANY. Examples: √2/2≈0.707, 1/π≈0.318, √3/2≈0.866... Between any two distinct real numbers there are infinitely many irrationals.</td>
+</tr>
+</tbody>
+</table>
+<h2 class="sec">Short Answer Questions</h2>
+<p><strong>A. 1-Mark Questions (with complete answers)</strong></p>
+<ol start="57" type="1">
+<li><p>Define a rational number.</p></li>
+</ol>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Answer:</strong></td>
+</tr>
+<tr class="even">
+<td>A number that can be written as p/q where p and q are integers and q ≠ 0.</td>
+</tr>
+</tbody>
+</table>
+<ol start="58" type="1">
+<li><p>Is −8 a natural, whole, or integer?</p></li>
+</ol>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Answer:</strong></td>
+</tr>
+<tr class="even">
+<td>Integer (and also rational). NOT natural (negative). NOT whole (negative).</td>
+</tr>
+</tbody>
+</table>
+<ol start="59" type="1">
+<li><p>What is the decimal form of 3/8?</p></li>
+</ol>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Answer:</strong></td>
+</tr>
+<tr class="even">
+<td>3/8 = 0.375 (terminating, since 8 = 2³)</td>
+</tr>
+</tbody>
+</table>
+<ol start="60" type="1">
+<li><p>Name the property: a + b = b + a</p></li>
+</ol>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Answer:</strong></td>
+</tr>
+<tr class="even">
+<td>Commutative property of addition</td>
+</tr>
+</tbody>
+</table>
+<ol start="61" type="1">
+<li><p>Can an irrational number be negative? Give an example.</p></li>
+</ol>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Answer:</strong></td>
+</tr>
+<tr class="even">
+<td>YES. Example: −√2 ≈ −1.414... is negative and irrational.</td>
+</tr>
+</tbody>
+</table>
+<ol start="62" type="1">
+<li><p>What does N ⊂ W mean in plain language?</p></li>
+</ol>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Answer:</strong></td>
+</tr>
+<tr class="even">
+<td>Every natural number is also a whole number (N is a subset of W).</td>
+</tr>
+</tbody>
+</table>
+<ol start="63" type="1">
+<li><p>Express 0.125 as p/q.</p></li>
+</ol>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Answer:</strong></td>
+</tr>
+<tr class="even">
+<td>0.125 = 125/1000 = 1/8</td>
+</tr>
+</tbody>
+</table>
+<ol start="64" type="1">
+<li><p>Is the set of natural numbers closed under subtraction? Give an example.</p></li>
+</ol>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Answer:</strong></td>
+</tr>
+<tr class="even">
+<td>NO. Example: 2 − 5 = −3, which is not a natural number.</td>
+</tr>
+</tbody>
+</table>
+<ol start="65" type="1">
+<li><p>What type of decimal is 5/11?</p></li>
+</ol>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Answer:</strong></td>
+</tr>
+<tr class="even">
+<td>Non-terminating repeating: 5/11 = 0.454545... (11 has factor other than 2 or 5)</td>
+</tr>
+</tbody>
+</table>
+<ol start="66" type="1">
+<li><p>What is the additive inverse of 0?</p></li>
+</ol>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Answer:</strong></td>
+</tr>
+<tr class="even">
+<td>0 (since 0 + 0 = 0)</td>
+</tr>
+</tbody>
+</table>
+<p><strong>B. 2-Mark Questions (with complete step-by-step answers)</strong></p>
+<ol start="67" type="1">
+<li><p>Convert 1.272727... to p/q form.</p></li>
+</ol>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Solution:</strong></td>
+</tr>
+<tr class="even">
+<td><p>x = 1.272727...</p>
+<p>100x = 127.2727...</p>
+<p>99x = 126</p>
+<p>x = 126/99 = 14/11</p></td>
+</tr>
+</tbody>
+</table>
+<ol start="68" type="1">
+<li><p>Find two rational numbers between −1/3 and 1/4.</p></li>
+</ol>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Solution:</strong></td>
+</tr>
+<tr class="even">
+<td><p>Method 1 (mean): Mean of −1/3 and 1/4 = (−1/3 + 1/4)/2 = (−4/12 + 3/12)/2 = (−1/12)/2 = −1/24</p>
+<p>Another mean: Mean of −1/24 and 1/4 = (−1/24 + 6/24)/2 = (5/24)/2 = 5/48</p>
+<p>Two rationals: −1/24 and 5/48</p></td>
+</tr>
+</tbody>
+</table>
+<ol start="69" type="1">
+<li><p>Is 3/250 a terminating decimal? Justify with prime factorisation.</p></li>
+</ol>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Solution:</strong></td>
+</tr>
+<tr class="even">
+<td><p>250 = 2 × 125 = 2 × 5³</p>
+<p>Prime factors of 250: only 2 and 5 (no other primes)</p>
+<p>CONCLUSION: 3/250 is a TERMINATING decimal.</p>
+<p>Verification: 3/250 = 3 × 2² / (2 × 5³ × 2²) = 12/1000 = 0.012 ✔</p></td>
+</tr>
+</tbody>
+</table>
+<ol start="70" type="1">
+<li><p>Prove that the sum of a rational and irrational number is irrational.</p></li>
+</ol>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Solution:</strong></td>
+</tr>
+<tr class="even">
+<td><p>Let r be rational and x be irrational. Suppose r + x = q (rational).</p>
+<p>Then x = q − r = (rational) − (rational) = rational.</p>
+<p>But x is irrational — CONTRADICTION.</p>
+<p>Therefore r + x is irrational. ✔</p></td>
+</tr>
+</tbody>
+</table>
+<h2 class="sec">Long Answer Questions (5 Marks Each)</h2>
+<p><strong>Q1. (5 marks) Describe the number system hierarchy. Give 2 examples of each set. Use a diagram.</strong></p>
+<p><strong>Answer:</strong></p>
+<p>The sets of numbers form a nested hierarchy: N ⊂ W ⊂ Z ⊂ Q ⊂ R</p>
+<table>
+<colgroup>
+<col style="width: 16%" />
+<col style="width: 10%" />
+<col style="width: 16%" />
+<col style="width: 57%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th><strong>Set</strong></th>
+<th><strong>Symbol</strong></th>
+<th><strong>Examples</strong></th>
+<th><strong>Key Features</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Natural</td>
+<td>N</td>
+<td>3, 100</td>
+<td>Counting numbers. Start at 1.</td>
+</tr>
+<tr class="even">
+<td>Whole</td>
+<td>W</td>
+<td>0, 7</td>
+<td>All natural numbers + zero.</td>
+</tr>
+<tr class="odd">
+<td>Integer</td>
+<td>Z</td>
+<td>−5, 3</td>
+<td>Positive, negative, zero.</td>
+</tr>
+<tr class="even">
+<td>Rational</td>
+<td>Q</td>
+<td>3/4, 0.5</td>
+<td>→ p/q form. Terminating or repeating decimals.</td>
+</tr>
+<tr class="odd">
+<td>Real</td>
+<td>R</td>
+<td>√2, π</td>
+<td>All of the above plus irrationals.</td>
+</tr>
+</tbody>
+</table>
+<p><img src="img/l01/13c8ef67545ebf12bf76c76524f8069ad3480d2c.png" style="width:4.16667in;height:3.02083in" /></p>
+<p><strong>Q2. (5 marks) (a) Convert 2.317171... to p/q. (b) Convert 0.001001001... to p/q. (c) Show 0.999... = 1.</strong></p>
+<p><strong>Solution (a): 2.317171... ['17' repeats, '23' does not]</strong></p>
+<blockquote>
+<p>x = 2.317171...</p>
+<p>Multiply by 10: 10x = 23.17171...</p>
+<p>Multiply by 1000: 1000x = 2317.171...</p>
+<p>Subtract: 1000x − 10x = 2317.171... − 23.171...</p>
+<p>990x = 2294</p>
+<p>x = 2294/990 = 1147/495</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓ Answer: 1147/495</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Solution (b): 0.001001001... ['001' repeats, 3 digits]</strong></p>
+<blockquote>
+<p>x = 0.001001...</p>
+<p>Multiply by 1000: 1000x = 1.001001...</p>
+<p>Subtract: 999x = 1</p>
+<p>x = 1/999</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓ Answer: 1/999</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Solution (c): Show 0.999... = 1</strong></p>
+<blockquote>
+<p>Let x = 0.999...</p>
+<p>10x = 9.999...</p>
+<p>10x − x = 9.999... − 0.999...</p>
+<p>9x = 9 ⇒ x = 1</p>
+<p>Therefore 0.999... = 1 (exactly, not approximately) ✔</p>
+</blockquote>
+<p><strong>Q3. (5 marks) (a) Prove √2 is irrational. (b) Hence prove 3 + 2√2 is irrational. (c) Calculate (3+2√2)(3−2√2).</strong></p>
+<p><strong>Solution (a):</strong></p>
+<blockquote>
+<p>Assume √2 = p/q (GCD=1, q≠0)</p>
+<p>p² = 2q² ⇒ p² even ⇒ p even ⇒ p = 2k</p>
+<p>4k² = 2q² ⇒ q² = 2k² ⇒ q even</p>
+<p>Both even ⇒ GCD ≥ 2. CONTRADICTION. √2 is irrational. ✔</p>
+</blockquote>
+<p><strong>Solution (b):</strong></p>
+<blockquote>
+<p>Assume 3 + 2√2 = r (rational).</p>
+<p>2√2 = r − 3 (rational). √2 = (r−3)/2 = rational.</p>
+<p>CONTRADICTION. So 3 + 2√2 is irrational. ✔</p>
+</blockquote>
+<p><strong>Solution (c):</strong></p>
+<blockquote>
+<p>(3+2√2)(3−2√2) = 3² − (2√2)² = 9 − 4×2 = 9 − 8 = 1</p>
+<p>Result = 1 (RATIONAL). Conjugate surds always give a rational product.</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓ Answer: (a) Proved (b) Irrational (c) = 1 (rational)</strong></td>
+</tr>
+</tbody>
+</table>
+</section><section class="pane" id="p5"><div id="quiz"></div></section><section class="pane" id="p6"><h2 class="sec">Common Mistakes — Learn From Errors</h2>
+<p>These are the 7 most common student errors in NIOS exams on this topic. Understand WHY each is wrong.</p>
+<p><strong>Mistake 1: Assuming 22/7 = π</strong></p>
+<table>
+<colgroup>
+<col style="width: 48%" />
+<col style="width: 51%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✗ WRONG</strong></p>
+<p>π = 22/7 (a rational number)</p></td>
+<td><p><strong>✓ CORRECT</strong></p>
+<p>22/7 ≈ 3.14285...; π ≈ 3.14159... They are DIFFERENT numbers.</p>
+<p>Why: 22/7 is a rational APPROXIMATION to π. π is irrational. They are close but not equal.</p></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Mistake 2: Adding surds under the radical: √2 + √2 = √4</strong></p>
+<table>
+<colgroup>
+<col style="width: 48%" />
+<col style="width: 51%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✗ WRONG</strong></p>
+<p>√2 + √2 = √(2+2) = √4 = 2</p></td>
+<td><p><strong>✓ CORRECT</strong></p>
+<p>√2 + √2 = 2√2 (add COEFFICIENTS, not radicands). 2√2 ≈ 2.828 (irrational).</p>
+<p>Why: Add the numbers in front of the root. √2 has coefficient 1. 1+1=2. Answer: 2√2.</p></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Mistake 3: Calling non-terminating decimals irrational</strong></p>
+<table>
+<colgroup>
+<col style="width: 48%" />
+<col style="width: 51%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✗ WRONG</strong></p>
+<p>1/3 = 0.333... is irrational because it doesn't terminate</p></td>
+<td><p><strong>✓ CORRECT</strong></p>
+<p>1/3 is RATIONAL. Non-terminating REPEATING decimals are always rational.</p>
+<p>Why: Irrational = non-terminating AND non-repeating. Repeating pattern = always rational.</p></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Mistake 4: Wrong sign when converting repeating decimal</strong></p>
+<table>
+<colgroup>
+<col style="width: 48%" />
+<col style="width: 51%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✗ WRONG</strong></p>
+<p>For 0.2333...: x=0.2333; 10x=2.333; 9x=2.1; x=2.1/9</p></td>
+<td><p><strong>✓ CORRECT</strong></p>
+<p>x=0.2333...; 10x=2.333...; 100x=23.333...; 90x=21; x=21/90=7/30</p>
+<p>Why: When only PART of the decimal repeats, use DIFFERENT multipliers to eliminate it.</p></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Mistake 5: Confusing additive and multiplicative inverses</strong></p>
+<table>
+<colgroup>
+<col style="width: 48%" />
+<col style="width: 51%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✗ WRONG</strong></p>
+<p>Multiplicative inverse of 3/4 is −3/4 (just negating)</p></td>
+<td><p><strong>✓ CORRECT</strong></p>
+<p>Multiplicative inverse of 3/4 is 4/3 (flip/reciprocal). Additive inverse is −3/4.</p>
+<p>Why: Additive inverse: a+(−a)=0. Multiplicative inverse: a×(1/a)=1. Different operations!</p></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Mistake 6: Thinking product of two irrationals is always irrational</strong></p>
+<table>
+<colgroup>
+<col style="width: 48%" />
+<col style="width: 51%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✗ WRONG</strong></p>
+<p>√5 × √5 = √25 = 5 is irrational</p></td>
+<td><p><strong>✓ CORRECT</strong></p>
+<p>√5 × √5 = (√5)² = 5, which is rational!</p>
+<p>Why: Product of two irrationals CAN be rational. √5 × √5 = 5 (rational).</p></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Mistake 7: Writing p/q without checking q ≠ 0</strong></p>
+<table>
+<colgroup>
+<col style="width: 48%" />
+<col style="width: 51%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✗ WRONG</strong></p>
+<p>0/0 is rational because it's in p/q form</p></td>
+<td><p><strong>✓ CORRECT</strong></p>
+<p>0/0 is UNDEFINED. Division by zero is never allowed.</p>
+<p>Why: The definition p/q REQUIRES q ≠ 0. Without this, p/q is meaningless.</p></td>
+</tr>
+</tbody>
+</table>
+<h2 class="sec">Quick Revision Sheet</h2>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Read This Before Every Test on Lesson 1</strong></td>
+</tr>
+<tr class="even">
+<td>Scan every row of the table below. Know every item by heart before your exam.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>10 Key Points to Know</strong></p>
+<table>
+<colgroup>
+<col style="width: 5%" />
+<col style="width: 94%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th><strong>#</strong></th>
+<th><strong>Key Point</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1</td>
+<td>N ⊂ W ⊂ Z ⊂ Q ⊂ R — the subset chain (memorise this order)</td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td>Rational = p/q form (p,q integers, q≠0) | Terminating OR repeating decimals</td>
+</tr>
+<tr class="odd">
+<td>3</td>
+<td>Irrational = non-terminating, non-repeating | √(non-perfect-square), π, e</td>
+</tr>
+<tr class="even">
+<td>4</td>
+<td>22/7 ≈ π but is NOT equal to π (22/7 is rational, π is irrational)</td>
+</tr>
+<tr class="odd">
+<td>5</td>
+<td>Terminating test: denominator (lowest terms) has only factors 2 and/or 5</td>
+</tr>
+<tr class="even">
+<td>6</td>
+<td>Rational ± Irrational = ALWAYS irrational</td>
+</tr>
+<tr class="odd">
+<td>7</td>
+<td>Product of two irrationals CAN be rational (e.g., √2 × √2 = 2)</td>
+</tr>
+<tr class="even">
+<td>8</td>
+<td>To convert repeating decimal: let x=decimal, multiply by 10ⁿ (n=length of repeating block), subtract</td>
+</tr>
+<tr class="odd">
+<td>9</td>
+<td>Mean of two rationals = rational between them: (a+b)/2</td>
+</tr>
+<tr class="even">
+<td>10</td>
+<td>Proof of irrationality: assume rational ⇒ reach contradiction ⇒ conclude irrational</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>📐 FORMULA BOX</strong></td>
+</tr>
+<tr class="even">
+<td><p>MUST-KNOW FORMULAS:</p>
+<p>• Rational between a and b: (a + b) / 2</p>
+<p>• n rationals between a and b: a + k×(b−a)/(n+1) for k=1,2,...,n</p>
+<p>• Terminating condition: denominator = 2ᵐ × 5ⁿ (only)</p>
+<p>• Conjugate product: (√a + √b)(√a − √b) = a − b (always rational)</p>
+<p>• If a+b√2 = c+d√2 then a=c and b=d (equate rational/irrational parts)</p></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Fast Practice (5 questions — solve in under 2 minutes each)</strong></p>
+<ol start="71" type="1">
+<li><p>Convert 0.636363... to p/q. [Answer: 7/11]</p></li>
+<li><p>Is √(8/2) rational? [Answer: √4 = 2, YES]</p></li>
+<li><p>Find one rational between 1/6 and 1/5. [Answer: (1/6+1/5)/2 = 11/60]</p></li>
+<li><p>Simplify (√11 − 3)(√11 + 3). [Answer: 11−9 = 2]</p></li>
+<li><p>Name the property: (a+b)+c = a+(b+c). [Answer: Associative property of addition]</p></li>
+</ol>
+</section><section class="pane" id="p7"><h2 class="sec">Unit Test — Lesson 1</h2>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Instructions</strong></td>
+</tr>
+<tr class="even">
+<td><p>Time Allowed: 45 Minutes | Maximum Marks: 30</p>
+<p>Section A (Objective): 10 marks | Section B (Short Answer): 10 marks | Section C (Long Answer): 10 marks</p>
+<p>Show complete working for ALL Section B and C questions.</p>
+<p>All questions are compulsory.</p></td>
+</tr>
+</tbody>
+</table>
+<p><strong>SECTION A — Objective [10 Marks]</strong></p>
+<p><strong>A1. MCQ (1 mark each):</strong></p>
+<ol start="76" type="1">
+<li><p>Which is rational? (A) √7 (B) π (C) 4/5 (D) √11</p></li>
+<li><p>0.666... in p/q form is: (A) 66/99 (B) 2/3 (C) 6/10 (D) 6/9</p></li>
+<li><p>Which ONLY contains 0? (A) N (B) W (not N) (C) Z (not W) (D) Q</p></li>
+<li><p>For a terminating decimal, denominator has only prime factors: (A) 3 only (B) 2 and 5 (C) any prime (D) 7 only</p></li>
+<li><p>(√3 + 1)(√3 − 1) = ? (A) 2 (B) 1 (C) 4 (D) √2</p></li>
+</ol>
+<p><strong>A2. Fill in the Blanks (1 mark each):</strong></p>
+<ol start="81" type="1">
+<li><p>The set of integers is denoted by ___.</p></li>
+<li><p>√2 is ___ (rational/irrational).</p></li>
+<li><p>Additive inverse of −5/3 is ___.</p></li>
+<li><p>N ⊂ W ⊂ Z ⊂ ___ ⊂ R</p></li>
+<li><p>The decimal 0.25 = ___ in p/q form.</p></li>
+</ol>
+<p><strong>SECTION B — Short Answer [10 Marks]</strong></p>
+<p><strong>B1 (2 marks): Convert 1.272727... to p/q form.</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Solve B1 here:</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> x=1.2727...; 100x=127.2727...; 99x=126; x=126/99=14/11</td>
+</tr>
+</tbody>
+</table>
+<p><strong>B2 (2 marks): Find THREE rational numbers between 1/3 and 1/2.</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Solve B2 here:</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> 1/3=8/24; 1/2=12/24. Three rationals: 9/24=3/8; 10/24=5/12; 11/24</td>
+</tr>
+</tbody>
+</table>
+<p><strong>B3 (2 marks): State True or False with reason: 'Sum of a rational and irrational is always irrational.'</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Solve B3 here:</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> TRUE. Proof: if r+(irrational)=rational, then irrational=rational−r=rational. Contradiction.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>B4 (2 marks): Without division, state whether 7/40 terminates. Justify.</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Solve B4 here:</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> 40=2³×5. Only factors 2 and 5. So 7/40 TERMINATES (=0.175)</td>
+</tr>
+</tbody>
+</table>
+<p><strong>B5 (2 marks): Verify: (−2/5)×(−1/3) = (−1/3)×(−2/5).</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Solve B5 here:</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> LHS=2/15; RHS=2/15. LHS=RHS ✔ Commutative property of multiplication.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>SECTION C — Long Answer [10 Marks]</strong></p>
+<p><strong>C1 (5 marks): Prove that √5 is irrational. Hence prove that 2 + √5 is irrational.</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Solve C1 here (use the contradiction method):</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> Part 1: Assume √5=p/q (GCD=1). p²=5q² ⇒ 5|p ⇒ p=5k ⇒ 25k²=5q² ⇒ q²=5k² ⇒ 5|q. Both divisible by 5 → contradicts GCD=1. So √5 is irrational. Part 2: Assume 2+√5=r (rational). √5=r−2=rational. Contradicts Part 1. So 2+√5 is irrational.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>C2 (5 marks): (a) Insert 4 rationals between 2/5 and 3/5. (b) Insert 2 irrationals between 3 and 4. (c) Show 0.3333... = 1/3.</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Solve C2 here:</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> (a) 2/5=20/50; 3/5=30/50. Four rationals: 21/50, 22/50=11/25, 23/50, 24/50=12/25. (b) √10≈3.162; √11≈3.317 (both irrational, both between 3 and 4). (c) x=0.333...; 10x=3.333...; 9x=3; x=1/3 ✔</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>COMPLETE ANSWER KEY</strong></td>
+</tr>
+<tr class="even">
+<td></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Section A:</strong></p>
+<table>
+<colgroup>
+<col style="width: 5%" />
+<col style="width: 53%" />
+<col style="width: 41%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th><strong>Q</strong></th>
+<th><strong>Working</strong></th>
+<th><strong>Answer</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>A1.1</td>
+<td>4/5 is p/q form with p=4, q=5</td>
+<td>C — 4/5</td>
+</tr>
+<tr class="even">
+<td>A1.2</td>
+<td>x=0.666...; 10x=6.666...; 9x=6; x=6/9=2/3</td>
+<td>B — 2/3</td>
+</tr>
+<tr class="odd">
+<td>A1.3</td>
+<td>W contains 0 and all naturals. The unique addition to N is 0.</td>
+<td>B — W (not N)</td>
+</tr>
+<tr class="even">
+<td>A1.4</td>
+<td>For terminating decimal, denominator must have ONLY 2 and/or 5</td>
+<td>B — 2 and 5</td>
+</tr>
+<tr class="odd">
+<td>A1.5</td>
+<td>(√3+1)(√3−1) = 3−1 = 2</td>
+<td>A — 2</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Section A2: Z, Irrational, 5/3, Q, 1/4</strong></p>
+<h2 class="sec">Full Exam Practice Paper</h2>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>NIOS-Style Mixed Practice Paper — Lesson 1: Number Systems</strong></td>
+</tr>
+<tr class="even">
+<td><p>Time: 50 Minutes | Total Marks: 40</p>
+<p>Attempt ALL questions. Use exact NIOS solving style.</p>
+<p>Show all steps. Check each answer before moving on.</p></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Part I — Objective [12 Marks]</strong></p>
+<p><strong>1A. MCQ (1 mark each — choose one option)</strong></p>
+<ol start="86" type="1">
+<li><p>0.010010001... is: (A) Rational terminating (B) Rational repeating (C) Irrational (D) Integer</p></li>
+<li><p>Which is a SUBSET of rational numbers? (A) Irrationals (B) Integers (C) Real numbers (D) None</p></li>
+<li><p>Rationalising factor of (√3 − √2) is: (A) √3+√2 (B) √3 (C) √2 (D) √6</p></li>
+<li><p>If p = 1/√2, then 1/p = ? (A) √2 (B) 2 (C) 1/2 (D) −√2</p></li>
+<li><p>Which fraction has a non-terminating decimal? (A) 3/8 (B) 7/15 (C) 5/16 (D) 9/25</p></li>
+<li><p>Associative property of addition states: (A) a+b=b+a (B) (a+b)+c=a+(b+c) (C) a+0=a (D) a+(−a)=0</p></li>
+</ol>
+<p><strong>1B. Fill in the Blanks (1 mark each)</strong></p>
+<ol start="92" type="1">
+<li><p>7/8 = ___ (decimal)</p></li>
+<li><p>√2 is a/an ___ number.</p></li>
+<li><p>The additive identity is ___.</p></li>
+<li><p>p/q form of 0.181818... is ___.</p></li>
+<li><p>Every whole number is a/an ___ number.</p></li>
+<li><p>Between 2 and 3, one irrational is ___.</p></li>
+</ol>
+<p><strong>Part II — Short Answer [16 Marks]</strong></p>
+<p><strong>Q7 (2 marks): Convert 2.454545... to p/q form.</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Work here:</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> x=2.4545...; 100x=245.4545...; 99x=243; x=243/99=27/11</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Q8 (2 marks): Is √(49/16) rational or irrational? Find its value.</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Work here:</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> √(49/16)=√49/√16=7/4=1.75. RATIONAL (terminating decimal).</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Q9 (2 marks): Find additive and multiplicative inverse of −4/9.</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Work here:</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> Additive inverse: 4/9. Multiplicative inverse: −9/4.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Q10 (2 marks): Insert 3 rational numbers between −1 and 0.</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Work here:</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> −1=−4/4; 0=0/4. Rationals: −3/4, −2/4=−1/2, −1/4</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Q11 (4 marks): Identify each as Natural/Integer/Rational/Irrational AND for each rational state if terminating or repeating:</strong></p>
+<p>√2, −3, 0, 5/7, 0.121212...</p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Work here:</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> √2=Irrational; −3=Integer/Rational; 0=Whole/Integer/Rational; 5/7=Rational non-terminating; 0.1212...=Rational non-terminating repeating (=4/33)</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Q12 (4 marks): Verify distributive property for a=1/3, b=−1/2, c=2/3.</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Work here:</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> LHS: 1/3×(−1/2+2/3)=1/3×(1/6)=1/18. RHS: 1/3×(−1/2)+1/3×(2/3)=−1/6+2/9=−3/18+4/18=1/18. LHS=RHS=1/18 ✔</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Part III — Long Answer [12 Marks]</strong></p>
+<p><strong>Q13 (6 marks): (a) Prove √2 is irrational. (b) Prove (3−√2) is irrational. (c) Calculate (3+√2)(3−√2).</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Work here (full proof for part a + steps for b and c):</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> (a) Standard contradiction proof [see Section 4, Example 10]. (b) Assume 3−√2=r ⇒ √2=3−r=rational. Contradicts (a). So 3−√2 is irrational. (c) 3²−(√2)²=9−2=7. Rational.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Q14 (6 marks): (a) Convert 0.232323... to p/q. (b) Insert 5 rationals between 1/7 and 2/7. (c) Explain with example why irrationals are NOT closed under addition.</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Work here:</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> (a) x=0.2323...; 100x=23.2323...; 99x=23; x=23/99. (b) 1/7=10/70; 2/7=20/70. Five rationals: 11/70, 12/70=6/35, 13/70, 14/70=1/5, 15/70=3/14. (c) √2+(−√2)=0 (rational). So irrationals are NOT closed under addition.</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>COMPLETE SOLUTIONS — PRACTICE PAPER</strong></td>
+</tr>
+<tr class="even">
+<td></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Part I Answers:</strong></p>
+<p><strong>1A: 1-C(irrational, non-repeating non-terminating) 2-B(Z⊂Q) 3-A(√3+√2) 4-A(√2) 5-B(15=3×5) 6-B</strong></p>
+<p><strong>1B: 0.875, irrational, 0, 2/11, integer, √5 (or √10, etc.)</strong></p>
+</section>
+<div class="done"><button class="btn" id="mark">✅ Mark this lesson as done</button></div>
+</main>
+<script>
+const QUIZ = [{"q": "Which of the following is irrational?", "o": {"A": "√9", "B": "√(4/9)", "C": "√7", "D": "7/2"}, "a": "C", "w": "√9=3 (rational); √(4/9)=2/3 (rational); √7 is irrational (7 not a perfect square)"}, {"q": "The decimal expansion of 7/16 is:", "o": {"A": "Terminating", "B": "Non-terminating repeating", "C": "Non-terminating non-repeating", "D": "None"}, "a": "A", "w": "16=2⁴. Only factor 2. So 7/16 terminates (=0.4375)."}, {"q": "Which set contains 0 but NOT −1?", "o": {"A": "N", "B": "W", "C": "Z", "D": "None"}, "a": "B", "w": "W={0,1,2,...} contains 0 but not −1. Z contains both."}, {"q": "The number π is:", "o": {"A": "Rational", "B": "Irrational", "C": "An integer", "D": "A whole number"}, "a": "B", "w": "π=3.14159... is non-terminating non-repeating."}, {"q": "(√5 + √3)(√5 − √3) equals:", "o": {"A": "2", "B": "8", "C": "√2", "D": "4"}, "a": "A", "w": "(√5)²−(√3)²=5−3=2."}, {"q": "0.363636... in p/q form is:", "o": {"A": "36/99", "B": "4/11", "C": "36/100", "D": "1/3"}, "a": "B", "w": "x=0.3636...; 99x=36; x=36/99=4/11."}, {"q": "The additive identity for real numbers is:", "o": {"A": "1", "B": "−1", "C": "0", "D": "1/2"}, "a": "C", "w": "a+0=a for all real a. Zero is the additive identity."}, {"q": "√3 lies between which two consecutive integers?", "o": {"A": "1 and 2", "B": "2 and 3", "C": "Exactly 1.5", "D": "Greater than 2"}, "a": "A", "w": "√3≈1.732. Between 1 and 2."}, {"q": "Which is a rational number between 1/4 and 1/2?", "o": {"A": "1/3", "B": "5/3", "C": "√2", "D": "π"}, "a": "A", "w": "1/3=0.333... lies between 0.25 and 0.5."}, {"q": "2.565656... is:", "o": {"A": "Irrational", "B": "Rational non-terminating repeating", "C": "Integer", "D": "Natural"}, "a": "B", "w": "2.5656...=2+0.5656...=rational. Pattern repeats."}, {"q": "The multiplicative inverse of −3/7 is:", "o": {"A": "3/7", "B": "7/3", "C": "−7/3", "D": "−3/7"}, "a": "C", "w": "Multiplicative inverse of a is 1/a. 1/(−3/7)=−7/3."}, {"q": "If n is NOT a perfect square, then √n is:", "o": {"A": "Rational", "B": "Always an integer", "C": "Irrational", "D": "Equal to n/2"}, "a": "C", "w": "If n is not a perfect square, √n is irrational by definition."}, {"q": "Every integer is a __________ number.", "o": {"A": "Natural", "B": "Whole", "C": "Rational", "D": "Irrational"}, "a": "C", "w": "Every integer n = n/1, which is in p/q form."}, {"q": "The number 22/7 is:", "o": {"A": "Irrational", "B": "Equal to π", "C": "Rational", "D": "Not a real number"}, "a": "C", "w": "22/7 is p/q form (rational). It APPROXIMATES π but ≠π."}, {"q": "Which set does −5 belong to?", "o": {"A": "N only", "B": "W only", "C": "Z and Q and R", "D": "Only R"}, "a": "C", "w": "−5 is an integer (Z), rational (Q), and real (R). Not N or W."}];
+const LESSON = 1;
+document.querySelectorAll('.tab').forEach(t => t.onclick = () => {
+  document.querySelectorAll('.tab,.pane').forEach(e => e.classList.remove('on'));
+  t.classList.add('on'); document.getElementById('p' + t.dataset.t).classList.add('on');
+  window.scrollTo({top: 0, behavior: 'smooth'});
+});
+// Quiz
+const qbox = document.getElementById('quiz'); let right = 0, answered = 0;
+if (qbox && QUIZ.length) {
+  qbox.innerHTML = '<p>Tap the answer you think is right. You will see the correct answer and why.</p>' + QUIZ.map((q, i) => `
+    <div class="qcard" data-i="${i}"><div class="qn">Question ${i + 1} of ${QUIZ.length}</div><div class="qt">${q.q}</div>
+    ${Object.entries(q.o).map(([k, v]) => `<button class="opt" data-k="${k}"><b>${k}</b>${v}</button>`).join('')}
+    <div class="why"><b>Answer ${q.a}.</b> ${q.w}</div></div>`).join('') +
+    '<div class="score"><span id="sc">Score: 0 / ' + QUIZ.length + '</span><button class="btn" id="again">Try again</button></div>';
+  qbox.addEventListener('click', e => {
+    const o = e.target.closest('.opt'); if (!o) return; const card = o.closest('.qcard'); if (card.dataset.done) return;
+    const q = QUIZ[card.dataset.i]; card.dataset.done = 1; answered++;
+    card.querySelectorAll('.opt').forEach(b => { if (b.dataset.k === q.a) b.classList.add('right'); });
+    if (o.dataset.k === q.a) right++; else o.classList.add('wrong');
+    card.querySelector('.why').style.display = 'block';
+    document.getElementById('sc').textContent = `Score: ${right} / ${QUIZ.length}`;
+    if (answered === QUIZ.length) try { localStorage.setItem('qa211-quiz-' + LESSON, right + '/' + QUIZ.length); } catch (_) {}
+  });
+  qbox.addEventListener('click', e => { if (e.target.id === 'again') location.reload(); });
+}
+// Progress (saved on this device; account sync comes with paid enrolment)
+const key = 'qa211-done-' + LESSON;
+const showDone = () => { let d = false; try { d = localStorage.getItem(key) === '1'; } catch (_) {} document.getElementById('prog').textContent = d ? '✓ Done' : ''; document.getElementById('mark').textContent = d ? '✓ Lesson done' : '✅ Mark this lesson as done'; };
+document.getElementById('mark').onclick = () => { try { localStorage.setItem(key, '1'); } catch (_) {} showDone(); };
+showDone();
+</script>
+</body>
+</html>

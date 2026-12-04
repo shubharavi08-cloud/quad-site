@@ -1,0 +1,2335 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Lesson 19: Co-ordinate Geometry · NIOS Maths 211 · QUAD Academy</title>
+<meta name="theme-color" content="#0f3b40">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;700;800;900&family=Gochi+Hand&display=swap" rel="stylesheet">
+<style>
+:root{--wall:#f7f2e7;--ink:#0f3b40;--ink2:#4d6466;--yellow:#ffd21f;--teal:#139fb3;--coral:#ff6b4f;--green:#2f9b5c;--board:#14231d;--line:#e3d9c4}
+*{box-sizing:border-box}
+body{margin:0;background:var(--wall);color:var(--ink);font:18px/1.6 Rubik,system-ui,sans-serif}
+.top{display:flex;align-items:center;gap:10px;padding:8px 14px;background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:6}
+.top img{height:36px;border-radius:8px}.top a{text-decoration:none;color:var(--ink);font-weight:700;font-size:16px}
+.top .sp{flex:1}.prog{font-size:14px;font-weight:700;color:var(--green)}
+.hero{background:radial-gradient(120% 90% at 85% 0%,#1f4a3c,var(--board) 65%);color:#f4efe2;padding:22px 16px 20px}
+.hero .k{font-family:"Gochi Hand",cursive;color:var(--yellow);font-size:21px}
+.hero h1{margin:2px 0 6px;font:900 clamp(26px,5.5vw,40px)/1.1 Rubik}
+.hero .m{font-size:16px;opacity:.85}
+.tabs{display:flex;gap:6px;overflow-x:auto;padding:10px 12px;background:#fff;border-bottom:1px solid var(--line);position:sticky;top:53px;z-index:5;scrollbar-width:none}
+.tab{flex:none;border:1.5px solid var(--line);background:#fff;border-radius:99px;padding:7px 14px;font:700 16px Rubik;color:var(--ink);cursor:pointer}
+.tab.on{background:var(--yellow);border-color:#e0b800}
+main{max-width:860px;margin:0 auto;padding:14px 14px 90px}
+.pane{display:none}.pane.on{display:block}
+h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;border-left:6px solid var(--teal);border-radius:8px}
+.pane p{margin:10px 0}
+.pane table{width:100%;border-collapse:collapse;margin:12px 0;background:#fff;border-radius:12px;overflow:hidden;display:block;overflow-x:auto;font-size:17px}
+.pane td,.pane th{border:1px solid var(--line);padding:8px 10px;vertical-align:top}
+.pane th,.pane thead td{background:#eaf6f8;font-weight:700}
+.pane table:has(td:only-child) td{background:#fffbe6;border-color:#f0d97a}
+.pane img{max-width:100%;height:auto}
+.pane strong{color:#0a2e33}
+.qcard{background:#fff;border:1px solid var(--line);border-radius:16px;padding:14px;margin:12px 0;box-shadow:0 4px 12px #0f3b400f}
+.qcard .qn{font-size:14px;font-weight:700;color:var(--teal)}
+.qcard .qt{font-size:19px;font-weight:600;margin:4px 0 10px}
+.opt{display:block;width:100%;text-align:left;border:1.5px solid var(--line);background:#fff;border-radius:12px;padding:10px 12px;margin:6px 0;font:500 18px Rubik;color:var(--ink);cursor:pointer}
+.opt b{display:inline-block;width:28px;color:var(--teal)}
+.opt.right{background:#e6f6ec;border-color:var(--green)}.opt.wrong{background:#ffecea;border-color:var(--coral)}
+.why{display:none;font-size:16px;background:#f3f8f6;border-radius:10px;padding:8px 12px;margin-top:8px}
+.score{position:sticky;bottom:10px;background:var(--ink);color:#fff;border-radius:14px;padding:10px 16px;font-weight:700;font-size:18px;display:flex;gap:10px;align-items:center;justify-content:space-between}
+.btn{border:0;border-radius:10px;padding:8px 14px;font:700 16px Rubik;cursor:pointer;background:var(--yellow);color:#2a1d05}
+.done{margin:26px 0;text-align:center}
+</style>
+</head>
+<body>
+<header class="top">
+  <img src="../../../quad_logo.jpg" alt="QUAD"><a href="./">← Maths 211</a>
+  <div class="sp"></div><span class="prog" id="prog"></span>
+</header>
+<section class="hero">
+  <div class="k">NIOS Maths 211 · Lesson 19</div>
+  <h1>Co-ordinate Geometry</h1>
+  <div class="m">Module 3 · Geometry</div>
+</section>
+<nav class="tabs"><button class="tab on" data-t="0">🌟 Start here</button><button class="tab" data-t="1">📘 Learn</button><button class="tab" data-t="2">✍️ Examples</button><button class="tab" data-t="3">📗 Textbook answers</button><button class="tab" data-t="4">🏋️ Practice</button><button class="tab" data-t="5">🎯 Quiz</button><button class="tab" data-t="6">⚡ Revise</button><button class="tab" data-t="7">📝 Tests</button></nav>
+<main>
+<section class="pane on" id="p0"><h2 class="sec">Before you begin</h2><p>NIOS Secondary Course</p>
+<p><strong>MATHEMATICS (211)</strong></p>
+<p><strong>Study Guide &amp; Practice Workbook</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>LESSON 16</strong></p>
+<p><strong>COORDINATE GEOMETRY</strong></p>
+<p>Module III · Geometry</p>
+<p>★ Exam Lesson — Distance, midpoint, section formula, and area of triangle</p></td>
+</tr>
+</tbody>
+</table>
+<p><strong>OurSchoolHouse Study Guide | ourschoolhouse.online</strong></p>
+<p>Complete Lesson · All Intext Solutions · Terminal Exercise Solutions · Practice Papers · Unit Tests</p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>🌟 BEFORE YOU BEGIN — A Gentle Guide for Homeschool Learners</strong></p>
+<p>Lesson 16: Coordinate Geometry | Read this page FIRST, before anything else!</p>
+<p>Coordinate geometry is the ‘bridge’ between algebra and geometry. René Descartes invented it in the 17th century so that geometric shapes could be described by algebraic equations — and algebraic equations could be visualised as geometric shapes. GPS systems use coordinates to pinpoint locations. Architects design buildings using coordinate systems. Every map is a coordinate system. This lesson gives you the fundamental tools.</p></td>
+</tr>
+</tbody>
+</table>
+<p><strong>PART A · What Every Symbol and Notation in This Lesson Means</strong></p>
+<p>Mathematics has its own language of symbols. Once you know what they mean, the subject stops looking foreign. Every symbol used in this lesson is explained below in plain language:</p>
+<table>
+<colgroup>
+<col style="width: 19%" />
+<col style="width: 44%" />
+<col style="width: 35%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th><strong>Symbol / Notation</strong></th>
+<th><strong>What It Means — In Plain English</strong></th>
+<th><strong>How to Say It Aloud (Example)</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Coordinate plane</strong></td>
+<td>A flat surface with two perpendicular number lines (axes)</td>
+<td>Also called the Cartesian plane or xy-plane</td>
+</tr>
+<tr class="even">
+<td><strong>x-axis</strong></td>
+<td>The horizontal number line</td>
+<td>Positive values to the right, negative to the left</td>
+</tr>
+<tr class="odd">
+<td><strong>y-axis</strong></td>
+<td>The vertical number line</td>
+<td>Positive values upward, negative downward</td>
+</tr>
+<tr class="even">
+<td><strong>Origin (O)</strong></td>
+<td>The point where the axes cross: (0,0)</td>
+<td>The reference point for all coordinates</td>
+</tr>
+<tr class="odd">
+<td><strong>Coordinate (x,y)</strong></td>
+<td>An ordered pair giving the position of a point</td>
+<td>(3,4): go 3 right, then 4 up from origin</td>
+</tr>
+<tr class="even">
+<td><strong>Quadrant</strong></td>
+<td>One of the four regions created by the axes</td>
+<td>Q1:(+,+), Q2:(−,+), Q3:(−,−), Q4:(+,−)</td>
+</tr>
+<tr class="odd">
+<td><strong>Distance formula</strong></td>
+<td>d=√[(x₂−x₁)²+(y₂−y₁)²]</td>
+<td>From Pythagoras; the straight-line distance between two points</td>
+</tr>
+<tr class="even">
+<td><strong>Midpoint formula</strong></td>
+<td>M=((x₁+x₂)/2,(y₁+y₂)/2)</td>
+<td>The average of the two x-coords and two y-coords</td>
+</tr>
+<tr class="odd">
+<td><strong>Section formula</strong></td>
+<td>Divides segment in ratio m:n</td>
+<td>P=((mx₂+nx₁)/(m+n),(my₂+ny₁)/(m+n))</td>
+</tr>
+<tr class="even">
+<td><strong>Slope (m)</strong></td>
+<td>Measure of steepness of a line</td>
+<td>m=(y₂−y₁)/(x₂−x₁) = rise/run</td>
+</tr>
+<tr class="odd">
+<td><strong>Centroid</strong></td>
+<td>The point where the three medians of a triangle meet</td>
+<td>G=((x₁+x₂+x₃)/3,(y₁+y₂+y₃)/3)</td>
+</tr>
+<tr class="even">
+<td><strong>Area of triangle</strong></td>
+<td>Area using vertex coordinates</td>
+<td>A=½|x₁(y₂−y₃)+x₂(y₃−y₁)+x₃(y₁−y₂)|</td>
+</tr>
+</tbody>
+</table>
+<p><strong>PART B · What You Should Already Know — Checklist</strong></p>
+<p>Tick what you are comfortable with. Unticked boxes are just your learning plan — not a reason to stop!</p>
+<p>☐ I know what a number line is and how to plot points on it</p>
+<p>☐ I know Pythagoras theorem: a²+b²=c² (Lesson 12)</p>
+<p>☐ I can work with fractions and negative numbers</p>
+<p>☐ I can solve simple linear equations (Lesson 5)</p>
+<p>☐ I understand the concept of ratio and proportion</p>
+<p>☐ I completed Lessons 10–15 (geometry and mensuration)</p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>If Several Boxes are Unticked...</strong></td>
+</tr>
+<tr class="even">
+<td>That is completely fine! Go back and read the relevant earlier lesson when you feel stuck. You do NOT need to master everything before beginning this lesson. Every expert started exactly where you are now.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>PART C · How to Read These Mathematical Expressions Aloud</strong></p>
+<p>Read every expression OUT LOUD as you study. Your brain understands spoken language faster than symbols. Here is how to say each key expression in this lesson:</p>
+<table>
+<colgroup>
+<col style="width: 34%" />
+<col style="width: 65%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>(x,y)</strong></td>
+<td>Say: Coordinates: x is horizontal distance, y is vertical distance from origin</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 34%" />
+<col style="width: 65%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>d=√[(x₂−x₁)²+(y₂−y₁)²]</strong></td>
+<td>Say: Distance formula: square the differences, add, take square root</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 34%" />
+<col style="width: 65%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>M=((x₁+x₂)/2,(y₁+y₂)/2)</strong></td>
+<td>Say: Midpoint: average the x-coords and average the y-coords</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 34%" />
+<col style="width: 65%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>P=((mx₂+nx₁)/(m+n),(my₂+ny₁)/(m+n))</strong></td>
+<td>Say: Section formula: weighted average based on ratio m:n</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 34%" />
+<col style="width: 65%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>G=((x₁+x₂+x₃)/3,(y₁+y₂+y₃)/3)</strong></td>
+<td>Say: Centroid: simple average of all three vertex coordinates</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 34%" />
+<col style="width: 65%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>A=½|x₁(y₂−y₃)+x₂(y₃−y₁)+x₃(y₁−y₂)|</strong></td>
+<td>Say: Area formula: substitute coordinates, take half the absolute value</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>PART D · How to Use This OurSchoolHouse Study Guide</strong></td>
+</tr>
+<tr class="even">
+<td><p>Step ① Read this 'Before You Begin' page completely first, every single lesson.</p>
+<p>Step ② Read Section 1 (Overview) — understand the big picture before diving into details.</p>
+<p>Step ③ Study Section 2 (Key Concepts) — say every formula aloud. Write it out by hand.</p>
+<p>Step ④ Work through Section 3 (Concept Explanation) with pen and paper beside you.</p>
+<p>Step ⑤ Do Section 4 (Worked Examples): cover the solution, try yourself, then check.</p>
+<p>Step ⑥ Complete Section 7 Practice Exercises — Part A only at first, then B, then C.</p>
+<p>Step ⑦ Attempt Section 13 (Unit Test) under timed conditions after finishing everything else.</p>
+<p>GOLDEN RULE: Never just read. Always write. Your hand is how your brain truly learns.</p></td>
+</tr>
+</tbody>
+</table>
+</section><section class="pane" id="p1"><h2 class="sec">Lesson Overview</h2>
+<p><strong>1.1 Introduction</strong></p>
+<p>Coordinate geometry (also called analytic geometry or Cartesian geometry) allows us to describe geometric figures using numbers (coordinates). Every point in a plane is uniquely identified by an ordered pair (x,y). The key formulas — distance, midpoint, section, centroid, and area — turn geometric questions into algebraic calculations.</p>
+<p><strong>1.2 Real-Life Applications</strong></p>
+<ul>
+<li><p>GPS: Every location on Earth is specified by two coordinates (latitude, longitude)</p></li>
+<li><p>Architecture: Building plans are drawn on coordinate grids</p></li>
+<li><p>Computer graphics: Every pixel has (x,y) coordinates</p></li>
+<li><p>Navigation: Ships and aircraft navigate using coordinate systems</p></li>
+<li><p>GIS (Mapping): All maps use coordinate systems</p></li>
+</ul>
+<p><strong>1.3 Learning Objectives</strong></p>
+<ol type="1">
+<li><p>Plot and identify points in all four quadrants</p></li>
+<li><p>Calculate the distance between two points using the distance formula</p></li>
+<li><p>Find the midpoint of a line segment</p></li>
+<li><p>Apply the section formula for internal division</p></li>
+<li><p>Find the centroid of a triangle</p></li>
+<li><p>Calculate the area of a triangle using vertex coordinates</p></li>
+<li><p>Test for collinearity of three points</p></li>
+<li><p>Solve problems using coordinate geometry</p></li>
+</ol>
+<h2 class="sec">Key Concepts Summary</h2>
+<p><strong>2.1 The Coordinate Plane</strong></p>
+<p><img src="img/l19/b7ab9fba146e25329a34cdc1ec4a291dad6b2b96.png" style="width:3.54167in;height:3.54167in" /></p>
+<p><strong>2.2 All Core Formulas</strong></p>
+<table>
+<colgroup>
+<col style="width: 23%" />
+<col style="width: 40%" />
+<col style="width: 36%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th><strong>Formula</strong></th>
+<th><strong>Expression</strong></th>
+<th><strong>When to Use</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Distance</td>
+<td>d = √[(x₂−x₁)² + (y₂−y₁)²]</td>
+<td>Length between two points</td>
+</tr>
+<tr class="even">
+<td>Midpoint</td>
+<td>M = ((x₁+x₂)/2, (y₁+y₂)/2)</td>
+<td>Centre of a segment</td>
+</tr>
+<tr class="odd">
+<td>Section (internal)</td>
+<td>P = ((mx₂+nx₁)/(m+n), (my₂+ny₁)/(m+n))</td>
+<td>Divides AB in ratio m:n</td>
+</tr>
+<tr class="even">
+<td>Centroid</td>
+<td>G = ((x₁+x₂+x₃)/3, (y₁+y₂+y₃)/3)</td>
+<td>Where medians of Δ meet</td>
+</tr>
+<tr class="odd">
+<td>Area of Δ</td>
+<td>A = ½|x₁(y₂−y₃)+x₂(y₃−y₁)+x₃(y₁−y₂)|</td>
+<td>Given three vertices</td>
+</tr>
+<tr class="even">
+<td>Collinear test</td>
+<td>Area = 0</td>
+<td>Points are collinear iff area of Δ = 0</td>
+</tr>
+<tr class="odd">
+<td>Slope</td>
+<td>m = (y₂−y₁)/(x₂−x₁)</td>
+<td>Steepness of the line</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>📐 FORMULA BOX</strong></td>
+</tr>
+<tr class="even">
+<td><p>DISTANCE FORMULA:</p>
+<p>d = √[(x₂−x₁)² + (y₂−y₁)²]</p>
+<p>From origin: d = √[x² + y²]</p>
+<p>MIDPOINT FORMULA:</p>
+<p>M = ( (x₁+x₂)/2, (y₁+y₂)/2 )</p>
+<p>SECTION FORMULA (internal division, ratio m:n):</p>
+<p>P = ( (mx₂+nx₁)/(m+n), (my₂+ny₁)/(m+n) )</p>
+<p>Note: m is the ratio-part near the SECOND point (x₂)</p>
+<p>CENTROID of Δ with vertices (x₁,y₁), (x₂,y₂), (x₃,y₃):</p>
+<p>G = ( (x₁+x₂+x₃)/3, (y₁+y₂+y₃)/3 )</p>
+<p>AREA OF Δ:</p>
+<p>A = ½ |x₁(y₂−y₃) + x₂(y₃−y₁) + x₃(y₁−y₂)|</p>
+<p>If A = 0, the three points are COLLINEAR.</p>
+<p>SLOPE:</p>
+<p>m = (y₂−y₁) / (x₂−x₁)</p>
+<p>Horizontal line: m = 0</p>
+<p>Vertical line: m is undefined</p>
+<p>Parallel lines: equal slopes</p>
+<p>Perpendicular lines: m₁ × m₂ = −1</p></td>
+</tr>
+</tbody>
+</table>
+<h2 class="sec">Concept Explanation (Step-By-Step)</h2>
+<p><strong>3.1 Distance Formula — Derived from Pythagoras</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>DERIVATION</strong></td>
+</tr>
+<tr class="even">
+<td><p>Given two points A(x₁,y₁) and B(x₂,y₂).</p>
+<p>Draw a right-angled triangle: horizontal side = |x₂−x₁|, vertical side = |y₂−y₁|.</p>
+<p>By Pythagoras: AB² = (x₂−x₁)² + (y₂−y₁)²</p>
+<p>Therefore: AB = √[(x₂−x₁)² + (y₂−y₁)²] ✔</p></td>
+</tr>
+</tbody>
+</table>
+<p>Example: Distance between A(1,2) and B(4,6).</p>
+<blockquote>
+<p>d = √[(4−1)² + (6−2)²]</p>
+<p>= √[9 + 16]</p>
+<p>= √25 = 5 units</p>
+</blockquote>
+<p><strong>3.2 Midpoint Formula</strong></p>
+<p>The midpoint M of segment AB simply averages the coordinates.</p>
+<p>Example: Midpoint of A(2,4) and B(6,8).</p>
+<blockquote>
+<p>M = ((2+6)/2, (4+8)/2) = (4, 6)</p>
+<p>Verify: distance AM = √[(4−2)²+(6−4)²] = √8 = 2√2</p>
+<p>Distance MB = √[(6−4)²+(8−6)²] = √8 = 2√2. Equal ✔</p>
+</blockquote>
+<p><strong>3.3 Section Formula</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>SECTION FORMULA — How to Use</strong></td>
+</tr>
+<tr class="even">
+<td><p>Point P divides AB in ratio m:n (INTERNALLY).</p>
+<p>A = (x₁,y₁), B = (x₂,y₂)</p>
+<p>P = ( (m×x₂ + n×x₁)/(m+n), (m×y₂ + n×y₁)/(m+n) )</p>
+<p>MEMORY TIP: ‘m is nearer to B (the second point)’.</p>
+<p>The x₂ (second point’s x) is multiplied by m.</p>
+<p>The x₁ (first point’s x) is multiplied by n.</p>
+<p>SPECIAL CASE: When m=n (midpoint): P = ((x₁+x₂)/2, (y₁+y₂)/2)</p></td>
+</tr>
+</tbody>
+</table>
+<p>Example: P divides A(1,3) and B(7,9) in ratio 2:1.</p>
+<blockquote>
+<p>x = (2×7 + 1×1)/(2+1) = (14+1)/3 = 15/3 = 5</p>
+<p>y = (2×9 + 1×3)/(2+1) = (18+3)/3 = 21/3 = 7</p>
+<p>P = (5,7)</p>
+<p>Verify: AP = √[(5−1)²+(7−3)²]=√32=4√2; PB=√[(7−5)²+(9−7)²]=√8=2√2. Ratio=4√2:2√2=2:1 ✔</p>
+</blockquote>
+<p><strong>3.4 Area of a Triangle</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>FORMULA AND SIGN TRICK</strong></td>
+</tr>
+<tr class="even">
+<td><p>For vertices A(x₁,y₁), B(x₂,y₂), C(x₃,y₃):</p>
+<p>Area = ½ |x₁(y₂−y₃) + x₂(y₃−y₁) + x₃(y₁−y₂)|</p>
+<p>THE SHOELACE METHOD (same formula, cleaner layout):</p>
+<p>Write: x₁ x₂ x₃ x₁</p>
+<p>y₁ y₂ y₃ y₁</p>
+<p>Down-right products: x₁y₂ + x₂y₃ + x₃y₁</p>
+<p>Up-right products: y₁x₂ + y₂x₃ + y₃x₁</p>
+<p>Area = ½ |sum of down − sum of up|</p></td>
+</tr>
+</tbody>
+</table>
+<p>Example: Triangle with vertices (0,0), (4,0), (0,3).</p>
+<blockquote>
+<p>A = ½|0(0−3) + 4(3−0) + 0(0−0)|</p>
+<p>= ½|0 + 12 + 0|</p>
+<p>= ½×12 = 6 square units</p>
+<p>Verify: base=4, height=3. Area=½×4×3=6 ✔</p>
+</blockquote>
+<p><strong>3.5 Collinearity Test</strong></p>
+<p>Three points are collinear (lie on the same straight line) if and only if the area of the triangle formed by them is ZERO.</p>
+<p>Example: Are (1,2), (3,4), (5,6) collinear?</p>
+<blockquote>
+<p>A = ½|1(4−6) + 3(6−2) + 5(2−4)|</p>
+<p>= ½|1(−2) + 3(4) + 5(−2)|</p>
+<p>= ½|−2 + 12 −10|</p>
+<p>= ½|0| = 0</p>
+<p>Area = 0, so YES, the three points ARE collinear. ✔</p>
+</blockquote>
+<p><strong>3.6 Centroid of a Triangle</strong></p>
+<p>The centroid G divides each median in ratio 2:1 from the vertex.</p>
+<p>G = ((x₁+x₂+x₃)/3, (y₁+y₂+y₃)/3)</p>
+<p>Example: Vertices (1,2), (3,4), (5,6). Centroid = (3,4).</p>
+<blockquote>
+<p>G = ((1+3+5)/3, (2+4+6)/3) = (9/3, 12/3) = (3,4)</p>
+<p>Note: these three points are collinear! A degenerate triangle. Centroid formula still gives a result.</p>
+</blockquote>
+<p><strong>3.7 Slope of a Line</strong></p>
+<p>Slope m = (y₂−y₁)/(x₂−x₁) = rise/run</p>
+<table>
+<colgroup>
+<col style="width: 21%" />
+<col style="width: 34%" />
+<col style="width: 44%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th><strong>Slope value</strong></th>
+<th><strong>Meaning</strong></th>
+<th><strong>Example</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>m = 0</td>
+<td>Horizontal line (no rise)</td>
+<td>y = 5</td>
+</tr>
+<tr class="even">
+<td>m &gt; 0</td>
+<td>Line rises left to right</td>
+<td>y = 2x+1</td>
+</tr>
+<tr class="odd">
+<td>m &lt; 0</td>
+<td>Line falls left to right</td>
+<td>y = −2x+3</td>
+</tr>
+<tr class="even">
+<td>m undefined</td>
+<td>Vertical line (infinite slope)</td>
+<td>x = 4</td>
+</tr>
+</tbody>
+</table>
+</section><section class="pane" id="p2"><h2 class="sec">Worked Examples (12 Fully Solved)</h2>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Study Strategy</strong></td>
+</tr>
+<tr class="even">
+<td>Always VERIFY your answer. For distance: check it makes sense geometrically. For area: check units are square units.</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Basic 1</strong></td>
+</tr>
+<tr class="even">
+<td><p><strong>Problem: Find the distance between P(3,4) and Q(7,1).</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>d = √[(x₂−x₁)² + (y₂−y₁)²]</p>
+<p>= √[(7−3)² + (1−4)²]</p>
+<p>= √[16 + 9]</p>
+<p>= √25 = 5 units</p>
+<p>✔ Distance PQ = 5 units</p>
+</blockquote></td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Basic 2</strong></td>
+</tr>
+<tr class="even">
+<td><p><strong>Problem: Find the midpoint of the segment joining A(−3,5) and B(7,−1).</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>M = ((x₁+x₂)/2, (y₁+y₂)/2)</p>
+<p>= ((−3+7)/2, (5+(−1))/2)</p>
+<p>= (4/2, 4/2)</p>
+<p>= (2, 2)</p>
+<p>✔ Midpoint = (2, 2)</p>
+<p>Verify: AM = √[(2+3)²+(2−5)²]=√(25+9)=√34; MB=√[(7−2)²+(−1−2)²]=√(25+9)=√34. Equal ✔</p>
+</blockquote></td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Basic 3</strong></td>
+</tr>
+<tr class="even">
+<td><p><strong>Problem: P divides AB in ratio 2:3 where A(1,3) and B(6,8). Find P.</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>Section formula (m=2, n=3):</p>
+<p>x = (m×x₂ + n×x₁)/(m+n) = (2×6 + 3×1)/5 = (12+3)/5 = 15/5 = 3</p>
+<p>y = (2×8 + 3×3)/5 = (16+9)/5 = 25/5 = 5</p>
+<p>P = (3, 5)</p>
+<p>✔ Verify: AP=√[(3−1)²+(5−3)²]=√(4+4)=2√2</p>
+<p>PB=√[(6−3)²+(8−5)²]=√(9+9)=3√2</p>
+<p>Ratio AP:PB = 2√2:3√2 = 2:3 ✔</p>
+</blockquote></td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Standard 4</strong></td>
+</tr>
+<tr class="even">
+<td><p><strong>Problem: Find the area of the triangle with vertices A(2,3), B(5,7), C(8,3).</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>Area = ½ |x₁(y₂−y₃) + x₂(y₃−y₁) + x₃(y₁−y₂)|</p>
+<p>= ½ |2(7−3) + 5(3−3) + 8(3−7)|</p>
+<p>= ½ |2(4) + 5(0) + 8(−4)|</p>
+<p>= ½ |8 + 0 −32|</p>
+<p>= ½ |−24|</p>
+<p>= ½ × 24 = 12 sq. units</p>
+<p>✔ Area = 12 sq. units</p>
+</blockquote></td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Standard 5</strong></td>
+</tr>
+<tr class="even">
+<td><p><strong>Problem: Show that the points A(1,−1), B(4,3), C(8,9) are collinear.</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>Use the area formula. If area = 0, they are collinear.</p>
+<p>Area = ½ |1(3−9) + 4(9−(−1)) + 8(−1−3)|</p>
+<p>= ½ |1(−6) + 4(10) + 8(−4)|</p>
+<p>= ½ |−6 + 40 −32|</p>
+<p>= ½ |2| = 1</p>
+<p>Area = 1 ≠ 0, so these points are NOT collinear.</p>
+<p>Try instead A(1,1), B(3,3), C(5,5):</p>
+<p>Area = ½|1(3−5)+3(5−1)+5(1−3)| = ½|−2+12−10| = ½|0| = 0. Collinear ✔</p>
+</blockquote></td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Standard 6</strong></td>
+</tr>
+<tr class="even">
+<td><p><strong>Problem: Find the centroid of triangle with vertices P(2,4), Q(6,2), R(4,8).</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>G = ((x₁+x₂+x₃)/3, (y₁+y₂+y₃)/3)</p>
+<p>= ((2+6+4)/3, (4+2+8)/3)</p>
+<p>= (12/3, 14/3)</p>
+<p>= (4, 14/3)</p>
+<p>✔ Centroid G = (4, 14/3) ≈ (4, 4.67)</p>
+</blockquote></td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Standard 7</strong></td>
+</tr>
+<tr class="even">
+<td><p><strong>Problem: A(3,∡2) and B(x,7) such that the distance AB = √82. Find x.</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>AB = √[(x−3)² + (7+2)²] = √82</p>
+<p>(x−3)² + 81 = 82</p>
+<p>(x−3)² = 1</p>
+<p>x−3 = ±1</p>
+<p>x = 4 or x = 2</p>
+<p>✔ x = 4 or x = 2</p>
+</blockquote></td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Standard 8</strong></td>
+</tr>
+<tr class="even">
+<td><p><strong>Problem: Find the point which divides the segment joining A(−2,4) and B(4,−2) in ratio 1:2.</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>m=1, n=2. A(−2,4), B(4,−2).</p>
+<p>x = (1×4 + 2×(−2))/(1+2) = (4−4)/3 = 0/3 = 0</p>
+<p>y = (1×(−2) + 2×4)/3 = (−2+8)/3 = 6/3 = 2</p>
+<p>P = (0, 2)</p>
+<p>✔ Verify: AP=√[(0+2)²+(2−4)²]=√(4+4)=2√2</p>
+<p>PB=√[(4−0)²+(−2−2)²]=√(16+16)=4√2</p>
+<p>Ratio = 2√2:4√2 = 1:2 ✔</p>
+</blockquote></td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Exam-Level 9</strong></td>
+</tr>
+<tr class="even">
+<td><p><strong>Problem: Three vertices of a parallelogram ABCD are A(1,2), B(4,3), C(6,6). Find D.</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>In a parallelogram, diagonals bisect each other.</p>
+<p>Midpoint of AC = Midpoint of BD.</p>
+<p>Midpoint of AC = ((1+6)/2, (2+6)/2) = (3.5, 4)</p>
+<p>Let D = (x,y). Midpoint of BD = ((4+x)/2, (3+y)/2).</p>
+<p>(4+x)/2 = 3.5 ⇒ 4+x = 7 ⇒ x = 3</p>
+<p>(3+y)/2 = 4 ⇒ 3+y = 8 ⇒ y = 5</p>
+<p>D = (3, 5)</p>
+<p>✔ Verify: midpoint AC=(3.5,4)=midpoint BD=(3.5,4) ✔</p>
+</blockquote></td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Standard 10</strong></td>
+</tr>
+<tr class="even">
+<td><p><strong>Problem: If the midpoint of segment joining P(a,b) and Q(c,d) is M(3,−1), find the relation between a,b,c,d.</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>Using midpoint formula:</p>
+<p>(a+c)/2 = 3 ⇒ a+c = 6 ...(i)</p>
+<p>(b+d)/2 = −1 ⇒ b+d = −2 ...(ii)</p>
+<p>✔ The relations are: a+c = 6 and b+d = −2</p>
+</blockquote></td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Exam-Level 11</strong></td>
+</tr>
+<tr class="even">
+<td><p><strong>Problem: Prove that (2,1), (5,4), (8,7) are collinear. Find the slope of the line through them.</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>Area = ½|2(4−7) + 5(7−1) + 8(1−4)|</p>
+<p>= ½|2(−3) + 5(6) + 8(−3)|</p>
+<p>= ½|−6 + 30 −24|</p>
+<p>= ½|0| = 0 ✔ Collinear.</p>
+<p>Slope using (2,1) and (5,4):</p>
+<p>m = (4−1)/(5−2) = 3/3 = 1</p>
+<p>Verify with (5,4) and (8,7): m = (7−4)/(8−5) = 3/3 = 1 ✔</p>
+<p>✔ Collinear; slope = 1; equation: y−1 = 1(x−2) ⇒ y = x−1</p>
+</blockquote></td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Exam-Level 12</strong></td>
+</tr>
+<tr class="even">
+<td><p><strong>Problem: The vertices of a quadrilateral are A(1,1), B(5,1), C(5,4), D(1,4). Find: (a) perimeter (b) area (c) the type of quadrilateral.</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>(a) Distances:</p>
+<p>AB = √[(5−1)²+(1−1)²] = √16 = 4</p>
+<p>BC = √[(5−5)²+(4−1)²] = √9 = 3</p>
+<p>CD = √[(1−5)²+(4−4)²] = √16 = 4</p>
+<p>DA = √[(1−1)²+(1−4)²] = √9 = 3</p>
+<p>Perimeter = 4+3+4+3 = 14 units</p>
+<p>(b) Area using vertices (two triangles):</p>
+<p>ΔABC: A(1,1),B(5,1),C(5,4): area=½|1(1−4)+5(4−1)+5(1−1)|=½|−3+15+0|=6</p>
+<p>ΔACD: A(1,1),C(5,4),D(1,4): area=½|1(4−4)+5(4−1)+1(1−4)|=½|0+15−3|=6</p>
+<p>Total area = 6+6 = 12 sq. units</p>
+<p>(c) AB∥CD (horizontal) and BC∥AD (vertical), AB≠BC ⇒ RECTANGLE</p>
+<p>Verify: diagonals AC=√(16+9)=5; BD=√(16+9)=5. Equal ✔</p>
+<p>✔ Rectangle; Perimeter=14; Area=12 sq. units</p>
+</blockquote></td>
+</tr>
+</tbody>
+</table>
+</section><section class="pane" id="p3"><h2 class="sec">Intext Exercises — Nios Textbook Solutions</h2>
+<p><strong>Check Your Progress 16.1 — Distance and Midpoint</strong></p>
+<p><strong>Q1. Distance: A(0,0) and B(5,12).</strong></p>
+<p><strong>Solution: d=√(25+144)=√169=13 units</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓ Answer: 13 units</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Q2. Midpoint of A(3,−4) and B(−7,8).</strong></p>
+<p><strong>Solution: M=((3−7)/2,(4+8... wait: (−4+8)/2))=(−2,2)</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓ Answer: M = (−2, 2)</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Q3. If M(2,5) is midpoint of AB and A(1,3), find B.</strong></p>
+<p><strong>Solution: 2=(1+x)/2 ⇒ x=3. 5=(3+y)/2 ⇒ y=7. B=(3,7).</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓ Answer: B = (3, 7)</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Check Your Progress 16.2 — Section Formula and Centroid</strong></p>
+<p><strong>Q1. P divides A(2,3) and B(8,9) in 1:2. Find P.</strong></p>
+<p><strong>Solution: x=(1×8+2×2)/3=(8+4)/3=4. y=(1×9+2×3)/3=(9+6)/3=5. P=(4,5).</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓ Answer: P = (4, 5)</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Q2. Centroid of triangle (0,0),(6,0),(0,9).</strong></p>
+<p><strong>Solution: G=((0+6+0)/3,(0+0+9)/3)=(2,3)</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓ Answer: G = (2, 3)</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Check Your Progress 16.3 — Area and Collinearity</strong></p>
+<p><strong>Q1. Area of triangle: A(2,3), B(6,3), C(6,7).</strong></p>
+<p><strong>Solution: Area=½|2(3−7)+6(7−3)+6(3−3)|=½|−8+24+0|=½×16=8 sq.units.</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓ Answer: 8 sq. units</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Q2. Are (1,4),(3,2),(5,0) collinear?</strong></p>
+<p><strong>Solution: Area=½|1(2−0)+3(0−4)+5(4−2)|=½|2−12+10|=½×0=0. YES, collinear.</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓ Answer: Yes, collinear (area = 0)</strong></td>
+</tr>
+</tbody>
+</table>
+<h2 class="sec">Terminal Exercise — Complete Solutions</h2>
+<p><strong>T.E. Q1. Find if (1,3),(4,6),(7,9) are collinear.</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>Area=½|1(6−9)+4(9−3)+7(3−6)|=½|−3+24−21|=½|0|=0. Collinear ✔</p>
+</blockquote>
+<p><strong>T.E. Q2. P divides A(−3,2) and B(6,−4) externally in ratio 2:1. [Extension: external division P=((mx₂−nx₁)/(m−n), (my₂−ny₁)/(m−n))]</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>x=(2×6−1×(−3))/(2−1)=(12+3)/1=15. y=(2×(−4)−1×2)/1=(−8−2)=−10. P=(15,−10).</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓ Answer: P = (15, −10)</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>T.E. Q3. The three vertices of a triangle are (4,−3),(−5,2),(3,5). Find centroid.</strong></p>
+<p><strong>Solution: G=((4−5+3)/3,(−3+2+5)/3)=(2/3,4/3)</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓ Answer: Centroid = (2/3, 4/3)</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>T.E. Q4. Find x such that (2,x),(3,7) and (4,3) are collinear.</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>Area=½|2(7−3)+3(3−x)+4(x−7)|=0</p>
+<p>|2×4+3(3−x)+4(x−7)|=0</p>
+<p>|8+9−3x+4x−28|=0</p>
+<p>|x−11|=0 ⇒ x=11</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓ Answer: x = 11</strong></td>
+</tr>
+</tbody>
+</table>
+</section><section class="pane" id="p4"><h2 class="sec">Practice Exercises</h2>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Instructions</strong></td>
+</tr>
+<tr class="even">
+<td>Show the formula, then substitute the values, then simplify step by step.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>A. Distance and Midpoint</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q1. Distance between (0,0) and (8,6).</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> d=√(64+36)=√100=10 units.</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q2. Distance between (−3,4) and (5,−2).</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> d=√[(5+3)²+(−2−4)²]=√(64+36)=10 units.</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q3. Midpoint of (7,3) and (−1,9).</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> M=(3,6).</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q4. If midpoint of PQ is (4,−2) and P=(1,6), find Q.</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> Q=(7,−10).</td>
+</tr>
+</tbody>
+</table>
+<p><strong>B. Section Formula</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q5. P divides A(2,5) and B(8,11) in 1:3.</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> x=(1×8+3×2)/4=(8+6)/4=14/4=3.5. y=(11+15)/4=26/4=6.5. P=(3.5,6.5).</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q6. P divides A(−4,6) and B(8,−6) in 3:1.</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> x=(3×8+1×(−4))/4=(24−4)/4=5. y=(3×(−6)+1×6)/4=(−18+6)/4=−3. P=(5,−3).</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q7. Find ratio in which (2,−1) divides the join of A(3,4) and B(1,−6).</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> Let ratio=k:1. x: (k×1+1×3)/(k+1)=2 ⇒ k+3=2k+2 ⇒ k=1. Ratio=1:1 (midpoint). Verify y: (−6+4)/2=−1 ✔</td>
+</tr>
+</tbody>
+</table>
+<p><strong>C. Centroid and Area</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q8. Centroid of (1,4),(−2,1),(5,−2).</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> G=((1−2+5)/3,(4+1−2)/3)=(4/3,1).</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q9. Area of triangle (0,0),(5,0),(3,4).</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> Area=½|0(0−4)+5(4−0)+3(0−0)|=½|20|=10 sq.units.</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q10. Find k so that (k,3),(6,−2),(3,1) are collinear.</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> ½|k(−2−1)+6(1−3)+3(3+2)|=0 ⇒ |k(−3)+6(−2)+3(5)|=0 ⇒ |−3k−12+15|=0 ⇒ 3∡3k=0 ⇒ k=1.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>D. Quadrilateral and Triangle Properties</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q11. Show A(4,4),B(3,5),C(−1,−1) form a right triangle.</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> AB=√(1+1)=√2. BC=√(16+36)=√52. AC=√(25+25)=5√2. AB²+BC²=2+52=54≠(5√2)²=50. Not right. Try: check which pair satisfies a²+b²=c². AC²=50; AB²+BC²=54≠50. Check AB²+AC²=2+50=52=BC² ✔. So right angle at A.</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q12. Verify the diagonals of ABCD with A(1,1),B(4,1),C(4,4),D(1,4) bisect each other.</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> Midpt AC=((1+4)/2,(1+4)/2)=(2.5,2.5). Midpt BD=((4+1)/2,(1+4)/2)=(2.5,2.5). Equal ✔ Diagonals bisect each other.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>E. HOTS</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q13. A(3,4) and B(5,2). Find point on the x-axis equidistant from A and B.</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> Let P=(x,0). PA=PB: (x−3)²+16=(x−5)²+4. x²−6x+9+16=x²−10x+25+4. 4x=4. x=1. P=(1,0).</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q14. Find vertices of a triangle if centroid is (1,2) and two vertices are (0,0) and (3,4).</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> G=((0+3+x)/3,(0+4+y)/3)=(1,2) ⇒ 3+x=3 ⇒ x=0. 4+y=6 ⇒ y=2. Third vertex=(0,2).</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q15. P(1,2),Q(3,4),R(5,6). Are they collinear? If yes, find the ratio in which Q divides PR.</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> Area=½|1(4−6)+3(6−2)+5(2−4)|=½|−2+12−10|=0. Collinear. Ratio PQ:QR: PQ=√8=2√2; QR=√8=2√2. Ratio=1:1.</td>
+</tr>
+</tbody>
+</table>
+<h2 class="sec">Short Answer</h2>
+<ol start="37" type="1">
+<li><p>State the distance formula.</p></li>
+</ol>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Answer:</strong></td>
+</tr>
+<tr class="even">
+<td>d = √[(x₂−x₁)² + (y₂−y₁)²], where (x₁,y₁) and (x₂,y₂) are the two points.</td>
+</tr>
+</tbody>
+</table>
+<ol start="38" type="1">
+<li><p>Find area of triangle with vertices A(0,0), B(6,0), C(0,4).</p></li>
+</ol>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Answer:</strong></td>
+</tr>
+<tr class="even">
+<td>Area = ½ × base × height = ½×6×4 = 12 sq. units. Using formula: ½|0(0−4)+6(4−0)+0(0−0)| = ½|24| = 12 ✔</td>
+</tr>
+</tbody>
+</table>
+<ol start="39" type="1">
+<li><p>P divides AB in 2:3. A=(0,0), B=(10,15). Find P.</p></li>
+</ol>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Answer:</strong></td>
+</tr>
+<tr class="even">
+<td>x=(2×10+3×0)/5=4; y=(2×15+3×0)/5=6. P=(4,6).</td>
+</tr>
+</tbody>
+</table>
+<h2 class="sec">Long Answer (5 Marks Each)</h2>
+<p><strong>Q1. (5 marks) ABCD is a square with A(0,0), B(a,0), C(a,a), D(0,a). Verify using coordinate geometry that: (a) all sides are equal (b) diagonals are equal (c) diagonals bisect each other perpendicularly.</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>(a) AB=a, BC=a, CD=a, DA=a. All equal ✔</p>
+<p>(b) AC=√(a²+a²)=a√2; BD=√(a²+a²)=a√2. Equal ✔</p>
+<p>(c) Midpt AC=(a/2,a/2); Midpt BD=(a/2,a/2). Same ⇒ bisect each other ✔</p>
+<p>Slope AC=a/a=1; Slope BD=(a−0)/(0−a)=−1. Product=1×(−1)=−1 ⇒ perpendicular ✔</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓ Answer: All four properties verified algebraically. ✔</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Q2. (5 marks) Find the area of a triangle formed by: A(−1,0), B(4,0), C(2,5). Also find centroid.</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>Area=½|(−1)(0−5)+4(5−0)+2(0−0)|=½|5+20+0|=½×25=12.5 sq.units</p>
+<p>G=((−1+4+2)/3,(0+0+5)/3)=(5/3,5/3)</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓ Answer: Area=12.5 sq.units; Centroid=(5/3,5/3)</strong></td>
+</tr>
+</tbody>
+</table>
+</section><section class="pane" id="p5"><div id="quiz"></div></section><section class="pane" id="p6"><h2 class="sec">Common Mistakes</h2>
+<p><strong>Mistake 1: Wrong order in distance formula: (x₂−x₁) vs (x₁−x₂)</strong></p>
+<table>
+<colgroup>
+<col style="width: 48%" />
+<col style="width: 51%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✗ WRONG</strong></p>
+<p>d=√[(x₁−x₂)²+(y₁−y₂)²] wrong sign ⇒ different answer</p></td>
+<td><p><strong>✓ CORRECT</strong></p>
+<p>Since we SQUARE the differences, order does not matter: (x₂−x₁)²=(x₁−x₂)².</p>
+<p>Why: Both orders give the same result because the square removes the negative sign.</p></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Mistake 2: Forgetting to halve in the midpoint formula</strong></p>
+<table>
+<colgroup>
+<col style="width: 48%" />
+<col style="width: 51%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✗ WRONG</strong></p>
+<p>Midpoint of (2,4) and (6,8) = (8,12)</p></td>
+<td><p><strong>✓ CORRECT</strong></p>
+<p>Midpoint = (8/2,12/2) = (4,6). Must DIVIDE by 2.</p>
+<p>Why: Average the coordinates: add then DIVIDE by 2. (x₁+x₂)/2, not x₁+x₂.</p></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Mistake 3: Mixing up m and n in section formula</strong></p>
+<table>
+<colgroup>
+<col style="width: 48%" />
+<col style="width: 51%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✗ WRONG</strong></p>
+<p>P divides AB 2:3: x=(2x₁+3x₂)/5 (m multiplied first point)</p></td>
+<td><p><strong>✓ CORRECT</strong></p>
+<p>x=(mx₂+nx₁)/(m+n). m multiplies the SECOND point (x₂), n multiplies the FIRST (x₁).</p>
+<p>Why: Memory: m is NEAR the second point. Alternatively: P=(2B+3A)/5 when ratio is 2:3.</p></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Mistake 4: Forgetting absolute value in area formula</strong></p>
+<table>
+<colgroup>
+<col style="width: 48%" />
+<col style="width: 51%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✗ WRONG</strong></p>
+<p>Area=½(−24)=−12 (negative area)</p></td>
+<td><p><strong>✓ CORRECT</strong></p>
+<p>Area=½|−24|=12. Area is always POSITIVE; take the absolute value.</p>
+<p>Why: Always use |...| (absolute value) in the area formula. Area cannot be negative.</p></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Mistake 5: Centroid formula: dividing by 2 instead of 3</strong></p>
+<table>
+<colgroup>
+<col style="width: 48%" />
+<col style="width: 51%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✗ WRONG</strong></p>
+<p>G=((x₁+x₂+x₃)/2, ...)</p></td>
+<td><p><strong>✓ CORRECT</strong></p>
+<p>Centroid: G=((x₁+x₂+x₃)/3, (y₁+y₂+y₃)/3). THREE vertices; divide by 3.</p>
+<p>Why: Centroid is the average of THREE vertices. Sum the three coordinates and divide by 3.</p></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Mistake 6: Collinear test: saying area=1 means collinear</strong></p>
+<table>
+<colgroup>
+<col style="width: 48%" />
+<col style="width: 51%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✗ WRONG</strong></p>
+<p>Area=1 so the points are collinear</p></td>
+<td><p><strong>✓ CORRECT</strong></p>
+<p>Points are collinear ONLY if area=0 (exactly zero, not 1 or any other value).</p>
+<p>Why: Collinear ⇔ area = EXACTLY ZERO. Any non-zero area means the points form a proper triangle.</p></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Mistake 7: Slope of vertical line = 0 instead of undefined</strong></p>
+<table>
+<colgroup>
+<col style="width: 48%" />
+<col style="width: 51%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✗ WRONG</strong></p>
+<p>Vertical line x=3 has slope = 0</p></td>
+<td><p><strong>✓ CORRECT</strong></p>
+<p>Vertical line has UNDEFINED slope (division by zero: rise/run = any/(0)=undefined). HORIZONTAL line has slope 0.</p>
+<p>Why: Horizontal: slope=0 (no rise). Vertical: slope=undefined (no run). These are opposite!</p></td>
+</tr>
+</tbody>
+</table>
+<h2 class="sec">Quick Revision Sheet</h2>
+<table>
+<colgroup>
+<col style="width: 4%" />
+<col style="width: 23%" />
+<col style="width: 72%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th><strong>#</strong></th>
+<th><strong>Formula</strong></th>
+<th><strong>Expression</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1</td>
+<td>Distance</td>
+<td>d=√[(x₂−x₁)²+(y₂−y₁)²]</td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td>Midpoint</td>
+<td>M=((x₁+x₂)/2,(y₁+y₂)/2)</td>
+</tr>
+<tr class="odd">
+<td>3</td>
+<td>Section (m:n)</td>
+<td>P=((mx₂+nx₁)/(m+n),(my₂+ny₁)/(m+n))</td>
+</tr>
+<tr class="even">
+<td>4</td>
+<td>Centroid</td>
+<td>G=((x₁+x₂+x₃)/3,(y₁+y₂+y₃)/3)</td>
+</tr>
+<tr class="odd">
+<td>5</td>
+<td>Area of Δ</td>
+<td>A=½|x₁(y₂−y₃)+x₂(y₃−y₁)+x₃(y₁−y₂)|</td>
+</tr>
+<tr class="even">
+<td>6</td>
+<td>Collinear</td>
+<td>Area=0</td>
+</tr>
+<tr class="odd">
+<td>7</td>
+<td>Slope</td>
+<td>m=(y₂−y₁)/(x₂−x₁)</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>📐 FORMULA BOX</strong></td>
+</tr>
+<tr class="even">
+<td><p>d=√[(x₂-x₁)²+(y₂-y₁)²] | M=((x₁+x₂)/2,(y₁+y₂)/2)</p>
+<p>Section: P=((mx₂+nx₁)/(m+n),(my₂+ny₁)/(m+n)) | Centroid: (sum/3,sum/3)</p>
+<p>Area=½|x₁(y₂-y₃)+x₂(y₃-y₁)+x₃(y₁-y₂)| | Collinear: Area=0</p></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Fast Practice</strong></p>
+<ol start="40" type="1">
+<li><p>Distance (0,0) to (5,12)? [13]</p></li>
+<li><p>Midpoint (4,6) and (8,2)? [(6,4)]</p></li>
+<li><p>P divides A(0,0) B(6,9) in 1:2? [(2,3)]</p></li>
+<li><p>Centroid of (0,0),(6,0),(0,9)? [(2,3)]</p></li>
+<li><p>Area of triangle (0,0),(4,0),(0,3)? [½×4×3=6]</p></li>
+</ol>
+</section><section class="pane" id="p7"><h2 class="sec">Unit Test — Lesson 16</h2>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Instructions</strong></td>
+</tr>
+<tr class="even">
+<td>Time: 1 Hour | Marks: 40 | Show all substitution steps | OSH — NIOS Mathematics 211</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Section A [15 Marks]</strong></p>
+<p><strong>A1. MCQ:</strong></p>
+<ol start="45" type="1">
+<li><p>Distance from (0,0) to (8,6): (A)14 (B)10 (C)100 (D)7</p></li>
+<li><p>Midpoint of (3,5) and (7,9): (A)(10,14) (B)(5,7) (C)(2,2) (D)(4,4)</p></li>
+<li><p>Section formula with m=n gives: (A)centroid (B)midpoint (C)origin (D)vertex</p></li>
+<li><p>Area of Δ: vertices (0,0),(6,0),(0,4). Area=: (A)24 (B)12 (C)10 (D)6</p></li>
+<li><p>Collinear points have area: (A)1 (B)−1 (C)0 (D)2</p></li>
+</ol>
+<p><strong>A2. Fill in Blanks:</strong></p>
+<ol start="50" type="1">
+<li><p>Distance formula: d=√[___+___(y₂−y₁)²].</p></li>
+<li><p>Midpoint: x-coordinate = ___.</p></li>
+<li><p>Centroid: G=(___, (y₁+y₂+y₃)/3).</p></li>
+<li><p>Slope of horizontal line = ___.</p></li>
+<li><p>Three collinear points form a triangle with area = ___.</p></li>
+</ol>
+<p><strong>A3. True/False:</strong></p>
+<ol start="55" type="1">
+<li><p>Distance formula comes from Pythagoras. [T/F]</p></li>
+<li><p>Midpoint divides segment in 1:1. [T/F]</p></li>
+<li><p>Collinear means area = 0. [T/F]</p></li>
+<li><p>Centroid divides median in 2:1 from vertex. [T/F]</p></li>
+<li><p>Section formula m multiplies the first point. [T/F]</p></li>
+</ol>
+<p><strong>Section B [10 Marks]</strong></p>
+<p><strong>B1 (2): Distance between A(3,−4) and B(7,3).</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Work here:</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> d=√[(7−3)²+(3+4)²]=√(16+49)=√65 units.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>B2 (2): P divides A(1,2) and B(7,8) in 2:1.</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Work here:</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> x=(2×7+1×1)/3=(14+1)/3=5. y=(2×8+1×2)/3=(16+2)/3=6. P=(5,6).</td>
+</tr>
+</tbody>
+</table>
+<p><strong>B3 (2): Are (1,2),(2,3),(3,4) collinear?</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Work here:</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> Area=½|1(3−4)+2(4−2)+3(2−3)|=½|−1+4−3|=0. Yes, collinear.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>B4 (2): Find centroid of (4,0),(0,6),(2,3).</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Work here:</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> G=((4+0+2)/3,(0+6+3)/3)=(2,3).</td>
+</tr>
+</tbody>
+</table>
+<p><strong>B5 (2): Area of triangle: vertices A(1,1),B(5,1),C(3,4).</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Work here:</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> Area=½|1(1−4)+5(4−1)+3(1−1)|=½|−3+15+0|=6 sq.units.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Section C [15 Marks]</strong></p>
+<p><strong>C1 (5): Prove using coordinate geometry that the diagonals of a rectangle are equal.</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Formal proof:</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> Let rectangle OABC: O(0,0),A(a,0),B(a,b),C(0,b). Diagonal OB=√(a²+b²). Diagonal AC=√[(a−0)²+(0−b)²]=√(a²+b²). Equal ✔</td>
+</tr>
+</tbody>
+</table>
+<p><strong>C2 (5): Find the fourth vertex D of parallelogram ABCD with A(1,2),B(4,3),C(6,6).</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Work here:</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> Midpt AC=((1+6)/2,(2+6)/2)=(3.5,4). Midpt BD=(3.5,4). D=(x,y): (4+x)/2=3.5 ⇒ x=3. (3+y)/2=4 ⇒ y=5. D=(3,5).</td>
+</tr>
+</tbody>
+</table>
+<p><strong>C3 (5): A median of triangle A(2,4),B(6,2),C(4,8) is drawn from A to midpoint M of BC. Find M, length AM, and the ratio in which G divides AM.</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>All three parts:</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> M=midpt BC=((6+4)/2,(2+8)/2)=(5,5). AM=√[(5−2)²+(5−4)²]=√(9+1)=√10. G=centroid=((2+6+4)/3,(4+2+8)/3)=(4,14/3). G divides AM in 2:1 from A. Verify: using section (2:1): x=(2×5+1×2)/3=12/3=4 ✔; y=(2×5+1×4)/3=(10+4)/3=14/3 ✔</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Section A Answers</strong></td>
+</tr>
+<tr class="even">
+<td><p>A1: B(10) | B(5,7) | B | B(12) | C(0)</p>
+<p>A2: (x₂−x₁)² | (x₁+x₂)/2 | (x₁+x₂+x₃)/3 | 0 | 0</p>
+<p>A3: T | T | T | T | F(multiplies second)</p></td>
+</tr>
+</tbody>
+</table>
+<h2 class="sec">Full Exam Practice Paper</h2>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>NIOS-Style Paper — Lesson 16: Coordinate Geometry</strong></td>
+</tr>
+<tr class="even">
+<td>Time: 1h 15min | 50 Marks | Show all steps</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Part I [15 Marks]</strong></p>
+<ol start="60" type="1">
+<li><p>Distance from origin to (7,24): (A)31 (B)25 (C)17 (D)31</p></li>
+<li><p>Midpoint of (0,0) and (10,10): (A)(10,10) (B)(0,0) (C)(5,5) (D)(20,20)</p></li>
+<li><p>P divides A(0,0) and B(9,12) in 1:2: (A)(3,4) (B)(4.5,6) (C)(6,8) (D)(1,2)</p></li>
+<li><p>Area of Δ (3,0),(0,4),(0,0): (A)6 (B)12 (C)7 (D)3.5</p></li>
+<li><p>Slope of a vertical line: (A)0 (B)1 (C)∞ (D)undefined</p></li>
+<li><p>Distance between (a,0) and (0,b) = ___.</p></li>
+<li><p>Section formula (m:n): y-coordinate = ___.</p></li>
+<li><p>Centroid of (0,0),(6,0),(0,9) = ___.</p></li>
+<li><p>Points collinear if area of triangle = ___.</p></li>
+<li><p>Slope of line through (1,2) and (3,6) = ___.</p></li>
+<li><p>Midpoint divides segment in 1:1. [T/F]</p></li>
+<li><p>Distance formula uses Pythagoras. [T/F]</p></li>
+<li><p>Centroid divides median in ratio 2:1 from vertex. [T/F]</p></li>
+<li><p>Slope of horizontal line is undefined. [T/F]</p></li>
+<li><p>If area of triangle = 0, points are collinear. [T/F]</p></li>
+</ol>
+<p><strong>Part II [15 Marks]</strong></p>
+<p><strong>Q6 (3): Find k if A(k,2),B(3,4),C(7,6) are collinear.</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Work here:</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> Area=½|k(4−6)+3(6−2)+7(2−4)|=0 ⇒ |−2k+12−14|=0 ⇒ −2k=2 ⇒ k=−1.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Q7 (3): P divides A(2,−3) and B(5,6) in 2:1. Find P.</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Work here:</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> x=(2×5+1×2)/3=(10+2)/3=4. y=(2×6+1×(−3))/3=(12−3)/3=3. P=(4,3).</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Q8 (3): Show that (3,4),(4,5),(5,6) are collinear.</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Work here:</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> Area=½|3(5−6)+4(6−4)+5(4−5)|=½|−3+8−5|=½|0|=0. Collinear ✔</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Q9 (3): Find the centroid and area of triangle with vertices (−2,3),(4,−1),(2,5).</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Work here:</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> G=((−2+4+2)/3,(3−1+5)/3)=(4/3,7/3). Area=½|(−2)(−1−5)+4(5−3)+2(3−(−1))|=½|12+8+8|=14 sq.units.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Q10 (3): A(2,0),B(0,3) form a segment. Find point P on x-axis equidistant from A and B.</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Work here:</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> P=(x,0). PA=PB: (x−2)²+0=(x−0)²+9 ⇒ x²−4x+4=x²+9 ⇒ −4x=5 ⇒ x=−5/4. P=(−5/4,0).</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Part III [20 Marks]</strong></p>
+<p><strong>Q11 (5): Vertices of Δ: A(0,4),B(3,0),C(6,4). Verify it is isosceles. Find area.</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Work here:</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> AB=√(9+16)=5. BC=√(9+16)=5. AC=√(36+0)=6. AB=BC ⇒ isosceles. Area=½|0(0−4)+3(4−4)+6(4−0)|=½|0+0+24|=12 sq.units.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Q12 (5): ABCD: A(1,1),B(4,1),C(4,4),D(1,4). Verify it is a square using all four properties.</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Full verification:</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> Sides: AB=BC=CD=DA=3. Diagonals: AC=BD=3√2. Diagonal slopes: AC: (4−1)/(4−1)=1; BD: (1−4)/(4−1)=−1. Product=−1 (perpendicular) ✔. Midpt AC=(2.5,2.5)=Midpt BD ✔. All 4 properties of square satisfied.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Q13 (5): Prove using coordinate geometry: the midpoints of the sides of any quadrilateral form a parallelogram (Varignon’s theorem).</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Proof:</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> Let quad ABCD: A(x₁,y₁),B(x₂,y₂),C(x₃,y₃),D(x₄,y₄). Midpts: P=midAB=((x₁+x₂)/2,(y₁+y₂)/2); Q=midBC; R=midCD; S=midDA. Midpt PR=((x₁+x₂+x₃+x₄)/4,(y₁+y₂+y₃+y₄)/4)=Midpt QS. Since diagonals of PQRS bisect each other ⇒ PQRS is a parallelogram. ✔</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Q14 (5): Find the area of the pentagon with vertices A(0,0),B(4,0),C(4,3),D(2,5),E(0,3).</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Work here:</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> Split into 3 triangles or use shoelace. Shoelace: (0×0−4×0)+(4×3−4×0)+(4×5−2×3)+(2×3−0×5)+(0×0−0×3)=0+12+(20−6)+(6−0)+0=0+12+14+6+0=32. Area=½|32|=16 sq.units.</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Part I Answers</strong></td>
+</tr>
+<tr class="even">
+<td><p>MCQ: B(25: 7²+24²=625=25²) | C(5,5) | A(3,4) | A(6) | D(undefined)</p>
+<p>FIB: √(a²+b²) | (my₂+ny₁)/(m+n) | (2,3) | 0 | m=(6−2)/(3−1)=2</p>
+<p>T/F: T | T | T | F(0, not undefined) | T</p></td>
+</tr>
+</tbody>
+</table>
+</section>
+<div class="done"><button class="btn" id="mark">✅ Mark this lesson as done</button></div>
+</main>
+<script>
+const QUIZ = [{"q": "Distance from origin to (3,4):", "o": {"A": "5", "B": "7", "C": "12", "D": "25"}, "a": "A", "w": ""}, {"q": "Midpoint of (2,4) and (6,8):", "o": {"A": "(8,12)", "B": "(4,6)", "C": "(2,4)", "D": "(3,6)"}, "a": "B", "w": ""}, {"q": "P divides AB in 1:1. P is the:", "o": {"A": "trisection point", "B": "midpoint", "C": "centroid", "D": "vertex"}, "a": "B", "w": ""}, {"q": "Area of triangle with vertices (0,0),(a,0),(0,b):", "o": {"A": "ab", "B": "ab/2", "C": "2ab", "D": "a+b"}, "a": "B", "w": ""}, {"q": "Centroid is average of:", "o": {"A": "two vertices", "B": "three sides", "C": "three vertices", "D": "diagonals"}, "a": "C", "w": ""}, {"q": "Points A,B,C collinear if area of ΔABC=:", "o": {"A": "1", "B": "−1", "C": "0", "D": "any"}, "a": "C", "w": ""}, {"q": "Distance formula is derived from:", "o": {"A": "section formula", "B": "Heron’s", "C": "Pythagoras", "D": "centroid"}, "a": "C", "w": ""}, {"q": "Slope of horizontal line:", "o": {"A": "1", "B": "0", "C": "undefined", "D": "∞"}, "a": "B", "w": ""}, {"q": "If P(3,y) is midpoint of A(1,4) and B(5,2): y=:", "o": {"A": "3", "B": "6", "C": "4", "D": "2"}, "a": "A", "w": ""}, {"q": "Section formula for m=n gives the:", "o": {"A": "centroid", "B": "midpoint", "C": "trisection", "D": "area"}, "a": "B", "w": ""}];
+const LESSON = 19;
+document.querySelectorAll('.tab').forEach(t => t.onclick = () => {
+  document.querySelectorAll('.tab,.pane').forEach(e => e.classList.remove('on'));
+  t.classList.add('on'); document.getElementById('p' + t.dataset.t).classList.add('on');
+  window.scrollTo({top: 0, behavior: 'smooth'});
+});
+// Quiz
+const qbox = document.getElementById('quiz'); let right = 0, answered = 0;
+if (qbox && QUIZ.length) {
+  qbox.innerHTML = '<p>Tap the answer you think is right. You will see the correct answer and why.</p>' + QUIZ.map((q, i) => `
+    <div class="qcard" data-i="${i}"><div class="qn">Question ${i + 1} of ${QUIZ.length}</div><div class="qt">${q.q}</div>
+    ${Object.entries(q.o).map(([k, v]) => `<button class="opt" data-k="${k}"><b>${k}</b>${v}</button>`).join('')}
+    <div class="why"><b>Answer ${q.a}.</b> ${q.w}</div></div>`).join('') +
+    '<div class="score"><span id="sc">Score: 0 / ' + QUIZ.length + '</span><button class="btn" id="again">Try again</button></div>';
+  qbox.addEventListener('click', e => {
+    const o = e.target.closest('.opt'); if (!o) return; const card = o.closest('.qcard'); if (card.dataset.done) return;
+    const q = QUIZ[card.dataset.i]; card.dataset.done = 1; answered++;
+    card.querySelectorAll('.opt').forEach(b => { if (b.dataset.k === q.a) b.classList.add('right'); });
+    if (o.dataset.k === q.a) right++; else o.classList.add('wrong');
+    card.querySelector('.why').style.display = 'block';
+    document.getElementById('sc').textContent = `Score: ${right} / ${QUIZ.length}`;
+    if (answered === QUIZ.length) try { localStorage.setItem('qa211-quiz-' + LESSON, right + '/' + QUIZ.length); } catch (_) {}
+  });
+  qbox.addEventListener('click', e => { if (e.target.id === 'again') location.reload(); });
+}
+// Progress (saved on this device; account sync comes with paid enrolment)
+const key = 'qa211-done-' + LESSON;
+const showDone = () => { let d = false; try { d = localStorage.getItem(key) === '1'; } catch (_) {} document.getElementById('prog').textContent = d ? '✓ Done' : ''; document.getElementById('mark').textContent = d ? '✓ Lesson done' : '✅ Mark this lesson as done'; };
+document.getElementById('mark').onclick = () => { try { localStorage.setItem(key, '1'); } catch (_) {} showDone(); };
+showDone();
+</script>
+</body>
+</html>

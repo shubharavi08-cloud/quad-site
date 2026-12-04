@@ -1,0 +1,713 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Lesson 24: Data and their Representation · NIOS Maths 211 · QUAD Academy</title>
+<meta name="theme-color" content="#0f3b40">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;700;800;900&family=Gochi+Hand&display=swap" rel="stylesheet">
+<style>
+:root{--wall:#f7f2e7;--ink:#0f3b40;--ink2:#4d6466;--yellow:#ffd21f;--teal:#139fb3;--coral:#ff6b4f;--green:#2f9b5c;--board:#14231d;--line:#e3d9c4}
+*{box-sizing:border-box}
+body{margin:0;background:var(--wall);color:var(--ink);font:18px/1.6 Rubik,system-ui,sans-serif}
+.top{display:flex;align-items:center;gap:10px;padding:8px 14px;background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:6}
+.top img{height:36px;border-radius:8px}.top a{text-decoration:none;color:var(--ink);font-weight:700;font-size:16px}
+.top .sp{flex:1}.prog{font-size:14px;font-weight:700;color:var(--green)}
+.hero{background:radial-gradient(120% 90% at 85% 0%,#1f4a3c,var(--board) 65%);color:#f4efe2;padding:22px 16px 20px}
+.hero .k{font-family:"Gochi Hand",cursive;color:var(--yellow);font-size:21px}
+.hero h1{margin:2px 0 6px;font:900 clamp(26px,5.5vw,40px)/1.1 Rubik}
+.hero .m{font-size:16px;opacity:.85}
+.tabs{display:flex;gap:6px;overflow-x:auto;padding:10px 12px;background:#fff;border-bottom:1px solid var(--line);position:sticky;top:53px;z-index:5;scrollbar-width:none}
+.tab{flex:none;border:1.5px solid var(--line);background:#fff;border-radius:99px;padding:7px 14px;font:700 16px Rubik;color:var(--ink);cursor:pointer}
+.tab.on{background:var(--yellow);border-color:#e0b800}
+main{max-width:860px;margin:0 auto;padding:14px 14px 90px}
+.pane{display:none}.pane.on{display:block}
+h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;border-left:6px solid var(--teal);border-radius:8px}
+.pane p{margin:10px 0}
+.pane table{width:100%;border-collapse:collapse;margin:12px 0;background:#fff;border-radius:12px;overflow:hidden;display:block;overflow-x:auto;font-size:17px}
+.pane td,.pane th{border:1px solid var(--line);padding:8px 10px;vertical-align:top}
+.pane th,.pane thead td{background:#eaf6f8;font-weight:700}
+.pane table:has(td:only-child) td{background:#fffbe6;border-color:#f0d97a}
+.pane img{max-width:100%;height:auto}
+.pane strong{color:#0a2e33}
+.qcard{background:#fff;border:1px solid var(--line);border-radius:16px;padding:14px;margin:12px 0;box-shadow:0 4px 12px #0f3b400f}
+.qcard .qn{font-size:14px;font-weight:700;color:var(--teal)}
+.qcard .qt{font-size:19px;font-weight:600;margin:4px 0 10px}
+.opt{display:block;width:100%;text-align:left;border:1.5px solid var(--line);background:#fff;border-radius:12px;padding:10px 12px;margin:6px 0;font:500 18px Rubik;color:var(--ink);cursor:pointer}
+.opt b{display:inline-block;width:28px;color:var(--teal)}
+.opt.right{background:#e6f6ec;border-color:var(--green)}.opt.wrong{background:#ffecea;border-color:var(--coral)}
+.why{display:none;font-size:16px;background:#f3f8f6;border-radius:10px;padding:8px 12px;margin-top:8px}
+.score{position:sticky;bottom:10px;background:var(--ink);color:#fff;border-radius:14px;padding:10px 16px;font-weight:700;font-size:18px;display:flex;gap:10px;align-items:center;justify-content:space-between}
+.btn{border:0;border-radius:10px;padding:8px 14px;font:700 16px Rubik;cursor:pointer;background:var(--yellow);color:#2a1d05}
+.done{margin:26px 0;text-align:center}
+</style>
+</head>
+<body>
+<header class="top">
+  <img src="../../../quad_logo.jpg" alt="QUAD"><a href="./">← Maths 211</a>
+  <div class="sp"></div><span class="prog" id="prog"></span>
+</header>
+<section class="hero">
+  <div class="k">NIOS Maths 211 · Lesson 24</div>
+  <h1>Data and their Representation</h1>
+  <div class="m">Module 6 · Statistics</div>
+</section>
+<nav class="tabs"><button class="tab on" data-t="0">🌟 Start here</button><button class="tab" data-t="1">📘 Learn</button><button class="tab" data-t="2">✍️ Examples</button><button class="tab" data-t="3">📗 Textbook answers</button><button class="tab" data-t="4">🏋️ Practice</button><button class="tab" data-t="5">🎯 Quiz</button><button class="tab" data-t="6">⚡ Revise</button><button class="tab" data-t="7">📝 Tests</button></nav>
+<main>
+<section class="pane on" id="p0"><h2 class="sec">Before you begin</h2><p>NIOS Secondary Course</p>
+<p><strong>MATHEMATICS (211)</strong></p>
+<p><strong>Study Guide &amp; Practice Workbook</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>LESSON 24</strong></p>
+<p><strong>DATA REPRESENTATION</strong></p>
+<p>Module VI · Statistics</p>
+<p>★ Exam Lesson — Histogram, pie chart, frequency polygon, and ogive</p></td>
+</tr>
+</tbody>
+</table>
+<p><strong>OurSchoolHouse Study Guide | ourschoolhouse.online</strong></p>
+<p>Complete Lesson · All Intext Solutions · Terminal Exercise Solutions · Practice Papers · Unit Tests</p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>🌟 BEFORE YOU BEGIN — A Gentle Guide for Homeschool Learners</strong></p>
+<p>Lesson 24: Data Representation | Read this page FIRST, before anything else!</p>
+<p>A picture is worth a thousand numbers! Data visualisation turns raw numbers into instantly understandable pictures. Newspapers, scientific papers, and business reports all use charts. This lesson teaches you to both DRAW and INTERPRET the most common data displays.</p></td>
+</tr>
+</tbody>
+</table>
+<p><strong>PART A · What Every Symbol and Notation in This Lesson Means</strong></p>
+<p>Mathematics has its own language of symbols. Once you know what they mean, the subject stops looking foreign. Every symbol used in this lesson is explained below in plain language:</p>
+<table>
+<colgroup>
+<col style="width: 19%" />
+<col style="width: 44%" />
+<col style="width: 35%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th><strong>Symbol / Notation</strong></th>
+<th><strong>What It Means — In Plain English</strong></th>
+<th><strong>How to Say It Aloud (Example)</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Data representation</strong></td>
+<td>Presenting data visually using charts, graphs, and diagrams</td>
+<td>Bar chart, pie chart, histogram</td>
+</tr>
+<tr class="even">
+<td><strong>Bar chart</strong></td>
+<td>Bars of equal width with height proportional to frequency</td>
+<td>Used for discrete or categorical data</td>
+</tr>
+<tr class="odd">
+<td><strong>Histogram</strong></td>
+<td>Like a bar chart but for CONTINUOUS data; no gaps between bars</td>
+<td>Used for grouped data with class intervals</td>
+</tr>
+<tr class="even">
+<td><strong>Frequency polygon</strong></td>
+<td>A line graph drawn by joining midpoints of histogram bars</td>
+<td>Shows distribution trend clearly</td>
+</tr>
+<tr class="odd">
+<td><strong>Pie chart</strong></td>
+<td>A circle divided into sectors; each sector proportional to frequency</td>
+<td>Shows relative proportions (percentages)</td>
+</tr>
+<tr class="even">
+<td><strong>Ogive</strong></td>
+<td>Cumulative frequency curve; S-shaped graph</td>
+<td>Used to find median, quartiles graphically</td>
+</tr>
+<tr class="odd">
+<td><strong>Less than ogive</strong></td>
+<td>Plot upper class limit vs cumulative frequency</td>
+<td>Starts low, rises steeply in middle</td>
+</tr>
+<tr class="even">
+<td><strong>More than ogive</strong></td>
+<td>Plot lower class limit vs cumulative frequency from top</td>
+<td>Starts high, falls steeply in middle</td>
+</tr>
+<tr class="odd">
+<td><strong>Sector angle</strong></td>
+<td>In pie chart: (frequency/total)×360°</td>
+<td>Angle for each category</td>
+</tr>
+<tr class="even">
+<td><strong>Scale</strong></td>
+<td>The unit used on each axis of a graph</td>
+<td>Must be clearly stated on both axes</td>
+</tr>
+</tbody>
+</table>
+<p><strong>PART B · What You Should Already Know — Checklist</strong></p>
+<p>Tick what you are comfortable with. Unticked boxes are just your learning plan — not a reason to stop!</p>
+<p>☐ I can read and interpret tables and graphs</p>
+<p>☐ I know percentage and ratio calculations (Lesson 8)</p>
+<p>☐ I completed Lesson 19 (Statistics: Mean, Median, Mode)</p>
+<p>☐ I know basic angle measurement (Lesson 10)</p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>If Several Boxes are Unticked...</strong></td>
+</tr>
+<tr class="even">
+<td>That is completely fine! Go back and read the relevant earlier lesson when you feel stuck. You do NOT need to master everything before beginning this lesson. Every expert started exactly where you are now.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>PART C · How to Read These Mathematical Expressions Aloud</strong></p>
+<p>Read every expression OUT LOUD as you study. Your brain understands spoken language faster than symbols. Here is how to say each key expression in this lesson:</p>
+<table>
+<colgroup>
+<col style="width: 34%" />
+<col style="width: 65%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Sector angle</strong></td>
+<td>Say: (f/n)×360° = (frequency/total)×360°</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 34%" />
+<col style="width: 65%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Histogram</strong></td>
+<td>Say: x-axis: class intervals; y-axis: frequency; bars touch each other</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 34%" />
+<col style="width: 65%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Frequency polygon</strong></td>
+<td>Say: join midpoints of tops of histogram bars (include empty classes at ends)</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 34%" />
+<col style="width: 65%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Ogive</strong></td>
+<td>Say: plot cumulative frequency vs upper (or lower) class boundary</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 34%" />
+<col style="width: 65%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Median from ogive</strong></td>
+<td>Say: draw horizontal at n/2; vertical drop gives median</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>PART D · How to Use This OurSchoolHouse Study Guide</strong></td>
+</tr>
+<tr class="even">
+<td><p>Step ① Read this 'Before You Begin' page completely first, every single lesson.</p>
+<p>Step ② Read Section 1 (Overview) — understand the big picture before diving into details.</p>
+<p>Step ③ Study Section 2 (Key Concepts) — say every formula aloud. Write it out by hand.</p>
+<p>Step ④ Work through Section 3 (Concept Explanation) with pen and paper beside you.</p>
+<p>Step ⑤ Do Section 4 (Worked Examples): cover the solution, try yourself, then check.</p>
+<p>Step ⑥ Complete Section 7 Practice Exercises — Part A only at first, then B, then C.</p>
+<p>Step ⑦ Attempt Section 13 (Unit Test) under timed conditions after finishing everything else.</p>
+<p>GOLDEN RULE: Never just read. Always write. Your hand is how your brain truly learns.</p></td>
+</tr>
+</tbody>
+</table>
+</section><section class="pane" id="p1"><h2 class="sec">Lesson Overview</h2>
+<p>While Lesson 19 dealt with numerical summaries (mean, median, mode), this lesson focuses on VISUAL summaries. Different charts are suited to different types of data: bar charts for categories, histograms for continuous grouped data, pie charts for proportions, and ogives for cumulative analysis.</p>
+<p><strong>1.2 Objectives</strong></p>
+<ol type="1">
+<li><p>Draw and interpret bar charts and double bar charts</p></li>
+<li><p>Construct histograms from frequency tables</p></li>
+<li><p>Draw frequency polygons from histograms</p></li>
+<li><p>Calculate sector angles and draw pie charts</p></li>
+<li><p>Construct less-than and more-than ogives</p></li>
+<li><p>Use ogives to find median, quartiles, and percentiles graphically</p></li>
+</ol>
+<h2 class="sec">Key Concepts Summary</h2>
+<p><strong>2.1 Choosing the Right Chart</strong></p>
+<table>
+<colgroup>
+<col style="width: 23%" />
+<col style="width: 26%" />
+<col style="width: 49%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th><strong>Chart type</strong></th>
+<th><strong>Data type</strong></th>
+<th><strong>Used for</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Bar chart</td>
+<td>Discrete / categorical</td>
+<td>Comparing categories</td>
+</tr>
+<tr class="even">
+<td>Double bar chart</td>
+<td>Two datasets</td>
+<td>Comparing two groups side by side</td>
+</tr>
+<tr class="odd">
+<td>Histogram</td>
+<td>Continuous (grouped)</td>
+<td>Distribution shape</td>
+</tr>
+<tr class="even">
+<td>Frequency polygon</td>
+<td>Continuous (grouped)</td>
+<td>Comparing distributions</td>
+</tr>
+<tr class="odd">
+<td>Pie chart</td>
+<td>Any (proportions)</td>
+<td>Showing relative shares</td>
+</tr>
+<tr class="even">
+<td>Ogive</td>
+<td>Continuous (cumulative)</td>
+<td>Median, quartiles, percentiles</td>
+</tr>
+</tbody>
+</table>
+<p><strong>2.2 Pie Chart Sector Angles</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>PIE CHART FORMULA</strong></td>
+</tr>
+<tr class="even">
+<td><p>Sector angle for category = (frequency of category / total frequency) × 360°</p>
+<p>Example: 40 students, 15 play cricket (sector = 15/40×360=135°), 25 play football (sector=225°).</p>
+<p>ALWAYS CHECK: All sector angles must add up to exactly 360°.</p></td>
+</tr>
+</tbody>
+</table>
+<p><strong>2.3 Histogram vs Bar Chart</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>📝 NOTE</strong></td>
+</tr>
+<tr class="even">
+<td><p>HISTOGRAM: No gaps between bars; x-axis is continuous scale; area of bar = frequency.</p>
+<p>BAR CHART: Gaps between bars; x-axis is categorical; height of bar = frequency.</p>
+<p>Never put gaps in a histogram. Never remove gaps from a bar chart.</p></td>
+</tr>
+</tbody>
+</table>
+<h2 class="sec">Concept Explanation</h2>
+<p><strong>3.1 Drawing a Histogram</strong></p>
+<p>Steps to draw a histogram from frequency table:</p>
+<ol start="7" type="1">
+<li><p>Draw x-axis with class intervals marked (use a continuous scale)</p></li>
+<li><p>Draw y-axis with frequency (or frequency density for unequal widths)</p></li>
+<li><p>Draw a bar for each class, height = frequency, with NO gap between bars</p></li>
+<li><p>Label both axes and give a title</p></li>
+</ol>
+<p><strong>3.2 Drawing a Pie Chart</strong></p>
+<p>Example: Favourite subjects of 60 students: Maths=20, Science=15, English=10, Hindi=15.</p>
+<table>
+<colgroup>
+<col style="width: 26%" />
+<col style="width: 21%" />
+<col style="width: 52%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th><strong>Subject</strong></th>
+<th><strong>Frequency</strong></th>
+<th><strong>Sector angle=(f/60)×360°</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Maths</td>
+<td>20</td>
+<td>120°</td>
+</tr>
+<tr class="even">
+<td>Science</td>
+<td>15</td>
+<td>90°</td>
+</tr>
+<tr class="odd">
+<td>English</td>
+<td>10</td>
+<td>60°</td>
+</tr>
+<tr class="even">
+<td>Hindi</td>
+<td>15</td>
+<td>90°</td>
+</tr>
+<tr class="odd">
+<td>Total</td>
+<td>60</td>
+<td>360° ✔</td>
+</tr>
+</tbody>
+</table>
+<p><strong>3.3 Ogive (Cumulative Frequency Curve)</strong></p>
+<p>LESS-THAN OGIVE: Plot (upper class boundary, cumulative frequency) for each class. Join with a smooth curve. To find median: draw horizontal line at n/2, drop vertical to x-axis.</p>
+<p>MORE-THAN OGIVE: Plot (lower class boundary, "more than" cumulative frequency). The intersection of the two ogives gives the MEDIAN directly.</p>
+</section><section class="pane" id="p2"><h2 class="sec">Worked Examples</h2>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Standard 1</strong></td>
+</tr>
+<tr class="even">
+<td><p><strong>Problem: Draw a frequency table from the following data and calculate sector angles for a pie chart. Activities: Sports=30, Study=50, TV=40, Sleep=60. Total=180.</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>Sector angles:</p>
+<p>Sports: 30/180×360=60°</p>
+<p>Study: 50/180×360=100°</p>
+<p>TV: 40/180×360=80°</p>
+<p>Sleep: 60/180×360=120°</p>
+<p>Total: 60+100+80+120=360° ✔</p>
+<p>✔ Draw 4-sector pie chart with these angles.</p>
+</blockquote></td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Standard 2</strong></td>
+</tr>
+<tr class="even">
+<td><p><strong>Problem: From the following grouped data, construct a cumulative frequency table for an ogive: Class 0-10,10-20,20-30,30-40,40-50. Freq: 4,8,15,10,3.</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>CF table:</p>
+<p>Upper boundary | cf</p>
+<p>10 | 4</p>
+<p>20 | 12</p>
+<p>30 | 27</p>
+<p>40 | 37</p>
+<p>50 | 40</p>
+<p>Plot points: (10,4),(20,12),(30,27),(40,37),(50,40)</p>
+<p>Join with smooth S-curve. n/2=20. At cf=20, x≈29.3 from the curve.</p>
+<p>Using formula: l=20, cf=12, f=15, h=10. Median=20+(8/15)×10=25.3</p>
+<p>✔ Median≈25.3 from graph</p>
+</blockquote></td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Standard 3</strong></td>
+</tr>
+<tr class="even">
+<td><p><strong>Problem: Monthly wages of 30 employees. Draw frequency polygon description: Class 5000-7000,7000-9000,9000-11000,11000-13000. Freq: 6,10,8,6.</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>Midpoints: 6000,8000,10000,12000.</p>
+<p>For frequency polygon:</p>
+<p>Add empty classes: 3000-5000 (f=0) and 13000-15000 (f=0)</p>
+<p>Plot points: (4000,0),(6000,6),(8000,10),(10000,8),(12000,6),(14000,0)</p>
+<p>Join with straight lines.</p>
+<p>✔ Frequency polygon drawn through midpoints, starting and ending at baseline.</p>
+</blockquote></td>
+</tr>
+</tbody>
+</table>
+<p><strong>SECTIONS 5–12: EXERCISES AND OBJECTIVE QUESTIONS</strong></p>
+<p><strong>Practice Problems</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q1. Calculate sector angles for: Wheat=30%, Rice=25%, Pulses=20%, Others=25%.</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> Wheat:108°, Rice:90°, Pulses:72°, Others:90°. Total=360° ✔</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q2. Monthly expenditure: Food=2500, Rent=1500, Education=1000, Misc=500. Total=5500. Sector angles?</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> Food:2500/5500×360=163.6°; Rent:98.2°; Edu:65.5°; Misc:32.7°. Sum≈360° ✔</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q3. From the ogive, if n=50 and n/2=25, how to find median graphically?</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> Draw horizontal line at cf=25 on the ogive. Drop a vertical line to the x-axis. Read off the x-value: that is the median.</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q4. Class 10-20,20-30,30-40,40-50. Freq 5,15,20,10. Draw less-than ogive data points.</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> Upper boundaries: 20,30,40,50. CF: 5,20,40,50. Points: (20,5),(30,20),(40,40),(50,50).</td>
+</tr>
+</tbody>
+</table>
+<ol start="11" type="1">
+<li><p>A histogram has bars that: (A)have gaps (B)touch each other (C)are separate (D)are circular</p></li>
+<li><p>Pie chart sector for 25 out of 100: (A)25° (B)90° (C)45° (D)180°</p></li>
+<li><p>Ogive is a plot of: (A)frequency vs class (B)cf vs upper boundary (C)mode (D)none</p></li>
+<li><p>Median from ogive: draw line at: (A)n (B)n/4 (C)n/2 (D)n/3</p></li>
+</ol>
+<p><strong>Answers: 1-B | 2-B | 3-B | 4-C</strong></p>
+<p><strong>SECTIONS 9–12: SHORT/LONG ANSWER AND REVISION</strong></p>
+<p><strong>Long Answer</strong></p>
+<p><strong>Q1. (5 marks) Marks of 50 students: 0-10:5, 10-20:10, 20-30:20, 30-40:10, 40-50:5. Construct less-than ogive and find median.</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Full solution:</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> CF: 5,15,35,45,50. Points: (10,5),(20,15),(30,35),(40,45),(50,50). Draw smooth S-curve. n/2=25. From cf=25, x≈26.7≈. Formula: l=20,cf=15,f=20,h=10. Median=20+(10/20)×10=25.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Q2. (5 marks) Blood group data: A=15, B=10, AB=5, O=20. Total=50. Find sector angles and describe pie chart.</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Full:</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> A:15/50×360=108°. B:72°. AB:36°. O:144°. Total=360° ✔. O is the largest sector (144°); AB is smallest (36°).</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>📐 FORMULA BOX</strong></td>
+</tr>
+<tr class="even">
+<td><p>PIE CHART: Sector angle = (f/n)×360°. Sum of all angles = 360°.</p>
+<p>HISTOGRAM: Bars touch; height = frequency; x-axis is continuous.</p>
+<p>FREQUENCY POLYGON: Connect midpoints; add empty class at each end.</p>
+<p>OGIVE: Plot (upper boundary, cf); find median at n/2.</p></td>
+</tr>
+</tbody>
+</table>
+</section><section class="pane" id="p3"></section><section class="pane" id="p4"></section><section class="pane" id="p5"><div id="quiz"></div></section><section class="pane" id="p6"></section><section class="pane" id="p7"></section>
+<div class="done"><button class="btn" id="mark">✅ Mark this lesson as done</button></div>
+</main>
+<script>
+const QUIZ = [];
+const LESSON = 24;
+document.querySelectorAll('.tab').forEach(t => t.onclick = () => {
+  document.querySelectorAll('.tab,.pane').forEach(e => e.classList.remove('on'));
+  t.classList.add('on'); document.getElementById('p' + t.dataset.t).classList.add('on');
+  window.scrollTo({top: 0, behavior: 'smooth'});
+});
+// Quiz
+const qbox = document.getElementById('quiz'); let right = 0, answered = 0;
+if (qbox && QUIZ.length) {
+  qbox.innerHTML = '<p>Tap the answer you think is right. You will see the correct answer and why.</p>' + QUIZ.map((q, i) => `
+    <div class="qcard" data-i="${i}"><div class="qn">Question ${i + 1} of ${QUIZ.length}</div><div class="qt">${q.q}</div>
+    ${Object.entries(q.o).map(([k, v]) => `<button class="opt" data-k="${k}"><b>${k}</b>${v}</button>`).join('')}
+    <div class="why"><b>Answer ${q.a}.</b> ${q.w}</div></div>`).join('') +
+    '<div class="score"><span id="sc">Score: 0 / ' + QUIZ.length + '</span><button class="btn" id="again">Try again</button></div>';
+  qbox.addEventListener('click', e => {
+    const o = e.target.closest('.opt'); if (!o) return; const card = o.closest('.qcard'); if (card.dataset.done) return;
+    const q = QUIZ[card.dataset.i]; card.dataset.done = 1; answered++;
+    card.querySelectorAll('.opt').forEach(b => { if (b.dataset.k === q.a) b.classList.add('right'); });
+    if (o.dataset.k === q.a) right++; else o.classList.add('wrong');
+    card.querySelector('.why').style.display = 'block';
+    document.getElementById('sc').textContent = `Score: ${right} / ${QUIZ.length}`;
+    if (answered === QUIZ.length) try { localStorage.setItem('qa211-quiz-' + LESSON, right + '/' + QUIZ.length); } catch (_) {}
+  });
+  qbox.addEventListener('click', e => { if (e.target.id === 'again') location.reload(); });
+}
+// Progress (saved on this device; account sync comes with paid enrolment)
+const key = 'qa211-done-' + LESSON;
+const showDone = () => { let d = false; try { d = localStorage.getItem(key) === '1'; } catch (_) {} document.getElementById('prog').textContent = d ? '✓ Done' : ''; document.getElementById('mark').textContent = d ? '✓ Lesson done' : '✅ Mark this lesson as done'; };
+document.getElementById('mark').onclick = () => { try { localStorage.setItem(key, '1'); } catch (_) {} showDone(); };
+showDone();
+</script>
+</body>
+</html>

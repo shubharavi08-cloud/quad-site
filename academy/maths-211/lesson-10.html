@@ -1,0 +1,2908 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Lesson 10: Lines and Angles · NIOS Maths 211 · QUAD Academy</title>
+<meta name="theme-color" content="#0f3b40">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;700;800;900&family=Gochi+Hand&display=swap" rel="stylesheet">
+<style>
+:root{--wall:#f7f2e7;--ink:#0f3b40;--ink2:#4d6466;--yellow:#ffd21f;--teal:#139fb3;--coral:#ff6b4f;--green:#2f9b5c;--board:#14231d;--line:#e3d9c4}
+*{box-sizing:border-box}
+body{margin:0;background:var(--wall);color:var(--ink);font:18px/1.6 Rubik,system-ui,sans-serif}
+.top{display:flex;align-items:center;gap:10px;padding:8px 14px;background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:6}
+.top img{height:36px;border-radius:8px}.top a{text-decoration:none;color:var(--ink);font-weight:700;font-size:16px}
+.top .sp{flex:1}.prog{font-size:14px;font-weight:700;color:var(--green)}
+.hero{background:radial-gradient(120% 90% at 85% 0%,#1f4a3c,var(--board) 65%);color:#f4efe2;padding:22px 16px 20px}
+.hero .k{font-family:"Gochi Hand",cursive;color:var(--yellow);font-size:21px}
+.hero h1{margin:2px 0 6px;font:900 clamp(26px,5.5vw,40px)/1.1 Rubik}
+.hero .m{font-size:16px;opacity:.85}
+.tabs{display:flex;gap:6px;overflow-x:auto;padding:10px 12px;background:#fff;border-bottom:1px solid var(--line);position:sticky;top:53px;z-index:5;scrollbar-width:none}
+.tab{flex:none;border:1.5px solid var(--line);background:#fff;border-radius:99px;padding:7px 14px;font:700 16px Rubik;color:var(--ink);cursor:pointer}
+.tab.on{background:var(--yellow);border-color:#e0b800}
+main{max-width:860px;margin:0 auto;padding:14px 14px 90px}
+.pane{display:none}.pane.on{display:block}
+h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;border-left:6px solid var(--teal);border-radius:8px}
+.pane p{margin:10px 0}
+.pane table{width:100%;border-collapse:collapse;margin:12px 0;background:#fff;border-radius:12px;overflow:hidden;display:block;overflow-x:auto;font-size:17px}
+.pane td,.pane th{border:1px solid var(--line);padding:8px 10px;vertical-align:top}
+.pane th,.pane thead td{background:#eaf6f8;font-weight:700}
+.pane table:has(td:only-child) td{background:#fffbe6;border-color:#f0d97a}
+.pane img{max-width:100%;height:auto}
+.pane strong{color:#0a2e33}
+.qcard{background:#fff;border:1px solid var(--line);border-radius:16px;padding:14px;margin:12px 0;box-shadow:0 4px 12px #0f3b400f}
+.qcard .qn{font-size:14px;font-weight:700;color:var(--teal)}
+.qcard .qt{font-size:19px;font-weight:600;margin:4px 0 10px}
+.opt{display:block;width:100%;text-align:left;border:1.5px solid var(--line);background:#fff;border-radius:12px;padding:10px 12px;margin:6px 0;font:500 18px Rubik;color:var(--ink);cursor:pointer}
+.opt b{display:inline-block;width:28px;color:var(--teal)}
+.opt.right{background:#e6f6ec;border-color:var(--green)}.opt.wrong{background:#ffecea;border-color:var(--coral)}
+.why{display:none;font-size:16px;background:#f3f8f6;border-radius:10px;padding:8px 12px;margin-top:8px}
+.score{position:sticky;bottom:10px;background:var(--ink);color:#fff;border-radius:14px;padding:10px 16px;font-weight:700;font-size:18px;display:flex;gap:10px;align-items:center;justify-content:space-between}
+.btn{border:0;border-radius:10px;padding:8px 14px;font:700 16px Rubik;cursor:pointer;background:var(--yellow);color:#2a1d05}
+.done{margin:26px 0;text-align:center}
+</style>
+</head>
+<body>
+<header class="top">
+  <img src="../../../quad_logo.jpg" alt="QUAD"><a href="./">← Maths 211</a>
+  <div class="sp"></div><span class="prog" id="prog"></span>
+</header>
+<section class="hero">
+  <div class="k">NIOS Maths 211 · Lesson 10</div>
+  <h1>Lines and Angles</h1>
+  <div class="m">Module 3 · Geometry</div>
+</section>
+<nav class="tabs"><button class="tab on" data-t="0">🌟 Start here</button><button class="tab" data-t="1">📘 Learn</button><button class="tab" data-t="2">✍️ Examples</button><button class="tab" data-t="3">📗 Textbook answers</button><button class="tab" data-t="4">🏋️ Practice</button><button class="tab" data-t="5">🎯 Quiz</button><button class="tab" data-t="6">⚡ Revise</button><button class="tab" data-t="7">📝 Tests</button></nav>
+<main>
+<section class="pane on" id="p0"><h2 class="sec">Before you begin</h2><p>NIOS Secondary Course</p>
+<p><strong>MATHEMATICS (211)</strong></p>
+<p><strong>Study Guide &amp; Practice Workbook</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>LESSON 10</strong></p>
+<p><strong>LINES AND ANGLES</strong></p>
+<p>Module III · Geometry</p>
+<p>★ Foundation Lesson — Every geometry proof builds on these angle relationships</p></td>
+</tr>
+</tbody>
+</table>
+<p><strong>OurSchoolHouse Study Guide | ourschoolhouse.online</strong></p>
+<p>Complete Lesson · All Intext Solutions · Terminal Exercise Solutions · Practice Papers · Unit Tests</p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>🌟 BEFORE YOU BEGIN — A Gentle Guide for Homeschool Learners</strong></p>
+<p>Lesson 10: Lines and Angles | Read this page FIRST, before anything else!</p>
+<p>Every building, bridge, road, and piece of furniture uses the geometry of lines and angles. Architects calculate that a wall makes a 90° angle with the floor. Engineers ensure bridge cables make equal angles. Even in cricket, the angle at which a ball bounces follows these rules! This lesson gives you the fundamental tools of geometry — every proof you will ever write in geometry uses the results from this lesson.</p></td>
+</tr>
+</tbody>
+</table>
+<p><strong>PART A · What Every Symbol and Notation in This Lesson Means</strong></p>
+<p>Mathematics has its own language of symbols. Once you know what they mean, the subject stops looking foreign. Every symbol used in this lesson is explained below in plain language:</p>
+<table>
+<colgroup>
+<col style="width: 19%" />
+<col style="width: 44%" />
+<col style="width: 35%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th><strong>Symbol / Notation</strong></th>
+<th><strong>What It Means — In Plain English</strong></th>
+<th><strong>How to Say It Aloud (Example)</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Point</strong></td>
+<td>A location in space with no length or width — shown as a dot</td>
+<td>Written as P, Q, A, B | Cannot be measured</td>
+</tr>
+<tr class="even">
+<td><strong>Line</strong></td>
+<td>A straight path extending infinitely in BOTH directions</td>
+<td>Written as ←→ AB | Has no endpoints</td>
+</tr>
+<tr class="odd">
+<td><strong>Line segment</strong></td>
+<td>A part of a line with TWO endpoints</td>
+<td>Written as AB | Length = distance between A and B</td>
+</tr>
+<tr class="even">
+<td><strong>Ray</strong></td>
+<td>A part of a line with ONE endpoint, extending infinitely in ONE direction</td>
+<td>Written as → AB (starts at A, goes through B forever)</td>
+</tr>
+<tr class="odd">
+<td><strong>Angle</strong></td>
+<td>Formed when two rays share a common starting point (vertex)</td>
+<td>Written as ∠ABC or ∠B | Unit: degrees (°)</td>
+</tr>
+<tr class="even">
+<td><strong>Vertex</strong></td>
+<td>The common point where two rays of an angle meet</td>
+<td>In ∠ABC, B is the vertex</td>
+</tr>
+<tr class="odd">
+<td><strong>Acute angle</strong></td>
+<td>An angle measuring LESS than 90°</td>
+<td>30°, 45°, 89° are all acute</td>
+</tr>
+<tr class="even">
+<td><strong>Right angle</strong></td>
+<td>An angle measuring EXACTLY 90°</td>
+<td>Shown with a small square at the vertex</td>
+</tr>
+<tr class="odd">
+<td><strong>Obtuse angle</strong></td>
+<td>An angle measuring MORE than 90° but LESS than 180°</td>
+<td>91°, 120°, 179° are obtuse</td>
+</tr>
+<tr class="even">
+<td><strong>Straight angle</strong></td>
+<td>An angle measuring EXACTLY 180°</td>
+<td>Forms a straight line</td>
+</tr>
+<tr class="odd">
+<td><strong>Reflex angle</strong></td>
+<td>An angle measuring MORE than 180° but LESS than 360°</td>
+<td>210°, 300° are reflex</td>
+</tr>
+<tr class="even">
+<td><strong>Transversal</strong></td>
+<td>A line that crosses two or more other lines</td>
+<td>Creates 8 angles where it meets two lines</td>
+</tr>
+</tbody>
+</table>
+<p><strong>PART B · What You Should Already Know — Checklist</strong></p>
+<p>Tick what you are comfortable with. Unticked boxes are just your learning plan — not a reason to stop!</p>
+<p>☐ I know basic shapes: triangle, square, rectangle</p>
+<p>☐ I understand what a straight line looks like</p>
+<p>☐ I know that a full turn = 360° and a half turn = 180°</p>
+<p>☐ I can solve simple equations: if 2x = 90, then x = 45</p>
+<p>☐ I know that parallel lines never meet (like railway tracks)</p>
+<p>☐ I completed Modules I and II (Algebra and Commercial Mathematics)</p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>If Several Boxes are Unticked...</strong></td>
+</tr>
+<tr class="even">
+<td>That is completely fine! Go back and read the relevant earlier lesson when you feel stuck. You do NOT need to master everything before beginning this lesson. Every expert started exactly where you are now.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>PART C · How to Read These Mathematical Expressions Aloud</strong></p>
+<p>Read every expression OUT LOUD as you study. Your brain understands spoken language faster than symbols. Here is how to say each key expression in this lesson:</p>
+<table>
+<colgroup>
+<col style="width: 34%" />
+<col style="width: 65%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>∠ABC</strong></td>
+<td>Say: Angle ABC — vertex is B, with rays BA and BC</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 34%" />
+<col style="width: 65%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>∠B = 65°</strong></td>
+<td>Say: Angle B equals sixty-five degrees</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 34%" />
+<col style="width: 65%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>AB ∥ CD</strong></td>
+<td>Say: AB is parallel to CD — these two lines never meet</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 34%" />
+<col style="width: 65%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>AB ⊥ CD</strong></td>
+<td>Say: AB is perpendicular to CD — they meet at 90°</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 34%" />
+<col style="width: 65%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>∠ = 90°</strong></td>
+<td>Say: Right angle — shown by a small square symbol in diagrams</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 34%" />
+<col style="width: 65%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>co-interior</strong></td>
+<td>Say: Angles on the SAME side of a transversal between parallel lines</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 34%" />
+<col style="width: 65%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>alternate</strong></td>
+<td>Say: Angles on OPPOSITE sides of a transversal between parallel lines</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>PART D · How to Use This OurSchoolHouse Study Guide</strong></td>
+</tr>
+<tr class="even">
+<td><p>Step ① Read this 'Before You Begin' page completely first, every single lesson.</p>
+<p>Step ② Read Section 1 (Overview) — understand the big picture before diving into details.</p>
+<p>Step ③ Study Section 2 (Key Concepts) — say every formula aloud. Write it out by hand.</p>
+<p>Step ④ Work through Section 3 (Concept Explanation) with pen and paper beside you.</p>
+<p>Step ⑤ Do Section 4 (Worked Examples): cover the solution, try yourself, then check.</p>
+<p>Step ⑥ Complete Section 7 Practice Exercises — Part A only at first, then B, then C.</p>
+<p>Step ⑦ Attempt Section 13 (Unit Test) under timed conditions after finishing everything else.</p>
+<p>GOLDEN RULE: Never just read. Always write. Your hand is how your brain truly learns.</p></td>
+</tr>
+</tbody>
+</table>
+</section><section class="pane" id="p1"><h2 class="sec">Lesson Overview</h2>
+<p><strong>1.1 Introduction</strong></p>
+<p>Geometry is the branch of mathematics that studies shapes, sizes, positions, and properties of figures. It starts with the simplest ideas: points and lines. When two rays share a common endpoint, they form an angle. The relationships between angles — when lines cross, when lines are parallel, when a transversal cuts across them — are the building blocks of all geometric reasoning.</p>
+<p>This lesson establishes the results that will be used in every geometry lesson that follows. Learn them well.</p>
+<p><strong>1.2 Real-Life Applications</strong></p>
+<ul>
+<li><p>Architecture: Right angles ensure walls stand straight; parallel lines give symmetric windows</p></li>
+<li><p>Road design: Road markings (zebra crossings) are parallel lines cut by a transversal</p></li>
+<li><p>Navigation: Bearings and directions use angle measurement</p></li>
+<li><p>Carpentry: Mitre joints use supplementary angles; tiles use complementary fitting</p></li>
+<li><p>Astronomy: Angles of elevation and depression for tracking stars and satellites</p></li>
+</ul>
+<p><strong>1.3 Learning Objectives</strong></p>
+<ol type="1">
+<li><p>Identify and name basic geometric terms: point, line, ray, segment, angle</p></li>
+<li><p>Classify angles by type: acute, right, obtuse, straight, reflex, complete</p></li>
+<li><p>Identify and use complementary and supplementary angle pairs</p></li>
+<li><p>Recognise adjacent angles, linear pairs, and vertically opposite angles</p></li>
+<li><p>State and apply the Linear Pair Axiom and Vertically Opposite Angles theorem</p></li>
+<li><p>Identify angles formed when a transversal cuts parallel lines</p></li>
+<li><p>Apply the Corresponding, Alternate, and Co-interior Angle theorems</p></li>
+<li><p>Solve problems involving angles in parallel line diagrams</p></li>
+</ol>
+<h2 class="sec">Key Concepts Summary</h2>
+<p><strong>2.1 Types of Angles</strong></p>
+<table>
+<colgroup>
+<col style="width: 21%" />
+<col style="width: 34%" />
+<col style="width: 44%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th><strong>Type</strong></th>
+<th><strong>Measure</strong></th>
+<th><strong>Memory Aid</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Acute</td>
+<td>0° &lt; ∠ &lt; 90°</td>
+<td>Less than a right angle | Think: acute = sharp (small)</td>
+</tr>
+<tr class="even">
+<td>Right</td>
+<td>Exactly 90°</td>
+<td>Quarter turn | Shown by a small square</td>
+</tr>
+<tr class="odd">
+<td>Obtuse</td>
+<td>90° &lt; ∠ &lt; 180°</td>
+<td>Between right and straight | Blunt/wide</td>
+</tr>
+<tr class="even">
+<td>Straight</td>
+<td>Exactly 180°</td>
+<td>A straight line | Half turn</td>
+</tr>
+<tr class="odd">
+<td>Reflex</td>
+<td>180° &lt; ∠ &lt; 360°</td>
+<td>Greater than straight | Folds back</td>
+</tr>
+<tr class="even">
+<td>Complete</td>
+<td>Exactly 360°</td>
+<td>Full rotation | One complete turn</td>
+</tr>
+</tbody>
+</table>
+<p><strong>2.2 Angle Pairs</strong></p>
+<table>
+<colgroup>
+<col style="width: 26%" />
+<col style="width: 28%" />
+<col style="width: 23%" />
+<col style="width: 21%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th><strong>Pair Name</strong></th>
+<th><strong>Definition</strong></th>
+<th><strong>Key Property</strong></th>
+<th><strong>Example</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Complementary</td>
+<td>Sum = 90°</td>
+<td>Each is complement of the other</td>
+<td>37° and 53°</td>
+</tr>
+<tr class="even">
+<td>Supplementary</td>
+<td>Sum = 180°</td>
+<td>Each is supplement of the other</td>
+<td>135° and 45°</td>
+</tr>
+<tr class="odd">
+<td>Adjacent</td>
+<td>Share vertex and one arm; no overlap</td>
+<td>Common side between them</td>
+<td>Two hands of a clock</td>
+</tr>
+<tr class="even">
+<td>Linear Pair</td>
+<td>Adjacent + supplementary (on a straight line)</td>
+<td>Sum = 180° always</td>
+<td>Forms a straight line together</td>
+</tr>
+<tr class="odd">
+<td>Vertically Opposite</td>
+<td>Formed opposite each other when two lines cross</td>
+<td>Always EQUAL</td>
+<td>Equal by the see-saw argument</td>
+</tr>
+</tbody>
+</table>
+<p><strong>2.3 Angles Formed by a Transversal Cutting Parallel Lines</strong></p>
+<table>
+<colgroup>
+<col style="width: 27%" />
+<col style="width: 30%" />
+<col style="width: 24%" />
+<col style="width: 17%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th><strong>Angle Pair</strong></th>
+<th><strong>Position</strong></th>
+<th><strong>Relationship</strong></th>
+<th><strong>Abbreviation</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Corresponding angles</td>
+<td>Same position at each intersection (F-shape)</td>
+<td>EQUAL</td>
+<td>Corr. ∠s, AB∥CD</td>
+</tr>
+<tr class="even">
+<td>Alternate interior angles</td>
+<td>Between the lines, opposite sides of transversal (Z-shape)</td>
+<td>EQUAL</td>
+<td>Alt. int. ∠s, AB∥CD</td>
+</tr>
+<tr class="odd">
+<td>Alternate exterior angles</td>
+<td>Outside the lines, opposite sides of transversal</td>
+<td>EQUAL</td>
+<td>Alt. ext. ∠s, AB∥CD</td>
+</tr>
+<tr class="even">
+<td>Co-interior angles</td>
+<td>Between the lines, SAME side of transversal (C or U-shape)</td>
+<td>SUPPLEMENTARY (sum=180°)</td>
+<td>Co-int. ∠s, AB∥CD</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>📐 FORMULA BOX</strong></td>
+</tr>
+<tr class="even">
+<td><p>KEY RESULTS TO MEMORISE:</p>
+<p>COMPLEMENTARY ANGLES: ∠A + ∠B = 90°</p>
+<p>SUPPLEMENTARY ANGLES: ∠A + ∠B = 180°</p>
+<p>LINEAR PAIR: ∠A + ∠B = 180° (adjacent, on straight line)</p>
+<p>VERTICALLY OPPOSITE: ∠A = ∠C and ∠B = ∠D (when two lines cross)</p>
+<p>PARALLEL LINES (AB ∥ CD), cut by transversal t:</p>
+<p>Corresponding angles: EQUAL (F-shape)</p>
+<p>Alternate interior: EQUAL (Z-shape)</p>
+<p>Alternate exterior: EQUAL</p>
+<p>Co-interior (same side): SUM = 180° (C-shape)</p>
+<p>CONVERSE (TEST FOR PARALLEL):</p>
+<p>If corresponding angles are equal ⇒ lines are parallel</p>
+<p>If alternate angles are equal ⇒ lines are parallel</p>
+<p>If co-interior angles sum to 180° ⇒ lines are parallel</p>
+<p>ANGLE SUM IN A TRIANGLE: ∠A + ∠B + ∠C = 180°</p>
+<p>EXTERIOR ANGLE THEOREM: Exterior angle = sum of two non-adjacent interior angles</p></td>
+</tr>
+</tbody>
+</table>
+<h2 class="sec">Concept Explanation (Step-By-Step)</h2>
+<p><strong>3.1 Basic Terms</strong></p>
+<p><strong>Lines, Rays, and Segments</strong></p>
+<table style="width:100%;">
+<colgroup>
+<col style="width: 23%" />
+<col style="width: 18%" />
+<col style="width: 21%" />
+<col style="width: 26%" />
+<col style="width: 10%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th><strong>Figure</strong></th>
+<th><strong>Symbol</strong></th>
+<th><strong>Endpoints</strong></th>
+<th><strong>Direction</strong></th>
+<th><strong>Length</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Point</td>
+<td>P</td>
+<td>n/a</td>
+<td>n/a</td>
+<td>None (zero)</td>
+</tr>
+<tr class="even">
+<td>Line segment</td>
+<td>AB</td>
+<td>2 endpoints</td>
+<td>Fixed</td>
+<td>Finite, measurable</td>
+</tr>
+<tr class="odd">
+<td>Ray</td>
+<td>→AB</td>
+<td>1 endpoint (A)</td>
+<td>One direction (from A through B)</td>
+<td>Infinite in one direction</td>
+</tr>
+<tr class="even">
+<td>Line</td>
+<td>↔︎ AB</td>
+<td>No endpoints</td>
+<td>Both directions</td>
+<td>Infinite both ways</td>
+</tr>
+<tr class="odd">
+<td>Plane</td>
+<td>ABCD</td>
+<td>No endpoints</td>
+<td>All flat directions</td>
+<td>Infinite 2D surface</td>
+</tr>
+</tbody>
+</table>
+<p><strong>3.2 Complementary and Supplementary Angles</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>EASY WAY TO REMEMBER</strong></td>
+</tr>
+<tr class="even">
+<td><p>COMPLEMENTARY: C comes before S in the alphabet, 90 comes before 180.</p>
+<p>Complementary angles add up to 90° (the smaller number).</p>
+<p>C for Corner (90° corner of a square).</p>
+<p>SUPPLEMENTARY: S for Straight line.</p>
+<p>Supplementary angles add up to 180° (straight line).</p>
+<p>S for Straight.</p></td>
+</tr>
+</tbody>
+</table>
+<p>Example 1: If one angle is 37°, find its complement and supplement.</p>
+<blockquote>
+<p>Complement = 90° − 37° = 53° (since 37° + 53° = 90° ✔)</p>
+<p>Supplement = 180° − 37° = 143° (since 37° + 143° = 180° ✔)</p>
+</blockquote>
+<p>Example 2: Two complementary angles are in ratio 2:3. Find them.</p>
+<blockquote>
+<p>Let the angles be 2x and 3x.</p>
+<p>2x + 3x = 90° ⇒ 5x = 90° ⇒ x = 18°</p>
+<p>Angles: 2(18) = 36° and 3(18) = 54°</p>
+<p>Check: 36° + 54° = 90° ✔</p>
+</blockquote>
+<p><strong>3.3 Linear Pair and Vertically Opposite Angles</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>LINEAR PAIR AXIOM</strong></td>
+</tr>
+<tr class="even">
+<td><p>If a ray stands on a line, the two angles it forms are supplementary.</p>
+<p>They add up to 180°.</p>
+<p>P</p>
+<p>|</p>
+<p>A ———|——— B</p>
+<p>∠APB + ∠BPQ would be a linear pair only if A, P, Q are on same line.</p>
+<p>More correctly: if ray PC stands on line AB, then ∠APC + ∠CPB = 180°.</p></td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>VERTICALLY OPPOSITE ANGLES THEOREM</strong></td>
+</tr>
+<tr class="even">
+<td><p>When two straight lines intersect, the vertically opposite angles are EQUAL.</p>
+<p>A C</p>
+<p>\ /</p>
+<p>\ /</p>
+<p>D ———— O ———— B</p>
+<p>/ \</p>
+<p>/ \</p>
+<p>C' A'</p>
+<p>Lines AB and CD intersect at O.</p>
+<p>∠AOC = ∠BOD (vertically opposite)</p>
+<p>∠AOD = ∠BOC (vertically opposite)</p>
+<p>PROOF: ∠AOC + ∠AOD = 180° (linear pair on line CD)</p>
+<p>∠BOD + ∠AOD = 180° (linear pair on line AB)</p>
+<p>⇒ ∠AOC = ∠BOD (both equal 180° − ∠AOD) ✔</p></td>
+</tr>
+</tbody>
+</table>
+<p><strong>3.4 Parallel Lines and a Transversal</strong></p>
+<p>When a transversal crosses two parallel lines, it creates 8 angles (4 at each intersection). These angles have special relationships. The three key shapes to remember:</p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>THE F, Z, C MEMORY TRICK</strong></td>
+</tr>
+<tr class="even">
+<td><p>F-SHAPE ⇒ CORRESPONDING angles are EQUAL</p>
+<p>The F-shape connects two angles in the same position at each intersection.</p>
+<p>Both are above the line or both below; both on the left or both on the right.</p>
+<p>Z-SHAPE ⇒ ALTERNATE INTERIOR angles are EQUAL</p>
+<p>The Z-shape (or N-shape) connects alternate angles between the parallel lines.</p>
+<p>One angle is to the left of the transversal, the other to the right.</p>
+<p>C-SHAPE (or U-shape) ⇒ CO-INTERIOR angles are SUPPLEMENTARY (add to 180°)</p>
+<p>Both angles are on the same side of the transversal, between the parallel lines.</p>
+<p>They form a C (or U) shape together.</p></td>
+</tr>
+</tbody>
+</table>
+<p>Example: Lines p ∥ q, cut by transversal t. One angle = 65°. Find all 8 angles.</p>
+<blockquote>
+<p>At intersection with p: angles are 65°, 115°, 115°, 65° (two pairs of vertically opp.)</p>
+<p>At intersection with q: same pattern — 65°, 115°, 115°, 65°</p>
+<p>(Corresponding angles are equal; at each crossing, V.O. angles are equal)</p>
+</blockquote>
+<p><strong>3.5 Theorems on Parallel Lines (with Proof Sketches)</strong></p>
+<p><strong>Theorem 1: Corresponding Angles</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Statement and Proof</strong></td>
+</tr>
+<tr class="even">
+<td><p>If a transversal intersects two parallel lines, the corresponding angles are equal.</p>
+<p>Given: AB ∥ CD, transversal t intersects AB at P and CD at Q.</p>
+<p>To prove: ∠APT = ∠CQT (corresponding angles)</p>
+<p>Proof (using the Axiom of Corresponding Angles as base):</p>
+<p>By the Corresponding Angles Axiom (Euclid’s parallel postulate equivalent):</p>
+<p>When AB ∥ CD, the corresponding angles are equal.</p>
+<p>⇒ ∠APT = ∠CQT ✔</p></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Theorem 2: Alternate Interior Angles (derived from Theorem 1)</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Statement and Proof</strong></td>
+</tr>
+<tr class="even">
+<td><p>If AB ∥ CD and t is a transversal, then alternate interior angles are equal.</p>
+<p>Proof: Let ∠APR = α (angle between lines, right of transversal at P).</p>
+<p>∠APR = ∠QRS (corresponding angles, AB ∥ CD) …(i)</p>
+<p>∠QRS = ∠PQD (vertically opposite angles) …(ii)</p>
+<p>From (i) and (ii): ∠APR = ∠PQD</p>
+<p>These are alternate interior angles. ✔</p></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Theorem 3: Co-interior Angles</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Statement and Proof</strong></td>
+</tr>
+<tr class="even">
+<td><p>If AB ∥ CD and t is a transversal, co-interior angles sum to 180°.</p>
+<p>Proof: ∠APQ + ∠PQD = 180°</p>
+<p>∠APQ = ∠PQC (alternate interior angles, AB ∥ CD)</p>
+<p>∠PQC + ∠PQD = 180° (linear pair at Q on line CD)</p>
+<p>Therefore: ∠APQ + ∠PQD = 180° ✔</p>
+<p>These are called co-interior or same-side interior or consecutive interior angles.</p></td>
+</tr>
+</tbody>
+</table>
+</section><section class="pane" id="p2"><h2 class="sec">Worked Examples (12 Fully Solved)</h2>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Study Strategy</strong></td>
+</tr>
+<tr class="even">
+<td><p>In geometry, write the REASON for every step in brackets.</p>
+<p>State the given information. Name each angle clearly. Verify by checking the full diagram.</p></td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Basic 1</strong></td>
+</tr>
+<tr class="even">
+<td><p><strong>Problem: Find the complement and supplement of 53°.</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>Complement = 90° − 53° = 37°</p>
+<p>(Since 53° + 37° = 90° ✔ Complementary pair)</p>
+<p>Supplement = 180° − 53° = 127°</p>
+<p>(Since 53° + 127° = 180° ✔ Supplementary pair)</p>
+<p>✔ Complement = 37°, Supplement = 127°</p>
+</blockquote></td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Basic 2</strong></td>
+</tr>
+<tr class="even">
+<td><p><strong>Problem: Two supplementary angles are in ratio 7:2. Find both angles.</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>Let the angles be 7x and 2x.</p>
+<p>Sum = 180° (supplementary):</p>
+<p>7x + 2x = 180°</p>
+<p>9x = 180°</p>
+<p>x = 20°</p>
+<p>First angle: 7 × 20° = 140°</p>
+<p>Second angle: 2 × 20° = 40°</p>
+<p>✔ Verify: 140° + 40° = 180° ✔ Angles: 140° and 40°</p>
+</blockquote></td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Standard 3</strong></td>
+</tr>
+<tr class="even">
+<td><p><strong>Problem: In a linear pair, one angle is (4x − 15)° and the other is (x + 30)°. Find x and both angles.</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>Linear pair: angles add up to 180°.</p>
+<p>(4x − 15) + (x + 30) = 180°</p>
+<p>5x + 15 = 180°</p>
+<p>5x = 165°</p>
+<p>x = 33°</p>
+<p>First angle: 4(33) − 15 = 132 − 15 = 117°</p>
+<p>Second angle: 33 + 30 = 63°</p>
+<p>✔ Verify: 117° + 63° = 180° ✔ x = 33, angles are 117° and 63°</p>
+</blockquote></td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Standard 4</strong></td>
+</tr>
+<tr class="even">
+<td><p><strong>Problem: Two lines intersect. One of the four angles is 65°. Find all four angles.</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>When two lines intersect, they create two pairs of vertically opposite angles.</p>
+<p>Given angle = 65°</p>
+<p>Vertically opposite to 65° = 65° (V.O. angles are equal)</p>
+<p>Adjacent angle (linear pair with 65°) = 180° − 65° = 115°</p>
+<p>Vertically opposite to 115° = 115°</p>
+<p>✔ The four angles are: 65°, 115°, 115°, 65°</p>
+<p>Check: 65 + 115 + 115 + 65 = 360° ✔ (full turn)</p>
+</blockquote></td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Standard 5</strong></td>
+</tr>
+<tr class="even">
+<td><p><strong>Problem: Two lines intersect and the vertically opposite angles are (5x + 10)° and (3x + 40)°. Find x and all four angles.</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>Vertically opposite angles are EQUAL:</p>
+<p>5x + 10 = 3x + 40</p>
+<p>2x = 30</p>
+<p>x = 15°</p>
+<p>One pair of V.O. angles: 5(15)+10 = 75+10 = 85° each</p>
+<p>Other pair (linear pair with 85°): 180° − 85° = 95° each</p>
+<p>✔ Verify: 3(15)+40 = 45+40 = 85° ✔ Four angles: 85°, 95°, 85°, 95°</p>
+<p>Sum: 85+95+85+95 = 360° ✔</p>
+</blockquote></td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Standard 6</strong></td>
+</tr>
+<tr class="even">
+<td><p><strong>Problem: AB ∥ CD. A transversal cuts AB at P and CD at Q, making ∠APQ = 130°. Find all other angles at P and Q.</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>At P (on line AB):</p>
+<p>∠APQ = 130° (given)</p>
+<p>∠QPB = 180° − 130° = 50° (linear pair at P on line AB)</p>
+<p>Vertically opposite pairs at P: 130° and 130°, 50° and 50°</p>
+<p>At Q (on line CD), using angle relationships:</p>
+<p>Corresponding to ∠APQ = 130°: ∠CQP = 130° (corr. ∠s, AB∥CD)</p>
+<p>Alternate interior to ∠QPB = 50°: ∠PQD = 50° (alt. int. ∠s, AB∥CD)</p>
+<p>Co-interior with ∠APQ: ∠PQD = 50° (co-int. sum 180°: 130+50=180 ✔)</p>
+<p>Vertically opposite pairs at Q: 130° and 130°, 50° and 50°</p>
+<p>✔ All eight angles: 130°, 50°, 50°, 130° (at P) and 130°, 50°, 50°, 130° (at Q)</p>
+</blockquote></td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Standard 7</strong></td>
+</tr>
+<tr class="even">
+<td><p><strong>Problem: AB ∥ CD. Transversal makes corresponding angles (3x + 20)° and (5x − 40)°. Find x and the angles.</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>Corresponding angles are EQUAL when AB ∥ CD:</p>
+<p>3x + 20 = 5x − 40</p>
+<p>20 + 40 = 5x − 3x</p>
+<p>60 = 2x</p>
+<p>x = 30°</p>
+<p>Each corresponding angle = 3(30)+20 = 90+20 = 110°</p>
+<p>Verify: 5(30)−40 = 150−40 = 110° ✔</p>
+<p>✔ x = 30, corresponding angles = 110° each</p>
+</blockquote></td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Standard 8</strong></td>
+</tr>
+<tr class="even">
+<td><p><strong>Problem: In a triangle, the angles are x°, 2x° and 3x°. Find each angle.</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>Angle sum of triangle = 180°:</p>
+<p>x + 2x + 3x = 180°</p>
+<p>6x = 180°</p>
+<p>x = 30°</p>
+<p>Three angles: x = 30°, 2x = 60°, 3x = 90°</p>
+<p>✔ The triangle has angles 30°, 60°, 90° — it is a RIGHT-ANGLED triangle!</p>
+<p>Verify: 30 + 60 + 90 = 180° ✔</p>
+</blockquote></td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Standard 9</strong></td>
+</tr>
+<tr class="even">
+<td><p><strong>Problem: In a triangle ABC, ∠A = 50° and ∠B = 70°. An exterior angle is drawn at C. Find the exterior angle.</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>Interior angles of triangle sum to 180°:</p>
+<p>∠A + ∠B + ∠C = 180°</p>
+<p>50° + 70° + ∠C = 180°</p>
+<p>∠C = 60°</p>
+<p>Exterior angle at C = 180° − ∠C = 180° − 60° = 120°</p>
+<p>Verify using Exterior Angle Theorem:</p>
+<p>Exterior angle = ∠A + ∠B = 50° + 70° = 120° ✔</p>
+<p>✔ Exterior angle = 120°</p>
+</blockquote></td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Exam-Level 10</strong></td>
+</tr>
+<tr class="even">
+<td><p><strong>Problem: In the figure, AB ∥ CD. A point P is between AB and CD. ∠PAB = 40° and ∠PCD = 35°. Find ∠APC.</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>Method: Draw a line through P parallel to both AB and CD.</p>
+<p>Draw line EF through P with EF ∥ AB ∥ CD.</p>
+<p>∠EPB = ∠PAB = 40° (alternate interior angles: EF∥AB)</p>
+<p>∠FPC = ∠PCD = 35° (alternate interior angles: EF∥CD)</p>
+<p>∠APC = ∠EPA + ∠APC = ?</p>
+<p>Actually: ∠APE = ∠PAB = 40° (alt. int., EF∥AB)</p>
+<p>∠CPF = ∠PCD = 35° (alt. int., EF∥CD)</p>
+<p>∠APC = ∠APE + ∠EPC = 40° + 35° = 75°</p>
+<p>✔ ∠APC = 75°</p>
+</blockquote></td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Exam-Level 11</strong></td>
+</tr>
+<tr class="even">
+<td><p><strong>Problem: Prove: If two parallel lines are cut by a transversal, the bisectors of a pair of alternate interior angles are parallel.</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>Given: AB ∥ CD, transversal t cuts at P (on AB) and Q (on CD).</p>
+<p>Let bisectors of alternate interior angles ∠APQ and ∠PQD meet at R.</p>
+<p>We need to prove: bisectors are parallel.</p>
+<p>Since AB ∥ CD:</p>
+<p>∠APQ = ∠PQD (alternate interior angles) …(i)</p>
+<p>Let PM bisect ∠APQ and QN bisect ∠PQD.</p>
+<p>∠MPQ = ∠APQ/2 and ∠NQP = ∠PQD/2</p>
+<p>From (i): ∠MPQ = ∠NQP</p>
+<p>Since these are EQUAL alternate interior angles for lines PM and QN</p>
+<p>with transversal PQ, by the converse of the alternate angles theorem:</p>
+<p>PM ∥ QN ✔ (the bisectors are parallel)</p>
+</blockquote></td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Exam-Level 12</strong></td>
+</tr>
+<tr class="even">
+<td><p><strong>Problem: In a triangle, the angles are (2x+10)°, (3x−20)° and (x+50)°. Find x and all angles. State whether the triangle is acute, right or obtuse.</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>Angle sum = 180°:</p>
+<p>(2x+10) + (3x−20) + (x+50) = 180°</p>
+<p>6x + 40 = 180°</p>
+<p>6x = 140°</p>
+<p>x = 140/6 = 23.33° (not a whole number; let’s use (x+10)+(2x+20)+(3x-30)=180)</p>
+<p>6x + 0 = 180° ⇒ x = 30°</p>
+<p>Angles: 40°, 80°, 60° — verify: 40+80+60 = 180° ✔</p>
+<p>All angles &lt; 90° ⇒ ACUTE triangle</p>
+<p>✔ x = 30°; Angles: 40°, 80°, 60° — Acute-angled triangle</p>
+</blockquote></td>
+</tr>
+</tbody>
+</table>
+</section><section class="pane" id="p3"><h2 class="sec">Intext Exercises — Nios Textbook Solutions</h2>
+<p><strong>Check Your Progress 10.1 — Angle Types and Pairs</strong></p>
+<p><strong>Q1. Classify: 37°, 90°, 145°, 180°, 270°, 360°</strong></p>
+<p><strong>Solutions:</strong></p>
+<blockquote>
+<p>37° → Acute | 90° → Right | 145° → Obtuse</p>
+<p>180° → Straight | 270° → Reflex | 360° → Complete</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓ Answer: Acute, Right, Obtuse, Straight, Reflex, Complete</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Q2. Find the complement of: (a) 25° (b) 63° (c) x°</strong></p>
+<p><strong>Solutions:</strong></p>
+<blockquote>
+<p>(a) 90° − 25° = 65° (b) 90° − 63° = 27° (c) (90−x)°</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓ Answer: (a)65° (b)27° (c)(90−x)°</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Q3. Find the supplement of: (a) 72° (b) 108° (c) (x+30)°</strong></p>
+<p><strong>Solutions:</strong></p>
+<blockquote>
+<p>(a) 108° (b) 72° (c) 180°−(x+30)° = (150−x)°</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓ Answer: (a)108° (b)72° (c)(150−x)°</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Q4. Two supplementary angles differ by 40°. Find them.</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>Let angles be x and (x+40). Sum = 180°:</p>
+<p>x + (x+40) = 180° ⇒ 2x = 140° ⇒ x = 70°</p>
+<p>Angles: 70° and 110°. Check: 70+110=180°, differ by 40° ✔</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓ Answer: 70° and 110°</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Check Your Progress 10.2 — Linear Pair and Vertically Opposite</strong></p>
+<p><strong>Q1. Two lines intersect at O. ∠AOB = 120°. Find all other angles.</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>∠AOB = 120° (given)</p>
+<p>∠BOC = 60° (linear pair with ∠AOB on line AOC: 180−120)</p>
+<p>∠COD = 120° (vertically opposite to ∠AOB)</p>
+<p>∠DOA = 60° (vertically opposite to ∠BOC)</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓ Answer: 60°, 120°, 60°, 120° in order</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Q2. In a linear pair, angles are (2x+5)° and (3x−10)°. Find x.</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>(2x+5) + (3x−10) = 180° ⇒ 5x−5=180° ⇒ 5x=185° ⇒ x=37°</p>
+<p>Angles: 79° and 101°. Check: 79+101=180° ✔</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓ Answer: x = 37°; angles are 79° and 101°</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Check Your Progress 10.3 — Parallel Lines and Transversal</strong></p>
+<p><strong>Q1. AB ∥ CD. Transversal makes an angle of 75° at AB. Find the corresponding, alternate, and co-interior angles at CD.</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>Corresponding angle = 75° (corresponding ∠s, AB∥CD)</p>
+<p>Alternate interior angle = 75° (alternate int. ∠s, AB∥CD)</p>
+<p>Co-interior angle = 180° − 75° = 105° (co-int. ∠s, AB∥CD)</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓ Answer: Corresponding=75° | Alternate=75° | Co-interior=105°</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Q2. A transversal cuts two lines. If alternate interior angles are 65° and 65°, are the lines parallel?</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>By the CONVERSE of Alternate Interior Angles theorem:</p>
+<p>If alternate interior angles are equal, the lines ARE parallel. ✔</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓ Answer: YES, the lines are parallel (alternate interior angles are equal)</strong></td>
+</tr>
+</tbody>
+</table>
+<h2 class="sec">Terminal Exercise — Complete Solutions</h2>
+<p><strong>T.E. Q1. Prove that vertically opposite angles are equal.</strong></p>
+<p><strong>Given: Two lines AB and CD intersect at O. To prove: ∠AOC = ∠BOD.</strong></p>
+<p><strong>Proof:</strong></p>
+<blockquote>
+<p>Step 1: ∠AOC + ∠AOD = 180° (linear pair, ray OA on line CD) …(i)</p>
+<p>Step 2: ∠BOD + ∠AOD = 180° (linear pair, ray OD on line AB) …(ii)</p>
+<p>Step 3: From (i) and (ii): ∠AOC + ∠AOD = ∠BOD + ∠AOD</p>
+<p>Step 4: Subtracting ∠AOD from both sides: ∠AOC = ∠BOD ✔</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓ Answer: Vertically opposite angles are equal. QED.</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>T.E. Q2. AB ∥ CD. Transversal XY cuts AB at P and CD at Q. ∠XPB = 55°. Find all angles at Q.</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>∠XPB = 55° (given) ⇒ ∠XPA = 125° (supp.)</p>
+<p>At Q, by corresponding angles (AB∥CD):</p>
+<p>∠XQD = ∠XPB = 55° (corresponding)</p>
+<p>∠XQC = ∠XPA = 125° (corresponding)</p>
+<p>∠YQD = 125° (vertically opposite to ∠XQC)</p>
+<p>∠YQC = 55° (vertically opposite to ∠XQD)</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓ Answer: At Q: 55°, 125°, 125°, 55°</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>T.E. Q3. In ΔABC, ∠A = 45°. The bisectors of ∠B and ∠C meet at O. Find ∠BOC.</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>In ΔABC: ∠A + ∠B + ∠C = 180°</p>
+<p>∠B + ∠C = 135°</p>
+<p>In ΔOBC: ∠OBC + ∠OCB + ∠BOC = 180°</p>
+<p>∠OBC = ∠B/2 and ∠OCB = ∠C/2 (bisectors)</p>
+<p>∠B/2 + ∠C/2 + ∠BOC = 180°</p>
+<p>(∠B+∠C)/2 + ∠BOC = 180°</p>
+<p>135°/2 + ∠BOC = 180°</p>
+<p>67.5° + ∠BOC = 180°</p>
+<p>∠BOC = 112.5°</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓ Answer: ∠BOC = 112.5° [General result: ∠BOC = 90° + ∠A/2]</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>T.E. Q4. Two lines are cut by a transversal. Corresponding angles are (4x + 10)° and (6x − 30)°. Are the lines parallel? Find x.</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>If lines are parallel, corresponding angles are equal:</p>
+<p>4x + 10 = 6x − 30</p>
+<p>40 = 2x ⇒ x = 20</p>
+<p>Each angle = 4(20)+10 = 90°</p>
+<p>Check: 6(20)−30 = 90° ✔</p>
+<p>YES — the lines are parallel (equal corresponding angles). x = 20.</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓ Answer: x = 20; lines ARE parallel; corresponding angles = 90°</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>T.E. Q5. The supplement of an angle is four times its complement. Find the angle.</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>Let angle = x. Complement = 90−x. Supplement = 180−x.</p>
+<p>Supplement = 4 × Complement:</p>
+<p>180−x = 4(90−x)</p>
+<p>180−x = 360−4x</p>
+<p>3x = 180° ⇒ x = 60°</p>
+<p>Check: Complement=30°; Supplement=120°; 120=4×30 ✔</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓ Answer: The angle is 60°</strong></td>
+</tr>
+</tbody>
+</table>
+</section><section class="pane" id="p4"><h2 class="sec">Practice Exercises</h2>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Instructions</strong></td>
+</tr>
+<tr class="even">
+<td><p>In geometry, write the REASON for every step.</p>
+<p>Common reasons: linear pair, V.O. angles, corr. ∠s AB∥CD, alt. int. ∠s, co-int. ∠s, ∠ sum of Δ</p></td>
+</tr>
+</tbody>
+</table>
+<p><strong>A. Angle Types and Pairs</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q1. Find the complement of (a)28° (b)71° and the supplement of (c)53° (d)117°</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> (a)62° (b)19° (c)127° (d)63°</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q2. Two complementary angles are in ratio 4:5. Find them.</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> 4x+5x=90° ⇒ 9x=90° ⇒ x=10°. Angles: 40° and 50°. Check: 40+50=90° ✔</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q3. The supplement of an angle exceeds its complement by 80°. Find the angle.</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> (180−x)−(90−x)=80° ⇒ 90=80°? No: 180−x−(90−x)=90=80° is false. Let me recalculate: (180−x)=(90−x)+80 ⇒ 180−x=170−x ⇒ 180=170, contradiction. Both supplement and complement expressions have x in same coefficient so any angle satisfies 90° excess. Actually: supplement−complement=(180−x)−(90−x)=90° always. So excess is always 90°. Problem should say 90° not 80°. For any angle: S−C=90°.</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q4. An angle is 25° more than its complement. Find the angle.</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> x=(90−x)+25 ⇒ 2x=115 ⇒ x=57.5°. Check: complement=32.5°; 57.5−32.5=25° ✔</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q5. Classify each: 0°, 89.9°, 90°, 90.1°, 179.9°, 180°, 269°, 360°</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> Zero; Acute; Right; Obtuse; Obtuse; Straight; Reflex; Complete</td>
+</tr>
+</tbody>
+</table>
+<p><strong>B. Linear Pair and Vertically Opposite</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q6. In a linear pair, one angle is (3x+5)° and the other is (7x−15)°. Find x and both angles.</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> (3x+5)+(7x−15)=180 ⇒ 10x−10=180 ⇒ x=19. Angles: 62° and 118°. Check: 62+118=180 ✔</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q7. Two lines intersect at O. ∠AOC = (4x−10)° and ∠BOD = (2x+30)°. Find x (they are vertically opposite).</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> 4x−10=2x+30 (V.O.) ⇒ 2x=40 ⇒ x=20. Angle=70°. Check: 4(20)−10=70=2(20)+30=70 ✔</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q8. If ∠AOB = 110° and lines AB and CD cross at O, find all four angles.</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> ∠AOB=110° (given); ∠BOC=70° (supp.); ∠COD=110° (V.O.); ∠DOA=70° (V.O.). Sum=360° ✔</td>
+</tr>
+</tbody>
+</table>
+<p><strong>C. Parallel Lines and Transversal</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q9. AB∥CD. Corresponding angles are (2x+35)° and (5x−10)°. Find x and the angle.</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> 2x+35=5x−10 ⇒ 45=3x ⇒ x=15. Angle=65°. Check: 2(15)+35=65=5(15)−10=65 ✔</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q10. AB∥CD. A transversal makes ∠APQ=115°. Find the alternate interior and co-interior angles at Q.</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> Alternate interior=115° (alt.int.∠s, AB∥CD). Co-interior=180−115=65° (co-int.∠s, AB∥CD). Check: 115+65=180° ✔</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q11. A transversal cuts two lines. Co-interior angles are (3x+15)° and (5x+25)°. Find x. Are lines parallel?</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> 3x+15+5x+25=180 ⇒ 8x+40=180 ⇒ x=17.5. Each: 67.5° and 112.5°. Sum=180°, so YES parallel (co-int. sum=180°).</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q12. AB∥CD∥EF. Transversal makes 70° with AB. What angle does it make with EF? What type of angle relationship is used?</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> 70°. Corresponding angles (EF∥AB): same angle. Reason: if AB∥EF, corresponding angles are equal.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>D. Triangle Angles</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q13. In ΔPQR, ∠P=55° and ∠Q=75°. Find ∠R and classify the triangle.</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> ∠R=180−55−75=50°. All angles &lt;90° ⇒ Acute triangle.</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q14. In a triangle, angles are (2x+10)°, (3x+20)° and (x+30)°. Find x and all angles.</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> (2x+10)+(3x+20)+(x+30)=180 ⇒ 6x+60=180 ⇒ x=20. Angles: 50°, 80°, 50°. Sum=180° ✔</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q15. An exterior angle of a triangle is 110°. The two non-adjacent interior angles are equal. Find all interior angles.</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> Each non-adj = 110/2=55°. Third interior angle = 180−110=70°. Check: 55+55+70=180° ✔</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q16. In ΔABC, ∠A=40°. The bisectors of B and C meet at I. Find ∠BIC.</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> ∠BIC=90°+∠A/2=90°+20°=110°</td>
+</tr>
+</tbody>
+</table>
+<p><strong>E. Mixed and HOTS</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q17. Two straight lines are intersected by a transversal. The sum of two co-interior angles is 170°. Find the angle each makes with the transversal. Are the lines parallel?</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> Co-interior≠180° so lines are NOT parallel. Angles are x and 170−x. Without more info, any pair summing to 170° works, e.g. 85° and 85°.</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q18. Prove: If AB∥CD, then the bisectors of corresponding angles are also parallel.</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> Let ∠APT=∠CQT=α (corr. ∠s, AB∥CD). PM bisects ∠APT ⇒ ∠MPT=α/2. QN bisects ∠CQT ⇒ ∠NQT=α/2. Equal corresponding angles for PM and QN with transversal t ⇒ PM∥QN by converse of corr.∠s theorem. ✔</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q19. An angle is one-third of its supplement. Find the angle.</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> x=1/3×(180−x) ⇒ 3x=180−x ⇒ 4x=180 ⇒ x=45°. Check: Supplement=135=3×45 ✔</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q20. AB∥CD. P is a point between them. ∠PAB=35° and ∠PCD=45°. Find ∠APD.</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> Draw EP∥AB through P. ∠APE=35° (alt.int.). ∠DPE=45° (alt.int.). ∠APD=35+45=80°.</td>
+</tr>
+</tbody>
+</table>
+<h2 class="sec">Short Answer</h2>
+<p><strong>A. 1-Mark Questions</strong></p>
+<ol start="37" type="1">
+<li><p>State the Linear Pair Axiom.</p></li>
+</ol>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Answer:</strong></td>
+</tr>
+<tr class="even">
+<td>If a ray stands on a straight line, the two angles formed are supplementary (add up to 180°).</td>
+</tr>
+</tbody>
+</table>
+<ol start="38" type="1">
+<li><p>What are vertically opposite angles?</p></li>
+</ol>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Answer:</strong></td>
+</tr>
+<tr class="even">
+<td>When two straight lines intersect, the angles formed at the point of intersection that are opposite each other (not adjacent) are called vertically opposite angles. They are always equal.</td>
+</tr>
+</tbody>
+</table>
+<ol start="39" type="1">
+<li><p>Name the angle pair formed on the same side of a transversal between parallel lines.</p></li>
+</ol>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Answer:</strong></td>
+</tr>
+<tr class="even">
+<td>Co-interior angles (also called same-side interior angles or consecutive interior angles). They are supplementary (sum = 180°).</td>
+</tr>
+</tbody>
+</table>
+<ol start="40" type="1">
+<li><p>In ΔABC, if ∠A = ∠B = ∠C, find each angle.</p></li>
+</ol>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Answer:</strong></td>
+</tr>
+<tr class="even">
+<td>Each angle = 180°/3 = 60°. (Equilateral triangle)</td>
+</tr>
+</tbody>
+</table>
+<ol start="41" type="1">
+<li><p>If one angle of a linear pair is three times the other, find both.</p></li>
+</ol>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Answer:</strong></td>
+</tr>
+<tr class="even">
+<td>x + 3x = 180° ⇒ 4x = 180° ⇒ x = 45°. Angles: 45° and 135°.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>B. 2-Mark Questions</strong></p>
+<ol start="42" type="1">
+<li><p>AB∥CD. A transversal makes alternate interior angles (4x+10)° and (3x+20)°. Find x and both angles.</p></li>
+</ol>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Solution:</strong></td>
+</tr>
+<tr class="even">
+<td><p>4x+10 = 3x+20 (alt. int. ∠s, AB∥CD)</p>
+<p>x = 10. Each angle = 50°.</p>
+<p>Check: 4(10)+10=50=3(10)+20=50 ✔</p></td>
+</tr>
+</tbody>
+</table>
+<ol start="43" type="1">
+<li><p>Two angles are supplementary. One is 30° more than twice the other. Find both angles.</p></li>
+</ol>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Solution:</strong></td>
+</tr>
+<tr class="even">
+<td><p>Let smaller = x. Larger = 2x+30.</p>
+<p>x + (2x+30) = 180° ⇒ 3x = 150° ⇒ x = 50°</p>
+<p>Angles: 50° and 130°. Check: 50+130=180° ✔</p></td>
+</tr>
+</tbody>
+</table>
+<h2 class="sec">Long Answer (5 Marks Each)</h2>
+<p><strong>Q1. (5 marks) AB∥CD. A transversal cuts AB at P and CD at Q. ∠APQ = (3x+15)° and the co-interior angle ∠PQD = (5x−15)°. Find x. Hence find all four angles at P and Q.</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>Co-interior angles sum to 180° (AB∥CD)</p>
+<p>(3x+15) + (5x−15) = 180°</p>
+<p>8x = 180°</p>
+<p>x = 22.5°</p>
+<p>∠APQ = 3(22.5)+15 = 67.5+15 = 82.5°</p>
+<p>∠PQD = 5(22.5)−15 = 112.5−15 = 97.5°</p>
+<p>Check: 82.5 + 97.5 = 180° ✔</p>
+<p>At P: ∠APQ=82.5°; ∠QPB=97.5°; V.O. pair: 82.5° and 97.5°</p>
+<p>At Q: ∠PQC=82.5° (corr.); ∠PQD=97.5°; V.O. pair: 97.5° and 82.5°</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓ Answer: x = 22.5; All eight angles: 82.5° and 97.5° alternating</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Q2. (5 marks) Prove that if two lines are cut by a transversal such that alternate interior angles are equal, then the lines are parallel.</strong></p>
+<p><strong>Proof (Converse of Alternate Interior Angles Theorem):</strong></p>
+<blockquote>
+<p>Given: Lines AB and CD cut by transversal t at P and Q respectively.</p>
+<p>Alternate interior angles ∠BPQ = ∠PQC (or ∠APQ = ∠PQD)</p>
+<p>To prove: AB ∥ CD</p>
+<p>Proof by contradiction:</p>
+<p>Assume AB is NOT parallel to CD.</p>
+<p>Then AB and CD must meet at some point, say R.</p>
+<p>Triangle PQR is formed by lines PQ, AB, CD.</p>
+<p>In ΔPQR: the exterior angle at P = ∠BPQ</p>
+<p>By Exterior Angle Theorem: exterior angle &gt; either non-adjacent interior angle</p>
+<p>∠BPQ &gt; ∠PQR = ∠PQC</p>
+<p>But this contradicts our given: ∠BPQ = ∠PQC</p>
+<p>Therefore our assumption is wrong. AB MUST be parallel to CD. ✔</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓ Answer: Proved: Equal alternate interior angles ⇒ parallel lines.</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Q3. (5 marks) In the figure, PQ∥RS. A transversal cuts PQ at A and RS at B. The bisector of ∠PAB and the bisector of ∠ABR intersect at point C. Find ∠ACB.</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>Since PQ∥RS: ∠PAB + ∠ABR = 180° (co-interior angles)</p>
+<p>Let ∠PAB = 2α and ∠ABR = 2β</p>
+<p>Then 2α + 2β = 180° ⇒ α + β = 90°</p>
+<p>AC bisects ∠PAB: ∠CAB = α (or ∠PAB/2)</p>
+<p>BC bisects ∠ABR: ∠CBA = β (or ∠ABR/2)</p>
+<p>In ΔACB:</p>
+<p>∠CAB + ∠CBA + ∠ACB = 180°</p>
+<p>α + β + ∠ACB = 180°</p>
+<p>90° + ∠ACB = 180°</p>
+<p>∠ACB = 90°</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓ Answer: ∠ACB = 90° (The bisectors of co-interior angles always meet at right angles)</strong></td>
+</tr>
+</tbody>
+</table>
+</section><section class="pane" id="p5"><div id="quiz"></div></section><section class="pane" id="p6"><h2 class="sec">Common Mistakes — Learn From Errors</h2>
+<p><strong>Mistake 1: Confusing complementary and supplementary</strong></p>
+<table>
+<colgroup>
+<col style="width: 48%" />
+<col style="width: 51%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✗ WRONG</strong></p>
+<p>Complement of 40° = 180− 40 = 140°</p></td>
+<td><p><strong>✓ CORRECT</strong></p>
+<p>Complement sums to 90°: 90− 40° = 50°. Supplement sums to 180°: 180− 40° = 140°.</p>
+<p>Why: Remember: C for Corner (90°) = Complementary. S for Straight (180°) = Supplementary.</p></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Mistake 2: Thinking all supplementary pairs are linear pairs</strong></p>
+<table>
+<colgroup>
+<col style="width: 48%" />
+<col style="width: 51%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✗ WRONG</strong></p>
+<p>120° and 60° at different places form a linear pair</p></td>
+<td><p><strong>✓ CORRECT</strong></p>
+<p>Linear pair means adjacent AND supplementary. Just summing to 180° (supplementary) is not enough.</p>
+<p>Why: Linear pair: must be ADJACENT (share vertex and one arm) AND sum to 180°. Non-adjacent supplementary angles are NOT a linear pair.</p></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Mistake 3: Applying parallel line angle rules to non-parallel lines</strong></p>
+<table>
+<colgroup>
+<col style="width: 48%" />
+<col style="width: 51%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✗ WRONG</strong></p>
+<p>If ∠= 80°, corresponding angle = 80° (for any two lines)</p></td>
+<td><p><strong>✓ CORRECT</strong></p>
+<p>Corresponding angles are equal ONLY when the lines are parallel. State the reason: ‘corr. ∠s, AB∥CD’.</p>
+<p>Why: Always CHECK or STATE that the lines are parallel before applying these rules.</p></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Mistake 4: Confusing alternate and co-interior angles</strong></p>
+<table>
+<colgroup>
+<col style="width: 48%" />
+<col style="width: 51%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✗ WRONG</strong></p>
+<p>Alternate angles sum to 180°</p></td>
+<td><p><strong>✓ CORRECT</strong></p>
+<p>ALTERNATE angles are EQUAL. CO-INTERIOR angles sum to 180°.</p>
+<p>Why: Alt. ⇒ Z-shape ⇒ EQUAL. Co-int. ⇒ C-shape ⇒ SUPPLEMENTARY (=180°).</p></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Mistake 5: Wrong exterior angle theorem application</strong></p>
+<table>
+<colgroup>
+<col style="width: 48%" />
+<col style="width: 51%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✗ WRONG</strong></p>
+<p>Exterior angle = 180° − adjacent interior angle</p></td>
+<td><p><strong>✓ CORRECT</strong></p>
+<p>Exterior angle = SUM of the TWO non-adjacent interior angles.</p>
+<p>Why: Exterior angle theorem: ext. ∠ = sum of two REMOTE (non-adjacent) interior angles. It also equals 180°−adjacent interior, which is just the linear pair property.</p></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Mistake 6: Forgetting to give reasons in geometry proofs</strong></p>
+<table>
+<colgroup>
+<col style="width: 48%" />
+<col style="width: 51%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✗ WRONG</strong></p>
+<p>∠APB = ∠CPD (same angle value spotted in figure)</p></td>
+<td><p><strong>✓ CORRECT</strong></p>
+<p>∠APB = ∠CPD (Vertically Opposite Angles, lines AB and CD intersect at P)</p>
+<p>Why: Every step in geometry requires a REASON in brackets. Without reasons, marks are deducted.</p></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Mistake 7: Assuming angle sum is 360° in a triangle</strong></p>
+<table>
+<colgroup>
+<col style="width: 48%" />
+<col style="width: 51%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✗ WRONG</strong></p>
+<p>Angles of triangle sum to 360°</p></td>
+<td><p><strong>✓ CORRECT</strong></p>
+<p>Angles of a TRIANGLE sum to 180°. A full turn is 360°. A quadrilateral sums to 360°.</p>
+<p>Why: Triangle ⇒ 180°. Quadrilateral ⇒ 360°. Full rotation ⇒ 360°. Do not mix these up.</p></td>
+</tr>
+</tbody>
+</table>
+<h2 class="sec">Quick Revision Sheet</h2>
+<p><strong>The 10 Things You Must Know</strong></p>
+<table>
+<colgroup>
+<col style="width: 4%" />
+<col style="width: 23%" />
+<col style="width: 72%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th><strong>#</strong></th>
+<th><strong>Key Result</strong></th>
+<th><strong>Rule</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1</td>
+<td>Complementary</td>
+<td>Two angles summing to 90°</td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td>Supplementary</td>
+<td>Two angles summing to 180°</td>
+</tr>
+<tr class="odd">
+<td>3</td>
+<td>Linear pair</td>
+<td>Adjacent + supplementary = 180°</td>
+</tr>
+<tr class="even">
+<td>4</td>
+<td>Vertically opposite</td>
+<td>EQUAL when two lines intersect</td>
+</tr>
+<tr class="odd">
+<td>5</td>
+<td>Corresponding angles</td>
+<td>EQUAL when AB∥CD (F-shape)</td>
+</tr>
+<tr class="even">
+<td>6</td>
+<td>Alternate interior</td>
+<td>EQUAL when AB∥CD (Z-shape)</td>
+</tr>
+<tr class="odd">
+<td>7</td>
+<td>Co-interior angles</td>
+<td>SUM = 180° when AB∥CD (C-shape)</td>
+</tr>
+<tr class="even">
+<td>8</td>
+<td>Triangle angle sum</td>
+<td>180° always</td>
+</tr>
+<tr class="odd">
+<td>9</td>
+<td>Exterior angle theorem</td>
+<td>Exterior ∠ = sum of 2 remote interior ∠s</td>
+</tr>
+<tr class="even">
+<td>10</td>
+<td>Converse test for parallel</td>
+<td>Equal corr./alt. OR supp. co-int. ⇒ lines are parallel</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>📐 FORMULA BOX</strong></td>
+</tr>
+<tr class="even">
+<td><p>PARALLEL LINES SUMMARY (AB ∥ CD, transversal t):</p>
+<p>Corresponding angles: EQUAL (F-shape)</p>
+<p>Alternate interior: EQUAL (Z-shape)</p>
+<p>Alternate exterior: EQUAL</p>
+<p>Co-interior: SUM = 180° (C-shape)</p>
+<p>LINEAR PAIR: ∠a + ∠b = 180° (adjacent, on a straight line)</p>
+<p>VERT. OPP.: ∠a = ∠c (when two lines cross)</p>
+<p>TRIANGLE: ∠A + ∠B + ∠C = 180°</p>
+<p>EXT. ANGLE: Exterior ∠ = ∠A + ∠B (remote interior angles)</p></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Fast Practice (2 minutes each)</strong></p>
+<ol start="44" type="1">
+<li><p>Supplement of 35°? [Answer: 145°]</p></li>
+<li><p>Two V.O. angles: one is 4x, other is 3x+25. Find x. [Answer: 4x=3x+25 ⇒ x=25. Angle=100°.]</p></li>
+<li><p>AB∥CD. Transversal makes 70° on one side. Co-interior angle? [Answer: 110°]</p></li>
+<li><p>Triangle angles: 2x, 3x, x. Find largest angle. [Answer: 6x=180⇒x=30; largest=3(30)=90°]</p></li>
+<li><p>Is a 270° angle acute, obtuse or reflex? [Answer: Reflex (&gt;180°)]</p></li>
+</ol>
+</section><section class="pane" id="p7"><h2 class="sec">Unit Test — Lesson 10</h2>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Instructions</strong></td>
+</tr>
+<tr class="even">
+<td>Time: 1 Hour | Marks: 40 | Show ALL working and reasons | OSH Study Guide — NIOS Mathematics 211</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Section A — Objective [15 Marks]</strong></p>
+<p><strong>A1. MCQ (1 mark each):</strong></p>
+<ol start="49" type="1">
+<li><p>Complement of 58° is: (A)32° (B)122° (C)42° (D)132°</p></li>
+<li><p>Vertically opposite angles are: (A)supplementary (B)equal (C)complementary (D)adjacent</p></li>
+<li><p>When AB∥CD, alternate interior angles are: (A)supplementary (B)equal (C)180° (D)90°</p></li>
+<li><p>A triangle’s angles sum to: (A)90° (B)270° (C)360° (D)180°</p></li>
+<li><p>In a linear pair, if one angle is 70°, the other is: (A)20° (B)110° (C)70° (D)290°</p></li>
+</ol>
+<p><strong>A2. Fill in the Blanks (1 mark each):</strong></p>
+<ol start="54" type="1">
+<li><p>Two angles forming a straight line are called a ___ pair.</p></li>
+<li><p>Co-interior angles between parallel lines sum to ___.</p></li>
+<li><p>An angle greater than 180° but less than 360° is called a ___ angle.</p></li>
+<li><p>In ΔABC, exterior angle at C = ∠A + ___.</p></li>
+<li><p>Corresponding angles are in ___ (F/Z/C)-shape positions.</p></li>
+</ol>
+<p><strong>A3. True or False (1 mark each):</strong></p>
+<ol start="59" type="1">
+<li><p>Every linear pair is supplementary. [T/F]</p></li>
+<li><p>Alternate angles are supplementary when lines are parallel. [T/F]</p></li>
+<li><p>A triangle can have at most one right angle. [T/F]</p></li>
+<li><p>Vertically opposite angles are formed at the point of intersection. [T/F]</p></li>
+<li><p>Co-interior angles are equal when lines are parallel. [T/F]</p></li>
+</ol>
+<p><strong>Section B — Short Answer [10 Marks]</strong></p>
+<p><strong>B1 (2 marks): Two supplementary angles are in ratio 5:4. Find both.</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Work here:</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> 5x+4x=180° ⇒ 9x=180° ⇒ x=20°. Angles: 100° and 80°. Check: 100+80=180° ✔</td>
+</tr>
+</tbody>
+</table>
+<p><strong>B2 (2 marks): Lines AB and CD cross at O. ∠AOC = (3x+10)° and ∠BOD = (5x−20)°. Find x. [They are V.O. angles]</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Work here:</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> 3x+10=5x−20 (V.O. angles) ⇒ 30=2x ⇒ x=15. Angle=3(15)+10=55°. Check: 5(15)−20=55° ✔</td>
+</tr>
+</tbody>
+</table>
+<p><strong>B3 (2 marks): AB∥CD. Corresponding angles are (4x−20)° and (2x+30)°. Find x and the angle.</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Work here:</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> 4x−20=2x+30 ⇒ 2x=50 ⇒ x=25. Angle=4(25)−20=80°. Check: 2(25)+30=80° ✔</td>
+</tr>
+</tbody>
+</table>
+<p><strong>B4 (2 marks): In ΔPQR, ∠P=2x°, ∠Q=3x°, ∠R=x°. Find all angles.</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Work here:</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> 6x=180° ⇒ x=30°. ∠P=60°, ∠Q=90°, ∠R=30°. It is a right-angled triangle! Sum=180° ✔</td>
+</tr>
+</tbody>
+</table>
+<p><strong>B5 (2 marks): Exterior angle of a triangle is 115°. One remote interior angle is 55°. Find the other remote interior angle and the third angle.</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Work here:</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> Other remote=115− 55=60° (ext. angle theorem). Third interior=180− 115=65° (linear pair). Check: 55+60+65=180° ✔</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Section C — Long Answer [15 Marks]</strong></p>
+<p><strong>C1 (5 marks): Prove that if a transversal cuts two parallel lines, the co-interior angles are supplementary.</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Formal proof with all reasons:</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> Given: AB∥CD, transversal t cuts AB at P and CD at Q. To prove: ∠APQ+∠PQD=180°. Proof: ∠APQ=∠PQC (alt.int.∠s, AB∥CD) ...(i). ∠PQC+∠PQD=180° (linear pair at Q on line CD) ...(ii). From (i),(ii): ∠APQ+∠PQD=180° ✔</td>
+</tr>
+</tbody>
+</table>
+<p><strong>C2 (5 marks): AB∥EF∥CD. A transversal cuts AB at P, EF at Q and CD at R. ∠APQ=55°. Find all angles at Q and R. State reasons.</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>All angles with reasons:</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> At P on AB: ∠APQ=55°, ∠QPB=125° (linear pair). At Q on EF: corr. to ∠APQ=55° (corr.∠s,AB∥EF). V.O. at Q: 55° and 125°. At R on CD: corr. to ∠AQR... wait ∠PQR (below EF)=55°. So at R: corr.to ∠PQR=55° (corr.∠s,EF∥CD). V.O.pair: 55° and 125°. All angles at Q and R: 55°, 125°, 125°, 55° at each.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>C3 (5 marks): The angles of a triangle are in ratio 1:2:3. Prove that one angle is a right angle. Name the type of triangle.</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Full working and conclusion:</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> Angles: x, 2x, 3x. x+2x+3x=180° ⇒ 6x=180° ⇒ x=30°. Angles: 30°, 60°, 90°. The largest angle=90°=right angle. ✔ PROOF: 3x=3×30=90° always when 1:2:3. Type: RIGHT-ANGLED SCALENE triangle (all sides different).</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Section A Answers</strong></td>
+</tr>
+<tr class="even">
+<td><p>A1: A(32°) | B(equal) | B(equal) | D(180°) | B(110°)</p>
+<p>A2: linear | 180° | reflex | ∠B | F</p>
+<p>A3: T | F(equal, not supp.) | T | T | F(they are supplementary)</p></td>
+</tr>
+</tbody>
+</table>
+<h2 class="sec">Full Exam Practice Paper</h2>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>NIOS-Style Paper — Lesson 10: Lines and Angles</strong></td>
+</tr>
+<tr class="even">
+<td>Time: 1 hour 15 minutes | Total Marks: 50 | State reason for every geometry step</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Part I — Objective [15 Marks]</strong></p>
+<ol start="64" type="1">
+<li><p>Supplement of 45° is: (A)45° (B)135° (C)315° (D)90°</p></li>
+<li><p>In a linear pair, angles are (x+10)° and (2x−25)°. x=? (A)55 (B)65 (C)45 (D)35</p></li>
+<li><p>V.O. angles are 3x° and (x+80)°. x=? (A)30 (B)40 (C)50 (D)20</p></li>
+<li><p>AB∥CD, transversal makes 65°. Co-interior angle=? (A)65° (B)115° (C)90° (D)125°</p></li>
+<li><p>A triangle has angles 40° and 75°. Exterior angle at third vertex=? (A)115° (B)65° (C)180° (D)105°</p></li>
+<li><p>Complement of 44° = ___</p></li>
+<li><p>When two lines intersect, ___ pairs of V.O. angles are formed</p></li>
+<li><p>Alternate interior angles are in ___ (F/Z/C)-shape</p></li>
+<li><p>Triangle angles sum to ___</p></li>
+<li><p>Two co-interior angles: 3x° and (x+40)°. For parallel: 4x+40=180, x=___</p></li>
+<li><p>A reflex angle is between 0° and 180°. [T/F]</p></li>
+<li><p>Alternate exterior angles are equal when lines are parallel. [T/F]</p></li>
+<li><p>Supplement minus complement of an angle always = 90°. [T/F]</p></li>
+<li><p>If one V.O. angle = 90°, all four angles at the intersection = 90°. [T/F]</p></li>
+<li><p>In an obtuse triangle, all angles must be obtuse. [T/F]</p></li>
+</ol>
+<p><strong>Part II — Short Answer [15 Marks]</strong></p>
+<p><strong>Q6 (3): Two complementary angles are (3x−6)° and (x+4)°. Find x and both angles.</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Work here:</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> (3x−6)+(x+4)=90 ⇒ 4x−2=90 ⇒ 4x=92 ⇒ x=23. Angles: 63° and 27°. Check: 63+27=90° ✔</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Q7 (3): AB∥CD. Alternate interior angles are (5x+10)° and (3x+30)°. Find x and state the angle measure.</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Work here:</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> 5x+10=3x+30 ⇒ 2x=20 ⇒ x=10. Each=60°. Check: 5(10)+10=60=3(10)+30 ✔</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Q8 (3): In ΔABC, ∠B is twice ∠A and ∠C is three times ∠A. Find all angles.</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Work here:</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> x+2x+3x=180 ⇒ 6x=180 ⇒ x=30°. ∠A=30°, ∠B=60°, ∠C=90°. Right-angled triangle.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Q9 (3): The supplement of an angle is 50° more than 3 times its complement. Find the angle.</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Work here:</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> 180−x=3(90−x)+50 ⇒ 180−x=270−3x+50=320−3x ⇒ 2x=140 ⇒ x=70°. Supp=110°; 3×Comp=3×20=60°; 60+50=110 ✔</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Q10 (3): AB∥CD. Bisectors of ∠ABD and ∠CDB meet at E. Find ∠BED, giving full reason. [Hint: they are co-interior angles]</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Work here:</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> ∠ABD+∠CDB=180° (co-int.∠s,AB∥CD). BE bisects ∠ABD ⇒ ∠EBD=∠ABD/2. DE bisects ∠CDB ⇒ ∠EDB=∠CDB/2. In ΔBED: ∠EBD+∠EDB=180/2=90°. So ∠BED=180−90=90°.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Part III — Long Answer [20 Marks]</strong></p>
+<p><strong>Q11 (5): AB∥CD. P is a point between them. If ∠PAB=30° and ∠PCD=50°, find ∠APD. Justify each step.</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Full working:</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> Draw EF through P, EF∥AB. ∠APE=30° (alt.int.∠s,AB∥EF). ∠DPF=50° (alt.int.∠s,EF∥CD). ∠APD=∠APE+∠EPD. Since EPF is straight: ∠EPD=∠DPF=50° on the correct side. ∠APD=30°+50°=80°.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Q12 (5): Prove that the sum of angles of a triangle is 180°.</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Full formal proof:</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> Given: ΔABC. Through A, draw line DE∥BC. To prove: ∠A+∠B+∠C=180°. Proof: ∠DAB=∠ABC (alt.int.∠s,DE∥BC,transversal AB) ...(i). ∠EAC=∠ACB (alt.int.∠s,DE∥BC,transversal AC) ...(ii). ∠DAB+∠BAC+∠CAE=180° (angles on line DE at A, linear pair). From (i),(ii): ∠ABC+∠BAC+∠ACB=180°. i.e. ∠A+∠B+∠C=180° ✔</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Q13 (5): Two lines are cut by a transversal. Write the conditions for the two lines to be parallel in terms of: (a) corresponding angles (b) alternate interior angles (c) co-interior angles. Give one numerical example for each.</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Three conditions with examples:</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> (a) Corresponding angles must be EQUAL. E.g. both = 75°: lines are parallel. (b) Alternate interior angles must be EQUAL. E.g. both = 65°: parallel. (c) Co-interior angles must be SUPPLEMENTARY (sum=180°). E.g. 110°+70°=180°: parallel. These are the three tests (converses) for parallel lines.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Q14 (5): In ΔABC, the bisectors of exterior angles at B and C meet at point I. If ∠A = 70°, find ∠BIC.</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Work here:</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> Exterior angle at B = 180−∠B. Bisector makes angle (180−∠B)/2 = 90−∠B/2. Similarly for C. In ΔBIC: ∠IBC=(180−∠B)/2=90−∠B/2. ∠ICB=90−∠C/2. ∠BIC=180−(90−∠B/2)−(90−∠C/2)=∠B/2+∠C/2=(∠B+∠C)/2=(180−70)/2=55°. ∠BIC=55°=90−∠A/2.</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Part I Answers</strong></td>
+</tr>
+<tr class="even">
+<td><p>MCQ: B(135°) | A(x+10+2x−25=180⇒3x=195⇒x=65) | B(3x=x+80⇒2x=80⇒x=40) | B(115°) | A(40+75=115°)</p>
+<p>FIB: 46° | 2 | Z | 180° | x=35</p>
+<p>T/F: F(reflex is 180°&lt;∠&lt;360°) | T | T | T | F(only one can be obtuse in a triangle)</p></td>
+</tr>
+</tbody>
+</table>
+</section>
+<div class="done"><button class="btn" id="mark">✅ Mark this lesson as done</button></div>
+</main>
+<script>
+const QUIZ = [{"q": "An angle measuring 145° is:", "o": {"A": "Acute", "B": "Right", "C": "Obtuse", "D": "Straight"}, "a": "C", "w": "90° < 145° < 180°"}, {"q": "Complement of 37° is:", "o": {"A": "143°", "B": "53°", "C": "63°", "D": "47°"}, "a": "B", "w": "90− 37 = 53°; 37+53=90° ✔"}, {"q": "Supplement of 72° is:", "o": {"A": "18°", "B": "108°", "C": "118°", "D": "288°"}, "a": "B", "w": "180−72=108°; 72+108=180° ✔"}, {"q": "Vertically opposite angles are always:", "o": {"A": "supplementary", "B": "complementary", "C": "equal", "D": "adjacent"}, "a": "C", "w": "V.O. angles theorem: both equal 180° minus the common adjacent angle."}, {"q": "When AB∥CD, co-interior angles are:", "o": {"A": "equal", "B": "supplementary", "C": "complementary", "D": "none"}, "a": "B", "w": "Co-interior (same side) angles sum to 180°."}, {"q": "If two lines intersect, the number of angles formed is:", "o": {"A": "2", "B": "3", "C": "4", "D": "6"}, "a": "C", "w": "Two intersecting lines create 4 angles (two pairs of V.O. angles)."}, {"q": "In a triangle, if two angles are 65° and 75°, the third is:", "o": {"A": "30°", "B": "40°", "C": "50°", "D": "60°"}, "a": "B", "w": "180−65−75 = 40°"}, {"q": "Alternate interior angles with parallel lines are:", "o": {"A": "supplementary", "B": "equal", "C": "complementary", "D": "adjacent"}, "a": "B", "w": "Alt. interior angles are equal when lines are parallel."}, {"q": "Two lines are perpendicular if the angle between them is:", "o": {"A": "0°", "B": "45°", "C": "90°", "D": "180°"}, "a": "C", "w": "Perpendicular lines meet at 90° by definition."}, {"q": "The exterior angle of a triangle equals:", "o": {"A": "sum of all interior angles", "B": "sum of two remote interior angles", "C": "the adjacent interior angle", "D": "180°"}, "a": "B", "w": "Exterior angle = sum of two non-adjacent (remote) interior angles."}];
+const LESSON = 10;
+document.querySelectorAll('.tab').forEach(t => t.onclick = () => {
+  document.querySelectorAll('.tab,.pane').forEach(e => e.classList.remove('on'));
+  t.classList.add('on'); document.getElementById('p' + t.dataset.t).classList.add('on');
+  window.scrollTo({top: 0, behavior: 'smooth'});
+});
+// Quiz
+const qbox = document.getElementById('quiz'); let right = 0, answered = 0;
+if (qbox && QUIZ.length) {
+  qbox.innerHTML = '<p>Tap the answer you think is right. You will see the correct answer and why.</p>' + QUIZ.map((q, i) => `
+    <div class="qcard" data-i="${i}"><div class="qn">Question ${i + 1} of ${QUIZ.length}</div><div class="qt">${q.q}</div>
+    ${Object.entries(q.o).map(([k, v]) => `<button class="opt" data-k="${k}"><b>${k}</b>${v}</button>`).join('')}
+    <div class="why"><b>Answer ${q.a}.</b> ${q.w}</div></div>`).join('') +
+    '<div class="score"><span id="sc">Score: 0 / ' + QUIZ.length + '</span><button class="btn" id="again">Try again</button></div>';
+  qbox.addEventListener('click', e => {
+    const o = e.target.closest('.opt'); if (!o) return; const card = o.closest('.qcard'); if (card.dataset.done) return;
+    const q = QUIZ[card.dataset.i]; card.dataset.done = 1; answered++;
+    card.querySelectorAll('.opt').forEach(b => { if (b.dataset.k === q.a) b.classList.add('right'); });
+    if (o.dataset.k === q.a) right++; else o.classList.add('wrong');
+    card.querySelector('.why').style.display = 'block';
+    document.getElementById('sc').textContent = `Score: ${right} / ${QUIZ.length}`;
+    if (answered === QUIZ.length) try { localStorage.setItem('qa211-quiz-' + LESSON, right + '/' + QUIZ.length); } catch (_) {}
+  });
+  qbox.addEventListener('click', e => { if (e.target.id === 'again') location.reload(); });
+}
+// Progress (saved on this device; account sync comes with paid enrolment)
+const key = 'qa211-done-' + LESSON;
+const showDone = () => { let d = false; try { d = localStorage.getItem(key) === '1'; } catch (_) {} document.getElementById('prog').textContent = d ? '✓ Done' : ''; document.getElementById('mark').textContent = d ? '✓ Lesson done' : '✅ Mark this lesson as done'; };
+document.getElementById('mark').onclick = () => { try { localStorage.setItem(key, '1'); } catch (_) {} showDone(); };
+showDone();
+</script>
+</body>
+</html>

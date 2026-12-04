@@ -1,0 +1,2344 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Lesson 26: Introduction to Probability · NIOS Maths 211 · QUAD Academy</title>
+<meta name="theme-color" content="#0f3b40">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;700;800;900&family=Gochi+Hand&display=swap" rel="stylesheet">
+<style>
+:root{--wall:#f7f2e7;--ink:#0f3b40;--ink2:#4d6466;--yellow:#ffd21f;--teal:#139fb3;--coral:#ff6b4f;--green:#2f9b5c;--board:#14231d;--line:#e3d9c4}
+*{box-sizing:border-box}
+body{margin:0;background:var(--wall);color:var(--ink);font:18px/1.6 Rubik,system-ui,sans-serif}
+.top{display:flex;align-items:center;gap:10px;padding:8px 14px;background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:6}
+.top img{height:36px;border-radius:8px}.top a{text-decoration:none;color:var(--ink);font-weight:700;font-size:16px}
+.top .sp{flex:1}.prog{font-size:14px;font-weight:700;color:var(--green)}
+.hero{background:radial-gradient(120% 90% at 85% 0%,#1f4a3c,var(--board) 65%);color:#f4efe2;padding:22px 16px 20px}
+.hero .k{font-family:"Gochi Hand",cursive;color:var(--yellow);font-size:21px}
+.hero h1{margin:2px 0 6px;font:900 clamp(26px,5.5vw,40px)/1.1 Rubik}
+.hero .m{font-size:16px;opacity:.85}
+.tabs{display:flex;gap:6px;overflow-x:auto;padding:10px 12px;background:#fff;border-bottom:1px solid var(--line);position:sticky;top:53px;z-index:5;scrollbar-width:none}
+.tab{flex:none;border:1.5px solid var(--line);background:#fff;border-radius:99px;padding:7px 14px;font:700 16px Rubik;color:var(--ink);cursor:pointer}
+.tab.on{background:var(--yellow);border-color:#e0b800}
+main{max-width:860px;margin:0 auto;padding:14px 14px 90px}
+.pane{display:none}.pane.on{display:block}
+h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;border-left:6px solid var(--teal);border-radius:8px}
+.pane p{margin:10px 0}
+.pane table{width:100%;border-collapse:collapse;margin:12px 0;background:#fff;border-radius:12px;overflow:hidden;display:block;overflow-x:auto;font-size:17px}
+.pane td,.pane th{border:1px solid var(--line);padding:8px 10px;vertical-align:top}
+.pane th,.pane thead td{background:#eaf6f8;font-weight:700}
+.pane table:has(td:only-child) td{background:#fffbe6;border-color:#f0d97a}
+.pane img{max-width:100%;height:auto}
+.pane strong{color:#0a2e33}
+.qcard{background:#fff;border:1px solid var(--line);border-radius:16px;padding:14px;margin:12px 0;box-shadow:0 4px 12px #0f3b400f}
+.qcard .qn{font-size:14px;font-weight:700;color:var(--teal)}
+.qcard .qt{font-size:19px;font-weight:600;margin:4px 0 10px}
+.opt{display:block;width:100%;text-align:left;border:1.5px solid var(--line);background:#fff;border-radius:12px;padding:10px 12px;margin:6px 0;font:500 18px Rubik;color:var(--ink);cursor:pointer}
+.opt b{display:inline-block;width:28px;color:var(--teal)}
+.opt.right{background:#e6f6ec;border-color:var(--green)}.opt.wrong{background:#ffecea;border-color:var(--coral)}
+.why{display:none;font-size:16px;background:#f3f8f6;border-radius:10px;padding:8px 12px;margin-top:8px}
+.score{position:sticky;bottom:10px;background:var(--ink);color:#fff;border-radius:14px;padding:10px 16px;font-weight:700;font-size:18px;display:flex;gap:10px;align-items:center;justify-content:space-between}
+.btn{border:0;border-radius:10px;padding:8px 14px;font:700 16px Rubik;cursor:pointer;background:var(--yellow);color:#2a1d05}
+.done{margin:26px 0;text-align:center}
+</style>
+</head>
+<body>
+<header class="top">
+  <img src="../../../quad_logo.jpg" alt="QUAD"><a href="./">← Maths 211</a>
+  <div class="sp"></div><span class="prog" id="prog"></span>
+</header>
+<section class="hero">
+  <div class="k">NIOS Maths 211 · Lesson 26</div>
+  <h1>Introduction to Probability</h1>
+  <div class="m">Module 6 · Statistics</div>
+</section>
+<nav class="tabs"><button class="tab on" data-t="0">🌟 Start here</button><button class="tab" data-t="1">📘 Learn</button><button class="tab" data-t="2">✍️ Examples</button><button class="tab" data-t="3">📗 Textbook answers</button><button class="tab" data-t="4">🏋️ Practice</button><button class="tab" data-t="5">🎯 Quiz</button><button class="tab" data-t="6">⚡ Revise</button><button class="tab" data-t="7">📝 Tests</button></nav>
+<main>
+<section class="pane on" id="p0"><h2 class="sec">Before you begin</h2><p>NIOS Secondary Course</p>
+<p><strong>MATHEMATICS (211)</strong></p>
+<p><strong>Study Guide &amp; Practice Workbook</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>LESSON 20</strong></p>
+<p><strong>PROBABILITY</strong></p>
+<p>Module VI · Statistics</p>
+<p>★ Exam Lesson — Classical probability, complementary events, and combined experiments</p></td>
+</tr>
+</tbody>
+</table>
+<p><strong>OurSchoolHouse Study Guide | ourschoolhouse.online</strong></p>
+<p>Complete Lesson · All Intext Solutions · Terminal Exercise Solutions · Practice Papers · Unit Tests</p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>🌟 BEFORE YOU BEGIN — A Gentle Guide for Homeschool Learners</strong></p>
+<p>Lesson 20: Probability | Read this page FIRST, before anything else!</p>
+<p>Every weather forecast (‘70% chance of rain’), every insurance premium, every card game, every election prediction, and every quality control system uses probability. You already use probability every day: ‘It will probably rain’, ‘I’ll most likely pass’. This lesson turns those intuitive guesses into precise mathematical calculations.</p></td>
+</tr>
+</tbody>
+</table>
+<p><strong>PART A · What Every Symbol and Notation in This Lesson Means</strong></p>
+<p>Mathematics has its own language of symbols. Once you know what they mean, the subject stops looking foreign. Every symbol used in this lesson is explained below in plain language:</p>
+<table>
+<colgroup>
+<col style="width: 19%" />
+<col style="width: 44%" />
+<col style="width: 35%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th><strong>Symbol / Notation</strong></th>
+<th><strong>What It Means — In Plain English</strong></th>
+<th><strong>How to Say It Aloud (Example)</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Experiment</strong></td>
+<td>An activity with a definite set of possible results</td>
+<td>Tossing a coin, rolling a die, drawing a card</td>
+</tr>
+<tr class="even">
+<td><strong>Outcome</strong></td>
+<td>One specific result of an experiment</td>
+<td>Getting ‘Heads’ when tossing a coin</td>
+</tr>
+<tr class="odd">
+<td><strong>Sample space (S)</strong></td>
+<td>The set of ALL possible outcomes of an experiment</td>
+<td>S = {H, T} for a coin toss</td>
+</tr>
+<tr class="even">
+<td><strong>Event (E)</strong></td>
+<td>A specific set of outcomes we are interested in</td>
+<td>Getting an even number on a die: E={2,4,6}</td>
+</tr>
+<tr class="odd">
+<td><strong>Probability P(E)</strong></td>
+<td>A number between 0 and 1 measuring likelihood</td>
+<td>P(E) = 0 means impossible; P(E) = 1 means certain</td>
+</tr>
+<tr class="even">
+<td><strong>Classical probability</strong></td>
+<td>When all outcomes are equally likely</td>
+<td>P(E) = Number of favourable outcomes / Total outcomes</td>
+</tr>
+<tr class="odd">
+<td><strong>Complementary event</strong></td>
+<td>The event that E does NOT happen; written E’ or Ē</td>
+<td>P(E’) = 1 − P(E)</td>
+</tr>
+<tr class="even">
+<td><strong>Mutually exclusive</strong></td>
+<td>Two events that cannot both happen at the same time</td>
+<td>Getting H and T simultaneously on one coin toss</td>
+</tr>
+<tr class="odd">
+<td><strong>Equally likely</strong></td>
+<td>Each outcome has the same chance of occurring</td>
+<td>Each face of a fair die has probability 1/6</td>
+</tr>
+<tr class="even">
+<td><strong>Sure event</strong></td>
+<td>An event that is certain to happen; P = 1</td>
+<td>Probability of getting a number ≤1 on a die with 1,2,3,4,5,6</td>
+</tr>
+<tr class="odd">
+<td><strong>Impossible event</strong></td>
+<td>An event that can never happen; P = 0</td>
+<td>Probability of getting 7 on a standard die</td>
+</tr>
+<tr class="even">
+<td><strong>Favourable outcome</strong></td>
+<td>An outcome that satisfies the condition of the event</td>
+<td>For P(even): 2,4,6 are the favourable outcomes</td>
+</tr>
+</tbody>
+</table>
+<p><strong>PART B · What You Should Already Know — Checklist</strong></p>
+<p>Tick what you are comfortable with. Unticked boxes are just your learning plan — not a reason to stop!</p>
+<p>☐ I understand what a fraction and a ratio are</p>
+<p>☐ I can list all possibilities systematically (e.g., for two dice)</p>
+<p>☐ I know basic arithmetic: fractions and their simplification</p>
+<p>☐ I know what a playing card pack looks like (52 cards, 4 suits)</p>
+<p>☐ I completed Lesson 19 (Statistics)</p>
+<p>☐ I understand the concept of likelihood in everyday language</p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>If Several Boxes are Unticked...</strong></td>
+</tr>
+<tr class="even">
+<td>That is completely fine! Go back and read the relevant earlier lesson when you feel stuck. You do NOT need to master everything before beginning this lesson. Every expert started exactly where you are now.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>PART C · How to Read These Mathematical Expressions Aloud</strong></p>
+<p>Read every expression OUT LOUD as you study. Your brain understands spoken language faster than symbols. Here is how to say each key expression in this lesson:</p>
+<table>
+<colgroup>
+<col style="width: 34%" />
+<col style="width: 65%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>P(E)</strong></td>
+<td>Say: Probability of event E; a number from 0 to 1 (or 0% to 100%)</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 34%" />
+<col style="width: 65%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>n(E)</strong></td>
+<td>Say: Number of favourable outcomes for event E</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 34%" />
+<col style="width: 65%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>n(S)</strong></td>
+<td>Say: Total number of outcomes in the sample space S</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 34%" />
+<col style="width: 65%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>P(E) = n(E)/n(S)</strong></td>
+<td>Say: Probability = favourable outcomes divided by total outcomes</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 34%" />
+<col style="width: 65%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>P(E’) = 1−P(E)</strong></td>
+<td>Say: Probability of NOT E = 1 minus probability of E</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 34%" />
+<col style="width: 65%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>P(E)+P(E’)=1</strong></td>
+<td>Say: Probability and its complement always sum to 1</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>PART D · How to Use This OurSchoolHouse Study Guide</strong></td>
+</tr>
+<tr class="even">
+<td><p>Step ① Read this 'Before You Begin' page completely first, every single lesson.</p>
+<p>Step ② Read Section 1 (Overview) — understand the big picture before diving into details.</p>
+<p>Step ③ Study Section 2 (Key Concepts) — say every formula aloud. Write it out by hand.</p>
+<p>Step ④ Work through Section 3 (Concept Explanation) with pen and paper beside you.</p>
+<p>Step ⑤ Do Section 4 (Worked Examples): cover the solution, try yourself, then check.</p>
+<p>Step ⑥ Complete Section 7 Practice Exercises — Part A only at first, then B, then C.</p>
+<p>Step ⑦ Attempt Section 13 (Unit Test) under timed conditions after finishing everything else.</p>
+<p>GOLDEN RULE: Never just read. Always write. Your hand is how your brain truly learns.</p></td>
+</tr>
+</tbody>
+</table>
+</section><section class="pane" id="p1"><h2 class="sec">Lesson Overview</h2>
+<p><strong>1.1 Introduction</strong></p>
+<p>Probability is a number between 0 and 1 that measures how likely an event is to occur. An impossible event has probability 0. A certain event has probability 1. Everything in between is somewhere on this scale. Classical (or theoretical) probability applies when all outcomes are equally likely, and the probability of an event is simply the fraction of favourable outcomes out of all possible outcomes.</p>
+<p><strong>1.2 Real-Life Applications</strong></p>
+<ul>
+<li><p>Weather forecasting: ‘80% probability of rain’</p></li>
+<li><p>Medical trials: Probability that a drug is effective</p></li>
+<li><p>Games: Probability of winning a lottery, card game, or dice game</p></li>
+<li><p>Insurance: Companies price policies based on probability of claims</p></li>
+<li><p>Quality control: Probability that a manufactured item is defective</p></li>
+</ul>
+<p><strong>1.3 Learning Objectives</strong></p>
+<ol type="1">
+<li><p>Define probability and the sample space</p></li>
+<li><p>Apply classical probability: P(E) = n(E)/n(S)</p></li>
+<li><p>Find probability for coin tosses, dice rolls, and card draws</p></li>
+<li><p>Use the complementary event rule: P(E’) = 1 − P(E)</p></li>
+<li><p>Solve problems involving two dice or two coins</p></li>
+<li><p>Apply probability to real-world situations</p></li>
+<li><p>Understand the range and properties of probability</p></li>
+</ol>
+<h2 class="sec">Key Concepts Summary</h2>
+<p><strong>2.1 Definition and Formula</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>CLASSICAL PROBABILITY</strong></td>
+</tr>
+<tr class="even">
+<td><p>P(E) = n(E) / n(S)</p>
+<p>Where: n(E) = number of outcomes FAVOURABLE to event E</p>
+<p>n(S) = total number of outcomes in sample space S</p>
+<p>RANGE: 0 ≤ P(E) ≤ 1 (probability is always between 0 and 1)</p>
+<p>P(impossible event) = 0</p>
+<p>P(certain event) = 1</p>
+<p>COMPLEMENTARY: P(E) + P(E’) = 1 ⇔ P(E’) = 1 − P(E)</p></td>
+</tr>
+</tbody>
+</table>
+<p><strong>2.2 Common Sample Spaces</strong></p>
+<table>
+<colgroup>
+<col style="width: 30%" />
+<col style="width: 50%" />
+<col style="width: 19%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th><strong>Experiment</strong></th>
+<th><strong>Sample Space S</strong></th>
+<th><strong>n(S)</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Toss 1 coin</td>
+<td>{H, T}</td>
+<td>2</td>
+</tr>
+<tr class="even">
+<td>Toss 2 coins</td>
+<td>{HH, HT, TH, TT}</td>
+<td>4</td>
+</tr>
+<tr class="odd">
+<td>Toss 3 coins</td>
+<td>{HHH, HHT, HTH, HTT, THH, THT, TTH, TTT}</td>
+<td>8</td>
+</tr>
+<tr class="even">
+<td>Roll 1 die</td>
+<td>{1, 2, 3, 4, 5, 6}</td>
+<td>6</td>
+</tr>
+<tr class="odd">
+<td>Roll 2 dice</td>
+<td>All ordered pairs (1,1),(1,2),…(6,6)</td>
+<td>36</td>
+</tr>
+<tr class="even">
+<td>Draw 1 card from standard deck</td>
+<td>52 cards: 4 suits × 13 values</td>
+<td>52</td>
+</tr>
+</tbody>
+</table>
+<p><strong>2.3 A Standard Deck of 52 Cards</strong></p>
+<table>
+<colgroup>
+<col style="width: 21%" />
+<col style="width: 21%" />
+<col style="width: 57%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th><strong>Suit</strong></th>
+<th><strong>Colour</strong></th>
+<th><strong>Cards (13 each)</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Spades (♠)</td>
+<td>Black</td>
+<td>A,2,3,4,5,6,7,8,9,10,J,Q,K</td>
+</tr>
+<tr class="even">
+<td>Clubs (♣)</td>
+<td>Black</td>
+<td>A,2,3,4,5,6,7,8,9,10,J,Q,K</td>
+</tr>
+<tr class="odd">
+<td>Hearts (♥)</td>
+<td>Red</td>
+<td>A,2,3,4,5,6,7,8,9,10,J,Q,K</td>
+</tr>
+<tr class="even">
+<td>Diamonds (♦)</td>
+<td>Red</td>
+<td>A,2,3,4,5,6,7,8,9,10,J,Q,K</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>📝 NOTE</strong></td>
+</tr>
+<tr class="even">
+<td><p>CARD FACTS TO MEMORISE:</p>
+<p>52 cards total | 4 suits | 13 cards per suit</p>
+<p>26 red (hearts+diamonds) | 26 black (spades+clubs)</p>
+<p>4 aces | 4 kings | 4 queens | 4 jacks | 16 face cards (J,Q,K,A) | 12 picture cards (J,Q,K)</p>
+<p>4 cards of each number/value (one per suit)</p>
+<p>Each suit has 1 ace, 3 face cards (J,Q,K), 9 numbered cards (2–10)</p></td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>📐 FORMULA BOX</strong></td>
+</tr>
+<tr class="even">
+<td><p>P(E) = n(E) / n(S) [Classical probability]</p>
+<p>P(E’) = 1 − P(E) [Complementary event]</p>
+<p>P(E) + P(E’) = 1</p>
+<p>0 ≤ P(E) ≤ 1 [Range of probability]</p>
+<p>P(A or B) = P(A)+P(B)−P(A and B) [Addition rule]</p>
+<p>P(A or B) = P(A)+P(B) [If A and B are mutually exclusive]</p>
+<p>TWO DICE: n(S) = 36 (all ordered pairs from (1,1) to (6,6))</p>
+<p>TWO COINS: n(S) = 4 {HH, HT, TH, TT}</p>
+<p>THREE COINS: n(S) = 8</p></td>
+</tr>
+</tbody>
+</table>
+<h2 class="sec">Concept Explanation (Step-By-Step)</h2>
+<p><strong>3.1 What is Probability?</strong></p>
+<p>Think of probability as a way to answer: ‘Out of all possible things that could happen, how many of them match what we want?’</p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>THE KEY INSIGHT</strong></td>
+</tr>
+<tr class="even">
+<td><p>If you toss a fair coin, there are 2 equally likely outcomes: H and T.</p>
+<p>Getting Heads is 1 out of those 2. So P(H) = 1/2.</p>
+<p>If you roll a fair die, there are 6 equally likely outcomes: 1,2,3,4,5,6.</p>
+<p>Getting an even number (2,4,6) is 3 out of 6. P(even) = 3/6 = 1/2.</p>
+<p>FORMULA: P(event) = (number of favourable outcomes) / (total outcomes)</p></td>
+</tr>
+</tbody>
+</table>
+<p><strong>3.2 Complementary Events</strong></p>
+<p>The complement of event E is the event ‘E does not happen’, written E’ (or Ē, or "not E").</p>
+<p>Since E either happens or doesn’t, P(E) + P(E’) = 1.</p>
+<p>USEFUL TRICK: Sometimes it is easier to find P(not E) and subtract from 1.</p>
+<p>Example: P(at least one Head in two coin tosses).</p>
+<blockquote>
+<p>It is easier to find P(no Head) = P(TT) = 1/4.</p>
+<p>So P(at least one Head) = 1 − 1/4 = 3/4.</p>
+</blockquote>
+<p><strong>3.3 Two Dice — Systematic Listing</strong></p>
+<p>When rolling two dice, list all 36 ordered pairs (die 1, die 2):</p>
+<table style="width:100%;">
+<colgroup>
+<col style="width: 17%" />
+<col style="width: 13%" />
+<col style="width: 13%" />
+<col style="width: 13%" />
+<col style="width: 13%" />
+<col style="width: 13%" />
+<col style="width: 13%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th><strong>Die 1 \ Die 2</strong></th>
+<th><strong>1</strong></th>
+<th><strong>2</strong></th>
+<th><strong>3</strong></th>
+<th><strong>4</strong></th>
+<th><strong>5</strong></th>
+<th><strong>6</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1</td>
+<td>(1,1)</td>
+<td>(1,2)</td>
+<td>(1,3)</td>
+<td>(1,4)</td>
+<td>(1,5)</td>
+<td>(1,6)</td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td>(2,1)</td>
+<td>(2,2)</td>
+<td>(2,3)</td>
+<td>(2,4)</td>
+<td>(2,5)</td>
+<td>(2,6)</td>
+</tr>
+<tr class="odd">
+<td>3</td>
+<td>(3,1)</td>
+<td>(3,2)</td>
+<td>(3,3)</td>
+<td>(3,4)</td>
+<td>(3,5)</td>
+<td>(3,6)</td>
+</tr>
+<tr class="even">
+<td>4</td>
+<td>(4,1)</td>
+<td>(4,2)</td>
+<td>(4,3)</td>
+<td>(4,4)</td>
+<td>(4,5)</td>
+<td>(4,6)</td>
+</tr>
+<tr class="odd">
+<td>5</td>
+<td>(5,1)</td>
+<td>(5,2)</td>
+<td>(5,3)</td>
+<td>(5,4)</td>
+<td>(5,5)</td>
+<td>(5,6)</td>
+</tr>
+<tr class="even">
+<td>6</td>
+<td>(6,1)</td>
+<td>(6,2)</td>
+<td>(6,3)</td>
+<td>(6,4)</td>
+<td>(6,5)</td>
+<td>(6,6)</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>📝 NOTE</strong></td>
+</tr>
+<tr class="even">
+<td><p>Useful sums from 2 dice (number of ways each sum can occur):</p>
+<p>Sum=2: 1 way | Sum=3: 2 | Sum=4: 3 | Sum=5: 4 | Sum=6: 5 | Sum=7: 6</p>
+<p>Sum=8: 5 | Sum=9: 4 | Sum=10: 3 | Sum=11: 2 | Sum=12: 1</p>
+<p>Total = 1+2+3+4+5+6+5+4+3+2+1 = 36 ✔</p>
+<p>Sum of 7 is the MOST LIKELY outcome.</p></td>
+</tr>
+</tbody>
+</table>
+<p><strong>3.4 Cards — Systematic Approach</strong></p>
+<p>For card problems: identify n(S)=52, then carefully count n(E).</p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>STEP-BY-STEP for card problems</strong></td>
+</tr>
+<tr class="even">
+<td><p>Step 1: n(S) = 52 (standard deck).</p>
+<p>Step 2: Identify what qualifies as a favourable outcome.</p>
+<p>Step 3: Count carefully — avoid double-counting.</p>
+<p>Step 4: P(E) = n(E)/52.</p>
+<p>Step 5: Simplify the fraction.</p>
+<p>COMMON COUNTS:</p>
+<p>Aces: 4 | Kings: 4 | Queens: 4 | Jacks: 4</p>
+<p>Face cards (J,Q,K): 12 | Honour/court cards: 16 (J,Q,K,A)</p>
+<p>Red cards: 26 | Black cards: 26</p>
+<p>Hearts: 13 | Spades: 13 | Diamonds: 13 | Clubs: 13</p>
+<p>Numbered (2-10): 9 per suit = 36 total</p></td>
+</tr>
+</tbody>
+</table>
+</section><section class="pane" id="p2"><h2 class="sec">Worked Examples (12 Fully Solved)</h2>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Strategy</strong></td>
+</tr>
+<tr class="even">
+<td>State n(S). List or count n(E). Calculate P=n(E)/n(S). Simplify. Verify: 0≤P≤1.</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Basic 1</strong></td>
+</tr>
+<tr class="even">
+<td><p><strong>Problem: A fair coin is tossed once. Find the probability of getting: (a) Heads (b) Tails (c) neither heads nor tails.</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>n(S) = 2 (outcomes: H, T)</p>
+<p>(a) P(H) = 1/2</p>
+<p>(b) P(T) = 1/2</p>
+<p>(c) P(neither) = 0 (impossible — every toss gives H or T)</p>
+<p>✔ P(H)+P(T) = 1/2+1/2 = 1 ✔ (complement check)</p>
+</blockquote></td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Basic 2</strong></td>
+</tr>
+<tr class="even">
+<td><p><strong>Problem: A fair die is rolled. Find probability of: (a) getting 4 (b) getting an even number (c) getting a prime number (d) NOT getting 6.</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>n(S) = 6 (outcomes: 1,2,3,4,5,6)</p>
+<p>(a) P(4) = 1/6</p>
+<p>(b) Even: {2,4,6}. P = 3/6 = 1/2</p>
+<p>(c) Prime: {2,3,5}. P = 3/6 = 1/2</p>
+<p>(d) P(not 6) = 1 − P(6) = 1 − 1/6 = 5/6</p>
+<p>✔ All values between 0 and 1 ✔</p>
+</blockquote></td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Basic 3</strong></td>
+</tr>
+<tr class="even">
+<td><p><strong>Problem: A bag contains 3 red balls, 4 blue balls, and 5 green balls. One ball is drawn at random. Find P(red), P(blue), P(green), P(not green).</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>n(S) = 3+4+5 = 12</p>
+<p>P(red) = 3/12 = 1/4</p>
+<p>P(blue) = 4/12 = 1/3</p>
+<p>P(green) = 5/12</p>
+<p>P(not green) = 1 − 5/12 = 7/12</p>
+<p>✔ P(R)+P(B)+P(G) = 3/12+4/12+5/12 = 12/12 = 1 ✔</p>
+</blockquote></td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Standard 4</strong></td>
+</tr>
+<tr class="even">
+<td><p><strong>Problem: Two coins are tossed simultaneously. Find the probability of: (a) exactly 2 heads (b) exactly 1 head (c) at least 1 head (d) no head.</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>n(S) = 4: {HH, HT, TH, TT}</p>
+<p>(a) P(HH) = 1/4</p>
+<p>(b) Exactly 1 head: {HT, TH}. P = 2/4 = 1/2</p>
+<p>(c) At least 1 head: {HH, HT, TH}. P = 3/4</p>
+<p>OR: P = 1 − P(no head) = 1 − 1/4 = 3/4 ✔</p>
+<p>(d) P(TT) = 1/4</p>
+<p>✔ 1/4 + 1/2 + … Let’s verify: P(0H)+P(1H)+P(2H) = 1/4+1/2+1/4 = 1 ✔</p>
+</blockquote></td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Standard 5</strong></td>
+</tr>
+<tr class="even">
+<td><p><strong>Problem: A card is drawn from a well-shuffled deck of 52 cards. Find the probability of drawing: (a) an ace (b) a king of hearts (c) a red card (d) a face card.</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>n(S) = 52</p>
+<p>(a) Aces: 4. P = 4/52 = 1/13</p>
+<p>(b) King of hearts: exactly 1. P = 1/52</p>
+<p>(c) Red cards: 26 (hearts + diamonds). P = 26/52 = 1/2</p>
+<p>(d) Face cards (J,Q,K): 12. P = 12/52 = 3/13</p>
+<p>✔ All values between 0 and 1 ✔</p>
+</blockquote></td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Standard 6</strong></td>
+</tr>
+<tr class="even">
+<td><p><strong>Problem: Two dice are rolled. Find the probability that the sum is: (a) 7 (b) at least 10 (c) a multiple of 3.</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>n(S) = 36</p>
+<p>(a) Sum = 7: {(1,6),(2,5),(3,4),(4,3),(5,2),(6,1)} → 6 pairs.</p>
+<p>P = 6/36 = 1/6</p>
+<p>(b) Sum ≥ 10: {(4,6),(5,5),(6,4)} sum=10; {(5,6),(6,5)} sum=11; {(6,6)} sum=12.</p>
+<p>= 3+2+1 = 6 pairs. P = 6/36 = 1/6</p>
+<p>(c) Multiple of 3: sum=3,6,9,12.</p>
+<p>Sum=3: (1,2),(2,1) = 2</p>
+<p>Sum=6: (1,5),(2,4),(3,3),(4,2),(5,1) = 5</p>
+<p>Sum=9: (3,6),(4,5),(5,4),(6,3) = 4</p>
+<p>Sum=12: (6,6) = 1</p>
+<p>Total = 12. P = 12/36 = 1/3</p>
+<p>✔ P(sum=7)=1/6; P(sum≥10)=1/6; P(mult of 3)=1/3</p>
+</blockquote></td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Standard 7</strong></td>
+</tr>
+<tr class="even">
+<td><p><strong>Problem: A box contains 5 red, 3 white, and 2 black balls. What is the probability that a ball drawn is NOT black?</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>n(S) = 5+3+2 = 10</p>
+<p>P(black) = 2/10 = 1/5</p>
+<p>P(not black) = 1 − 1/5 = 4/5</p>
+<p>Alternatively: red or white = 5+3 = 8. P = 8/10 = 4/5 ✔</p>
+<p>✔ P(not black) = 4/5</p>
+</blockquote></td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Exam-Level 8</strong></td>
+</tr>
+<tr class="even">
+<td><p><strong>Problem: In a class of 40 students, 12 play cricket, 18 play football, and 10 play both. A student is selected at random. Find the probability that: (a) the student plays cricket or football (b) the student plays neither.</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>Using addition principle:</p>
+<p>n(cricket or football) = n(C) + n(F) − n(C and F)</p>
+<p>= 12 + 18 − 10 = 20</p>
+<p>(a) P(cricket or football) = 20/40 = 1/2</p>
+<p>(b) P(neither) = 1 − 1/2 = 1/2</p>
+<p>Or: neither = 40 − 20 = 20. P = 20/40 = 1/2 ✔</p>
+<p>✔ P(C or F) = 1/2; P(neither) = 1/2</p>
+</blockquote></td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Exam-Level 9</strong></td>
+</tr>
+<tr class="even">
+<td><p><strong>Problem: A card is drawn from 52 cards. Find P(red face card), P(jack or queen), P(card with value &gt;10).</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>n(S) = 52</p>
+<p>Red face cards: Jacks(hearts♥,diamonds♦) + Queens(hearts,diamonds) + Kings(hearts,diamonds)</p>
+<p>= 2+2+2 = 6. P = 6/52 = 3/26.</p>
+<p>Jack or Queen: 4 jacks + 4 queens = 8 (no overlap).</p>
+<p>P = 8/52 = 2/13.</p>
+<p>Value &gt; 10: Jacks(11), Queens(12), Kings(13), Aces(14 or 1).</p>
+<p>If Ace is HIGH: J,Q,K,A = 16 cards. P = 16/52 = 4/13.</p>
+<p>If Ace is LOW (value=1): J,Q,K = 12 cards. P = 12/52 = 3/13.</p>
+<p>(In NIOS context, face cards are typically J,Q,K only. Value&gt;10 means J,Q,K.)</p>
+<p>✔ Red face cards=3/26; Jack/Queen=2/13; Value&gt;10 (J,Q,K)=3/13</p>
+</blockquote></td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Exam-Level 10</strong></td>
+</tr>
+<tr class="even">
+<td><p><strong>Problem: Three coins are tossed. Find: (a) P(exactly 2 tails) (b) P(at least 2 heads) (c) P(all same).</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>n(S) = 8: {HHH,HHT,HTH,HTT,THH,THT,TTH,TTT}</p>
+<p>(a) Exactly 2 tails: {HTT,THT,TTH}. P = 3/8.</p>
+<p>(b) At least 2 heads: {HHH,HHT,HTH,THH} (2H or 3H). P = 4/8 = 1/2.</p>
+<p>OR: complement (0H or 1H): {TTT,HTT,THT,TTH} = 4. P(at least 2H) = 1−4/8 = 1/2 ✔</p>
+<p>(c) All same: {HHH, TTT}. P = 2/8 = 1/4.</p>
+<p>✔ P(exactly 2T)=3/8; P(at least 2H)=1/2; P(all same)=1/4</p>
+</blockquote></td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Exam-Level 11</strong></td>
+</tr>
+<tr class="even">
+<td><p><strong>Problem: A number is chosen from 1 to 50 at random. Find the probability that it is: (a) a perfect square (b) divisible by 7 (c) divisible by both 2 and 3.</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>n(S) = 50</p>
+<p>(a) Perfect squares 1-50: 1,4,9,16,25,36,49 → 7 numbers. P = 7/50.</p>
+<p>(b) Divisible by 7: 7,14,21,28,35,42,49 → 7 numbers. P = 7/50.</p>
+<p>(c) Divisible by both 2 and 3 = divisible by 6:</p>
+<p>6,12,18,24,30,36,42,48 → 8 numbers. P = 8/50 = 4/25.</p>
+<p>✔ P(perfect square)=7/50; P(div by 7)=7/50; P(div by 6)=4/25</p>
+</blockquote></td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Exam-Level 12</strong></td>
+</tr>
+<tr class="even">
+<td><p><strong>Problem: The probability that it will rain tomorrow is 0.4. The probability that it will be cloudy is 0.7. If these are complementary events, is this possible? Find the probability of their intersection.</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>P(rain) = 0.4 and P(cloudy) = 0.7. Sum = 1.1 &gt; 1.</p>
+<p>If rain and cloudy were COMPLEMENTARY: P(rain)+P(not rain)=1, so P(cloudy)=P(not rain)=0.6, NOT 0.7.</p>
+<p>They are NOT complementary events.</p>
+<p>Using the addition rule (P(A∪B)≤1):</p>
+<p>P(rain∪cloudy) = P(rain)+P(cloudy)−P(rain and cloudy) ≤1</p>
+<p>0.4+0.7−P(rain and cloudy) ≤1</p>
+<p>1.1−P(rain and cloudy) ≤1</p>
+<p>P(rain and cloudy) ≥ 0.1</p>
+<p>✔ The minimum probability of both rain and cloudy = 0.1 (or 10%).</p>
+</blockquote></td>
+</tr>
+</tbody>
+</table>
+</section><section class="pane" id="p3"><h2 class="sec">Intext Exercises — Nios Textbook Solutions</h2>
+<p><strong>Check Your Progress 20.1 — Basic Probability</strong></p>
+<p><strong>Q1. A die is rolled. Find P(prime), P(divisor of 6).</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>Primes up to 6: {2,3,5}. P=3/6=1/2.</p>
+<p>Divisors of 6: {1,2,3,6}. P=4/6=2/3.</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓ Answer: P(prime)=1/2, P(divisor of 6)=2/3</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Q2. A bag has 6 red, 4 green, 2 yellow balls. P(green), P(not yellow).</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>n(S)=12. P(green)=4/12=1/3. P(not yellow)=1−2/12=10/12=5/6.</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓ Answer: P(green)=1/3, P(not yellow)=5/6</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Check Your Progress 20.2 — Cards and Dice</strong></p>
+<p><strong>Q1. One card from 52. P(spade), P(king), P(red king).</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>P(spade)=13/52=1/4. P(king)=4/52=1/13. P(red king)=2/52=1/26.</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓ Answer: P(spade)=1/4, P(king)=1/13, P(red king)=1/26</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Q2. Two dice. P(both same), P(sum=10).</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>Both same: {(1,1),(2,2),(3,3),(4,4),(5,5),(6,6)}=6. P=6/36=1/6.</p>
+<p>Sum=10: {(4,6),(5,5),(6,4)}=3. P=3/36=1/12.</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓ Answer: P(both same)=1/6, P(sum=10)=1/12</strong></td>
+</tr>
+</tbody>
+</table>
+<h2 class="sec">Terminal Exercise — Complete Solutions</h2>
+<p><strong>T.E. Q1. Numbers 1–20 written on cards. One drawn. P(odd), P(prime), P(perfect square).</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>Odd: {1,3,5,7,9,11,13,15,17,19}=10. P=10/20=1/2.</p>
+<p>Prime: {2,3,5,7,11,13,17,19}=8. P=8/20=2/5.</p>
+<p>Perfect square: {1,4,9,16}=4. P=4/20=1/5.</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓ Answer: P(odd)=1/2, P(prime)=2/5, P(perfect square)=1/5</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>T.E. Q2. Two dice. P(sum≤4), P(different faces), P(product is even).</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>Sum≤4: {(1,1),(1,2),(1,3),(2,1),(2,2),(3,1)}=6. P=6/36=1/6.</p>
+<p>Different faces: total=36. Same={6 pairs}. Different=30. P=30/36=5/6.</p>
+<p>Product is even: at least one die is even. P(both odd)=(3/6)²=1/4. P(product even)=1−1/4=3/4.</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓ Answer: P(sum≤4)=1/6, P(different)=5/6, P(product even)=3/4</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>T.E. Q3. 17 defective, 83 non-defective bulbs in a box. One drawn. P(defective). If 2 defectives removed, new P?</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>P(defective)=17/100. After removing 2: 15 defective, 83 good, n=98. P=15/98.</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓ Answer: P(defective)=17/100; After removal: P=15/98</strong></td>
+</tr>
+</tbody>
+</table>
+</section><section class="pane" id="p4"><h2 class="sec">Practice Exercises</h2>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Instructions</strong></td>
+</tr>
+<tr class="even">
+<td>State n(S) clearly. List favourable outcomes. Simplify fractions.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>A. Basic Probability</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q1. A die is rolled. P(&gt;4), P(divisor of 12), P(not 3).</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> P(&gt;4)={5,6}=2/6=1/3. P(div 12)={1,2,3,4,6}=5/6. P(not 3)=5/6.</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q2. Bag: 5R,3B,2G. P(R or B), P(not R).</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> n=10. P(R or B)=8/10=4/5. P(not R)=5/10=1/2.</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q3. Numbers 1–30. P(multiple of 5), P(multiple of 3), P(multiple of 15).</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> Mult5={5,10,15,20,25,30}=6. P=6/30=1/5. Mult3=10. P=1/3. Mult15={15,30}=2. P=2/30=1/15.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>B. Coins</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q4. Two coins. P(exactly 1H), P(at least 1H), P(no H).</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> n=4. P(1H)=2/4=1/2. P(at least 1H)=3/4. P(0H)=1/4.</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q5. Three coins. P(all H), P(exactly 2H), P(at least 1T).</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> n=8. P(HHH)=1/8. P(2H)=3/8. P(at least 1T)=1−1/8=7/8.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>C. Cards</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q6. One card from 52. P(club), P(queen of spades), P(number card 2-10).</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> P(club)=13/52=1/4. P(Qs)=1/52. P(2-10)=9×4/52=36/52=9/13.</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q7. P(a red face card), P(an ace or a king).</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> Red face cards: J,Q,K in hearts and diamonds=6. P=6/52=3/26. Ace or King=8. P=8/52=2/13.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>D. Two Dice</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q8. Two dice. P(sum=8), P(sum&gt;9), P(both even).</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> Sum=8:{2,6},{3,5},{4,4},{5,3},{6,2}=5. P=5/36. Sum&gt;9:sum10(3)+11(2)+12(1)=6. P=6/36=1/6. Both even:3×3=9. P=9/36=1/4.</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q9. Two dice. P(product=12), P(first die&gt;second die).</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> Product=12:{2,6},{3,4},{4,3},{6,2}=4. P=4/36=1/9. First&gt;second: (2,1),(3,1),(3,2),(4,1),(4,2),(4,3),(5,1),(5,2),(5,3),(5,4),(6,1),(6,2),(6,3),(6,4),(6,5)=15. P=15/36=5/12.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>E. Complementary Events</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q10. P(E)=3/7. Find P(E’).</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> P(E’)=1−3/7=4/7.</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q11. The probability of winning a game is 0.35. P(losing)?</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> P(losing)=1−0.35=0.65.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>F. Mixed and HOTS</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q12. From 100 students: 60 study Science, 50 study Maths, 30 study both. P(studies neither).</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> S or M = 60+50-30=80. P=80/100=4/5. P(neither)=20/100=1/5.</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q13. A card is drawn. P(a heart or a king).</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> Hearts=13, Kings=4, King of hearts=1. P=13+4-1=16. P=16/52=4/13.</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q14. Numbers 1-100. P(divisible by 2 or 3).</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> Div2=50. Div3=33. Div6=16. P(div2 or 3)=(50+33-16)/100=67/100.</td>
+</tr>
+</tbody>
+</table>
+<h2 class="sec">Short Answer</h2>
+<ol start="36" type="1">
+<li><p>State the formula for classical probability and its range.</p></li>
+</ol>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Answer:</strong></td>
+</tr>
+<tr class="even">
+<td>P(E) = n(E)/n(S), where n(E) = favourable outcomes, n(S) = total outcomes. Range: 0 ≤ P(E) ≤ 1. P=0 for impossible events; P=1 for certain events.</td>
+</tr>
+</tbody>
+</table>
+<ol start="37" type="1">
+<li><p>Two dice rolled. Find P(sum is prime).</p></li>
+</ol>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Solution:</strong></td>
+</tr>
+<tr class="even">
+<td>Primes 2-12: 2,3,5,7,11. Ways: 2→1; 3→2; 5→4; 7→6; 11→2. Total=15. P=15/36=5/12.</td>
+</tr>
+</tbody>
+</table>
+<ol start="38" type="1">
+<li><p>Card drawn from 52. P(a card that is NOT a face card).</p></li>
+</ol>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Answer:</strong></td>
+</tr>
+<tr class="even">
+<td>Face cards=12. P(face)=12/52=3/13. P(not face)=1−3/13=10/13.</td>
+</tr>
+</tbody>
+</table>
+<h2 class="sec">Long Answer (5 Marks Each)</h2>
+<p><strong>Q1. (5 marks) A class has 30 students: 12 like cricket, 15 like football, 5 like both. A student is chosen at random. Find: (a) P(likes cricket or football) (b) P(likes neither) (c) P(likes exactly one sport).</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>n(C∪F) = 12+15−5 = 22. n(S)=30.</p>
+<p>(a) P(C or F) = 22/30 = 11/15</p>
+<p>(b) P(neither) = 8/30 = 4/15</p>
+<p>(c) P(exactly one): only cricket=12−5=7; only football=15−5=10. Total=17.</p>
+<p>P(exactly one) = 17/30</p>
+<p>✔ Verify: P(both)+P(exactly one)+P(neither) = 5/30+17/30+8/30 = 30/30 = 1 ✔</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓ Answer: P(C or F)=11/15; P(neither)=4/15; P(exactly one)=17/30</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Q2. (5 marks) A bag contains 4 white, 6 red, and 5 black balls. Two balls are drawn one after another WITHOUT replacement. Find P(both white) and P(first white, second red).</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>n(S) for first draw = 15. After first draw, n(S) for second = 14.</p>
+<p>(a) P(both white):</p>
+<p>P(1st white) = 4/15</p>
+<p>P(2nd white | 1st white) = 3/14 (3 white remain out of 14)</p>
+<p>P(both white) = (4/15) × (3/14) = 12/210 = 2/35</p>
+<p>(b) P(1st white, 2nd red):</p>
+<p>P(1st white) = 4/15</p>
+<p>P(2nd red | 1st white) = 6/14 = 3/7 (6 red remain out of 14)</p>
+<p>P = (4/15) × (3/7) = 12/105 = 4/35</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓ Answer: P(both white) = 2/35; P(1st white, 2nd red) = 4/35</strong></td>
+</tr>
+</tbody>
+</table>
+</section><section class="pane" id="p5"><div id="quiz"></div></section><section class="pane" id="p6"><h2 class="sec">Common Mistakes</h2>
+<p><strong>Mistake 1: Writing probability as a number &gt; 1</strong></p>
+<table>
+<colgroup>
+<col style="width: 48%" />
+<col style="width: 51%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✗ WRONG</strong></p>
+<p>P(getting a head or tail) = 1/2+1/2 = 2</p></td>
+<td><p><strong>✓ CORRECT</strong></p>
+<p>P = 2 is impossible. Maximum probability is 1 (certain event).</p>
+<p>Why: P(H or T) = 1 since one of H or T is certain to happen. P is always between 0 and 1.</p></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Mistake 2: n(S) for two dice = 12 (adding instead of multiplying)</strong></p>
+<table>
+<colgroup>
+<col style="width: 48%" />
+<col style="width: 51%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✗ WRONG</strong></p>
+<p>Two dice: n(S) = 6+6 = 12</p></td>
+<td><p><strong>✓ CORRECT</strong></p>
+<p>Two dice: n(S) = 6×6 = 36 (ordered pairs from (1,1) to (6,6)).</p>
+<p>Why: Multiply outcomes when events happen independently and simultaneously. 6×6=36, not 6+6=12.</p></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Mistake 3: Counting face cards as 16 instead of 12</strong></p>
+<table>
+<colgroup>
+<col style="width: 48%" />
+<col style="width: 51%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✗ WRONG</strong></p>
+<p>Face cards = 16 (J,Q,K,A for all 4 suits)</p></td>
+<td><p><strong>✓ CORRECT</strong></p>
+<p>Face cards = 12 (J,Q,K only; Aces are separate). Picture/court cards = J,Q,K only.</p>
+<p>Why: Face cards = J,Q,K (3 types × 4 suits = 12). Aces are NUMBER ONE, not face cards.</p></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Mistake 4: P(A or B) = P(A) + P(B) even when events overlap</strong></p>
+<table>
+<colgroup>
+<col style="width: 48%" />
+<col style="width: 51%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✗ WRONG</strong></p>
+<p>P(king or red card) = 4/52 + 26/52 = 30/52</p></td>
+<td><p><strong>✓ CORRECT</strong></p>
+<p>Must subtract overlap: P(king or red) = 4/52+26/52−2/52 = 28/52 = 7/13.</p>
+<p>Why: For overlapping events: P(A∪B) = P(A)+P(B)−P(A∩B). Only skip subtraction if mutually exclusive.</p></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Mistake 5: Confusing P(not E) with P(E)</strong></p>
+<table>
+<colgroup>
+<col style="width: 48%" />
+<col style="width: 51%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✗ WRONG</strong></p>
+<p>P(not getting an ace) = 4/52 = 1/13</p></td>
+<td><p><strong>✓ CORRECT</strong></p>
+<p>P(not ace) = 1 − P(ace) = 1 − 1/13 = 12/13.</p>
+<p>Why: Always use complement: P(not E) = 1 − P(E). Not-ace is much more likely than ace.</p></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Mistake 6: Listing outcomes in wrong order for two dice</strong></p>
+<table>
+<colgroup>
+<col style="width: 48%" />
+<col style="width: 51%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✗ WRONG</strong></p>
+<p>(1,2) and (2,1) are the same outcome</p></td>
+<td><p><strong>✓ CORRECT</strong></p>
+<p>(1,2) means die 1 shows 1 AND die 2 shows 2. (2,1) is a DIFFERENT outcome.</p>
+<p>Why: Ordered pairs: (1,2) ≠ (2,1). Both must be listed separately. This is why n(S)=36, not 21.</p></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Mistake 7: Using probability &gt; 1 in calculations</strong></p>
+<table>
+<colgroup>
+<col style="width: 48%" />
+<col style="width: 51%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✗ WRONG</strong></p>
+<p>P(E)=7/5 (since 7 favourable out of 5 total)</p></td>
+<td><p><strong>✓ CORRECT</strong></p>
+<p>This is impossible. n(E) ≤ n(S) always, so P ≤ 1.</p>
+<p>Why: Always check: n(favourable) cannot exceed n(total). If you get P&gt;1, recount the favourable outcomes.</p></td>
+</tr>
+</tbody>
+</table>
+<h2 class="sec">Quick Revision Sheet</h2>
+<table>
+<colgroup>
+<col style="width: 34%" />
+<col style="width: 65%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th><strong>Formula</strong></th>
+<th><strong>Expression</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Classical P</td>
+<td>P(E) = n(E) / n(S)</td>
+</tr>
+<tr class="even">
+<td>Complement</td>
+<td>P(E’) = 1 − P(E)</td>
+</tr>
+<tr class="odd">
+<td>Range</td>
+<td>0 ≤ P(E) ≤ 1</td>
+</tr>
+<tr class="even">
+<td>1 coin</td>
+<td>n(S)=2 | 2 coins: n(S)=4 | 3 coins: n(S)=8</td>
+</tr>
+<tr class="odd">
+<td>1 die</td>
+<td>n(S)=6 | 2 dice: n(S)=36</td>
+</tr>
+<tr class="even">
+<td>Cards</td>
+<td>n(S)=52 | Aces:4 | Face(J,Q,K):12 | Red:26</td>
+</tr>
+<tr class="odd">
+<td>Addition rule</td>
+<td>P(A∪B)=P(A)+P(B)−P(A∩B)</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>📐 FORMULA BOX</strong></td>
+</tr>
+<tr class="even">
+<td><p>P(E)=n(E)/n(S) | P(E')+P(E)=1 | 0≤P≤1</p>
+<p>Two dice: n(S)=36 | P(sum=7)=6/36=1/6 | P(doublet)=6/36=1/6</p>
+<p>Cards: 52 total, 4 aces, 12 face cards, 26 red, 26 black</p></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Fast Practice</strong></p>
+<ol start="39" type="1">
+<li><p>P(even) on a die? [3/6=1/2]</p></li>
+<li><p>P(ace) from 52 cards? [4/52=1/13]</p></li>
+<li><p>Two dice P(sum=7)? [6/36=1/6]</p></li>
+<li><p>P(at least 1H) for 2 coins? [3/4]</p></li>
+<li><p>P(not defective) if P(defective)=0.05? [0.95]</p></li>
+</ol>
+</section><section class="pane" id="p7"><h2 class="sec">Unit Test — Lesson 20</h2>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Instructions</strong></td>
+</tr>
+<tr class="even">
+<td>Time: 1 Hour | Marks: 40 | Show all sample spaces | OSH — NIOS Mathematics 211</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Section A [15 Marks]</strong></p>
+<p><strong>A1. MCQ:</strong></p>
+<ol start="44" type="1">
+<li><p>P(impossible event) = (A)1 (B)0.5 (C)0 (D)-1</p></li>
+<li><p>n(S) for two dice = (A)12 (B)36 (C)6 (D)8</p></li>
+<li><p>P(ace) from 52 cards = (A)1/4 (B)1/13 (C)1/52 (D)4/13</p></li>
+<li><p>P(E’) = (A)P(E) (B)1−P(E) (C)P(E)+1 (D)1/P(E)</p></li>
+<li><p>P(H or T) on one coin = (A)1/2 (B)0 (C)1 (D)2</p></li>
+</ol>
+<p><strong>A2. Fill in Blanks:</strong></p>
+<ol start="49" type="1">
+<li><p>P(E) = n(E) / ___.</p></li>
+<li><p>P(certain event) = ___.</p></li>
+<li><p>n(S) for three coins = ___.</p></li>
+<li><p>Face cards in a deck (J,Q,K) = ___.</p></li>
+<li><p>P(E)+P(E’) = ___.</p></li>
+</ol>
+<p><strong>A3. True/False:</strong></p>
+<ol start="54" type="1">
+<li><p>0 ≤ P(E) ≤ 1 for any event. [T/F]</p></li>
+<li><p>P(sum=7) for two dice = 1/6. [T/F]</p></li>
+<li><p>Complementary events sum to 1. [T/F]</p></li>
+<li><p>P(A or B)=P(A)+P(B) for all events. [T/F]</p></li>
+<li><p>Red cards in a deck = 26. [T/F]</p></li>
+</ol>
+<p><strong>Section B [10 Marks]</strong></p>
+<p><strong>B1 (2): Die rolled. P(&gt;3), P(odd), P(multiple of 2 or 3).</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Work:</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> P(&gt;3)={4,5,6}=3/6=1/2. P(odd)=3/6=1/2. Mult2={2,4,6}; mult3={3,6}; union={2,3,4,6}=4. P=4/6=2/3.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>B2 (2): Bag: 4W,6R,5B. P(W or R), P(not B).</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Work:</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> n=15. P(W or R)=10/15=2/3. P(not B)=10/15=2/3.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>B3 (2): Two coins. P(exactly 1T), P(at least 1H).</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Work:</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> n=4. P(1T)={HT,TH}=2/4=1/2. P(at least 1H)={HH,HT,TH}=3/4.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>B4 (2): Card drawn. P(red ace), P(king or queen).</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Work:</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> P(red ace)=2/52=1/26. P(K or Q)=4+4=8. P=8/52=2/13.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>B5 (2): Two dice. P(sum=5), P(both odd).</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Work:</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> Sum5:{1,4},{2,3},{3,2},{4,1}=4. P=4/36=1/9. Both odd: 3×3=9. P=9/36=1/4.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Section C [15 Marks]</strong></p>
+<p><strong>C1 (5): Numbers 1-100. Find P(divisible by 3 or 5), P(perfect square), P(prime number ≤ 20).</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>All three:</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> Div3=33; div5=20; div15=6. P(3 or 5)=(33+20-6)/100=47/100. Perfect sq:{1,4,9,16,25,36,49,64,81,100}=10. P=10/100=1/10. Primes≤20:{2,3,5,7,11,13,17,19}=8. P=8/100=2/25.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>C2 (5): Two dice. Find P(sum is even), P(difference is 2), P(product is 6).</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>All three:</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> Sum even: both even or both odd. Both even:3×3=9; both odd:3×3=9; total=18. P=18/36=1/2. Diff=2: (1,3),(2,4),(3,5),(4,6),(3,1),(4,2),(5,3),(6,4)=8. P=8/36=2/9. Product=6:{1,6},{2,3},{3,2},{6,1}=4. P=4/36=1/9.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>C3 (5): A card is drawn from 52. Find P(a heart that is a face card), P(a number card), P(a card that is red or a face card).</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>All three:</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> Heart face cards: J♥,Q♥,K♥=3. P=3/52. Number cards (2-10)=9×4=36. P=36/52=9/13. Red or face: red=26,face=12,red face=6. P=(26+12-6)/52=32/52=8/13.</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Section A Answers</strong></td>
+</tr>
+<tr class="even">
+<td><p>A1: C | B | B | B | C</p>
+<p>A2: n(S) | 1 | 8 | 12 | 1</p>
+<p>A3: T | T | T | F(only for mutually exclusive) | T</p></td>
+</tr>
+</tbody>
+</table>
+<h2 class="sec">Full Exam Practice Paper</h2>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>NIOS-Style Paper — Lesson 20: Probability</strong></td>
+</tr>
+<tr class="even">
+<td>Time: 1h 15min | 50 Marks | Show n(S) and n(E) for every question</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Part I [15 Marks]</strong></p>
+<ol start="59" type="1">
+<li><p>P(6) on a die: (A)1/6 (B)6 (C)1 (D)0</p></li>
+<li><p>P(HH) with two coins: (A)1/2 (B)1/4 (C)1/8 (D)3/4</p></li>
+<li><p>P(sum=11) with two dice: (A)3/36 (B)2/36 (C)1/36 (D)4/36</p></li>
+<li><p>P(black king): (A)2/52 (B)1/52 (C)4/52 (D)1/26</p></li>
+<li><p>P(E)+P(E’): (A)0 (B)0.5 (C)1 (D)2</p></li>
+<li><p>Classical probability = n(E) / ___.</p></li>
+<li><p>n(S) for 2 coins = ___.</p></li>
+<li><p>n(S) for 2 dice = ___.</p></li>
+<li><p>Aces in a standard deck = ___.</p></li>
+<li><p>P(impossible event) = ___.</p></li>
+<li><p>P can be greater than 1. [T/F]</p></li>
+<li><p>P(sum=7) for two dice = 1/6. [T/F]</p></li>
+<li><p>The complement of event E is all outcomes NOT in E. [T/F]</p></li>
+<li><p>P(E)+P(E’)=2. [T/F]</p></li>
+<li><p>n(S) for 2 dice = 12. [T/F]</p></li>
+</ol>
+<p><strong>Part II [15 Marks]</strong></p>
+<p><strong>Q6 (3): Bag: 3R,5B,2W. P(R), P(not B), P(R or W).</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Work:</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> n=10. P(R)=3/10. P(not B)=5/10=1/2. P(R or W)=(3+2)/10=1/2.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Q7 (3): Numbers 1-50. P(perfect square), P(divisible by 7).</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Work:</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> Perfect sq:{1,4,9,16,25,36,49}=7. P=7/50. Div7:{7,14,21,28,35,42,49}=7. P=7/50.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Q8 (3): Three coins. P(2 or more H), P(all same face).</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Work:</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> n=8. P(2H or 3H)={HHT,HTH,THH,HHH}=4. P=4/8=1/2. P(all same)={HHH,TTT}=2. P=2/8=1/4.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Q9 (3): Card drawn. P(a diamond), P(a 10), P(a face card of clubs).</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Work:</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> P(♦)=13/52=1/4. P(10)=4/52=1/13. Face clubs={J♣,Q♣,K♣}=3. P=3/52.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Q10 (3): Two dice. P(sum≤4), P(not getting same on both dice).</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Work:</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> Sum≤4:{1,1},{1,2},{2,1},{1,3},{3,1},{2,2}=6. P=6/36=1/6. Same(doublets)=6. P(not same)=30/36=5/6.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Part III [20 Marks]</strong></p>
+<p><strong>Q11 (5): In a group of 80 people: 50 read newspaper A, 30 read B, 10 read both. Find P(reads A only), P(reads neither), P(reads A or B).</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Work:</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> A only=40; B only=20; both=10; neither=10. Total=80. P(A only)=40/80=1/2. P(neither)=10/80=1/8. P(A or B)=(50+30-10)/80=70/80=7/8.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Q12 (5): Two dice rolled simultaneously. List all outcomes where first die shows more than second die. Find this probability. Also find P(first die shows exactly 2 more than second).</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Full solution:</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> First&gt;second: (2,1),(3,1),(3,2),(4,1),(4,2),(4,3),(5,1),(5,2),(5,3),(5,4),(6,1),(6,2),(6,3),(6,4),(6,5)=15. P=15/36=5/12. Exactly 2 more: (3,1),(4,2),(5,3),(6,4)=4. P=4/36=1/9.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Q13 (5): A bag has 12 balls numbered 1-12. One ball is drawn. Find P(number is: a prime, b divisible by 4, c prime or divisible by 4, d neither prime nor divisible by 4).</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>All four parts:</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> Primes 1-12:{2,3,5,7,11}=5. P(a)=5/12. Div4:{4,8,12}=3. P(b)=3/12=1/4. Prime or div4=5+3=8 (no overlap). P(c)=8/12=2/3. Neither=12-8=4. P(d)=4/12=1/3.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Q14 (5): Prove that P(E)+P(E’)=1 using definition. Also explain with an example why P cannot exceed 1.</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Proof + example:</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> Proof: S=E∪E’ and E∩E’=∅ (mutually exclusive and exhaustive). P(S)=1=P(E∪E’)=P(E)+P(E’). ✔. Example: Die with 6 faces. P(E)=n(E)/6≤1 since n(E)≤6. If n(E)&gt;6 (impossible for 6-sided die), P would exceed 1, contradicting the fact that all probabilities sum to 1 across all outcomes.</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Part I Answers</strong></td>
+</tr>
+<tr class="even">
+<td><p>MCQ: A | B | B | A | C</p>
+<p>FIB: n(S) | 4 | 36 | 4 | 0</p>
+<p>T/F: F | T | T | F(=1) | F(=36)</p></td>
+</tr>
+</tbody>
+</table>
+</section>
+<div class="done"><button class="btn" id="mark">✅ Mark this lesson as done</button></div>
+</main>
+<script>
+const QUIZ = [{"q": "P(E) is always:", "o": {"A": ">1", "B": "<0", "C": "between 0 and 1 inclusive", "D": "equal to 1"}, "a": "C", "w": ""}, {"q": "P(impossible event)=:", "o": {"A": "1", "B": "0", "C": "0.5", "D": "undefined"}, "a": "B", "w": ""}, {"q": "P(E)+P(E’)=:", "o": {"A": "0", "B": "2", "C": "0.5", "D": "1"}, "a": "D", "w": ""}, {"q": "n(S) for two dice=:", "o": {"A": "12", "B": "36", "C": "6", "D": "8"}, "a": "B", "w": ""}, {"q": "P(ace) from 52 cards=:", "o": {"A": "1/52", "B": "4/52=1/13", "C": "1/4", "D": "13/52"}, "a": "B", "w": ""}, {"q": "Two coins: P(exactly 2H)=:", "o": {"A": "1/2", "B": "1/4", "C": "3/4", "D": "1"}, "a": "B", "w": ""}, {"q": "P(red card) from 52:", "o": {"A": "1/4", "B": "1/2", "C": "1/13", "D": "3/4"}, "a": "B", "w": ""}, {"q": "n(S) for three coins:", "o": {"A": "4", "B": "6", "C": "8", "D": "3"}, "a": "C", "w": ""}, {"q": "P(sum=7) for two dice=:", "o": {"A": "1/12", "B": "1/6", "C": "7/36", "D": "1/4"}, "a": "B", "w": ""}, {"q": "P(NOT getting 6) on a die=:", "o": {"A": "1/6", "B": "5/6", "C": "1", "D": "0"}, "a": "B", "w": ""}];
+const LESSON = 26;
+document.querySelectorAll('.tab').forEach(t => t.onclick = () => {
+  document.querySelectorAll('.tab,.pane').forEach(e => e.classList.remove('on'));
+  t.classList.add('on'); document.getElementById('p' + t.dataset.t).classList.add('on');
+  window.scrollTo({top: 0, behavior: 'smooth'});
+});
+// Quiz
+const qbox = document.getElementById('quiz'); let right = 0, answered = 0;
+if (qbox && QUIZ.length) {
+  qbox.innerHTML = '<p>Tap the answer you think is right. You will see the correct answer and why.</p>' + QUIZ.map((q, i) => `
+    <div class="qcard" data-i="${i}"><div class="qn">Question ${i + 1} of ${QUIZ.length}</div><div class="qt">${q.q}</div>
+    ${Object.entries(q.o).map(([k, v]) => `<button class="opt" data-k="${k}"><b>${k}</b>${v}</button>`).join('')}
+    <div class="why"><b>Answer ${q.a}.</b> ${q.w}</div></div>`).join('') +
+    '<div class="score"><span id="sc">Score: 0 / ' + QUIZ.length + '</span><button class="btn" id="again">Try again</button></div>';
+  qbox.addEventListener('click', e => {
+    const o = e.target.closest('.opt'); if (!o) return; const card = o.closest('.qcard'); if (card.dataset.done) return;
+    const q = QUIZ[card.dataset.i]; card.dataset.done = 1; answered++;
+    card.querySelectorAll('.opt').forEach(b => { if (b.dataset.k === q.a) b.classList.add('right'); });
+    if (o.dataset.k === q.a) right++; else o.classList.add('wrong');
+    card.querySelector('.why').style.display = 'block';
+    document.getElementById('sc').textContent = `Score: ${right} / ${QUIZ.length}`;
+    if (answered === QUIZ.length) try { localStorage.setItem('qa211-quiz-' + LESSON, right + '/' + QUIZ.length); } catch (_) {}
+  });
+  qbox.addEventListener('click', e => { if (e.target.id === 'again') location.reload(); });
+}
+// Progress (saved on this device; account sync comes with paid enrolment)
+const key = 'qa211-done-' + LESSON;
+const showDone = () => { let d = false; try { d = localStorage.getItem(key) === '1'; } catch (_) {} document.getElementById('prog').textContent = d ? '✓ Done' : ''; document.getElementById('mark').textContent = d ? '✓ Lesson done' : '✅ Mark this lesson as done'; };
+document.getElementById('mark').onclick = () => { try { localStorage.setItem(key, '1'); } catch (_) {} showDone(); };
+showDone();
+</script>
+</body>
+</html>

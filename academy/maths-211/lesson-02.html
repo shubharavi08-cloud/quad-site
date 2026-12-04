@@ -1,0 +1,2850 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Lesson 2: Exponents and Radicals · NIOS Maths 211 · QUAD Academy</title>
+<meta name="theme-color" content="#0f3b40">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;700;800;900&family=Gochi+Hand&display=swap" rel="stylesheet">
+<style>
+:root{--wall:#f7f2e7;--ink:#0f3b40;--ink2:#4d6466;--yellow:#ffd21f;--teal:#139fb3;--coral:#ff6b4f;--green:#2f9b5c;--board:#14231d;--line:#e3d9c4}
+*{box-sizing:border-box}
+body{margin:0;background:var(--wall);color:var(--ink);font:18px/1.6 Rubik,system-ui,sans-serif}
+.top{display:flex;align-items:center;gap:10px;padding:8px 14px;background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:6}
+.top img{height:36px;border-radius:8px}.top a{text-decoration:none;color:var(--ink);font-weight:700;font-size:16px}
+.top .sp{flex:1}.prog{font-size:14px;font-weight:700;color:var(--green)}
+.hero{background:radial-gradient(120% 90% at 85% 0%,#1f4a3c,var(--board) 65%);color:#f4efe2;padding:22px 16px 20px}
+.hero .k{font-family:"Gochi Hand",cursive;color:var(--yellow);font-size:21px}
+.hero h1{margin:2px 0 6px;font:900 clamp(26px,5.5vw,40px)/1.1 Rubik}
+.hero .m{font-size:16px;opacity:.85}
+.tabs{display:flex;gap:6px;overflow-x:auto;padding:10px 12px;background:#fff;border-bottom:1px solid var(--line);position:sticky;top:53px;z-index:5;scrollbar-width:none}
+.tab{flex:none;border:1.5px solid var(--line);background:#fff;border-radius:99px;padding:7px 14px;font:700 16px Rubik;color:var(--ink);cursor:pointer}
+.tab.on{background:var(--yellow);border-color:#e0b800}
+main{max-width:860px;margin:0 auto;padding:14px 14px 90px}
+.pane{display:none}.pane.on{display:block}
+h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;border-left:6px solid var(--teal);border-radius:8px}
+.pane p{margin:10px 0}
+.pane table{width:100%;border-collapse:collapse;margin:12px 0;background:#fff;border-radius:12px;overflow:hidden;display:block;overflow-x:auto;font-size:17px}
+.pane td,.pane th{border:1px solid var(--line);padding:8px 10px;vertical-align:top}
+.pane th,.pane thead td{background:#eaf6f8;font-weight:700}
+.pane table:has(td:only-child) td{background:#fffbe6;border-color:#f0d97a}
+.pane img{max-width:100%;height:auto}
+.pane strong{color:#0a2e33}
+.qcard{background:#fff;border:1px solid var(--line);border-radius:16px;padding:14px;margin:12px 0;box-shadow:0 4px 12px #0f3b400f}
+.qcard .qn{font-size:14px;font-weight:700;color:var(--teal)}
+.qcard .qt{font-size:19px;font-weight:600;margin:4px 0 10px}
+.opt{display:block;width:100%;text-align:left;border:1.5px solid var(--line);background:#fff;border-radius:12px;padding:10px 12px;margin:6px 0;font:500 18px Rubik;color:var(--ink);cursor:pointer}
+.opt b{display:inline-block;width:28px;color:var(--teal)}
+.opt.right{background:#e6f6ec;border-color:var(--green)}.opt.wrong{background:#ffecea;border-color:var(--coral)}
+.why{display:none;font-size:16px;background:#f3f8f6;border-radius:10px;padding:8px 12px;margin-top:8px}
+.score{position:sticky;bottom:10px;background:var(--ink);color:#fff;border-radius:14px;padding:10px 16px;font-weight:700;font-size:18px;display:flex;gap:10px;align-items:center;justify-content:space-between}
+.btn{border:0;border-radius:10px;padding:8px 14px;font:700 16px Rubik;cursor:pointer;background:var(--yellow);color:#2a1d05}
+.done{margin:26px 0;text-align:center}
+</style>
+</head>
+<body>
+<header class="top">
+  <img src="../../../quad_logo.jpg" alt="QUAD"><a href="./">← Maths 211</a>
+  <div class="sp"></div><span class="prog" id="prog"></span>
+</header>
+<section class="hero">
+  <div class="k">NIOS Maths 211 · Lesson 2</div>
+  <h1>Exponents and Radicals</h1>
+  <div class="m">Module 1 · Algebra</div>
+</section>
+<nav class="tabs"><button class="tab on" data-t="0">🌟 Start here</button><button class="tab" data-t="1">📘 Learn</button><button class="tab" data-t="2">✍️ Examples</button><button class="tab" data-t="3">📗 Textbook answers</button><button class="tab" data-t="4">🏋️ Practice</button><button class="tab" data-t="5">🎯 Quiz</button><button class="tab" data-t="6">⚡ Revise</button><button class="tab" data-t="7">📝 Tests</button></nav>
+<main>
+<section class="pane on" id="p0"><h2 class="sec">Before you begin</h2><p>NIOS Secondary Course</p>
+<p><strong>MATHEMATICS (211)</strong></p>
+<p><strong>Study Guide &amp; Practice Workbook</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>LESSON 2</strong></p>
+<p><strong>EXPONENTS AND RADICALS</strong></p>
+<p>Module I · Algebra</p>
+<p>★ TMA Lesson — All 8 laws must be memorised perfectly</p></td>
+</tr>
+</tbody>
+</table>
+<p><strong>OurSchoolHouse Study Guide | ourschoolhouse.online</strong></p>
+<p>Complete Lesson · All Intext Solutions · Terminal Exercise Solutions · Practice Papers · Unit Tests</p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>🌟 BEFORE YOU BEGIN — A Gentle Guide for Homeschool Learners</strong></p>
+<p>Lesson 2: Exponents and Radicals | Read this page FIRST, before anything else!</p>
+<p>Exponents are shorthand for repeated multiplication. 2¹⁰=1024 is the number of combinations in 10 coin flips. 2³⁰=over 1 billion bytes (1 GB). Mastering these laws unlocks algebra, physics, finance, and computing.</p></td>
+</tr>
+</tbody>
+</table>
+<p><strong>PART A · What Every Symbol and Notation in This Lesson Means</strong></p>
+<p>Mathematics has its own language of symbols. Once you know what they mean, the subject stops looking foreign. Every symbol used in this lesson is explained below in plain language:</p>
+<table>
+<colgroup>
+<col style="width: 19%" />
+<col style="width: 44%" />
+<col style="width: 35%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th><strong>Symbol / Notation</strong></th>
+<th><strong>What It Means — In Plain English</strong></th>
+<th><strong>How to Say It Aloud (Example)</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>aⁿ</strong></td>
+<td>BASE 'a' raised to EXPONENT 'n' — repeated multiplication</td>
+<td>2⁵=32; Read: 'two to the power five'</td>
+</tr>
+<tr class="even">
+<td><strong>a⁰</strong></td>
+<td>Zero exponent — always equals 1 for any non-zero a</td>
+<td>7⁰=1; (−3)⁰=1; (√2)⁰=1</td>
+</tr>
+<tr class="odd">
+<td><strong>a⁻ⁿ</strong></td>
+<td>Negative exponent — flip to denominator: 1/aⁿ</td>
+<td>2⁻³=1/8; (3/4)⁻²=16/9</td>
+</tr>
+<tr class="even">
+<td><strong>√a</strong></td>
+<td>Square root — what number, squared, gives a?</td>
+<td>√25=5 because 5×5=25</td>
+</tr>
+<tr class="odd">
+<td><strong>³√a</strong></td>
+<td>Cube root — what number, cubed, gives a?</td>
+<td>³√8=2 because 2³=8</td>
+</tr>
+<tr class="even">
+<td><strong>aᵐ/ⁿ</strong></td>
+<td>Rational exponent = n-th root of a, raised to m</td>
+<td>8²/³=(³√8)²=4</td>
+</tr>
+<tr class="odd">
+<td><strong>aᵐ × aⁿ</strong></td>
+<td>SAME BASE: ADD exponents (Product Rule)</td>
+<td>3² × 3⁴=3⁶=729</td>
+</tr>
+<tr class="even">
+<td><strong>aᵐ ÷ aⁿ</strong></td>
+<td>SAME BASE: SUBTRACT exponents (Quotient Rule)</td>
+<td>5⁶ ÷ 5²=5⁴=625</td>
+</tr>
+<tr class="odd">
+<td><strong>(aᵐ)ⁿ</strong></td>
+<td>Power of power: MULTIPLY exponents</td>
+<td>(2³)⁴=2¹²=4096</td>
+</tr>
+<tr class="even">
+<td><strong>Surd</strong></td>
+<td>Irrational root that cannot be simplified</td>
+<td>√2, √3, ³√5 are surds</td>
+</tr>
+</tbody>
+</table>
+<p><strong>PART B · What You Should Already Know — Checklist</strong></p>
+<p>Tick what you are comfortable with. Unticked boxes are just your learning plan — not a reason to stop!</p>
+<p>☐ I can multiply numbers including fractions</p>
+<p>☐ I understand repeated multiplication: 2×2×2=8=2³</p>
+<p>☐ I know √16=4 because 4×4=16</p>
+<p>☐ I am comfortable with positive and negative numbers</p>
+<p>☐ I completed Lesson 1 — I know rational and irrational numbers</p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>If Several Boxes are Unticked...</strong></td>
+</tr>
+<tr class="even">
+<td>That is completely fine! Go back and read the relevant earlier lesson when you feel stuck. You do NOT need to master everything before beginning this lesson. Every expert started exactly where you are now.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>PART C · How to Read These Mathematical Expressions Aloud</strong></p>
+<p>Read every expression OUT LOUD as you study. Your brain understands spoken language faster than symbols. Here is how to say each key expression in this lesson:</p>
+<table>
+<colgroup>
+<col style="width: 34%" />
+<col style="width: 65%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>2⁵</strong></td>
+<td>Say: Two to the power five = 2×2×2×2×2 = 32</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 34%" />
+<col style="width: 65%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>(−2)⁴</strong></td>
+<td>Say: BRACKET to the power four = positive 16 (even power)</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 34%" />
+<col style="width: 65%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>−2⁴</strong></td>
+<td>Say: NEGATIVE of two to the power four = −16 (different!)</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 34%" />
+<col style="width: 65%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>a⁻²=1/a²</strong></td>
+<td>Say: a to the minus two = one over a squared</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 34%" />
+<col style="width: 65%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>8¹/³</strong></td>
+<td>Say: 8 to the one-third = cube root of 8 = 2</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 34%" />
+<col style="width: 65%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>√a×√b=√(ab)</strong></td>
+<td>Say: Root a times root b = root of (a times b)</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>PART D · How to Use This OurSchoolHouse Study Guide</strong></td>
+</tr>
+<tr class="even">
+<td><p>Step ① Read this 'Before You Begin' page completely first, every single lesson.</p>
+<p>Step ② Read Section 1 (Overview) — understand the big picture before diving into details.</p>
+<p>Step ③ Study Section 2 (Key Concepts) — say every formula aloud. Write it out by hand.</p>
+<p>Step ④ Work through Section 3 (Concept Explanation) with pen and paper beside you.</p>
+<p>Step ⑤ Do Section 4 (Worked Examples): cover the solution, try yourself, then check.</p>
+<p>Step ⑥ Complete Section 7 Practice Exercises — Part A only at first, then B, then C.</p>
+<p>Step ⑦ Attempt Section 13 (Unit Test) under timed conditions after finishing everything else.</p>
+<p>GOLDEN RULE: Never just read. Always write. Your hand is how your brain truly learns.</p></td>
+</tr>
+</tbody>
+</table>
+</section><section class="pane" id="p1"><h2 class="sec">Lesson Overview</h2>
+<p><strong>1.1 Introduction</strong></p>
+<p>Exponents provide compact notation for repeated multiplication. Radicals (roots) are the inverse operation. Together they form the language of higher algebra, science, and computing.</p>
+<p><strong>1.2 Real-Life Applications</strong></p>
+<ul>
+<li><p>Computer memory: 1 GB = 2³⁰ bytes</p></li>
+<li><p>Speed of light = 3×10⁸ m/s — scientific notation</p></li>
+<li><p>Compound interest: A = P(1+r)ⁿ uses exponents</p></li>
+<li><p>Area: 1 m²=10,000 cm² uses exponents in unit conversion</p></li>
+</ul>
+<p><strong>1.3 Learning Objectives</strong></p>
+<ol type="1">
+<li><p>State and apply all eight laws of exponents</p></li>
+<li><p>Evaluate expressions with positive, negative, zero and rational exponents</p></li>
+<li><p>Convert between exponential and radical (root) form</p></li>
+<li><p>Simplify surd expressions</p></li>
+<li><p>Rationalise the denominator of surd fractions</p></li>
+<li><p>Apply scientific notation</p></li>
+<li><p>Solve exponential equations using equal-base principle</p></li>
+</ol>
+<h2 class="sec">Key Concepts Summary</h2>
+<p><strong>2.1 Eight Laws of Exponents</strong></p>
+<table>
+<colgroup>
+<col style="width: 3%" />
+<col style="width: 19%" />
+<col style="width: 34%" />
+<col style="width: 43%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th><strong>#</strong></th>
+<th><strong>Law</strong></th>
+<th><strong>Rule</strong></th>
+<th><strong>Example</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1</td>
+<td>Product</td>
+<td>aᵐ×aⁿ=aᵐ⁺ⁿ</td>
+<td>2³×2⁴=2⁷=128</td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td>Quotient</td>
+<td>aᵐ÷aⁿ=aᵐ⁻ⁿ</td>
+<td>3⁵÷3²=3³=27</td>
+</tr>
+<tr class="odd">
+<td>3</td>
+<td>Power of Power</td>
+<td>(aᵐ)ⁿ=aᵐⁿ</td>
+<td>(2³)⁴=2¹²=4096</td>
+</tr>
+<tr class="even">
+<td>4</td>
+<td>Power of Product</td>
+<td>(ab)ⁿ=aⁿbⁿ</td>
+<td>(2×3)³=8×27=216</td>
+</tr>
+<tr class="odd">
+<td>5</td>
+<td>Power of Quotient</td>
+<td>(a/b)ⁿ=aⁿ/bⁿ</td>
+<td>(2/3)²=4/9</td>
+</tr>
+<tr class="even">
+<td>6</td>
+<td>Zero Exponent</td>
+<td>a⁰=1 (a≠0)</td>
+<td>100⁰=1</td>
+</tr>
+<tr class="odd">
+<td>7</td>
+<td>Negative Exponent</td>
+<td>a⁻ⁿ=1/aⁿ</td>
+<td>2⁻³=1/8</td>
+</tr>
+<tr class="even">
+<td>8</td>
+<td>Rational Exponent</td>
+<td>aᵐ/ⁿ=(ⁿ√a)ᵐ</td>
+<td>8²/³=4</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>📐 FORMULA BOX</strong></td>
+</tr>
+<tr class="even">
+<td><p>COMPLETE FORMULA REFERENCE:</p>
+<p>LAWS: aᵐ×aⁿ=aᵐ⁺ⁿ | aᵐ÷aⁿ=aᵐ⁻ⁿ | (aᵐ)ⁿ=aᵐⁿ | (ab)ⁿ=aⁿbⁿ</p>
+<p>a⁰=1 | a⁻ⁿ=1/aⁿ | aᵐ/ⁿ=(ⁿ√a)ᵐ</p>
+<p>SURDS: √a×√b=√(ab) | (√a)²=a | (√a+√b)(√a-√b)=a-b</p>
+<p>RATIONALISE: p/√a = p√a/a | p/(√a+√b) × (√a-√b)/(√a-√b)</p>
+<p>SCIENTIFIC: N=a×10ⁿ where 1≤a&lt;10</p>
+<p>EQUAL-BASE: aˣ=ay ⇒ x=y (a&gt;0, a≠1)</p></td>
+</tr>
+</tbody>
+</table>
+<h2 class="sec">Concept Explanation</h2>
+<p><strong>3.1 Positive Exponents</strong></p>
+<blockquote>
+<p>2⁵=2×2×2×2×2=32</p>
+<p>(−2)⁴=16 [even power → positive]</p>
+<p>−2⁴=−16 [negative OUTSIDE bracket, not base]</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>⚠️ IMPORTANT</strong></td>
+</tr>
+<tr class="even">
+<td><p>(−3)²=9 [brackets: negative IS base]</p>
+<p>−3²=−9 [negative NOT part of base]</p>
+<p>Different expressions, different answers!</p></td>
+</tr>
+</tbody>
+</table>
+<p><strong>3.2 Zero and Negative Exponents</strong></p>
+<blockquote>
+<p>a⁰=1 for all a≠0</p>
+<p>a⁻ⁿ=1/aⁿ — the 'flip' rule</p>
+<p>(2/5)⁻³=(5/2)³=125/8 [flip fraction, then apply power]</p>
+</blockquote>
+<p><strong>3.3 Product and Quotient Rules</strong></p>
+<p>SAME BASE: add (product) or subtract (quotient) the exponents.</p>
+<blockquote>
+<p>x³×x⁵=x⁸ [same base x: add 3+5]</p>
+<p>y⁷÷y³=y⁴ [same base y: subtract 7-3]</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>⚠️ IMPORTANT</strong></td>
+</tr>
+<tr class="even">
+<td><p>2³×3² CANNOT be combined! Different bases (2 and 3).</p>
+<p>Evaluate separately: 8×9=72</p></td>
+</tr>
+</tbody>
+</table>
+<p><strong>3.4 Rational Exponents</strong></p>
+<p><span class="math inline">$^{\frac{}{}}$</span></p>
+<blockquote>
+<p>Take the ROOT first, then the POWER (keeps numbers small)</p>
+<p>27²/³=(³√27)²=3²=9</p>
+<p>16³/⁴=(⁴√16)³=2³=8</p>
+</blockquote>
+<p><strong>3.5 Surd Simplification</strong></p>
+<blockquote>
+<p>√72=√(36×2)=6√2 [factor out perfect square 36]</p>
+<p>3√5+7√5=10√5 [like surds: add coefficients]</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>⚠️ IMPORTANT</strong></td>
+</tr>
+<tr class="even">
+<td>√4+√9=2+3=5, BUT √(4+9)=√13≈3.6 [NEVER add under radical!]</td>
+</tr>
+</tbody>
+</table>
+<p><strong>3.6 Rationalising the Denominator</strong></p>
+<blockquote>
+<p>Single surd: 5/√3 = 5√3/3</p>
+<p>Binomial: 3/(√5+√2) × (√5-√2)/(√5-√2) = 3(√5-√2)/(5-2) = √5-√2</p>
+</blockquote>
+</section><section class="pane" id="p2"><h2 class="sec">Worked Examples (12 Fully Solved)</h2>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Study Strategy</strong></td>
+</tr>
+<tr class="even">
+<td>Cover solution, attempt yourself, then check step by step. Every step earns marks in NIOS.</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Basic 1</strong></td>
+</tr>
+<tr class="even">
+<td><p><strong>Problem: Simplify: 2³×2⁴×2⁻²</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>Same base (2). Product Rule: add ALL exponents.</p>
+<p>= 2³⁺⁴⁺(⁻²) = 2⁵ = 32</p>
+<p>✔ Verify: 8×16×(1/4)=8×4=32 ✔</p>
+</blockquote></td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Basic 2</strong></td>
+</tr>
+<tr class="even">
+<td><p><strong>Problem: Simplify: (x³y⁻²)⁴ ÷ (x⁻¹y²)²</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>Numerator: (x³y⁻²)⁴=x¹²y⁻⁸</p>
+<p>Denominator: (x⁻¹y²)²=x⁻²y⁴</p>
+<p>= x¹²⁻(⁻²)y⁻⁸⁻⁴=x¹⁴y⁻¹²=x¹⁴/y¹²</p>
+<p>✔ Answer: x¹⁴/y¹²</p>
+</blockquote></td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Standard 3</strong></td>
+</tr>
+<tr class="even">
+<td><p><strong>Problem: Evaluate: (i) 64²/³ (ii) 243³/⁵ (iii) 32⁻⁴/⁵</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>(i) 64²/³=(³√64)²=4²=16 ✔</p>
+<p>(ii) 243³/⁵=(⁵√243)³=3³=27 ✔</p>
+<p>(iii) 32⁻⁴/⁵=1/32⁴/⁵=1/(⁵√32)⁴=1/2⁴=1/16 ✔</p>
+</blockquote></td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Standard 4</strong></td>
+</tr>
+<tr class="even">
+<td><p><strong>Problem: Evaluate: (81/16)⁻³/⁴</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>Step 1: Flip: (81/16)⁻³/⁴=(16/81)³/⁴</p>
+<p>Step 2: 4th root: ⁴√16=2, ⁴√81=3, so ⁴√(16/81)=2/3</p>
+<p>Step 3: Cube: (2/3)³=8/27</p>
+<p>✔ Answer: 8/27</p>
+</blockquote></td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Standard 5</strong></td>
+</tr>
+<tr class="even">
+<td><p><strong>Problem: Simplify: √75-√48+√108</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>√75=5√3 [√(25×3)=5√3]</p>
+<p>√48=4√3 [√(16×3)=4√3]</p>
+<p>√108=6√3 [√(36×3)=6√3]</p>
+<p>Like surds! Sum=(5-4+6)√3=7√3</p>
+<p>✔ Answer: 7√3</p>
+</blockquote></td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Standard 6</strong></td>
+</tr>
+<tr class="even">
+<td><p><strong>Problem: Rationalise: 6/(√5-√3)</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>Conjugate: (√5+√3)</p>
+<p>= 6(√5+√3)/[(√5-√3)(√5+√3)]</p>
+<p>= 6(√5+√3)/(5-3) = 6(√5+√3)/2 = 3√5+3√3</p>
+<p>✔ Answer: 3√5+3√3</p>
+</blockquote></td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Standard 7</strong></td>
+</tr>
+<tr class="even">
+<td><p><strong>Problem: Solve: (i) 2ˣ=32 (ii) 3²y⁻¹=27</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>(i) 32=2⁵; 2ˣ=2⁵ ⇒ x=5 ✔</p>
+<p>(ii) 27=3³; 3²y⁻¹=3³ ⇒ 2y-1=3 ⇒ y=2 ✔</p>
+</blockquote></td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Exam-Level 8</strong></td>
+</tr>
+<tr class="even">
+<td><p><strong>Problem: Simplify: (√3+√2)²-(√3-√2)²</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>Use: (a+b)²-(a-b)²=4ab with a=√3, b=√2</p>
+<p>=4×√3×√2=4√6</p>
+<p>✔ Answer: 4√6</p>
+</blockquote></td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Exam-Level 9</strong></td>
+</tr>
+<tr class="even">
+<td><p><strong>Problem: Prove: (xa/xb)a⁺b × (xb/xc)b⁺c × (xc/xa)c⁺a=1</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>Each factor: (xa⁻b)a⁺b=xa²⁻b²</p>
+<p>Total exponent=(a²-b²)+(b²-c²)+(c²-a²)=0</p>
+<p>x⁰=1 ✔ Proved.</p>
+</blockquote></td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Exam-Level 10</strong></td>
+</tr>
+<tr class="even">
+<td><p><strong>Problem: If x=3+2√2, find √x+1/√x</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>3+2√2=(√2+1)², so √x=√2+1</p>
+<p>1/√x=1/(√2+1)=(√2-1)/((√2+1)(√2-1))=√2-1</p>
+<p>√x+1/√x=(√2+1)+(√2-1)=2√2</p>
+<p>✔ Answer: 2√2</p>
+</blockquote></td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Basic 11</strong></td>
+</tr>
+<tr class="even">
+<td><p><strong>Problem: Scientific notation: (i) 0.000000035 (ii) 4,750,000,000</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>(i) Move decimal 8 places RIGHT → negative exponent: 3.5×10⁻⁸ ✔</p>
+<p>(ii) Move decimal 9 places LEFT → positive exponent: 4.75×10⁹ ✔</p>
+</blockquote></td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Exam-Level 12</strong></td>
+</tr>
+<tr class="even">
+<td><p><strong>Problem: If 2ˣ=3y=6z, prove z=xy/(x+y)</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>Let common value=k. Then: 2=k¹/ˣ, 3=k¹/y, 6=k¹/z</p>
+<p>Since 6=2×3: k¹/z=k¹/ˣ×k¹/y=k¹/ˣ⁺¹/y</p>
+<p>So 1/z=1/x+1/y=(x+y)/(xy) ⇒ z=xy/(x+y) ✔</p>
+</blockquote></td>
+</tr>
+</tbody>
+</table>
+</section><section class="pane" id="p3"><h2 class="sec">Intext Exercises — Complete Solutions</h2>
+<p><strong>Check Your Progress 2.1 — Laws of Exponents</strong></p>
+<p><strong>Q1. Simplify: (a)3⁴×3⁻² (b)(2³)⁴ (c)5⁰×7² (d)(x²y³)⁴ (e)2⁻³×4²</strong></p>
+<p><strong>(a) 3⁴×3⁻²</strong></p>
+<blockquote>
+<p>Product Rule: 3⁴⁺(⁻²)=3²=9</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓ Answer: 9</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>(b) (2³)⁴</strong></p>
+<blockquote>
+<p>Power of power: 2³×⁴=2¹²=4096</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓ Answer: 4096</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>(c) 5⁰×7²</strong></p>
+<blockquote>
+<p>5⁰=1; 1×49=49</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓ Answer: 49</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>(d) (x²y³)⁴</strong></p>
+<blockquote>
+<p>x⁸y¹²</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓ Answer: x⁸y¹²</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>(e) 2⁻³×4²</strong></p>
+<blockquote>
+<p>4²=(2²)²=2⁴; 2⁻³×2⁴=2¹=2</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓ Answer: 2</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Q2. Find: (a)(3/2)⁻³ (b)(−2)⁻⁴ (c)(2⁻¹+3⁻¹)⁻¹</strong></p>
+<p><strong>(a) (3/2)⁻³</strong></p>
+<blockquote>
+<p>=(2/3)³=8/27</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓ Answer: 8/27</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>(b) (−2)⁻⁴</strong></p>
+<blockquote>
+<p>=1/(−2)⁴=1/16 [even power → positive]</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓ Answer: 1/16</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>(c) (2⁻¹+3⁻¹)⁻¹</strong></p>
+<blockquote>
+<p>2⁻¹=1/2; 3⁻¹=1/3; sum=5/6; (5/6)⁻¹=6/5</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓ Answer: 6/5</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Check Your Progress 2.2 — Rational Exponents</strong></p>
+<p><strong>Q1. Evaluate: (a)125¹/³ (b)256³/⁴ (c)49⁻¹/² (d)(8/27)²/³</strong></p>
+<p><strong>(a)</strong></p>
+<blockquote>
+<p>=³√125=5</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓ Answer: 5</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>(b)</strong></p>
+<blockquote>
+<p>=(⁴√256)³=4³=64</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓ Answer: 64</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>(c)</strong></p>
+<blockquote>
+<p>=1/√49=1/7</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓ Answer: 1/7</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>(d)</strong></p>
+<blockquote>
+<p>=(³√(8/27))²=(2/3)²=4/9</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓ Answer: 4/9</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Q2. Express as single power: √x×³√x</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>x¹/²×x¹/³=x¹/²⁺¹/³=x⁵/⁶</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓ Answer: x⁵/⁶</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Check Your Progress 2.3 — Surds</strong></p>
+<p><strong>Q1. Simplify: (a)√200 (b)√(75/48) (c)3√2×4√8 (d)(2√3-√2)(2√3+√2)</strong></p>
+<p><strong>(a)</strong></p>
+<blockquote>
+<p>=10√2</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓ Answer: 10√2</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>(b)</strong></p>
+<blockquote>
+<p>=√75/√48=5√3/4√3=5/4</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓ Answer: 5/4</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>(c)</strong></p>
+<blockquote>
+<p>=12×√16=48</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓ Answer: 48</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>(d)</strong></p>
+<blockquote>
+<p>=(2√3)²-(√2)²=12-2=10</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓ Answer: 10</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Q2. Rationalise: (a) 3/(2√5) (b) 4/(√7+√3)</strong></p>
+<p><strong>(a)</strong></p>
+<blockquote>
+<p>=3√5/(2×5)=3√5/10</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓ Answer: 3√5/10</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>(b)</strong></p>
+<blockquote>
+<p>=4(√7-√3)/(7-3)=4(√7-√3)/4=√7-√3</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓ Answer: √7-√3</strong></td>
+</tr>
+</tbody>
+</table>
+<h2 class="sec">Terminal Exercise — Complete Solutions</h2>
+<p><strong>T.E. Q1. Simplify: (a)(x³y⁻²)³/(x⁻¹y²)² (b)[a²b⁻³/a⁻¹b²]² (c)(2x²y)³×(3xy²)²</strong></p>
+<p><strong>(a)</strong></p>
+<blockquote>
+<p>Num=x⁹y⁻⁶; Den=x⁻²y⁴; Result=x¹¹/y¹⁰</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓ Answer: x¹¹/y¹⁰</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>(b)</strong></p>
+<blockquote>
+<p>[a³b⁻⁵]²=a⁶b⁻¹⁰=a⁶/b¹⁰</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓ Answer: a⁶/b¹⁰</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>(c)</strong></p>
+<blockquote>
+<p>8x⁶y³×9x²y⁴=72x⁸y⁷</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓ Answer: 72x⁸y⁷</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>T.E. Q2. Evaluate: (a)(0.001)¹/³ (b)(0.04)⁻¹/² (c)8²/³+27¹/³-64¹/²</strong></p>
+<p><strong>(a)</strong></p>
+<blockquote>
+<p>0.001=(1/10)³; (1/10)¹=0.1</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓ Answer: 0.1</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>(b)</strong></p>
+<blockquote>
+<p>0.04=1/25; (1/25)⁻¹/²=√25=5</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓ Answer: 5</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>(c)</strong></p>
+<blockquote>
+<p>4+3-8=-1</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓ Answer: -1</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>T.E. Q3. Simplify: (√2+√3+√5)(√2+√3-√5)</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>[(√2+√3)+√5][(√2+√3)-√5]</p>
+<p>=(√2+√3)²-5=(2+2√6+3)-5=2√6</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓ Answer: 2√6</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>T.E. Q4. Prove: if 2ˣ=3y=6z, then z=xy/(x+y)</strong></p>
+<p><strong>Proof:</strong></p>
+<blockquote>
+<p>Let 2ˣ=3y=6z=k. Then 2=k¹/ˣ, 3=k¹/y, 6=k¹/z. Since 6=2×3: k¹/z=k¹/ˣ⁺¹/y. So 1/z=1/x+1/y ⇒ z=xy/(x+y) ✔</p>
+</blockquote>
+<p><strong>T.E. Q5. Rationalise: (a)5/√7 (b)3/(2+√3) (c)(√5+1)/(√5-1)</strong></p>
+<p><strong>(a)</strong></p>
+<blockquote>
+<p>5√7/7</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓ Answer: 5√7/7</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>(b)</strong></p>
+<blockquote>
+<p>3(2-√3)/(4-3)=6-3√3</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓ Answer: 6-3√3</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>(c)</strong></p>
+<blockquote>
+<p>(√5+1)²/(5-1)=(6+2√5)/4=(3+√5)/2</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓ Answer: (3+√5)/2</strong></td>
+</tr>
+</tbody>
+</table>
+</section><section class="pane" id="p4"><h2 class="sec">Practice Exercises</h2>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Instructions</strong></td>
+</tr>
+<tr class="even">
+<td>Write full solution in workout space. Check answer ONLY after attempting. All steps must be shown.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>A. Basic Practice</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q1. Evaluate: 5⁰+2⁻¹+3⁰</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> 1+1/2+1=5/2</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q2. Simplify: a⁴×a⁻²×a³</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> Same base: add 4+(-2)+3=5. Answer: a⁵</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q3. Find: 16³/⁴</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> ⁴√16=2; 2³=8</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q4. Simplify: √75-√48+√12</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> 5√3-4√3+2√3=3√3</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q5. Write 0.00000602 in scientific notation.</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> Move decimal 6 places right → 6.02×10⁻⁶</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q6. Evaluate: (−1/3)⁻⁴</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> =(−3)⁴=81</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q7. Find: (125/8)²/³</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> (³√125/³√8)²=(5/2)²=25/4</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q8. Simplify: (3x²y)(4xy³)</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> 12x³y⁴</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q9. Find x if 5ˣ=625.</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> 625=5⁴ ⇒ x=4</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q10. Simplify: (√5+2)(√5-2).</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> (√5)²-4=5-4=1</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q11. Write √(x³) as a power.</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> x³/²</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q12. Evaluate: 4⁻¹/²×8¹/³×27⁻²/³</p></td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> .</td>
+</tr>
+</tbody>
+</table>
+<p><strong>B. Intermediate Practice</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q13. Simplify: (2ⁿ⁺¹-2ⁿ)/(2ⁿ-2ⁿ⁻¹)</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> Num=2ⁿ; Den=2ⁿ⁻¹; Ratio=2</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q14. Find: (2⁻¹-3⁻¹)/(2⁻¹+3⁻¹)</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> Num=1/6; Den=5/6; Result=1/5</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q15. Solve: 9ˣ=3ˣ⁺⁶.</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> 3²ˣ=3ˣ⁺⁶ ⇒ 2x=x+6 ⇒ x=6</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q16. Rationalise: (2√3-√5)/(2√3+√5)</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> Multiply by conjugate; Den=(2√3)²-5=7; Answer=(17-4√15)/7</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q17. Solve: 2ˣ⁺³-2ˣ⁺¹=384.</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> 2ˣ⁺¹(4-1)=384 ⇒ 2ˣ⁺¹=128=2⁷ ⇒ x=6</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q18. If 4a=9, find 8²a/³.</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> 4ᵃ=9⇒2²a=3²⇒2ᵃ=3; 8²a/³=2²a=9</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q19. Simplify: √28-√(7/4)+3√63.</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> 2√7-√7/2+9√7=(4-1+18)√7/2=21√7/2</td>
+</tr>
+</tbody>
+</table>
+<p><strong>C. Higher-Level Practice</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q20. Prove: (xa)b⁻c×(xb)c⁻a×(xc)a⁻b=1</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> Exponents: a(b-c)+b(c-a)+c(a-b)=ab-ac+bc-ab+ca-cb=0 ⇒ x⁰=1 ✔</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q21. Find k: xk=√x×³√(x²).</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> x¹/²×x²/³=x⁷/⁶; k=7/6</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q22. Solve: 3²ˣ-26×3ˣ=27.</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> Let t=3ˣ: t²-26t-27=0; (t-27)(t+1)=0; t=27; 3ˣ=3³ ⇒ x=3</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q23. Show: √2+√8+√18=6√2.</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> =√2+2√2+3√2=6√2 ✔</td>
+</tr>
+</tbody>
+</table>
+<p><strong>D. HOTS</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q24. For what integer n is (√5)ⁿ rational?</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> (√5)ⁿ=5ⁿ/²; rational when n/2 is integer, i.e., n is even: n=0,±2,±4...</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q25. Prove: if ap=bq=cr=abc, prove pqr=pq+qr+rp.</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> Let k=ap=...; a=k¹/p, b=k¹/q, c=k¹/r; abc=k¹/p⁺¹/q⁺¹/r=k¹ ⇒ 1/p+1/q+1/r=1 ⇒ multiply through by pqr: qr+pr+pq=pqr ✔</td>
+</tr>
+</tbody>
+</table>
+<h2 class="sec">Short Answer</h2>
+<p><strong>A. 1-Mark (with answers)</strong></p>
+<ol start="36" type="1">
+<li><p>State: 7⁰ and (0.5)⁻²</p></li>
+</ol>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Answer:</strong></td>
+</tr>
+<tr class="even">
+<td>7⁰=1 | (0.5)⁻²=(1/0.5)²=4</td>
+</tr>
+</tbody>
+</table>
+<ol start="37" type="1">
+<li><p>Express 3⁵/² in radical form.</p></li>
+</ol>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Answer:</strong></td>
+</tr>
+<tr class="even">
+<td>√(3⁵)=9√3</td>
+</tr>
+</tbody>
+</table>
+<ol start="38" type="1">
+<li><p>Evaluate (−8)²/³.</p></li>
+</ol>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Answer:</strong></td>
+</tr>
+<tr class="even">
+<td>(³√(−8))²=(−2)²=4</td>
+</tr>
+</tbody>
+</table>
+<ol start="39" type="1">
+<li><p>Find x: 3ˣ=1/27.</p></li>
+</ol>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Answer:</strong></td>
+</tr>
+<tr class="even">
+<td>1/27=3⁻³ ⇒ x=−3</td>
+</tr>
+</tbody>
+</table>
+<ol start="40" type="1">
+<li><p>Is √(a²) always equal to a?</p></li>
+</ol>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Answer:</strong></td>
+</tr>
+<tr class="even">
+<td>√(a²)=|a|. Not always a. If a&lt;0, result is -a.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>B. 2-Mark (with solutions)</strong></p>
+<ol start="41" type="1">
+<li><p>Simplify: (2ⁿ⁺¹+2ⁿ⁺²)/(2ⁿ⁻¹+2ⁿ)</p></li>
+</ol>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Solution:</strong></td>
+</tr>
+<tr class="even">
+<td>Num=2ⁿ⁺¹(1+2)=3×2ⁿ⁺¹; Den=2ⁿ⁻¹(1+2)=3×2ⁿ⁻¹; Ratio=2²=4</td>
+</tr>
+</tbody>
+</table>
+<ol start="42" type="1">
+<li><p>Rationalise: 5/(2√3-√5)</p></li>
+</ol>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Solution:</strong></td>
+</tr>
+<tr class="even">
+<td>Conjugate (2√3+√5); Den=12-5=7; Answer=(10√3+5√5)/7</td>
+</tr>
+</tbody>
+</table>
+<h2 class="sec">Long Answer (5 Marks Each)</h2>
+<p><strong>Q1. (5 marks) Simplify and state rational/irrational: (a)(√5+√3)²+(√5-√3)² (b)(√5+√3)(√5-√3) (c)(2√3+√5)²</strong></p>
+<p><strong>(a)</strong></p>
+<blockquote>
+<p>=(8+2√15)+(8-2√15)=16 RATIONAL ✔</p>
+</blockquote>
+<p><strong>(b)</strong></p>
+<blockquote>
+<p>=5-3=2 RATIONAL ✔</p>
+</blockquote>
+<p><strong>(c)</strong></p>
+<blockquote>
+<p>=12+4√15+5=17+4√15 IRRATIONAL ✔</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓ Answer: (a)16 rational (b)2 rational (c)17+4√15 irrational</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Q2. (5 marks) Prove: (xa)b⁻c×(xb)c⁻a×(xc)a⁻b=1. Verify x=2, a=1, b=2, c=3.</strong></p>
+<p><strong>Proof:</strong></p>
+<blockquote>
+<p>Total exponent = a(b-c)+b(c-a)+c(a-b)=ab-ac+bc-ab+ca-cb=0; x⁰=1 ✔</p>
+</blockquote>
+<p><strong>Verification:</strong></p>
+<blockquote>
+<p>(2¹)⁻¹×(2²)²×(2³)⁻¹=2⁻¹×2⁴×2⁻³=2⁰=1 ✔</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓ Answer: Proved. Verification confirms result.</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Q3. (5 marks) Solve: (a)4ˣ=32ˣ⁻¹ (b)3²ˣ⁻¹+3²ˣ⁺¹=270</strong></p>
+<p><strong>(a)</strong></p>
+<blockquote>
+<p>2²ˣ=2⁵(ˣ⁻¹) ⇒ 2x=5x-5 ⇒ -3x=-5 ⇒ x=5/3</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓ Answer: x=5/3</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>(b)</strong></p>
+<blockquote>
+<p>3²ˣ(1/3+3)=270 ⇒ 3²ˣ×(10/3)=270 ⇒ 3²ˣ=81=3⁴ ⇒ x=2</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓ Answer: x=2</strong></td>
+</tr>
+</tbody>
+</table>
+</section><section class="pane" id="p5"><div id="quiz"></div></section><section class="pane" id="p6"><h2 class="sec">Common Mistakes</h2>
+<p><strong>Mistake 1: Product Rule applied to different bases</strong></p>
+<table>
+<colgroup>
+<col style="width: 48%" />
+<col style="width: 51%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✗ WRONG</strong></p>
+<p>2³×3²=6⁵</p></td>
+<td><p><strong>✓ CORRECT</strong></p>
+<p>2³×3²=8×9=72 (different bases — evaluate separately)</p>
+<p>Why: Product Rule ONLY works for SAME base.</p></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Mistake 2: Adding surds under the radical</strong></p>
+<table>
+<colgroup>
+<col style="width: 48%" />
+<col style="width: 51%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✗ WRONG</strong></p>
+<p>√4+√9=√13</p></td>
+<td><p><strong>✓ CORRECT</strong></p>
+<p>√4+√9=2+3=5. And √13≈3.6 (different!)</p>
+<p>Why: NEVER add numbers under different radical signs. Simplify each first.</p></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Mistake 3: Negative exponent means negative number</strong></p>
+<table>
+<colgroup>
+<col style="width: 48%" />
+<col style="width: 51%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✗ WRONG</strong></p>
+<p>2⁻³−8</p></td>
+<td><p><strong>✓ CORRECT</strong></p>
+<p>2⁻³=1/8 (positive)</p>
+<p>Why: Negative exponent → reciprocal. a⁻ⁿ=1/aⁿ</p></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Mistake 4: Wrong sign for bracket with negative base</strong></p>
+<table>
+<colgroup>
+<col style="width: 48%" />
+<col style="width: 51%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✗ WRONG</strong></p>
+<p>(−3)²−9</p></td>
+<td><p><strong>✓ CORRECT</strong></p>
+<p>(−3)²=+9. Even power of negative = positive.</p>
+<p>Why: Even power ⇒ always positive. Odd power ⇒ keeps the sign.</p></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Mistake 5: Power before root in rational exponent</strong></p>
+<table>
+<colgroup>
+<col style="width: 48%" />
+<col style="width: 51%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✗ WRONG</strong></p>
+<p>8²/³=(8²)¹/³=64¹/³ (messy!)</p></td>
+<td><p><strong>✓ CORRECT</strong></p>
+<p>8²/³=(³√8)²=2²=4 (clean)</p>
+<p>Why: Always take the ROOT first. Numbers stay small and manageable.</p></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Mistake 6: Forgetting to flip when negative exponent on a fraction</strong></p>
+<table>
+<colgroup>
+<col style="width: 48%" />
+<col style="width: 51%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✗ WRONG</strong></p>
+<p>(3/4)⁻²=3⁻²/4⁻²=1/9÷1/16=16/9... (round-about)</p></td>
+<td><p><strong>✓ CORRECT</strong></p>
+<p>(3/4)⁻²=(4/3)²=16/9 (flip fraction first, then apply positive power)</p>
+<p>Why: Quickest method: flip the fraction, then apply the positive exponent.</p></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Mistake 7: (−8)²/³=−4</strong></p>
+<table>
+<colgroup>
+<col style="width: 48%" />
+<col style="width: 51%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✗ WRONG</strong></p>
+<p>(−8)²/³=-(8²/³)=-4</p></td>
+<td><p><strong>✓ CORRECT</strong></p>
+<p>(−8)²/³=(³√(−8))²=(−2)²=4 (positive!)</p>
+<p>Why: Cube root of negative is negative. Then squaring makes it positive.</p></td>
+</tr>
+</tbody>
+</table>
+<h2 class="sec">Quick Revision</h2>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>📐 FORMULA BOX</strong></td>
+</tr>
+<tr class="even">
+<td><p>8 LAWS: aᵐ×aⁿ=aᵐ⁺ⁿ | aᵐ÷aⁿ=aᵐ⁻ⁿ | (aᵐ)ⁿ=aᵐⁿ</p>
+<p>(ab)ⁿ=aⁿbⁿ | a⁰=1 | a⁻ⁿ=1/aⁿ | aᵐ/ⁿ=(ⁿ√a)ᵐ</p>
+<p>SURDS: √a×√b=√(ab) | (√a+√b)(√a-√b)=a-b</p>
+<p>SCIENTIFIC: a×10ⁿ where 1≤a&lt;10</p></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Fast Practice (2 minutes each)</strong></p>
+<ol start="43" type="1">
+<li><p>27⁻²/³=? [Answer: 1/9]</p></li>
+<li><p>√50+√8-√18=? [Answer: 4√2]</p></li>
+<li><p>Find x: 4ˣ=256 [Answer: x=4]</p></li>
+<li><p>Rationalise 1/(√3-1) [Answer: (√3+1)/2]</p></li>
+<li><p>Simplify 2ⁿ⁺¹/2ⁿ [Answer: 2]</p></li>
+</ol>
+</section><section class="pane" id="p7"><h2 class="sec">Unit Test — Lesson 2</h2>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Instructions</strong></td>
+</tr>
+<tr class="even">
+<td>Time: 1 Hour | Marks: 40 | Show ALL working | No working = no marks</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Section A — Objective [15 Marks]</strong></p>
+<p><strong>A1. MCQ (1 mark each):</strong></p>
+<ol start="48" type="1">
+<li><p>2⁻⁴=? (A)−16 (B)1/16 (C)−1/16 (D)16</p></li>
+<li><p>(√3)⁴=? (A)3 (B)9 (C)81 (D)√3</p></li>
+<li><p>64²/³=? (A)8 (B)16 (C)4 (D)2</p></li>
+<li><p>√(144/169)=? (A)12/13 (B)14/16 (C)13/12 (D)√(12/13)</p></li>
+<li><p>If 5ˣ=125, x=? (A)3 (B)2 (C)25 (D)5</p></li>
+</ol>
+<p><strong>A2. Fill in the Blanks (1 mark each):</strong></p>
+<ol start="53" type="1">
+<li><p>(x³)⁴=x___</p></li>
+<li><p>a⁻¹=___</p></li>
+<li><p>√(√a)=a___</p></li>
+<li><p>Conjugate of (√11-√7) is ___</p></li>
+<li><p>8.2×10⁴ in standard form is ___</p></li>
+</ol>
+<p><strong>A3. True or False (1 mark each):</strong></p>
+<ol start="58" type="1">
+<li><p>5⁰=0 [T/F]</p></li>
+<li><p>(√5)²=5 [T/F]</p></li>
+<li><p>2⁻¹&gt;0 [T/F]</p></li>
+<li><p>√9+√16=√25 [T/F]</p></li>
+<li><p>aᵐ/ⁿ means n-th root of a to the m-th power [T/F]</p></li>
+</ol>
+<p><strong>Section B — Short Answer [10 Marks]</strong></p>
+<p><strong>B1 (2 marks): Evaluate 125⁻²/³+16³/⁴</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Work here:</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> 125⁻²/³=1/25; 16³/⁴=8. Total=1/25+8=201/25</td>
+</tr>
+</tbody>
+</table>
+<p><strong>B2 (2 marks): Simplify √12+√27-√48</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Work here:</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> 2√3+3√3-4√3=√3</td>
+</tr>
+</tbody>
+</table>
+<p><strong>B3 (2 marks): Rationalise 8/(√3+1)</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Work here:</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> =8(√3-1)/(3-1)=8(√3-1)/2=4(√3-1)</td>
+</tr>
+</tbody>
+</table>
+<p><strong>B4 (2 marks): Solve: 4ˣ=32</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Work here:</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> 2²ˣ=2⁵ ⇒ 2x=5 ⇒ x=5/2</td>
+</tr>
+</tbody>
+</table>
+<p><strong>B4 (2 marks): Simplify (xa xb) / (xa⁻b)²</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Work here:</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> xa⁺b/x²a⁻²b=x³b⁻a</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Section C — Long Answer [15 Marks]</strong></p>
+<p><strong>C1 (5): Prove (xa/xb)a⁺b×(xb/xc)b⁺c×(xc/xa)c⁺a=1. Verify x=3,a=1,b=2,c=3.</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Proof + verification:</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> xa²⁻b²×xb²⁻c²×xc²⁻a²=x⁰=1 ✔. Check: 3⁰=1 ✔</td>
+</tr>
+</tbody>
+</table>
+<p><strong>C2 (5): If x=(2+√3)/(2-√3), find x²+1/x².</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Work here:</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> x=7+4√3; 1/x=7-4√3; x+1/x=14; x²+1/x²=196-2=194</td>
+</tr>
+</tbody>
+</table>
+<p><strong>C3 (5): Solve: (i)3²ˣ⁻¹=27 (ii)2ˣ⁺³-2ˣ⁺¹=384 (iii)(√3)ˣ⁻¹=(³√3)ˣ⁺¹</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Work here:</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> (i)x=2 (ii)x=6 (iii)x=5</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Section A Answers</strong></td>
+</tr>
+<tr class="even">
+<td>A1: B B B A A | A2: 12, 1/a, 1/4, √11+√7, 82000 | A3: F T T F T</td>
+</tr>
+</tbody>
+</table>
+<h2 class="sec">Full Exam Practice Paper</h2>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>NIOS-Style Paper — Lesson 2</strong></td>
+</tr>
+<tr class="even">
+<td>Time: 1h 15min | Marks: 50 | Show ALL steps</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Part I — Objective [15 marks]</strong></p>
+<p><strong>1A. MCQ</strong></p>
+<ol start="63" type="1">
+<li><p>(√2)⁶=? (A)8 (B)6 (C)4√2 (D)64</p></li>
+<li><p>(−2)⁻³=? (A)−1/8 (B)1/8 (C)−8 (D)8</p></li>
+<li><p>If 2ˣ=0.125, x=? (A)−3 (B)3 (C)8 (D)−8</p></li>
+<li><p>√50-√18=? (A)√32 (B)2√2 (C)4√2 (D)√2</p></li>
+<li><p>16⁻³/⁴=? (A)8 (B)1/8 (C)1/64 (D)64</p></li>
+</ol>
+<p><strong>1B. Fill in Blanks</strong></p>
+<ol start="68" type="1">
+<li><p>7ˣ⁻²=49 ⇒ x=___</p></li>
+<li><p>√3×√27=___</p></li>
+<li><p>(ab)⁰=___</p></li>
+<li><p>√45=___</p></li>
+<li><p>1/100000 in scientific notation=___</p></li>
+</ol>
+<p><strong>1C. True/False</strong></p>
+<ol start="73" type="1">
+<li><p>27¹/³=3 [T/F]</p></li>
+<li><p>√2×√8=4 [T/F]</p></li>
+<li><p>a⁻² is always negative [T/F]</p></li>
+<li><p>(√3+√2)(√3-√2)=1 [T/F]</p></li>
+<li><p>3²×4²=12⁴ [T/F]</p></li>
+</ol>
+<p><strong>Part II — Short Answer [15 marks]</strong></p>
+<p><strong>Q6 (3): Simplify [2ⁿ⁺¹+2ⁿ⁺²] / [2ⁿ⁻¹+2ⁿ]</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Work here:</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> Num=3×2ⁿ⁺¹; Den=3×2ⁿ⁻¹; Ratio=2²=4</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Q7 (3): Rationalise (√7+√2)/(√7-√2)</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Work here:</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> Multiply by (√7+√2). Num=(√7+√2)²=9+2√14; Den=5. Answer=(9+2√14)/5</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Q8 (3): Find x: 5²ˣ⁻³×5ˣ⁺¹=5¹⁰</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Work here:</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> (2x-3)+(x+1)=10 ⇒ 3x=12 ⇒ x=4</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Q9 (3): Evaluate (0.125)²/³×(0.0016)¹/⁴</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Work here:</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> (1/8)²/³=1/4; (1/625)¹/⁴... actually 0.0016=(2/10)⁴; (0.0016)¹/⁴=2/10=1/5. Product=1/20</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Q10 (3): If a=√3+1/√3, find a².</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Work here:</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> a=(3+1)/√3=4/√3; a²=16/3</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Part III — Long Answer [20 marks]</strong></p>
+<p><strong>Q11 (5): If p=√5+√3 and q=√5-√3, find: (a)p+q (b)pq (c)p²+q² (d)p²-q² (e)1/p+1/q</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>All 5 parts:</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> (a)2√5 (b)2 (c)16 (d)4√15 (e)√5</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Q12 (5): Solve (a)9ˣ⁻¹=27²ˣ⁺³ (b)3²ˣ-26×3ˣ=27</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Work here:</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> (a)3²(ˣ⁻¹)=3³(²ˣ⁺³) ⇒ 2x-2=6x+9 ⇒ -4x=11 ⇒ x=-11/4. (b)let t=3ˣ: t²-26t-27=0; t=27; x=3</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Q13 (5): Evaluate √6/(√2+√3)+√15/(√3+√5)-√10/(√2+√5)</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Work here (rationalise each term):</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> Each term: 3√2-2√3; (5√3-3√5)/2; (5√2-2√5)/3. Combined sum=0.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Q14 (5): Prove: aᵐ/ⁿ=(ⁿ√a)ᵐ=ⁿ√(aᵐ). Demonstrate with a=8, m=2, n=3.</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Proof + demonstration:</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> (³√8)²=2²=4 ✔; ³√(8²)=³√64=4 ✔. Both methods agree.</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Part I Answers</strong></td>
+</tr>
+<tr class="even">
+<td><p>1A: A(−8...wait: (√2)^6=2^3=8=A) | B(−1/8) | A(-3) | B(2√2) | B(1/8)</p>
+<p>1B: 4 | 9 | 1 | 3√5 | 10^-5</p>
+<p>1C: T | T | F | T | F</p></td>
+</tr>
+</tbody>
+</table>
+</section>
+<div class="done"><button class="btn" id="mark">✅ Mark this lesson as done</button></div>
+</main>
+<script>
+const QUIZ = [{"q": "2⁻³=?", "o": {"A": "−8", "B": "1/8", "C": "−1/8", "D": "8"}, "a": "B", "w": "2⁻³=1/8 (flip rule)"}, {"q": "(2³)⁴=?", "o": {"A": "2⁷", "B": "2¹²", "C": "2⁸¹", "D": "8⁴"}, "a": "B", "w": "multiply exponents: 3×4=12"}, {"q": "√(64/49)=?", "o": {"A": "8/7", "B": "64/49", "C": "4/7", "D": "32/24"}, "a": "A", "w": "√64/√49=8/7"}, {"q": "a⁰=1 requires a to be:", "o": {"A": "0", "B": "any non-zero", "C": "1 only", "D": "−1 only"}, "a": "B", "w": "a⁰=1 for all a≠0"}, {"q": "8²/³=?", "o": {"A": "4", "B": "2", "C": "16", "D": "64"}, "a": "A", "w": "(³√8)²=4"}, {"q": "√72 simplified=?", "o": {"A": "6√2", "B": "8√2", "C": "36√2", "D": "4√18"}, "a": "A", "w": "√(36×2)=6√2"}, {"q": "If 3ˣ=81, then x=?", "o": {"A": "3", "B": "4", "C": "5", "D": "27"}, "a": "B", "w": "3⁴=81 ⇒ x=4"}, {"q": "Conjugate of (√7+√5) is?", "o": {"A": "√7-√5", "B": "√7+√5", "C": "−35", "D": "√35"}, "a": "A", "w": "conjugate changes sign between terms"}, {"q": "If 2ˣ⁺¹=4³, then x=?", "o": {"A": "5", "B": "6", "C": "3", "D": "4"}, "a": "A", "w": "2²ˣ=2⁶ ⇒ x=5? No: 4³=2⁶; 2ˣ⁺¹=2⁶ ⇒ x+1=6 ⇒ x=5"}, {"q": "(√5+√3)(√5-√3)=?", "o": {"A": "2", "B": "8", "C": "√2", "D": "4"}, "a": "A", "w": "5-3=2"}];
+const LESSON = 2;
+document.querySelectorAll('.tab').forEach(t => t.onclick = () => {
+  document.querySelectorAll('.tab,.pane').forEach(e => e.classList.remove('on'));
+  t.classList.add('on'); document.getElementById('p' + t.dataset.t).classList.add('on');
+  window.scrollTo({top: 0, behavior: 'smooth'});
+});
+// Quiz
+const qbox = document.getElementById('quiz'); let right = 0, answered = 0;
+if (qbox && QUIZ.length) {
+  qbox.innerHTML = '<p>Tap the answer you think is right. You will see the correct answer and why.</p>' + QUIZ.map((q, i) => `
+    <div class="qcard" data-i="${i}"><div class="qn">Question ${i + 1} of ${QUIZ.length}</div><div class="qt">${q.q}</div>
+    ${Object.entries(q.o).map(([k, v]) => `<button class="opt" data-k="${k}"><b>${k}</b>${v}</button>`).join('')}
+    <div class="why"><b>Answer ${q.a}.</b> ${q.w}</div></div>`).join('') +
+    '<div class="score"><span id="sc">Score: 0 / ' + QUIZ.length + '</span><button class="btn" id="again">Try again</button></div>';
+  qbox.addEventListener('click', e => {
+    const o = e.target.closest('.opt'); if (!o) return; const card = o.closest('.qcard'); if (card.dataset.done) return;
+    const q = QUIZ[card.dataset.i]; card.dataset.done = 1; answered++;
+    card.querySelectorAll('.opt').forEach(b => { if (b.dataset.k === q.a) b.classList.add('right'); });
+    if (o.dataset.k === q.a) right++; else o.classList.add('wrong');
+    card.querySelector('.why').style.display = 'block';
+    document.getElementById('sc').textContent = `Score: ${right} / ${QUIZ.length}`;
+    if (answered === QUIZ.length) try { localStorage.setItem('qa211-quiz-' + LESSON, right + '/' + QUIZ.length); } catch (_) {}
+  });
+  qbox.addEventListener('click', e => { if (e.target.id === 'again') location.reload(); });
+}
+// Progress (saved on this device; account sync comes with paid enrolment)
+const key = 'qa211-done-' + LESSON;
+const showDone = () => { let d = false; try { d = localStorage.getItem(key) === '1'; } catch (_) {} document.getElementById('prog').textContent = d ? '✓ Done' : ''; document.getElementById('mark').textContent = d ? '✓ Lesson done' : '✅ Mark this lesson as done'; };
+document.getElementById('mark').onclick = () => { try { localStorage.setItem(key, '1'); } catch (_) {} showDone(); };
+showDone();
+</script>
+</body>
+</html>

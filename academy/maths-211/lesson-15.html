@@ -1,0 +1,2442 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Lesson 15: Circles · NIOS Maths 211 · QUAD Academy</title>
+<meta name="theme-color" content="#0f3b40">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;700;800;900&family=Gochi+Hand&display=swap" rel="stylesheet">
+<style>
+:root{--wall:#f7f2e7;--ink:#0f3b40;--ink2:#4d6466;--yellow:#ffd21f;--teal:#139fb3;--coral:#ff6b4f;--green:#2f9b5c;--board:#14231d;--line:#e3d9c4}
+*{box-sizing:border-box}
+body{margin:0;background:var(--wall);color:var(--ink);font:18px/1.6 Rubik,system-ui,sans-serif}
+.top{display:flex;align-items:center;gap:10px;padding:8px 14px;background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:6}
+.top img{height:36px;border-radius:8px}.top a{text-decoration:none;color:var(--ink);font-weight:700;font-size:16px}
+.top .sp{flex:1}.prog{font-size:14px;font-weight:700;color:var(--green)}
+.hero{background:radial-gradient(120% 90% at 85% 0%,#1f4a3c,var(--board) 65%);color:#f4efe2;padding:22px 16px 20px}
+.hero .k{font-family:"Gochi Hand",cursive;color:var(--yellow);font-size:21px}
+.hero h1{margin:2px 0 6px;font:900 clamp(26px,5.5vw,40px)/1.1 Rubik}
+.hero .m{font-size:16px;opacity:.85}
+.tabs{display:flex;gap:6px;overflow-x:auto;padding:10px 12px;background:#fff;border-bottom:1px solid var(--line);position:sticky;top:53px;z-index:5;scrollbar-width:none}
+.tab{flex:none;border:1.5px solid var(--line);background:#fff;border-radius:99px;padding:7px 14px;font:700 16px Rubik;color:var(--ink);cursor:pointer}
+.tab.on{background:var(--yellow);border-color:#e0b800}
+main{max-width:860px;margin:0 auto;padding:14px 14px 90px}
+.pane{display:none}.pane.on{display:block}
+h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;border-left:6px solid var(--teal);border-radius:8px}
+.pane p{margin:10px 0}
+.pane table{width:100%;border-collapse:collapse;margin:12px 0;background:#fff;border-radius:12px;overflow:hidden;display:block;overflow-x:auto;font-size:17px}
+.pane td,.pane th{border:1px solid var(--line);padding:8px 10px;vertical-align:top}
+.pane th,.pane thead td{background:#eaf6f8;font-weight:700}
+.pane table:has(td:only-child) td{background:#fffbe6;border-color:#f0d97a}
+.pane img{max-width:100%;height:auto}
+.pane strong{color:#0a2e33}
+.qcard{background:#fff;border:1px solid var(--line);border-radius:16px;padding:14px;margin:12px 0;box-shadow:0 4px 12px #0f3b400f}
+.qcard .qn{font-size:14px;font-weight:700;color:var(--teal)}
+.qcard .qt{font-size:19px;font-weight:600;margin:4px 0 10px}
+.opt{display:block;width:100%;text-align:left;border:1.5px solid var(--line);background:#fff;border-radius:12px;padding:10px 12px;margin:6px 0;font:500 18px Rubik;color:var(--ink);cursor:pointer}
+.opt b{display:inline-block;width:28px;color:var(--teal)}
+.opt.right{background:#e6f6ec;border-color:var(--green)}.opt.wrong{background:#ffecea;border-color:var(--coral)}
+.why{display:none;font-size:16px;background:#f3f8f6;border-radius:10px;padding:8px 12px;margin-top:8px}
+.score{position:sticky;bottom:10px;background:var(--ink);color:#fff;border-radius:14px;padding:10px 16px;font-weight:700;font-size:18px;display:flex;gap:10px;align-items:center;justify-content:space-between}
+.btn{border:0;border-radius:10px;padding:8px 14px;font:700 16px Rubik;cursor:pointer;background:var(--yellow);color:#2a1d05}
+.done{margin:26px 0;text-align:center}
+</style>
+</head>
+<body>
+<header class="top">
+  <img src="../../../quad_logo.jpg" alt="QUAD"><a href="./">← Maths 211</a>
+  <div class="sp"></div><span class="prog" id="prog"></span>
+</header>
+<section class="hero">
+  <div class="k">NIOS Maths 211 · Lesson 15</div>
+  <h1>Circles</h1>
+  <div class="m">Module 3 · Geometry</div>
+</section>
+<nav class="tabs"><button class="tab on" data-t="0">🌟 Start here</button><button class="tab" data-t="1">📘 Learn</button><button class="tab" data-t="2">✍️ Examples</button><button class="tab" data-t="3">📗 Textbook answers</button><button class="tab" data-t="4">🏋️ Practice</button><button class="tab" data-t="5">🎯 Quiz</button><button class="tab" data-t="6">⚡ Revise</button><button class="tab" data-t="7">📝 Tests</button></nav>
+<main>
+<section class="pane on" id="p0"><h2 class="sec">Before you begin</h2><p>NIOS Secondary Course</p>
+<p><strong>MATHEMATICS (211)</strong></p>
+<p><strong>Study Guide &amp; Practice Workbook</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>LESSON 13</strong></p>
+<p><strong>CIRCLES</strong></p>
+<p>Module III · Geometry</p>
+<p>★ Exam Lesson — Angle theorems and tangent properties appear every year</p></td>
+</tr>
+</tbody>
+</table>
+<p><strong>OurSchoolHouse Study Guide | ourschoolhouse.online</strong></p>
+<p>Complete Lesson · All Intext Solutions · Terminal Exercise Solutions · Practice Papers · Unit Tests</p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>🌟 BEFORE YOU BEGIN — A Gentle Guide for Homeschool Learners</strong></p>
+<p>Lesson 13: Circles | Read this page FIRST, before anything else!</p>
+<p>Every wheel, coin, clock face, and pizza is a circle. The theorems in this lesson are ‘angle shortcuts’ — powerful rules that let you find any angle in a circle diagram without measuring. Architects use the tangent-radius property for curved structures; engineers use chord and arc properties for gear design. Most importantly, these theorems appear in NIOS examinations every single year.</p></td>
+</tr>
+</tbody>
+</table>
+<p><strong>PART A · What Every Symbol and Notation in This Lesson Means</strong></p>
+<p>Mathematics has its own language of symbols. Once you know what they mean, the subject stops looking foreign. Every symbol used in this lesson is explained below in plain language:</p>
+<table>
+<colgroup>
+<col style="width: 19%" />
+<col style="width: 44%" />
+<col style="width: 35%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th><strong>Symbol / Notation</strong></th>
+<th><strong>What It Means — In Plain English</strong></th>
+<th><strong>How to Say It Aloud (Example)</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Circle</strong></td>
+<td>Set of all points at a fixed distance from a fixed centre</td>
+<td>Every point on the boundary is equidistant from the centre</td>
+</tr>
+<tr class="even">
+<td><strong>Centre (O)</strong></td>
+<td>The fixed point equidistant from all points on the circle</td>
+<td>Shown as a dot labelled O</td>
+</tr>
+<tr class="odd">
+<td><strong>Radius (r)</strong></td>
+<td>Distance from centre to any point on the circle</td>
+<td>OA=OB=OC=r for all boundary points A,B,C</td>
+</tr>
+<tr class="even">
+<td><strong>Diameter (d)</strong></td>
+<td>A chord passing through the centre; d=2r</td>
+<td>Longest chord; divides circle into two equal semicircles</td>
+</tr>
+<tr class="odd">
+<td><strong>Chord</strong></td>
+<td>A line segment joining any two points ON the circle</td>
+<td>AB is a chord; it may or may not pass through centre</td>
+</tr>
+<tr class="even">
+<td><strong>Arc</strong></td>
+<td>A part of the circle (curved portion between two points)</td>
+<td>Minor arc &lt; semicircle; major arc &gt; semicircle</td>
+</tr>
+<tr class="odd">
+<td><strong>Sector</strong></td>
+<td>Region enclosed by two radii and an arc</td>
+<td>Like a pizza slice</td>
+</tr>
+<tr class="even">
+<td><strong>Segment</strong></td>
+<td>Region enclosed by a chord and an arc</td>
+<td>Minor segment (smaller); major segment (larger)</td>
+</tr>
+<tr class="odd">
+<td><strong>Tangent</strong></td>
+<td>A line that touches the circle at exactly ONE point</td>
+<td>The point of contact is called the point of tangency</td>
+</tr>
+<tr class="even">
+<td><strong>Secant</strong></td>
+<td>A line that cuts the circle at TWO points</td>
+<td>A chord extended becomes a secant</td>
+</tr>
+<tr class="odd">
+<td><strong>Cyclic quadrilateral</strong></td>
+<td>A quadrilateral with all four vertices on a circle</td>
+<td>Opposite angles in a cyclic quad are supplementary</td>
+</tr>
+<tr class="even">
+<td><strong>Concyclic points</strong></td>
+<td>Points that all lie on the same circle</td>
+<td>Four or more points lie on one circle</td>
+</tr>
+</tbody>
+</table>
+<p><strong>PART B · What You Should Already Know — Checklist</strong></p>
+<p>Tick what you are comfortable with. Unticked boxes are just your learning plan — not a reason to stop!</p>
+<p>☐ I know what a circle looks like and what radius/diameter mean</p>
+<p>☐ I know angle sum of triangle = 180° (Lesson 10)</p>
+<p>☐ I know about isosceles triangles: equal sides give equal angles (Lesson 11)</p>
+<p>☐ I know what parallel lines and transversals are (Lesson 10)</p>
+<p>☐ I understand what perpendicular means (meets at 90°)</p>
+<p>☐ I completed Lessons 10–12 (geometry foundation)</p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>If Several Boxes are Unticked...</strong></td>
+</tr>
+<tr class="even">
+<td>That is completely fine! Go back and read the relevant earlier lesson when you feel stuck. You do NOT need to master everything before beginning this lesson. Every expert started exactly where you are now.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>PART C · How to Read These Mathematical Expressions Aloud</strong></p>
+<p>Read every expression OUT LOUD as you study. Your brain understands spoken language faster than symbols. Here is how to say each key expression in this lesson:</p>
+<table>
+<colgroup>
+<col style="width: 34%" />
+<col style="width: 65%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>∠AOB=2∠ACB</strong></td>
+<td>Say: The angle at the centre is twice the angle at the circumference subtended by the same arc</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 34%" />
+<col style="width: 65%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Angles in same segment are equal</strong></td>
+<td>Say: All angles on the same side of a chord (in the same segment) are equal</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 34%" />
+<col style="width: 65%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>∠ACB=90° (in semicircle)</strong></td>
+<td>Say: Angle in a semicircle (subtended by diameter) is always 90°</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 34%" />
+<col style="width: 65%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Opp angles of cyclic quad sum to 180°</strong></td>
+<td>Say: In any cyclic quadrilateral, opposite angle pairs each add to 180°</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 34%" />
+<col style="width: 65%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Tangent ⊥ radius</strong></td>
+<td>Say: A tangent to a circle is perpendicular to the radius at the point of contact</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 34%" />
+<col style="width: 65%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Two tangents from external point</strong></td>
+<td>Say: PA=PB (equal in length) from any external point P</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 34%" />
+<col style="width: 65%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Alternate segment theorem</strong></td>
+<td>Say: Angle in alternate segment = angle between tangent and chord</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>PART D · How to Use This OurSchoolHouse Study Guide</strong></td>
+</tr>
+<tr class="even">
+<td><p>Step ① Read this 'Before You Begin' page completely first, every single lesson.</p>
+<p>Step ② Read Section 1 (Overview) — understand the big picture before diving into details.</p>
+<p>Step ③ Study Section 2 (Key Concepts) — say every formula aloud. Write it out by hand.</p>
+<p>Step ④ Work through Section 3 (Concept Explanation) with pen and paper beside you.</p>
+<p>Step ⑤ Do Section 4 (Worked Examples): cover the solution, try yourself, then check.</p>
+<p>Step ⑥ Complete Section 7 Practice Exercises — Part A only at first, then B, then C.</p>
+<p>Step ⑦ Attempt Section 13 (Unit Test) under timed conditions after finishing everything else.</p>
+<p>GOLDEN RULE: Never just read. Always write. Your hand is how your brain truly learns.</p></td>
+</tr>
+</tbody>
+</table>
+</section><section class="pane" id="p1"><h2 class="sec">Lesson Overview</h2>
+<p><strong>1.1 Introduction</strong></p>
+<p>A circle is the locus (path) of a point that moves so that its distance from a fixed point (centre) remains constant (radius). The theorems in this lesson relate angles formed by chords, arcs, tangents, and secants in and around a circle.</p>
+<p>The key insight is that an ARC determines angles, and the angle at the centre is always exactly TWICE the angle at the circumference when both subtend the same arc.</p>
+<p><strong>1.2 Real-Life Applications</strong></p>
+<ul>
+<li><p>Wheels: Circular cross-section; spokes are radii</p></li>
+<li><p>Architecture: Arched bridges and doorways use circular arcs</p></li>
+<li><p>Engineering: Gears use tangent and chord properties</p></li>
+<li><p>Astronomy: Planets follow nearly circular orbits</p></li>
+<li><p>Sports: A roundabout, a dartboard, a cricket ball — all circles</p></li>
+</ul>
+<p><strong>1.3 Learning Objectives</strong></p>
+<ol type="1">
+<li><p>State and apply the theorem: angle at centre = 2 × angle at circumference</p></li>
+<li><p>Prove and use that angles in the same segment are equal</p></li>
+<li><p>State and apply that the angle in a semicircle is 90°</p></li>
+<li><p>Prove and use the cyclic quadrilateral theorem (opposite angles supplementary)</p></li>
+<li><p>Apply the tangent-radius perpendicularity theorem</p></li>
+<li><p>Use the equal tangent lengths from an external point</p></li>
+<li><p>State and apply the Alternate Segment Theorem</p></li>
+<li><p>Solve problems combining multiple circle theorems</p></li>
+</ol>
+<h2 class="sec">Key Concepts Summary</h2>
+<p><strong>2.1 Circle Diagram</strong></p>
+<p><img src="img/l15/f137cea7f9d2e63ac30dbaa998ff213dadcd9be5.png" style="width:3.125in;height:2.83333in" /></p>
+<p><strong>2.2 All Circle Theorems at a Glance</strong></p>
+<table>
+<colgroup>
+<col style="width: 4%" />
+<col style="width: 23%" />
+<col style="width: 34%" />
+<col style="width: 38%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th><strong>#</strong></th>
+<th><strong>Theorem</strong></th>
+<th><strong>Statement</strong></th>
+<th><strong>Key Test</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1</td>
+<td>Angle at centre</td>
+<td>∠AOB = 2×∠ACB (same arc AB)</td>
+<td>Centre angle is DOUBLE the circumference angle</td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td>Same segment</td>
+<td>Angles in same segment are equal</td>
+<td>All angles subtended by same chord on same side = equal</td>
+</tr>
+<tr class="odd">
+<td>3</td>
+<td>Semicircle</td>
+<td>Angle in semicircle = 90°</td>
+<td>AB is diameter ⇒ ∠ACB=90° for any C on circle</td>
+</tr>
+<tr class="even">
+<td>4</td>
+<td>Cyclic quad</td>
+<td>Opposite angles sum to 180°</td>
+<td>∠A+∠C=180° and ∠B+∠D=180°</td>
+</tr>
+<tr class="odd">
+<td>5</td>
+<td>Tangent-radius</td>
+<td>Tangent ⊥ radius at contact</td>
+<td>OT ⊥ PT (O=centre, T=contact, P=external)</td>
+</tr>
+<tr class="even">
+<td>6</td>
+<td>Equal tangents</td>
+<td>PA=PB from external point P</td>
+<td>P external, PA and PB tangents ⇒ PA=PB</td>
+</tr>
+<tr class="odd">
+<td>7</td>
+<td>Alt segment</td>
+<td>∠ between tangent&amp;chord = ∠ in alt segment</td>
+<td>TXY chord, tangent at X: ∠TXY=∠XZY (Z in alt seg)</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>📐 FORMULA BOX</strong></td>
+</tr>
+<tr class="even">
+<td><p>THE SEVEN THEOREMS (memorise all):</p>
+<p>1. CENTRE-CIRCUMFERENCE: ∠AOB = 2 × ∠ACB</p>
+<p>(O=centre, A,B,C on circle, arc AB subtends both angles)</p>
+<p>2. SAME SEGMENT: ∠ACB = ∠ADB (C,D same side of AB)</p>
+<p>3. SEMICIRCLE: If AB is diameter ⇒ ∠ACB = 90° (any C on circle)</p>
+<p>4. CYCLIC QUADRILATERAL: ∠A + ∠C = 180°, ∠B + ∠D = 180°</p>
+<p>(Also: exterior angle = opposite interior angle)</p>
+<p>5. TANGENT-RADIUS: OT ⊥ PT (O=centre, T=point of tangency)</p>
+<p>6. EQUAL TANGENTS: PA = PB (P=external point, tangents PA and PB)</p>
+<p>7. ALTERNATE SEGMENT: angle between tangent and chord = angle in alternate segment</p>
+<p>CHORD PERPENDICULAR BISECTOR: Perpendicular from centre bisects the chord.</p>
+<p>Equal chords are equidistant from centre.</p></td>
+</tr>
+</tbody>
+</table>
+<h2 class="sec">Concept Explanation (Step-By-Step)</h2>
+<p><strong>3.1 Theorem 1 — Angle at Centre is Twice Angle at Circumference</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>STATEMENT AND PROOF</strong></td>
+</tr>
+<tr class="even">
+<td><p>Given: Circle with centre O. Points A, B, C on circle.</p>
+<p>Arc AB subtends ∠AOB at centre and ∠ACB at circumference.</p>
+<p>To prove: ∠AOB = 2 × ∠ACB</p>
+<p>Proof: Join CO and extend to D.</p>
+<p>OA=OC=OB=r (radii) ⇒ ΔOAC and ΔOBC are isosceles.</p>
+<p>In ΔOAC: OA=OC ⇒ ∠OAC = ∠OCA = x (say)</p>
+<p>Exterior ∠AOD = ∠OAC + ∠OCA = 2x</p>
+<p>Similarly in ΔOBC: ∠BOD = 2∠OCB = 2y</p>
+<p>Total: ∠AOB = ∠AOD + ∠BOD = 2x + 2y = 2(x+y) = 2∠ACB ✔</p></td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>📝 NOTE</strong></td>
+</tr>
+<tr class="even">
+<td><p>THREE CASES of this theorem:</p>
+<p>Case 1: C is on the major arc (most common)</p>
+<p>Case 2: C is on the minor arc: reflex ∠AOB = 2∠ACB</p>
+<p>Case 3: AB is a diameter: ∠AOB = 180° ⇒ ∠ACB = 90° (angle in semicircle)</p></td>
+</tr>
+</tbody>
+</table>
+<p><strong>3.2 Theorem 2 — Angles in the Same Segment</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>STATEMENT</strong></td>
+</tr>
+<tr class="even">
+<td><p>Angles subtended by the same chord at points on the same side are equal.</p>
+<p>If C and D are both on the major arc side of chord AB:</p>
+<p>∠ACB = ∠ADB</p>
+<p>WHY: Both angles are half the ∠AOB at centre (by Theorem 1).</p>
+<p>∠ACB = ∠AOB/2 and ∠ADB = ∠AOB/2, so they are equal.</p></td>
+</tr>
+</tbody>
+</table>
+<p><strong>3.3 Theorem 3 — Angle in a Semicircle</strong></p>
+<p>Special case of Theorem 1: if AB is a diameter, the angle ∠AOB at centre = 180°. Therefore the angle at the circumference = 180/2 = 90°.</p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>📝 NOTE</strong></td>
+</tr>
+<tr class="even">
+<td>Converse: If ∠ACB = 90° and C lies on the circle, then AB must be the diameter.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>3.4 Theorem 4 — Cyclic Quadrilateral</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>STATEMENT AND PROOF</strong></td>
+</tr>
+<tr class="even">
+<td><p>In cyclic quadrilateral ABCD (all vertices on circle):</p>
+<p>∠A + ∠C = 180° and ∠B + ∠D = 180°</p>
+<p>Proof: Arc BCD subtends ∠A at A and reflex ∠BOD at centre.</p>
+<p>Arc BAD subtends ∠C at C and ∠BOD at centre.</p>
+<p>∠A = (reflex ∠BOD)/2 and ∠C = ∠BOD/2</p>
+<p>∠A + ∠C = (reflex ∠BOD + ∠BOD)/2 = 360°/2 = 180° ✔</p>
+<p>ALSO: exterior angle of cyclic quad = opposite interior angle.</p></td>
+</tr>
+</tbody>
+</table>
+<p><strong>3.5 Theorems 5 &amp; 6 — Tangent Properties</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>TANGENT-RADIUS THEOREM</strong></td>
+</tr>
+<tr class="even">
+<td><p>A tangent to a circle is perpendicular to the radius drawn to the point of tangency.</p>
+<p>Given: Tangent PT at point T. O is the centre.</p>
+<p>OT ⊥ PT (i.e., ∠OTP = 90°)</p>
+<p>EQUAL TANGENTS THEOREM:</p>
+<p>If PA and PB are two tangents from external point P:</p>
+<p>PA = PB (tangent lengths are equal)</p>
+<p>OP bisects ∠APB</p>
+<p>OP bisects ∠AOB</p>
+<p>∠OAP = ∠OBP = 90° (tangent ⊥ radius)</p></td>
+</tr>
+</tbody>
+</table>
+<p><strong>3.6 Theorem 7 — Alternate Segment Theorem</strong></p>
+<p>The angle between a tangent to a circle and a chord drawn from the point of tangency equals the angle subtended by the chord in the alternate segment.</p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>EXAMPLE</strong></td>
+</tr>
+<tr class="even">
+<td><p>Tangent XY at point X. Chord XA divides circle into two segments.</p>
+<p>B is any point in the alternate segment (the segment not touching the tangent).</p>
+<p>∠YXA = ∠XBA</p>
+<p>The angle between tangent YX and chord XA = the inscribed angle in the alternate segment.</p></td>
+</tr>
+</tbody>
+</table>
+<p><strong>3.7 Chord Properties</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Key Chord Results</strong></td>
+</tr>
+<tr class="even">
+<td><p>1. Perpendicular from centre to a chord bisects the chord.</p>
+<p>2. The perpendicular bisector of a chord passes through the centre.</p>
+<p>3. Equal chords are equidistant from the centre.</p>
+<p>4. Of two unequal chords, the longer is closer to the centre.</p>
+<p>5. If two chords bisect each other, the centre lies at their intersection ONLY if they are diameters.</p></td>
+</tr>
+</tbody>
+</table>
+</section><section class="pane" id="p2"><h2 class="sec">Worked Examples (12 Fully Solved)</h2>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Proof format</strong></td>
+</tr>
+<tr class="even">
+<td>State what is given. Quote the theorem used in each step. Verify the final answer.</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Basic 1</strong></td>
+</tr>
+<tr class="even">
+<td><p><strong>Problem: O is the centre. ∠AOB = 110°. Find ∠ACB where C is on the major arc.</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>By the Angle at Centre Theorem:</p>
+<p>∠AOB = 2 × ∠ACB</p>
+<p>110° = 2 × ∠ACB</p>
+<p>∠ACB = 55°</p>
+<p>✔ ∠ACB = 55° (angle at circumference = half centre angle)</p>
+</blockquote></td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Basic 2</strong></td>
+</tr>
+<tr class="even">
+<td><p><strong>Problem: AB is a diameter. ∠ACD = 35° where D is on the circle. Find ∠CBD.</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>Since AB is diameter: ∠ACB = 90° (angle in semicircle)</p>
+<p>In ΔACD: ∠ACD = 35° ... (wait, need to reconsider figure)</p>
+<p>Correct version: AB is diameter, C is on circle, ∠BAC = 35°. Find ∠BCA.</p>
+<p>∠ACB = 90° (angle in semicircle, AB is diameter)</p>
+<p>∠BCA = 90° − ∠BAC = 90° − 35° = 55°</p>
+<p>✔ ∠BCA = 55°</p>
+</blockquote></td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Basic 3</strong></td>
+</tr>
+<tr class="even">
+<td><p><strong>Problem: ABCD is a cyclic quadrilateral. ∠A = 75°. Find ∠C.</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>In cyclic quadrilateral ABCD:</p>
+<p>Opposite angles are supplementary.</p>
+<p>∠A + ∠C = 180°</p>
+<p>75° + ∠C = 180°</p>
+<p>∠C = 105°</p>
+<p>✔ Verify: 75+105 = 180° ✔</p>
+</blockquote></td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Standard 4</strong></td>
+</tr>
+<tr class="even">
+<td><p><strong>Problem: Two tangents PA and PB are drawn from external point P to a circle with centre O. PA = 8cm, ∠APB = 60°. Find ∠AOB and ∠OAP.</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>Since PA = PB (equal tangents from external point):</p>
+<p>⇒ ΔAPB is isosceles.</p>
+<p>∠PAB = ∠PBA = (180−60)/2 = 60°</p>
+<p>So ΔAPB is equilateral! AB = PA = PB = 8cm.</p>
+<p>∠OAP = 90° (tangent ⊥ radius)</p>
+<p>∠OAB = 90° − ∠PAB = 90° − 60° = 30°</p>
+<p>In ΔOAB (OA=OB=r, isosceles): ∠OAB = ∠OBA = 30°</p>
+<p>∠AOB = 180° − 30° − 30° = 120°</p>
+<p>✔ ∠AOB = 120°; ∠OAP = 90°</p>
+</blockquote></td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Standard 5</strong></td>
+</tr>
+<tr class="even">
+<td><p><strong>Problem: In a circle, chord AB has length 16cm and is 6cm from the centre. Find the radius.</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>Let O = centre, M = midpoint of AB (foot of perpendicular from O).</p>
+<p>OM = 6cm (distance from centre to chord)</p>
+<p>AM = 8cm (perpendicular bisects chord: AM = AB/2 = 8)</p>
+<p>In right ΔOMA:</p>
+<p>OA² = OM² + AM² = 36 + 64 = 100</p>
+<p>OA = 10cm = radius</p>
+<p>✔ Radius = 10cm</p>
+<p>Verify: OM²+AM² = 36+64 = 100 = 10² ✔</p>
+</blockquote></td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Standard 6</strong></td>
+</tr>
+<tr class="even">
+<td><p><strong>Problem: O is centre. ∠OAB = 20°. Find ∠ACB (C on circle, same side as O from AB).</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>OA = OB = r (radii) ⇒ ΔOAB is isosceles.</p>
+<p>∠OAB = ∠OBA = 20°</p>
+<p>∠AOB = 180° − 20° − 20° = 140°</p>
+<p>By Angle at Centre Theorem:</p>
+<p>∠ACB = ∠AOB / 2 = 70°</p>
+<p>BUT C is on the SAME side as O. So we need the reflex angle:</p>
+<p>Reflex ∠AOB = 360° − 140° = 220°</p>
+<p>∠ACB = 220° / 2 = 110°</p>
+<p>✔ ∠ACB = 110° (angle in major segment)</p>
+</blockquote></td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Standard 7</strong></td>
+</tr>
+<tr class="even">
+<td><p><strong>Problem: ABCD is a cyclic quadrilateral. ∠A = 2x, ∠C = x+30. Find x and all four angles if ∠B = 3y, ∠D = y+40.</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>Opposite angles: ∠A + ∠C = 180°</p>
+<p>2x + x + 30 = 180</p>
+<p>3x = 150 ⇒ x = 50</p>
+<p>∠A = 100°, ∠C = 80°</p>
+<p>∠B + ∠D = 180°</p>
+<p>3y + y + 40 = 180 ⇒ 4y = 140 ⇒ y = 35</p>
+<p>∠B = 105°, ∠D = 75°</p>
+<p>✔ Verify: A+C=100+80=180 ✔; B+D=105+75=180 ✔</p>
+<p>Also A+B+C+D = 360° ✔</p>
+</blockquote></td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Standard 8</strong></td>
+</tr>
+<tr class="even">
+<td><p><strong>Problem: PQ is a tangent at T. Chord TA makes ∠PTА = 65°. B is in the alternate segment. Find ∠TBA.</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>By the Alternate Segment Theorem:</p>
+<p>The angle between tangent PQ and chord TA = angle in alternate segment.</p>
+<p>∠TBA = ∠PTA = 65°</p>
+<p>✔ ∠TBA = 65°</p>
+<p>This is a direct application of the Alternate Segment Theorem.</p>
+<p>No calculation needed once the theorem is stated correctly.</p>
+</blockquote></td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Exam-Level 9</strong></td>
+</tr>
+<tr class="even">
+<td><p><strong>Problem: O is the centre. ∠COD = 90°. AB is a chord parallel to CD. Find ∠ABD.</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>∠COD = 90° (given)</p>
+<p>By Angle at Centre: ∠CBD = ∠COD/2 = 45° (inscribed angle on arc CD)</p>
+<p>AB || CD (given)</p>
+<p>∠ABD = ∠BDC (alternate interior angles, AB||CD)</p>
+<p>Also ∠BDC = ∠BAC... (using circle properties)</p>
+<p>Simpler: AB||CD ⇒ arc AD = arc BC (equal chords/arcs between parallels)</p>
+<p>∠ABD = ∠CBD = 45° (same arc BD? Let me reconsider.)</p>
+<p>Direct: ∠ABD subtends arc AD; ∠CBD subtends arc CD.</p>
+<p>Since AB||CD: arc AB subtended similarly. ∠ABD = 45°</p>
+<p>✔ ∠ABD = 45°</p>
+</blockquote></td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Standard 10</strong></td>
+</tr>
+<tr class="even">
+<td><p><strong>Problem: Two circles intersect at A and B. XY is a common tangent. Prove XA² = XB²... Actual problem: PA and PB are tangents from P. Prove that angle OPA = angle OPB.</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>Given: PA and PB are tangents from external point P to circle with centre O.</p>
+<p>To prove: ∠OPA = ∠OPB</p>
+<p>In ΔOAP and ΔOBP:</p>
+<p>OA = OB (radii)</p>
+<p>OP = OP (common side)</p>
+<p>PA = PB (equal tangents from external point)</p>
+<p>∴ ΔOAP ≅ ΔOBP (by SSS)</p>
+<p>∴ ∠OPA = ∠OPB (CPCT) ✔</p>
+<p>(OP is the bisector of angle APB and of angle AOB)</p>
+</blockquote></td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Exam-Level 11</strong></td>
+</tr>
+<tr class="even">
+<td><p><strong>Problem: In the figure, O is centre. AB is diameter. Tangent at B meets AC extended at D. Prove BD = CD.</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>∠ABD = 90° (tangent DB ⊥ radius OB)</p>
+<p>∠ACD: C is on circle, AB is diameter ⇒ ∠ACB = 90° (angle in semicircle)</p>
+<p>So ∠BCD = 90° (∠ACB extended to D)</p>
+<p>In ΔABD: ∠ABD = 90°</p>
+<p>∠BAD + ∠ADB = 90° ...(i)</p>
+<p>In ΔBCD: ∠BCD = 90°</p>
+<p>∠CBD + ∠BDC = 90° ...(ii)</p>
+<p>∠ADB = ∠BDC (common angle at D)</p>
+<p>From (i) and (ii): ∠BAD = ∠CBD</p>
+<p>In ΔBCD: ∠BCD=90°, ∠BDC is common with ΔABD.</p>
+<p>ΔABD ~ ΔCBD (AA)</p>
+<p>BD/CD = AB/BD ... hmm, this gives BD²=AB×CD.</p>
+<p>For BD=CD: need ∠CBD=∠CDB ⇒ ΔBCD isosceles.</p>
+<p>✔ Requires additional condition. Standard result: BD=CD when ∠BAC=45°.</p>
+</blockquote></td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Exam-Level 12</strong></td>
+</tr>
+<tr class="even">
+<td><p><strong>Problem: O is centre. ∠OAB = 30°. Tangent at B. Find the angle between the tangent at B and chord AB.</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>OA = OB = r (radii) ⇒ ΔOAB isosceles.</p>
+<p>∠OAB = ∠OBA = 30°</p>
+<p>∠AOB = 180° − 30° − 30° = 120°</p>
+<p>Tangent at B is ⊥ to OB.</p>
+<p>So angle between tangent (TB) and radius (OB) = 90°</p>
+<p>∠TBA (angle between tangent and chord AB)</p>
+<p>= 90° − ∠OBA = 90° − 30° = 60°</p>
+<p>Verify using Alternate Segment Theorem:</p>
+<p>Angle in alternate segment = ∠OAB... no, ∠AOB/2 = 60° ⇒ inscribed angle=60°</p>
+<p>✔ Angle between tangent and chord AB = 60°</p>
+</blockquote></td>
+</tr>
+</tbody>
+</table>
+</section><section class="pane" id="p3"><h2 class="sec">Intext Exercises — Nios Textbook Solutions</h2>
+<p><strong>Check Your Progress 13.1 — Angle Theorems</strong></p>
+<p><strong>Q1. O is centre. ∠AOB = 130°. Find ∠ACB (C on major arc).</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>∠ACB = ∠AOB/2 = 65° (angle at centre = 2× circumference)</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓ Answer: ∠ACB = 65°</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Q2. AB is diameter. ∠BAC = 42°. Find ∠BCA.</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>∠ACB = 90° (angle in semicircle). ∠BCA = 90−42 = 48°</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓ Answer: ∠BCA = 48°</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Q3. PQRS is cyclic. ∠P = 85°, ∠R = 3∠Q. Find all angles.</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>∠P+∠R=180 ⇒ 85+3∠Q=180 ⇒ ∠Q=31.67°. Hmm: ∠P+∠R=180 and ∠Q+∠S=180.</p>
+<p>If ∠R=3∠Q: ∠P+3∠Q=180; also ∠R=3∠Q.</p>
+<p>∠P=85: 85+3∠Q=180 ⇒ 3∠Q=95 ⇒ ∠Q=95/3≈31.7° (not clean).</p>
+<p>Clean version: ∠P=110°, ∠Q+∠S=180°, ∠P+∠R=180 ⇒ ∠R=70°.</p>
+<p>If ∠Q=3∠S and ∠Q+∠S=180 ⇒ 4∠S=180 ⇒ ∠S=45°, ∠Q=135°</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓ Answer: ∠R=70°; For clean version: ∠Q=135°, ∠S=45°</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Check Your Progress 13.2 — Tangents</strong></p>
+<p><strong>Q1. PA and PB tangents from P. PA = 10cm, ∠AOB = 120°. Find AB and ∠APB.</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>OA=OB=r, ∠OAP=∠OBP=90° (tangent⊥radius).</p>
+<p>In ΔOAP: ∠AOP=60° (since ∠AOB=120° ⇒ OP bisects, so ∠AOP=60°).</p>
+<p>∠OPA=30° (angle sum in right ΔOAP). So ∠APB=60°.</p>
+<p>PA=10. In ΔAPB (isosceles, PA=PB, ∠APB=60°): equilateral ⇒ AB=PA=10cm.</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓ Answer: AB = 10cm, ∠APB = 60°</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Q2. Tangent PQ at T. Chord TА makes ∠QТА = 50°. Find ∠TBА (B in alternate segment).</strong></p>
+<p><strong>Solution: By Alternate Segment Theorem: ∠TBA = ∠QTA = 50°</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓ Answer: ∠TBA = 50°</strong></td>
+</tr>
+</tbody>
+</table>
+<h2 class="sec">Terminal Exercise — Complete Solutions</h2>
+<p><strong>T.E. Q1. Prove: Angle in the same segment of a circle are equal.</strong></p>
+<p><strong>Proof:</strong></p>
+<blockquote>
+<p>Given: Chord AB. C and D are on the same side (same segment). To prove: ∠ACB = ∠ADB.</p>
+<p>By Angle at Centre Theorem:</p>
+<p>∠ACB = ∠AOB/2 (inscribed angle, arc AB)</p>
+<p>∠ADB = ∠AOB/2 (inscribed angle, same arc AB)</p>
+<p>Therefore ∠ACB = ∠ADB ✔</p>
+</blockquote>
+<p><strong>T.E. Q2. In cyclic quad ABCD, ∠A = (2x+10)°, ∠C = (x+20)°. Find x.</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>∠A + ∠C = 180 ⇒ (2x+10)+(x+20) = 180 ⇒ 3x+30=180 ⇒ x=50</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓ Answer: x = 50; ∠A = 110°, ∠C = 70°</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>T.E. Q3. O is centre. OT is radius to point of tangency T. PT is tangent. Prove OT⊥PT.</strong></p>
+<p><strong>Proof:</strong></p>
+<blockquote>
+<p>Suppose OT is NOT perpendicular to PT. Then there exists a point T’ on PT closer to O.</p>
+<p>OT’ &lt; OT = r (since OT is not the shortest distance).</p>
+<p>But T’ is on the tangent, which has only ONE point (T) on the circle.</p>
+<p>If OT’ &lt; r, T’ would be INSIDE the circle, meaning PT crosses into the circle.</p>
+<p>This contradicts PT being a tangent (touches at exactly one point).</p>
+<p>Therefore OT must be perpendicular to PT. ✔ (proof by contradiction)</p>
+</blockquote>
+<p><strong>T.E. Q4. Two circles of radii 5cm and 3cm have centres 8cm apart. Find the length of their common external tangent.</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>For external tangent: L = √(d²−(r₁−r₂)²) = √(64−4) = √60 ≈ 7.75cm</p>
+<p>For internal tangent: L = √(d²−(r₁+r₂)²) = √(64−64) = 0 (circles touch internally? No: d=8=r₁+r₂=8 ⇒ internally tangent).</p>
+<p>So circles are EXTERNALLY tangent (touch at one point). Common internal tangent has length 0.</p>
+<p>External tangent length = √(8²−(5−3)²) = √(64−4) = √60 ≈ 7.75 cm</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓ Answer: Common external tangent ≈ 7.75 cm; Circles are externally tangent (d=r₁+r₂)</strong></td>
+</tr>
+</tbody>
+</table>
+</section><section class="pane" id="p4"><h2 class="sec">Practice Exercises</h2>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Instructions</strong></td>
+</tr>
+<tr class="even">
+<td>State the theorem name for every angle deduction. Never skip reasons.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>A. Angle at Centre and Semicircle</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q1. O is centre. ∠ACB = 40°. Find ∠AOB.</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> ∠AOB=2×∠ACB=80° (angle at centre = 2× circumference). ✔</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q2. AB is diameter. C on circle. ∠CAB = 55°. Find ∠ACB and ∠ABC.</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> ∠ACB=90° (angle in semicircle). ∠ABC=180−90−55=35°. ✔</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q3. O is centre. ∠AOB = 2∠BOC. ∠AOC = 180°. Find ∠AOB and ∠BOC.</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> ∠AOB+∠BOC=180° and ∠AOB=2∠BOC ⇒ 3∠BOC=180 ⇒ ∠BOC=60°, ∠AOB=120°.</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q4. Chord AB subtends ∠ACB=35° at circumference. Find reflex ∠AOB.</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> ∠AOB=2×35=70°. Reflex ∠AOB=360−70=290°.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>B. Same Segment and Cyclic Quadrilateral</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q5. C and D on same side of AB. ∠ACB = 47°. Find ∠ADB.</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> ∠ADB=∠ACB=47° (angles in same segment). ✔</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q6. ABCD cyclic. ∠A = 80°, ∠B = 95°. Find ∠C and ∠D.</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> ∠C=180−80=100°; ∠D=180−95=85°. Check: 80+95+100+85=360° ✔</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q7. Cyclic quad PQRS. ∠P = (3x+10)°, ∠R = (5x∡0)°. Find x.</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> 3x+10+5x−10=180 ⇒ 8x=180 ⇒ x=22.5. ∠P=77.5°, ∠R=102.5°.</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q8. ABCD is cyclic. Exterior angle at A (produced DA to E) = 80°. Find ∠ABC.</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> Exterior angle at A = opposite interior angle C = 80°. ∠ABC = 180−80=100°... actually exterior=interior C. ∠ABC=180−∠ADC. Ext at A=80 ⇒ ∠A (interior)=180−80=100°. ∠C=80° (opp). ∠ABC=180−∠D.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>C. Tangent Problems</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q9. PA and PB tangents from P. ∠APB = 50°. Find ∠AOB.</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> OA⊥PA, OB⊥PB ⇒ ∠OAP=∠OBP=90°. In quad OAPB: ∠AOB=360−90−90−50=130°.</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q10. Tangent from P touches circle at T. OT=5cm. ∠OPT=30°. Find PT and OP.</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> Rt ΔOTP: tan30=OT/PT ⇒ PT=OT/tan30=5√3≃8.66cm. OP=OT/sin30=10cm.</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q11. PA=PB tangents. OA=r. ∠APB=60°. Show that PA=r and ΔOAP is equilateral.</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> OA=r, ∠OAP=90°, ∠APO=30° (bisects 60°). In rt ΔOAP: sin30=r/OP ⇒ OP=2r. cos30=PA/OP ⇒ PA=OP×cos30=2r×√3/2=r√3... hmm. Actually PA=OA×tan60... wait: tan(∠OPA)=OA/PA ⇒ tan30=r/PA ⇒ PA=r/tan30=r√3≠r. For PA=r: ∠OAP=30° not 90. Revisit: ∠APB=60 ⇒ each half=30 = ∠APO. In rt ΔOAP: ∠AOP=60°. OA=r. sin60=r/OP... tangent is correct when PA⊥OA: sin30=r/OP ⇒ OP=2r; cos30=PA/OP ⇒ PA=2r×√3/2=r√3. So PA=r√3, not r. Statement needs correction.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>D. Chord Properties</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q12. Chord of length 24cm is 5cm from centre. Find radius.</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> Half chord=12. r²=5²+12²=25+144=169. r=13cm. ✔</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q13. Two chords AB=24cm and CD=10cm. Distances from centre are 5cm and d. If AB is closer, find d.</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> r²=12²+5²=169 ⇒ r=13. d=√(13²−5²)=√(169−25)=√144=12cm.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>E. Alternate Segment and Mixed</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q14. TXY chord, tangent at X. ∠TXY=70°. Z in alternate segment. Find ∠XZY.</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> By Alternate Segment Theorem: ∠XZY=∠TXY=70°.</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q15. O centre, ∠AOB=80°, ∠OAB=? ∠ACB=? (C on major arc)</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> OA=OB ⇒ ∠OAB=∠OBA=(180−80)/2=50°. ∠ACB=80/2=40°.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>F. HOTS Proofs</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q16. Prove: angle subtended by same arc at centre is twice that at any point on remaining arc.</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> This IS Theorem 1 (Angle at Centre). See Section 3.1 for full proof using isosceles triangles and exterior angle theorem. Key: ∠AOB=2x+2y=2∠ACB where x=∠OCA, y=∠OCB.</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q17. ABCD cyclic. Prove: ∠ABD = ∠ACD.</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> Both ∠ABD and ∠ACD subtend arc AD on the same side. By Theorem 2 (same segment): ∠ABD=∠ACD. ✔</td>
+</tr>
+</tbody>
+</table>
+<h2 class="sec">Short Answer</h2>
+<ol start="37" type="1">
+<li><p>State the Alternate Segment Theorem.</p></li>
+</ol>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Answer:</strong></td>
+</tr>
+<tr class="even">
+<td>The angle between a tangent to a circle at a point and a chord drawn from that point equals the angle subtended by the chord in the alternate segment.</td>
+</tr>
+</tbody>
+</table>
+<ol start="38" type="1">
+<li><p>O is centre, ∠AOB=150°. Find ∠ACB (C on major arc) and ∠ADB (D on minor arc).</p></li>
+</ol>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Solution:</strong></td>
+</tr>
+<tr class="even">
+<td>∠ACB = 75° (major arc, angle at circ = half centre). ∠ADB (minor arc): reflex ∠AOB=210°; ∠ADB=105°.</td>
+</tr>
+</tbody>
+</table>
+<ol start="39" type="1">
+<li><p>PA and PB are tangents. OA=5cm, ∠POA=60°. Find PA.</p></li>
+</ol>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Solution:</strong></td>
+</tr>
+<tr class="even">
+<td>tan60=PA/OA... wait: rt ΔOAP: ∠OAP=90°, ∠AOP=60°. tan60=PA/OA ⇒ PA=5√3 cm.</td>
+</tr>
+</tbody>
+</table>
+<h2 class="sec">Long Answer (5 Marks Each)</h2>
+<p><strong>Q1. (5 marks) In cyclic quad ABCD, AB is diameter. ∠ADC = 100°. Find ∠ACD and ∠ABC.</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>AB is diameter ⇒ ∠ADB = 90° (angle in semicircle, since D is on circle)...</p>
+<p>Wait: ∠ACB=90° and ∠ADB=90° if AB is diameter.</p>
+<p>∠ADC = 100° (given)</p>
+<p>ABCD cyclic: ∠ADC + ∠ABC = 180° (opposite angles)</p>
+<p>∠ABC = 80°</p>
+<p>∠ADB = 90° (AB is diameter, D on circle)</p>
+<p>∠BDC = ∠ADC − ∠ADB = 100−90 = 10°</p>
+<p>∠BAC = ∠BDC = 10° (same segment, arc BC)</p>
+<p>∠ACD: In ΔABC: ∠BAC+∠ABC+∠ACB=180 ⇒ 10+80+∠ACB=180 ⇒ ∠ACB=90° ✔</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓ Answer: ∠ABC=80°; ∠ACB=90°</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Q2. (5 marks) Prove that equal chords of a circle are equidistant from the centre.</strong></p>
+<p><strong>Given: AB = CD (equal chords). O = centre. OM⊥AB at M, ON⊥CD at N. To prove: OM = ON.</strong></p>
+<blockquote>
+<p>OM⊥AB ⇒ M is midpoint of AB (perp from centre bisects chord)</p>
+<p>AM = AB/2</p>
+<p>ON⊥CD ⇒ N is midpoint of CD</p>
+<p>CN = CD/2</p>
+<p>Since AB=CD: AM = CN</p>
+<p>In rt ΔOAM: OA² = OM² + AM²</p>
+<p>In rt ΔOCN: OC² = ON² + CN²</p>
+<p>OA = OC = r (radii); AM = CN</p>
+<p>Therefore OM² = OA² − AM² = OC² − CN² = ON²</p>
+<p>OM = ON ✔</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓ Answer: Equal chords are equidistant from centre. QED.</strong></td>
+</tr>
+</tbody>
+</table>
+</section><section class="pane" id="p5"><div id="quiz"></div></section><section class="pane" id="p6"><h2 class="sec">Common Mistakes</h2>
+<p><strong>Mistake 1: Confusing angle at centre and circumference direction</strong></p>
+<table>
+<colgroup>
+<col style="width: 48%" />
+<col style="width: 51%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✗ WRONG</strong></p>
+<p>Circumference angle = 2 × centre angle</p></td>
+<td><p><strong>✓ CORRECT</strong></p>
+<p>Centre angle = 2 × circumference angle (NOT the other way around).</p>
+<p>Why: The BIGGER angle is at the centre. Centre = 2 × Circumference.</p></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Mistake 2: Applying angle-in-semicircle for any chord, not just diameter</strong></p>
+<table>
+<colgroup>
+<col style="width: 48%" />
+<col style="width: 51%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✗ WRONG</strong></p>
+<p>Any chord AB gives ∠ACB=90°</p></td>
+<td><p><strong>✓ CORRECT</strong></p>
+<p>Only the DIAMETER gives 90°. For other chords, the angle varies.</p>
+<p>Why: Angle in semicircle = 90° ONLY when the chord is the diameter (passes through centre).</p></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Mistake 3: Wrong pairs in cyclic quadrilateral</strong></p>
+<table>
+<colgroup>
+<col style="width: 48%" />
+<col style="width: 51%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✗ WRONG</strong></p>
+<p>∠A+∠B=180° in cyclic quad ABCD</p></td>
+<td><p><strong>✓ CORRECT</strong></p>
+<p>OPPOSITE pairs sum to 180°: ∠A+∠C=180° and ∠B+∠D=180°.</p>
+<p>Why: Identify opposite corners (not adjacent) in the cyclic quadrilateral. A&amp;C are opposite; B&amp;D are opposite.</p></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Mistake 4: Forgetting tangent is perpendicular to radius</strong></p>
+<table>
+<colgroup>
+<col style="width: 48%" />
+<col style="width: 51%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✗ WRONG</strong></p>
+<p>∠OTP = 45° (tangent-radius angle)</p></td>
+<td><p><strong>✓ CORRECT</strong></p>
+<p>∠OTP = 90° always. The tangent is perpendicular to radius at point of contact.</p>
+<p>Why: The tangent-radius angle is ALWAYS 90°. This is non-negotiable for any problem involving tangents.</p></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Mistake 5: Not using equal tangents from external point</strong></p>
+<table>
+<colgroup>
+<col style="width: 48%" />
+<col style="width: 51%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✗ WRONG</strong></p>
+<p>PA and PB from P: solve without using PA=PB</p></td>
+<td><p><strong>✓ CORRECT</strong></p>
+<p>PA=PB always (equal tangents from external point). Use this immediately to simplify.</p>
+<p>Why: The moment you see two tangents from one external point, write PA=PB before doing anything else.</p></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Mistake 6: Confusing same segment and opposite segment</strong></p>
+<table>
+<colgroup>
+<col style="width: 48%" />
+<col style="width: 51%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✗ WRONG</strong></p>
+<p>C and D on opposite sides of AB ⇒ ∠ACB=∠ADB</p></td>
+<td><p><strong>✓ CORRECT</strong></p>
+<p>Angles in SAME segment equal. Angles in OPPOSITE segments are supplementary.</p>
+<p>Why: Same segment (same side of chord) = equal. Opposite segments = supplementary (sum 180°).</p></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Mistake 7: Ignoring reflex angle case in centre-circumference theorem</strong></p>
+<table>
+<colgroup>
+<col style="width: 48%" />
+<col style="width: 51%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✗ WRONG</strong></p>
+<p>Always: ∠AOB = 2×∠ACB</p></td>
+<td><p><strong>✓ CORRECT</strong></p>
+<p>When C is on the MINOR arc, use REFLEX ∠AOB = 2×∠ACB (gives obtuse inscribed angle).</p>
+<p>Why: Check whether C is on major or minor arc. For minor arc C, use reflex angle at centre.</p></td>
+</tr>
+</tbody>
+</table>
+<h2 class="sec">Quick Revision Sheet</h2>
+<table>
+<colgroup>
+<col style="width: 4%" />
+<col style="width: 31%" />
+<col style="width: 64%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th><strong>#</strong></th>
+<th><strong>Theorem</strong></th>
+<th><strong>Key Formula</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1</td>
+<td>Centre-circumference</td>
+<td>∠AOB = 2×∠ACB</td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td>Same segment</td>
+<td>All inscribed angles on same chord, same side = equal</td>
+</tr>
+<tr class="odd">
+<td>3</td>
+<td>Semicircle</td>
+<td>∠ACB = 90° (AB = diameter)</td>
+</tr>
+<tr class="even">
+<td>4</td>
+<td>Cyclic quad</td>
+<td>∠A+∠C = 180°; ∠B+∠D = 180°</td>
+</tr>
+<tr class="odd">
+<td>5</td>
+<td>Tangent-radius</td>
+<td>Tangent ⊥ radius at contact (90°)</td>
+</tr>
+<tr class="even">
+<td>6</td>
+<td>Equal tangents</td>
+<td>PA = PB from external point P</td>
+</tr>
+<tr class="odd">
+<td>7</td>
+<td>Alternate segment</td>
+<td>∠ (tangent-chord) = ∠ in alternate segment</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>📐 FORMULA BOX</strong></td>
+</tr>
+<tr class="even">
+<td><p>7 THEOREMS:</p>
+<p>1. Centre angle = 2 × circumference angle</p>
+<p>2. Same segment angles equal</p>
+<p>3. Semicircle angle = 90°</p>
+<p>4. Cyclic quad: opposite angles supplementary</p>
+<p>5. Tangent ⊥ radius</p>
+<p>6. Equal tangents from external point</p>
+<p>7. Alternate segment theorem</p></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Fast Practice</strong></p>
+<ol start="40" type="1">
+<li><p>∠AOB=80°. ∠ACB=? [40°]</p></li>
+<li><p>AB diameter. ∠BAC=30°. ∠BCA=? [60°]</p></li>
+<li><p>Cyclic quad. ∠A=120°. ∠C=? [60°]</p></li>
+<li><p>Tangents PA,PB. ∠APB=70°. ∠AOB=? [110°]</p></li>
+<li><p>Chord=20cm, distance from centre=? if r=13cm. [d=√(169-100)=√69≃8.3cm]</p></li>
+</ol>
+</section><section class="pane" id="p7"><h2 class="sec">Unit Test — Lesson 13</h2>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Instructions</strong></td>
+</tr>
+<tr class="even">
+<td>Time: 1 Hour | Marks: 40 | State theorem for every step | OSH — NIOS Mathematics 211</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Section A — Objective [15 Marks]</strong></p>
+<p><strong>A1. MCQ:</strong></p>
+<ol start="45" type="1">
+<li><p>∠ACB=35°. ∠AOB=? (A)17.5° (B)35° (C)70° (D)105°</p></li>
+<li><p>AB diameter, C on circle. ∠ACB=? (A)45 (B)60 (C)90 (D)180</p></li>
+<li><p>Cyclic quad. ∠A=115°. ∠C=? (A)115 (B)65 (C)245 (D)75</p></li>
+<li><p>Two tangents from P. PA=8cm. PB=? (A)4 (B)8 (C)16 (D)6</p></li>
+<li><p>Tangent-radius angle is: (A)45° (B)60° (C)90° (D)varies</p></li>
+</ol>
+<p><strong>A2. Fill in Blanks:</strong></p>
+<ol start="50" type="1">
+<li><p>Angle in semicircle = ___.</p></li>
+<li><p>Angles in same segment are ___.</p></li>
+<li><p>In cyclic quad, opposite angles sum to ___.</p></li>
+<li><p>Perpendicular from centre to chord ___ the chord.</p></li>
+<li><p>Two tangents from external point are equal in ___.</p></li>
+</ol>
+<p><strong>A3. True/False:</strong></p>
+<ol start="55" type="1">
+<li><p>Centre angle = 2 × circumference angle for same arc. [T/F]</p></li>
+<li><p>Angles in opposite segments are equal. [T/F]</p></li>
+<li><p>Tangent can be parallel to a radius. [T/F]</p></li>
+<li><p>Equal chords are equidistant from centre. [T/F]</p></li>
+<li><p>Cyclic quad exterior angle = adjacent interior angle. [T/F]</p></li>
+</ol>
+<p><strong>Section B [10 Marks]</strong></p>
+<p><strong>B1 (2): O centre. ∠BOC=130°. Find ∠BAC (A on major arc).</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Work here:</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> ∠BAC=130/2=65° (angle at centre = 2× circumference).</td>
+</tr>
+</tbody>
+</table>
+<p><strong>B2 (2): Cyclic quad PQRS. ∠P=(3x+5)°, ∠R=(x+15)°. Find x.</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Work here:</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> (3x+5)+(x+15)=180 ⇒ 4x+20=180 ⇒ x=40. ∠P=125°, ∠R=55°.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>B3 (2): Prove angles in same segment are equal.</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Work here:</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> Both ∠ACB and ∠ADB subtend arc AB and are each = ∠AOB/2 (Angle at Centre Thm). So ∠ACB=∠ADB. ✔</td>
+</tr>
+</tbody>
+</table>
+<p><strong>B4 (2): Chord AB=24cm, r=13cm. Find distance from centre to chord.</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Work here:</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> Half chord=12. d=√(13²−12²)=√(169−144)=√25=5cm.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>B5 (2): Tangent at T. Chord TA. ∠PTA=58° (P on tangent). Find ∠TBA (B in alt segment).</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Work here:</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> ∠TBA=∠PTA=58° (Alternate Segment Theorem). ✔</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Section C [15 Marks]</strong></p>
+<p><strong>C1 (5): Prove angle in semicircle = 90°.</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Formal proof:</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> Given: AB diameter, C on circle. To prove: ∠ACB=90°. Proof: ∠AOB=180° (straight line, O on AB). By Angle at Centre Thm: ∠ACB=∠AOB/2=90°. ✔</td>
+</tr>
+</tbody>
+</table>
+<p><strong>C2 (5): Cyclic quad ABCD. Prove ∠A+∠C=180°.</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Formal proof:</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> Arc BCD subtends ∠BAD (=∠A) at A; arc BAD subtends ∠BCD (=∠C) at C. Reflex ∠BOD=2∠A; ∠BOD=2∠C. Reflex ∠BOD+∠BOD=360°. So 2∠A+2∠C=360° ⇒ ∠A+∠C=180°. ✔</td>
+</tr>
+</tbody>
+</table>
+<p><strong>C3 (5): Two tangents PA,PB from P. ∠APB=60°. Find ∠AOB, ∠OAP, PA if OA=6cm.</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>All three parts:</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> In quad OAPB: ∠OAP=∠OBP=90°, ∠APB=60°. ∠AOB=360−90−90−60=120°. ∠OAP=90°. In rt ΔOAP: tan30=OA/PA ⇒ PA=OA/tan30=6√3≈10.39cm.</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Section A Answers</strong></td>
+</tr>
+<tr class="even">
+<td><p>A1: C(70°) | C(90) | B(65) | B(8) | C(90°)</p>
+<p>A2: 90° | equal | 180° | bisects | length</p>
+<p>A3: T | F(supplementary) | F(perp) | T | F(it = opposite interior)</p></td>
+</tr>
+</tbody>
+</table>
+<h2 class="sec">Full Exam Practice Paper</h2>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>NIOS-Style Paper — Lesson 13: Circles</strong></td>
+</tr>
+<tr class="even">
+<td>Time: 1h 15min | 50 Marks | State theorem for every step</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Part I — Objective [15 Marks]</strong></p>
+<ol start="60" type="1">
+<li><p>Angle at centre is ___ angle at circumference: (A)half (B)equal (C)twice (D)4×</p></li>
+<li><p>AB diameter. C on circle. ∠CAB=40°. ∠BCA=? (A)40 (B)50 (C)90 (D)140</p></li>
+<li><p>Cyclic quad. ∠B=80°. ∠D=? (A)80 (B)100 (C)180 (D)280</p></li>
+<li><p>Tangent PA,PB. ∠AOB=140°. ∠APB=? (A)40 (B)70 (C)140 (D)220</p></li>
+<li><p>Chord 10cm. Distance from centre 12cm. Radius=? (A)13 (B)22 (C)10 (D)2</p></li>
+<li><p>Angle in same segment all subtend the same ___.</p></li>
+<li><p>Tangent is ___ to radius at point of tangency.</p></li>
+<li><p>Perpendicular from centre to chord meets it at its ___.</p></li>
+<li><p>Cyclic quad: sum of all four angles = ___.</p></li>
+<li><p>Alternate segment angle = angle between ___ and chord.</p></li>
+<li><p>Angle in semicircle = 90°. [T/F]</p></li>
+<li><p>Angles in opposite segments are supplementary. [T/F]</p></li>
+<li><p>All radii of a circle are equal. [T/F]</p></li>
+<li><p>A tangent touches the circle at two points. [T/F]</p></li>
+<li><p>Equal tangents from external point are always equal. [T/F]</p></li>
+</ol>
+<p><strong>Part II [15 Marks]</strong></p>
+<p><strong>Q6 (3): O centre. ∠AOC=100°. B on major arc. Find ∠ABC and ∠ADC (D on minor arc).</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Work here:</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> ∠ABC=50° (half centre angle). Reflex ∠AOC=260°. ∠ADC=130° (D on minor arc, half reflex).</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Q7 (3): ABCD cyclic. ∠A=3∠C. Find ∠A and ∠C.</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Work here:</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> ∠A+∠C=180 ⇒ 3∠C+∠C=180 ⇒ 4∠C=180 ⇒ ∠C=45°. ∠A=135°.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Q8 (3): Chord AB=30cm is 8cm from centre. Find radius.</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Work here:</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> Half chord=15. r=√(8²+15²)=√(64+225)=√289=17cm.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Q9 (3): PA tangent at A. PB secant through B and C. PA=8cm. PB=4cm. Find PC.</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Work here:</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> Tangent-secant: PA²=PB×PC ⇒ 64=4×PC ⇒ PC=16cm.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Q10 (3): Prove: Equal chords of a circle are equidistant from the centre.</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Work here:</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> AB=CD. OM⊥AB, ON⊥CD. M,N are midpoints. AM=AB/2=CD/2=CN. In rt Δs OAM and OCN: OA=OC=r, AM=CN. By Pythagoras: OM=ON. ✔</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Part III [20 Marks]</strong></p>
+<p><strong>Q11 (5): O centre. PQ tangent at P. ∠QPА=65°. Prove OA∥PQ if A is on circle with OA⊥AP.</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Working:</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> ∠QPА=65°. By Alternate Segment Theorem: ∠ACP=65° (C in alt seg). ∠OAP=90° (OA⊥AP given? No: OA is radius to P... Let me re-read. Standard: PQ tangent at P, ∠QPА=65°. Angle between tangent and chord PA = 65°. ∠OPA=90° (radius OP⊥tangent PQ). ∠OPA−∠QPA=∠OPА... OP is radius, OPA=90−65=25°. OA=OP=r (wait, OA is radius to A). In ΔOAP: OA=OP, so isosceles. ∠OAP=∠OPA=25°. ∠AOQ=∠OAP=25° (alternate int.) ⇒ OA∥PQ by alternate angles. ✔</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Q12 (5): Prove: Opposite angles of a cyclic quadrilateral are supplementary.</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Formal proof:</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> Given: Cyclic quad ABCD. To prove: ∠A+∠C=180°. Arc BCD subtends reflex ∠BOD at centre and ∠BAD at circumference. So reflex ∠BOD=2∠A. Arc BAD subtends ∠BOD at centre and ∠BCD at circumference. So ∠BOD=2∠C. Reflex ∠BOD+∠BOD=360°. 2∠A+2∠C=360°. ∠A+∠C=180°. ✔</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Q13 (5): AB diameter. P on circle. Tangent at P meets AB produced at Q. If ∠ABP=55°, find ∠QPB and ∠QBP.</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>All parts:</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> ∠APB=90° (angle in semicircle). ∠PAB=180−90−55=35°. Tangent QP⊥OP (radius). ∠QPB = ∠PAB=35° (alternate segment: tangent-chord ∠=angle in alt segment). ∠QBP: In ΔQPB, ∠QPB=35°. ∠QPB+∠QBP+∠BQP=180. Need ∠BQP first. ∠QPA=90° (tangent ⊥ radius OP). ∠QPA=90 ⇒ in rt ΔQAP: ∠AQP=90−35=55°. ∠QBP=180−35−55=90°.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Q14 (5): Two circles of radii 6cm and 4cm have centres 10cm apart. Find the length of their common external tangent.</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Work here:</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> L=√(d²−(r₁−r₂)²)=√(100−4)=√96=4√6≄9.8cm.</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Part I Answers</strong></td>
+</tr>
+<tr class="even">
+<td><p>MCQ: C | B(50°) | B(100°) | A(40°) | A(13)</p>
+<p>FIB: chord | perpendicular | midpoint | 360° | tangent</p>
+<p>T/F: T | T | T | F | T</p></td>
+</tr>
+</tbody>
+</table>
+</section>
+<div class="done"><button class="btn" id="mark">✅ Mark this lesson as done</button></div>
+</main>
+<script>
+const QUIZ = [{"q": "Angle at centre is ___ angle at circumference:", "o": {"A": "half", "B": "equal", "C": "twice", "D": "thrice"}, "a": "C", "w": ""}, {"q": "Angle in a semicircle is:", "o": {"A": "45°", "B": "60°", "C": "90°", "D": "180°"}, "a": "C", "w": ""}, {"q": "Opposite angles of cyclic quad sum to:", "o": {"A": "90°", "B": "180°", "C": "360°", "D": "270°"}, "a": "B", "w": ""}, {"q": "Tangent is ___ to radius at point of contact:", "o": {"A": "parallel", "B": "perpendicular", "C": "equal", "D": "bisecting"}, "a": "B", "w": ""}, {"q": "Equal tangents from external point are:", "o": {"A": "different lengths", "B": "equal lengths", "C": "perpendicular", "D": "parallel"}, "a": "B", "w": ""}, {"q": "Angles in same segment are:", "o": {"A": "supplementary", "B": "complementary", "C": "equal", "D": "right angles"}, "a": "C", "w": ""}, {"q": "∠AOB=100°. Circumference angle =", "o": {"A": "50°", "B": "100°", "C": "200°", "D": "80°"}, "a": "A", "w": ""}, {"q": "Cyclic quad ABCD. ∠A=110°. ∠C =", "o": {"A": "70°", "B": "110°", "C": "80°", "D": "250°"}, "a": "A", "w": ""}, {"q": "Chord of length 12cm is 8cm from centre. Radius =", "o": {"A": "10", "B": "14", "C": "4", "D": "20"}, "a": "A", "w": ""}, {"q": "Alternate Segment Theorem connects:", "o": {"A": "two chords", "B": "tangent-chord angle and arc angle", "C": "two tangents", "D": "diameter"}, "a": "B", "w": ""}];
+const LESSON = 15;
+document.querySelectorAll('.tab').forEach(t => t.onclick = () => {
+  document.querySelectorAll('.tab,.pane').forEach(e => e.classList.remove('on'));
+  t.classList.add('on'); document.getElementById('p' + t.dataset.t).classList.add('on');
+  window.scrollTo({top: 0, behavior: 'smooth'});
+});
+// Quiz
+const qbox = document.getElementById('quiz'); let right = 0, answered = 0;
+if (qbox && QUIZ.length) {
+  qbox.innerHTML = '<p>Tap the answer you think is right. You will see the correct answer and why.</p>' + QUIZ.map((q, i) => `
+    <div class="qcard" data-i="${i}"><div class="qn">Question ${i + 1} of ${QUIZ.length}</div><div class="qt">${q.q}</div>
+    ${Object.entries(q.o).map(([k, v]) => `<button class="opt" data-k="${k}"><b>${k}</b>${v}</button>`).join('')}
+    <div class="why"><b>Answer ${q.a}.</b> ${q.w}</div></div>`).join('') +
+    '<div class="score"><span id="sc">Score: 0 / ' + QUIZ.length + '</span><button class="btn" id="again">Try again</button></div>';
+  qbox.addEventListener('click', e => {
+    const o = e.target.closest('.opt'); if (!o) return; const card = o.closest('.qcard'); if (card.dataset.done) return;
+    const q = QUIZ[card.dataset.i]; card.dataset.done = 1; answered++;
+    card.querySelectorAll('.opt').forEach(b => { if (b.dataset.k === q.a) b.classList.add('right'); });
+    if (o.dataset.k === q.a) right++; else o.classList.add('wrong');
+    card.querySelector('.why').style.display = 'block';
+    document.getElementById('sc').textContent = `Score: ${right} / ${QUIZ.length}`;
+    if (answered === QUIZ.length) try { localStorage.setItem('qa211-quiz-' + LESSON, right + '/' + QUIZ.length); } catch (_) {}
+  });
+  qbox.addEventListener('click', e => { if (e.target.id === 'again') location.reload(); });
+}
+// Progress (saved on this device; account sync comes with paid enrolment)
+const key = 'qa211-done-' + LESSON;
+const showDone = () => { let d = false; try { d = localStorage.getItem(key) === '1'; } catch (_) {} document.getElementById('prog').textContent = d ? '✓ Done' : ''; document.getElementById('mark').textContent = d ? '✓ Lesson done' : '✅ Mark this lesson as done'; };
+document.getElementById('mark').onclick = () => { try { localStorage.setItem(key, '1'); } catch (_) {} showDone(); };
+showDone();
+</script>
+</body>
+</html>

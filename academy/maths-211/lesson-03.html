@@ -1,0 +1,3148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Lesson 3: Algebraic Expressions and Polynomials · NIOS Maths 211 · QUAD Academy</title>
+<meta name="theme-color" content="#0f3b40">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;700;800;900&family=Gochi+Hand&display=swap" rel="stylesheet">
+<style>
+:root{--wall:#f7f2e7;--ink:#0f3b40;--ink2:#4d6466;--yellow:#ffd21f;--teal:#139fb3;--coral:#ff6b4f;--green:#2f9b5c;--board:#14231d;--line:#e3d9c4}
+*{box-sizing:border-box}
+body{margin:0;background:var(--wall);color:var(--ink);font:18px/1.6 Rubik,system-ui,sans-serif}
+.top{display:flex;align-items:center;gap:10px;padding:8px 14px;background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:6}
+.top img{height:36px;border-radius:8px}.top a{text-decoration:none;color:var(--ink);font-weight:700;font-size:16px}
+.top .sp{flex:1}.prog{font-size:14px;font-weight:700;color:var(--green)}
+.hero{background:radial-gradient(120% 90% at 85% 0%,#1f4a3c,var(--board) 65%);color:#f4efe2;padding:22px 16px 20px}
+.hero .k{font-family:"Gochi Hand",cursive;color:var(--yellow);font-size:21px}
+.hero h1{margin:2px 0 6px;font:900 clamp(26px,5.5vw,40px)/1.1 Rubik}
+.hero .m{font-size:16px;opacity:.85}
+.tabs{display:flex;gap:6px;overflow-x:auto;padding:10px 12px;background:#fff;border-bottom:1px solid var(--line);position:sticky;top:53px;z-index:5;scrollbar-width:none}
+.tab{flex:none;border:1.5px solid var(--line);background:#fff;border-radius:99px;padding:7px 14px;font:700 16px Rubik;color:var(--ink);cursor:pointer}
+.tab.on{background:var(--yellow);border-color:#e0b800}
+main{max-width:860px;margin:0 auto;padding:14px 14px 90px}
+.pane{display:none}.pane.on{display:block}
+h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;border-left:6px solid var(--teal);border-radius:8px}
+.pane p{margin:10px 0}
+.pane table{width:100%;border-collapse:collapse;margin:12px 0;background:#fff;border-radius:12px;overflow:hidden;display:block;overflow-x:auto;font-size:17px}
+.pane td,.pane th{border:1px solid var(--line);padding:8px 10px;vertical-align:top}
+.pane th,.pane thead td{background:#eaf6f8;font-weight:700}
+.pane table:has(td:only-child) td{background:#fffbe6;border-color:#f0d97a}
+.pane img{max-width:100%;height:auto}
+.pane strong{color:#0a2e33}
+.qcard{background:#fff;border:1px solid var(--line);border-radius:16px;padding:14px;margin:12px 0;box-shadow:0 4px 12px #0f3b400f}
+.qcard .qn{font-size:14px;font-weight:700;color:var(--teal)}
+.qcard .qt{font-size:19px;font-weight:600;margin:4px 0 10px}
+.opt{display:block;width:100%;text-align:left;border:1.5px solid var(--line);background:#fff;border-radius:12px;padding:10px 12px;margin:6px 0;font:500 18px Rubik;color:var(--ink);cursor:pointer}
+.opt b{display:inline-block;width:28px;color:var(--teal)}
+.opt.right{background:#e6f6ec;border-color:var(--green)}.opt.wrong{background:#ffecea;border-color:var(--coral)}
+.why{display:none;font-size:16px;background:#f3f8f6;border-radius:10px;padding:8px 12px;margin-top:8px}
+.score{position:sticky;bottom:10px;background:var(--ink);color:#fff;border-radius:14px;padding:10px 16px;font-weight:700;font-size:18px;display:flex;gap:10px;align-items:center;justify-content:space-between}
+.btn{border:0;border-radius:10px;padding:8px 14px;font:700 16px Rubik;cursor:pointer;background:var(--yellow);color:#2a1d05}
+.done{margin:26px 0;text-align:center}
+</style>
+</head>
+<body>
+<header class="top">
+  <img src="../../../quad_logo.jpg" alt="QUAD"><a href="./">← Maths 211</a>
+  <div class="sp"></div><span class="prog" id="prog"></span>
+</header>
+<section class="hero">
+  <div class="k">NIOS Maths 211 · Lesson 3</div>
+  <h1>Algebraic Expressions and Polynomials</h1>
+  <div class="m">Module 1 · Algebra</div>
+</section>
+<nav class="tabs"><button class="tab on" data-t="0">🌟 Start here</button><button class="tab" data-t="1">📘 Learn</button><button class="tab" data-t="2">✍️ Examples</button><button class="tab" data-t="3">📗 Textbook answers</button><button class="tab" data-t="4">🏋️ Practice</button><button class="tab" data-t="5">🎯 Quiz</button><button class="tab" data-t="6">⚡ Revise</button><button class="tab" data-t="7">📝 Tests</button></nav>
+<main>
+<section class="pane on" id="p0"><h2 class="sec">Before you begin</h2><p>NIOS Secondary Course</p>
+<p><strong>MATHEMATICS (211)</strong></p>
+<p><strong>Study Guide &amp; Practice Workbook</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>LESSON 3</strong></p>
+<p><strong>ALGEBRAIC EXPRESSIONS</strong></p>
+<p>Module I · Algebra</p>
+<p>★ TMA Lesson — Remainder Theorem &amp; Factor Theorem are exam favourites</p></td>
+</tr>
+</tbody>
+</table>
+<p><strong>OurSchoolHouse Study Guide | ourschoolhouse.online</strong></p>
+<p>Complete Lesson · All Intext Solutions · Terminal Exercise Solutions · Practice Papers · Unit Tests</p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>🌟 BEFORE YOU BEGIN — A Gentle Guide for Homeschool Learners</strong></p>
+<p>Lesson 3: Algebraic Expressions | Read this page FIRST, before anything else!</p>
+<p>Every equation you will ever solve in algebra involves algebraic expressions. This lesson teaches you to read, write, add, subtract, multiply, and divide them — and gives you two powerful theorems (Remainder and Factor) that let you break complicated polynomials apart. Think of this as learning the grammar of the language of mathematics.</p></td>
+</tr>
+</tbody>
+</table>
+<p><strong>PART A · What Every Symbol and Notation in This Lesson Means</strong></p>
+<p>Mathematics has its own language of symbols. Once you know what they mean, the subject stops looking foreign. Every symbol used in this lesson is explained below in plain language:</p>
+<table>
+<colgroup>
+<col style="width: 19%" />
+<col style="width: 44%" />
+<col style="width: 35%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th><strong>Symbol / Notation</strong></th>
+<th><strong>What It Means — In Plain English</strong></th>
+<th><strong>How to Say It Aloud (Example)</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Variable</strong></td>
+<td>A letter that can take different values</td>
+<td>x, y, a, b, t — e.g., x=3 or x=−7 or x=1/2</td>
+</tr>
+<tr class="even">
+<td><strong>Constant</strong></td>
+<td>A fixed number whose value never changes</td>
+<td>5, −3, 0, 2/7, π are all constants</td>
+</tr>
+<tr class="odd">
+<td><strong>Algebraic expression</strong></td>
+<td>A combination of variables and constants using +, −, ×, ÷</td>
+<td>3x² + 5x − 7 | 4a − b + 2c</td>
+</tr>
+<tr class="even">
+<td><strong>Term</strong></td>
+<td>Each separate part of an expression (separated by + or −)</td>
+<td>In 3x²+5x−7: the THREE terms are 3x²</td>
+</tr>
+<tr class="odd">
+<td><strong>Coefficient</strong></td>
+<td>The number multiplying a variable in a term</td>
+<td>In 5x: coefficient is 5 | In −3y²: coefficient is −3</td>
+</tr>
+<tr class="even">
+<td><strong>Like terms</strong></td>
+<td>Terms with IDENTICAL variable parts (same letter, same power)</td>
+<td>3x² and 7x² are like | 3x² and 3x are NOT like</td>
+</tr>
+<tr class="odd">
+<td><strong>Polynomial</strong></td>
+<td>An algebraic expression where all variable powers are non-negative whole numbers</td>
+<td>x²+3x−5 is a polynomial | x−¹+2 is NOT (negative power)</td>
+</tr>
+<tr class="even">
+<td><strong>Degree</strong></td>
+<td>Highest power of the variable in a polynomial</td>
+<td>3x⁴+x−2 has degree 4 | 5 has degree 0</td>
+</tr>
+<tr class="odd">
+<td><strong>p(x)</strong></td>
+<td>Standard notation for a polynomial in x</td>
+<td>p(x)=x²−5x+6 means a poly called p, in variable x</td>
+</tr>
+<tr class="even">
+<td><strong>p(a)</strong></td>
+<td>Value of polynomial p when x is replaced by a</td>
+<td>If p(x)=x²−3, then p(2)=4−3=1</td>
+</tr>
+<tr class="odd">
+<td><strong>Remainder</strong></td>
+<td>What is left over after dividing one polynomial by another</td>
+<td>Just like 17÷5=3 remainder 2, polynomials can have remainders</td>
+</tr>
+<tr class="even">
+<td><strong>Factor</strong></td>
+<td>A polynomial that divides another exactly (remainder=0)</td>
+<td>(x−2) is a factor of x²−4 because x²−4=(x−2)(x+2)</td>
+</tr>
+</tbody>
+</table>
+<p><strong>PART B · What You Should Already Know — Checklist</strong></p>
+<p>Tick what you are comfortable with. Unticked boxes are just your learning plan — not a reason to stop!</p>
+<p>☐ I can add, subtract and multiply numbers including negative numbers</p>
+<p>☐ I understand what a variable is (e.g., x means an unknown number)</p>
+<p>☐ I know that 3x means 3 times x</p>
+<p>☐ I can substitute a value: if x=2, then 3x+1 = 3(2)+1 = 7</p>
+<p>☐ I know basic powers: x²=x×x, x³=x×x×x</p>
+<p>☐ I completed Lessons 1 and 2 (Number Systems and Exponents)</p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>If Several Boxes are Unticked...</strong></td>
+</tr>
+<tr class="even">
+<td>That is completely fine! Go back and read the relevant earlier lesson when you feel stuck. You do NOT need to master everything before beginning this lesson. Every expert started exactly where you are now.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>PART C · How to Read These Mathematical Expressions Aloud</strong></p>
+<p>Read every expression OUT LOUD as you study. Your brain understands spoken language faster than symbols. Here is how to say each key expression in this lesson:</p>
+<table>
+<colgroup>
+<col style="width: 34%" />
+<col style="width: 65%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>3x² + 5x − 7</strong></td>
+<td>Say: Three x squared, plus five x, minus seven</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 34%" />
+<col style="width: 65%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>p(x)</strong></td>
+<td>Say: p of x — a polynomial function in the variable x</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 34%" />
+<col style="width: 65%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>p(2)</strong></td>
+<td>Say: p of two — substitute x=2 into the polynomial</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 34%" />
+<col style="width: 65%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>p(a)=0</strong></td>
+<td>Say: p of a equals zero — 'a' is a ROOT of the polynomial</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 34%" />
+<col style="width: 65%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>(x−a) | p(x)</strong></td>
+<td>Say: (x minus a) divides p(x) — meaning (x−a) is a FACTOR</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 34%" />
+<col style="width: 65%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>deg p(x)=n</strong></td>
+<td>Say: The degree of polynomial p(x) is n — highest power is n</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 34%" />
+<col style="width: 65%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Dividend = Divisor×Quotient + Remainder</strong></td>
+<td>Say: Dividend equals divisor times quotient plus remainder</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>PART D · How to Use This OurSchoolHouse Study Guide</strong></td>
+</tr>
+<tr class="even">
+<td><p>Step ① Read this 'Before You Begin' page completely first, every single lesson.</p>
+<p>Step ② Read Section 1 (Overview) — understand the big picture before diving into details.</p>
+<p>Step ③ Study Section 2 (Key Concepts) — say every formula aloud. Write it out by hand.</p>
+<p>Step ④ Work through Section 3 (Concept Explanation) with pen and paper beside you.</p>
+<p>Step ⑤ Do Section 4 (Worked Examples): cover the solution, try yourself, then check.</p>
+<p>Step ⑥ Complete Section 7 Practice Exercises — Part A only at first, then B, then C.</p>
+<p>Step ⑦ Attempt Section 13 (Unit Test) under timed conditions after finishing everything else.</p>
+<p>GOLDEN RULE: Never just read. Always write. Your hand is how your brain truly learns.</p></td>
+</tr>
+</tbody>
+</table>
+</section><section class="pane" id="p1"><h2 class="sec">Lesson Overview</h2>
+<p><strong>1.1 Introduction</strong></p>
+<p>An algebraic expression is a mathematical phrase that contains variables, constants, and operations. Polynomials are special algebraic expressions where variable exponents are non-negative integers. This lesson builds the foundations for all of higher algebra.</p>
+<p>The two theorems in this lesson — Remainder Theorem and Factor Theorem — are shortcuts that turn complicated division problems into simple substitutions. They are exam favourites because they are powerful yet easy to use once understood.</p>
+<p><strong>1.2 Real-Life Applications</strong></p>
+<ul>
+<li><p>Physics formulas: s=ut+½at² is a polynomial in t (projectile motion)</p></li>
+<li><p>Economics: Revenue = Price×Quantity = algebraic expression in quantity</p></li>
+<li><p>Engineering: Stress calculations involve polynomial expressions in distance</p></li>
+<li><p>Computer graphics: Bezier curves use cubic polynomial expressions</p></li>
+<li><p>Population models: P(t) = polynomial expressions in time t</p></li>
+</ul>
+<p><strong>1.3 Learning Objectives</strong></p>
+<ol type="1">
+<li><p>Identify types of polynomials: monomial, binomial, trinomial, and by degree</p></li>
+<li><p>Add and subtract polynomials by collecting like terms</p></li>
+<li><p>Multiply polynomials using horizontal and column methods</p></li>
+<li><p>Divide a polynomial by a linear expression using long division</p></li>
+<li><p>Apply the Remainder Theorem to find remainders without full division</p></li>
+<li><p>Apply the Factor Theorem to test whether an expression is a factor</p></li>
+<li><p>Factorise polynomials using the Factor Theorem</p></li>
+<li><p>Find the value of a polynomial for any given value of the variable</p></li>
+</ol>
+<h2 class="sec">Key Concepts Summary</h2>
+<p><strong>2.1 Types of Polynomials</strong></p>
+<table>
+<colgroup>
+<col style="width: 23%" />
+<col style="width: 37%" />
+<col style="width: 23%" />
+<col style="width: 15%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th><strong>Type</strong></th>
+<th><strong>Definition</strong></th>
+<th><strong>Example</strong></th>
+<th><strong>Degree</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Monomial</td>
+<td>1 term</td>
+<td>3x², 5, −7ab</td>
+<td>2, 0, 2</td>
+</tr>
+<tr class="even">
+<td>Binomial</td>
+<td>2 terms</td>
+<td>x+5, 3a−2b</td>
+<td>1, 1</td>
+</tr>
+<tr class="odd">
+<td>Trinomial</td>
+<td>3 terms</td>
+<td>x²+3x−7</td>
+<td>2</td>
+</tr>
+<tr class="even">
+<td>Polynomial</td>
+<td>1 or more terms</td>
+<td>Any of the above</td>
+<td>any</td>
+</tr>
+<tr class="odd">
+<td>Zero polynomial</td>
+<td>All coefficients = 0</td>
+<td>0</td>
+<td>undefined</td>
+</tr>
+<tr class="even">
+<td>Constant polynomial</td>
+<td>Degree 0</td>
+<td>5, −3, 0</td>
+<td>0</td>
+</tr>
+<tr class="odd">
+<td>Linear polynomial</td>
+<td>Degree 1</td>
+<td>2x+3, a−5</td>
+<td>1</td>
+</tr>
+<tr class="even">
+<td>Quadratic polynomial</td>
+<td>Degree 2</td>
+<td>x²+3x+2</td>
+<td>2</td>
+</tr>
+<tr class="odd">
+<td>Cubic polynomial</td>
+<td>Degree 3</td>
+<td>x³−2x²+x−1</td>
+<td>3</td>
+</tr>
+</tbody>
+</table>
+<p><strong>2.2 Operations on Polynomials</strong></p>
+<table>
+<colgroup>
+<col style="width: 23%" />
+<col style="width: 37%" />
+<col style="width: 39%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th><strong>Operation</strong></th>
+<th><strong>Rule</strong></th>
+<th><strong>Example</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Addition</td>
+<td>Collect like terms (add coefficients, keep variable part)</td>
+<td>(3x²+2x)+(x²−5x)=4x²−3x</td>
+</tr>
+<tr class="even">
+<td>Subtraction</td>
+<td>Change sign of each term in bracket, then add</td>
+<td>(3x²+2x)−(x²−5x)=2x²+7x</td>
+</tr>
+<tr class="odd">
+<td>Multiplication</td>
+<td>Multiply each term of one by each term of the other</td>
+<td>(x+2)(x+3)=x²+5x+6</td>
+</tr>
+<tr class="even">
+<td>Division</td>
+<td>Long division (like number division but with polynomials)</td>
+<td>(x²−5x+6)÷(x−2)=x−3</td>
+</tr>
+<tr class="odd">
+<td>Substitution</td>
+<td>Replace variable with a number</td>
+<td>p(x)=x²−3; p(2)=4−3=1</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>📐 FORMULA BOX</strong></td>
+</tr>
+<tr class="even">
+<td><p>KEY FORMULAS — LESSON 3:</p>
+<p>DEGREE: Highest power of variable in the polynomial</p>
+<p>e.g., p(x)=5x⁴−3x²+7x−1 ⇒ deg = 4</p>
+<p>DIVISION ALGORITHM (for polynomials):</p>
+<p>Dividend = Divisor × Quotient + Remainder</p>
+<p>p(x) = g(x) × q(x) + r(x)</p>
+<p>where degree(r) &lt; degree(g) OR r(x)=0</p>
+<p>REMAINDER THEOREM:</p>
+<p>When p(x) is divided by (x−a), the remainder = p(a)</p>
+<p>[Just substitute x=a into p(x) to get the remainder]</p>
+<p>FACTOR THEOREM (a consequence of the Remainder Theorem):</p>
+<p>(x−a) is a factor of p(x) ⇔ p(a) = 0</p>
+<p>[If substituting x=a gives zero, then (x−a) divides exactly]</p>
+<p>GENERALISED FACTOR THEOREM:</p>
+<p>(ax−b) is a factor of p(x) ⇔ p(b/a) = 0</p>
+<p>SUM/DIFFERENCE OF POLYNOMIALS:</p>
+<p>Add/subtract coefficients of LIKE TERMS only</p>
+<p>Like terms: same variable AND same power</p></td>
+</tr>
+</tbody>
+</table>
+<h2 class="sec">Concept Explanation (Step-By-Step)</h2>
+<p><strong>3.1 Identifying and Classifying Polynomials</strong></p>
+<p>A polynomial in x has the form: aₙxⁿ + aₙ−₁xⁿ−¹ + … + a₁x + a₀</p>
+<p>where n is a non-negative integer and aₙ, aₙ−₁, …, a₀ are real number coefficients.</p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>📝 NOTE</strong></td>
+</tr>
+<tr class="even">
+<td><p>WHAT IS NOT A POLYNOMIAL?</p>
+<p>x−¹+2 → negative power (NOT a polynomial)</p>
+<p>√x + 3 = x¹/²+3 → fractional power (NOT a polynomial)</p>
+<p>3/x + 1 = 3x−¹+1 → variable in denominator (NOT a polynomial)</p>
+<p>All exponents must be NON-NEGATIVE INTEGERS for a polynomial</p></td>
+</tr>
+</tbody>
+</table>
+<p><strong>3.2 Adding and Subtracting Polynomials</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>STEP-BY-STEP: Add (3x² + 5x − 2) + (x² − 3x + 7)</strong></td>
+</tr>
+<tr class="even">
+<td><p>Step 1: Remove brackets (no sign change needed for addition).</p>
+<p>= 3x² + 5x − 2 + x² − 3x + 7</p>
+<p>Step 2: Identify LIKE TERMS (same variable, same power):</p>
+<p>x² terms: 3x² and x²; x terms: 5x and −3x; constants: −2 and 7</p>
+<p>Step 3: Collect like terms (add their coefficients):</p>
+<p>x² group: (3+1)x² = 4x²</p>
+<p>x group: (5−3)x = 2x</p>
+<p>constant: −2+7 = 5</p>
+<p>Step 4: Write the result: 4x² + 2x + 5</p></td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>STEP-BY-STEP: Subtract (2x² − 4x + 1) − (x² + 3x − 5)</strong></td>
+</tr>
+<tr class="even">
+<td><p>Step 1: Change the sign of EVERY term in the second bracket.</p>
+<p>= 2x² − 4x + 1 − x² − 3x + 5</p>
+<p>[NOT just −x²+3x−5 — ALL signs change!]</p>
+<p>Step 2: Collect like terms:</p>
+<p>x²: (2−1)x²=x²; x: (−4−3)x=−7x; constant: 1+5=6</p>
+<p>Step 3: Result: x² − 7x + 6</p></td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>⚠️ IMPORTANT</strong></td>
+</tr>
+<tr class="even">
+<td><p>When SUBTRACTING, change sign of EVERY term in the bracket.</p>
+<p>(a+b) − (c−d) = a+b−c+d [d becomes +d because sign flipped]</p>
+<p>Most errors happen when students only change the first sign.</p></td>
+</tr>
+</tbody>
+</table>
+<p><strong>3.3 Multiplying Polynomials</strong></p>
+<p><strong>Method 1: Horizontal (Distributive)</strong></p>
+<p>Multiply every term of the first polynomial by every term of the second.</p>
+<p>Example: (2x+3)(x²−4x+1)</p>
+<blockquote>
+<p>= 2x×x² + 2x×(−4x) + 2x×1 + 3×x² + 3×(−4x) + 3×1</p>
+<p>= 2x³ − 8x² + 2x + 3x² − 12x + 3</p>
+<p>= 2x³ + (−8+3)x² + (2−12)x + 3</p>
+<p>= 2x³ − 5x² − 10x + 3</p>
+</blockquote>
+<p><strong>Method 2: Column (Long Multiplication)</strong></p>
+<p>Arrange like a number multiplication sum, keeping like terms in the same column.</p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Column Method for (2x+3)(x²−4x+1):</strong></td>
+</tr>
+<tr class="even">
+<td><p>x² − 4x + 1</p>
+<p>× 2x + 3</p>
+<p>──────────────</p>
+<p>3x² − 12x + 3 ← (multiply by 3)</p>
+<p>2x³ − 8x² + 2x ← (multiply by 2x, shift left)</p>
+<p>────────────────</p>
+<p>2x³ − 5x² − 10x + 3 ← (add columns)</p></td>
+</tr>
+</tbody>
+</table>
+<p><strong>3.4 Dividing Polynomials (Long Division)</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>LONG DIVISION STEPS — p(x) ÷ g(x):</strong></td>
+</tr>
+<tr class="even">
+<td><p>Step 1: Arrange both dividend p(x) and divisor g(x) in DESCENDING order of powers.</p>
+<p>Write 0 as placeholder coefficient for any missing power.</p>
+<p>Step 2: Divide the FIRST term of the dividend by the FIRST term of the divisor.</p>
+<p>This gives the FIRST term of the quotient.</p>
+<p>Step 3: Multiply the WHOLE divisor by this quotient term.</p>
+<p>Step 4: Subtract the result from the current dividend.</p>
+<p>Step 5: Bring down the next term.</p>
+<p>Step 6: Repeat from Step 2 until the degree of the remainder &lt; degree of divisor.</p></td>
+</tr>
+</tbody>
+</table>
+<p>Example: Divide p(x) = x³ − 7x + 6 by g(x) = x − 2</p>
+<p>Note: p(x) = x³ + 0·x² − 7x + 6 (write 0x² as placeholder)</p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Full Long Division:</strong></td>
+</tr>
+<tr class="even">
+<td><p>x² + 2x − 3</p>
+<p>┌─────────────────────</p>
+<p>(x−2) | x³ + 0x² − 7x + 6</p>
+<p>−(x³ − 2x²)</p>
+<p>───────────────</p>
+<p>2x² − 7x</p>
+<p>−(2x² − 4x)</p>
+<p>──────────</p>
+<p>− 3x + 6</p>
+<p>−(− 3x + 6)</p>
+<p>────────</p>
+<p>0 ← Remainder = 0</p>
+<p>Quotient = x² + 2x − 3, Remainder = 0</p>
+<p>Check: (x−2)(x²+2x−3) = x³+2x²−3x−2x²−4x+6 = x³−7x+6 ✔</p></td>
+</tr>
+</tbody>
+</table>
+<p><strong>3.5 Remainder Theorem</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>REMAINDER THEOREM — Statement and Proof</strong></td>
+</tr>
+<tr class="even">
+<td><p>Statement: If a polynomial p(x) is divided by (x−a), then the remainder = p(a).</p>
+<p>Proof: By the Division Algorithm:</p>
+<p>p(x) = (x−a) × q(x) + r</p>
+<p>where r is a constant (since degree of (x−a) is 1, remainder must have degree &lt; 1).</p>
+<p>Substitute x = a:</p>
+<p>p(a) = (a−a) × q(a) + r = 0 × q(a) + r = r</p>
+<p>Therefore, remainder r = p(a). ✔</p>
+<p>POWER OF THIS THEOREM: Find remainder WITHOUT doing long division!</p>
+<p>Example: Remainder when x³−2x+5 is divided by (x−3):</p>
+<p>p(3) = 27 − 6 + 5 = 26 ← That's the remainder. Done!</p></td>
+</tr>
+</tbody>
+</table>
+<p><strong>3.6 Factor Theorem</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>FACTOR THEOREM — Statement and Application</strong></td>
+</tr>
+<tr class="even">
+<td><p>Statement: (x−a) is a factor of p(x) if and only if p(a) = 0.</p>
+<p>This follows directly from the Remainder Theorem:</p>
+<p>If p(a) = 0, then remainder = 0, meaning (x−a) divides p(x) exactly.</p>
+<p>Conversely, if (x−a) divides exactly, remainder = 0, so p(a) = 0.</p>
+<p>GENERALISED FORM: (ax−b) is a factor of p(x) ⇔ p(b/a) = 0</p>
+<p>HOW TO FACTORISE USING FACTOR THEOREM:</p>
+<p>Step 1: Find a value 'a' such that p(a) = 0 (try factors of the constant term).</p>
+<p>Step 2: Write (x−a) as one factor.</p>
+<p>Step 3: Divide p(x) by (x−a) to find the other factor.</p>
+<p>Step 4: Factorise the quotient further if possible.</p></td>
+</tr>
+</tbody>
+</table>
+</section><section class="pane" id="p2"><h2 class="sec">Worked Examples (12 Fully Solved)</h2>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Study Strategy</strong></td>
+</tr>
+<tr class="even">
+<td><p>Attempt every example yourself FIRST. Then check step by step.</p>
+<p>In NIOS exams, every step earns marks. Never skip steps.</p></td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Basic 1</strong></td>
+</tr>
+<tr class="even">
+<td><p><strong>Problem: Add: (3x³ − 2x² + x − 5) + (x³ + 5x² − 3x + 2)</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>Step 1: Remove brackets.</p>
+<p>= 3x³ − 2x² + x − 5 + x³ + 5x² − 3x + 2</p>
+<p>Step 2: Group like terms:</p>
+<p>x³ terms: 3x³ + x³ = 4x³</p>
+<p>x² terms: −2x² + 5x² = 3x²</p>
+<p>x terms: x − 3x = −2x</p>
+<p>constants: −5 + 2 = −3</p>
+<p>Step 3: Write result: 4x³ + 3x² − 2x − 3</p>
+<p>✔ Answer: 4x³ + 3x² − 2x − 3</p>
+</blockquote></td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Basic 2</strong></td>
+</tr>
+<tr class="even">
+<td><p><strong>Problem: Subtract: (5x² − 3x + 7) − (2x² + 4x − 3)</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>Step 1: Change sign of EVERY term in the second bracket.</p>
+<p>= 5x² − 3x + 7 − 2x² − 4x + 3</p>
+<p>Step 2: Collect like terms:</p>
+<p>x²: 5−2 = 3 ⇒ 3x²</p>
+<p>x: −3−4 = −7 ⇒ −7x</p>
+<p>constant: 7+3 = 10</p>
+<p>Step 3: Result: 3x² − 7x + 10</p>
+<p>✔ Verify: (3x²−7x+10)+(2x²+4x−3) = 5x²−3x+7 ✔</p>
+</blockquote></td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Basic 3</strong></td>
+</tr>
+<tr class="even">
+<td><p><strong>Problem: Multiply: (x + 3)(x² − 2x + 5)</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>Step 1: Distribute x across (x²−2x+5):</p>
+<p>x×x² = x³</p>
+<p>x×(−2x) = −2x²</p>
+<p>x×5 = 5x</p>
+<p>Step 2: Distribute 3 across (x²−2x+5):</p>
+<p>3×x² = 3x²</p>
+<p>3×(−2x) = −6x</p>
+<p>3×5 = 15</p>
+<p>Step 3: Add all terms: x³ − 2x² + 5x + 3x² − 6x + 15</p>
+<p>Step 4: Collect like terms: x³ + (−2+3)x² + (5−6)x + 15</p>
+<p>Result: x³ + x² − x + 15</p>
+</blockquote></td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Standard 4</strong></td>
+</tr>
+<tr class="even">
+<td><p><strong>Problem: Divide: (2x³ + 3x² − 11x − 6) by (x + 3)</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>Set up long division. Divisor = (x+3), so we divide by first term x.</p>
+<p>Step 1: 2x³ ÷ x = 2x² ← first quotient term</p>
+<p>2x² × (x+3) = 2x³ + 6x²</p>
+<p>Subtract: (2x³+3x²) − (2x³+6x²) = −3x²</p>
+<p>Step 2: Bring down −11x: −3x² − 11x</p>
+<p>−3x² ÷ x = −3x ← second quotient term</p>
+<p>−3x × (x+3) = −3x² − 9x</p>
+<p>Subtract: (−3x²−11x) − (−3x²−9x) = −2x</p>
+<p>Step 3: Bring down −6: −2x − 6</p>
+<p>−2x ÷ x = −2 ← third quotient term</p>
+<p>−2 × (x+3) = −2x − 6</p>
+<p>Subtract: (−2x−6) − (−2x−6) = 0 ← Remainder = 0</p>
+<p>Quotient = 2x² − 3x − 2, Remainder = 0</p>
+<p>✔ Check: (x+3)(2x²−3x−2) = 2x³+3x²−11x−6 ✔</p>
+</blockquote></td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Standard 5</strong></td>
+</tr>
+<tr class="even">
+<td><p><strong>Problem: Find the remainder when p(x) = x³ − 4x² + 3x − 2 is divided by (x − 3). Use the Remainder Theorem.</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>Remainder Theorem: Remainder = p(a) when dividing by (x−a).</p>
+<p>Here divisor = (x−3), so a = 3.</p>
+<p>p(3) = (3)³ − 4(3)² + 3(3) − 2</p>
+<p>= 27 − 4×9 + 9 − 2</p>
+<p>= 27 − 36 + 9 − 2</p>
+<p>= −2</p>
+<p>✔ Remainder = −2</p>
+<p>Verification by long division gives the same remainder −2.</p>
+</blockquote></td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Standard 6</strong></td>
+</tr>
+<tr class="even">
+<td><p><strong>Problem: Check whether (x − 2) is a factor of p(x) = x³ − 3x² − 4x + 12.</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>Factor Theorem: (x−a) is a factor ⇔ p(a) = 0.</p>
+<p>Test a = 2:</p>
+<p>p(2) = (2)³ − 3(2)² − 4(2) + 12</p>
+<p>= 8 − 12 − 8 + 12</p>
+<p>= 0</p>
+<p>Since p(2) = 0, by the Factor Theorem, (x−2) IS a factor of p(x). ✔</p>
+<p>Bonus: Find the other factors by dividing:</p>
+<p>x³−3x²−4x+12 ÷ (x−2) = x²−x−6</p>
+<p>x²−x−6 = (x−3)(x+2)</p>
+<p>Full factorisation: p(x) = (x−2)(x−3)(x+2)</p>
+</blockquote></td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Standard 7</strong></td>
+</tr>
+<tr class="even">
+<td><p><strong>Problem: Factorise completely: p(x) = x³ − 6x² + 11x − 6</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>Step 1: Try factors of the constant term (−6): ±1, ±2, ±3, ±6</p>
+<p>Test x=1: p(1) = 1−6+11−6 = 0 ✔ So (x−1) is a factor!</p>
+<p>Step 2: Divide p(x) by (x−1):</p>
+<p>x³−6x²+11x−6 ÷ (x−1)</p>
+<p>= x² − 5x + 6 [by long division or inspection]</p>
+<p>Step 3: Factorise the quotient x²−5x+6:</p>
+<p>Find two numbers with product=6 and sum=−5: they are −2 and −3</p>
+<p>x²−5x+6 = (x−2)(x−3)</p>
+<p>Step 4: Write complete factorisation:</p>
+<p>p(x) = (x−1)(x−2)(x−3)</p>
+<p>✔ Verify: p(1)=p(2)=p(3)=0. Expand: (x−1)(x−2)(x−3)=x³−6x²+11x−6 ✔</p>
+</blockquote></td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Exam-Level 8</strong></td>
+</tr>
+<tr class="even">
+<td><p><strong>Problem: If p(x) = 2x³ + ax² + bx − 6 has (x+1) and (x−2) as factors, find a and b.</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>Factor Theorem: p(−1)=0 and p(2)=0</p>
+<p>Condition 1: p(−1) = 0</p>
+<p>2(−1)³ + a(−1)² + b(−1) − 6 = 0</p>
+<p>−2 + a − b − 6 = 0</p>
+<p>a − b = 8 ...(i)</p>
+<p>Condition 2: p(2) = 0</p>
+<p>2(8) + a(4) + b(2) − 6 = 0</p>
+<p>16 + 4a + 2b − 6 = 0</p>
+<p>4a + 2b = −10</p>
+<p>2a + b = −5 ...(ii)</p>
+<p>Solve (i) and (ii): Add: 3a = 3 ⇒ a = 1</p>
+<p>From (i): 1 − b = 8 ⇒ b = −7</p>
+<p>✔ a = 1, b = −7</p>
+<p>Verify: p(x) = 2x³+x²−7x−6</p>
+<p>p(−1)=−2+1+7−6=0 ✔; p(2)=16+4−14−6=0 ✔</p>
+</blockquote></td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Exam-Level 9</strong></td>
+</tr>
+<tr class="even">
+<td><p><strong>Problem: Find the remainder when f(x) = x⁴ − 3x² + 5x − 2 is divided by (2x − 1).</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>Divisor is (2x−1), not (x−1). Use generalised form.</p>
+<p>2x−1 = 0 ⇒ x = 1/2</p>
+<p>By Remainder Theorem: remainder = f(1/2)</p>
+<p>f(1/2) = (1/2)⁴ − 3(1/2)² + 5(1/2) − 2</p>
+<p>= 1/16 − 3/4 + 5/2 − 2</p>
+<p>= 1/16 − 12/16 + 40/16 − 32/16</p>
+<p>= (1 − 12 + 40 − 32)/16</p>
+<p>= −3/16</p>
+<p>✔ Remainder = −3/16</p>
+</blockquote></td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Exam-Level 10</strong></td>
+</tr>
+<tr class="even">
+<td><p><strong>Problem: If (x−1) is a factor of p(x) = xⁿ − 1, prove that n can be any positive integer.</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>Factor Theorem: (x−1) is a factor ⇔ p(1) = 0.</p>
+<p>p(1) = 1ⁿ − 1 = 1 − 1 = 0 for ANY positive integer n.</p>
+<p>Since p(1) = 0 for all positive integers n, by the Factor Theorem,</p>
+<p>(x−1) is a factor of (xⁿ−1) for all positive integers n. ✔</p>
+<p>Examples:</p>
+<p>(x−1) | (x²−1): (x²−1) = (x−1)(x+1) ✔</p>
+<p>(x−1) | (x³−1): (x³−1) = (x−1)(x²+x+1) ✔</p>
+<p>(x−1) | (x⁴−1): (x⁴−1) = (x−1)(x+1)(x²+1) ✔</p>
+</blockquote></td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Exam-Level 11</strong></td>
+</tr>
+<tr class="even">
+<td><p><strong>Problem: If the polynomial p(x) = x⁴ − 2x³ + 3x² − ax + b leaves remainder 5 when divided by (x−1) and remainder 19 when divided by (x+1), find a and b.</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>By Remainder Theorem:</p>
+<p>p(1) = 5 and p(−1) = 19</p>
+<p>Condition 1: p(1) = 5</p>
+<p>1 − 2 + 3 − a + b = 5</p>
+<p>2 − a + b = 5</p>
+<p>−a + b = 3 ...(i)</p>
+<p>Condition 2: p(−1) = 19</p>
+<p>1 + 2 + 3 + a + b = 19</p>
+<p>6 + a + b = 19</p>
+<p>a + b = 13 ...(ii)</p>
+<p>Add (i) and (ii): 2b = 16 ⇒ b = 8</p>
+<p>From (ii): a = 13 − 8 = 5</p>
+<p>✔ a = 5, b = 8</p>
+<p>Verify: p(1)=1−2+3−5+8=5 ✔; p(−1)=1+2+3+5+8=19 ✔</p>
+</blockquote></td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Exam-Level 12</strong></td>
+</tr>
+<tr class="even">
+<td><p><strong>Problem: Factorise: 2x³ − 5x² − 4x + 3</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>Step 1: Try factors of constant term (3): ±1, ±3, ±1/2, ±3/2</p>
+<p>Test x=3: 2(27)−5(9)−4(3)+3 = 54−45−12+3 = 0 ✔</p>
+<p>So (x−3) is a factor.</p>
+<p>Step 2: Divide 2x³−5x²−4x+3 by (x−3):</p>
+<p>First term: 2x³ ÷ x = 2x²</p>
+<p>2x²(x−3) = 2x³−6x²</p>
+<p>Remainder: (−5+6)x² = x²</p>
+<p>x² ÷ x = x</p>
+<p>x(x−3) = x²−3x</p>
+<p>Remainder: (−4+3)x = −x</p>
+<p>−x ÷ x = −1</p>
+<p>−1(x−3) = −x+3; Remainder: 3−3 = 0</p>
+<p>Quotient = 2x²+x−1</p>
+<p>Step 3: Factorise 2x²+x−1:</p>
+<p>Product = −2, Sum = 1 ⇒ 2 and −1</p>
+<p>= 2x²+2x−x−1 = 2x(x+1)−1(x+1) = (x+1)(2x−1)</p>
+<p>✔ p(x) = (x−3)(x+1)(2x−1)</p>
+<p>Verify: p(3)=p(−1)=p(1/2)=0 ✔</p>
+</blockquote></td>
+</tr>
+</tbody>
+</table>
+</section><section class="pane" id="p3"><h2 class="sec">Intext Exercises — Nios Textbook Solutions</h2>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>How to Use This Section</strong></td>
+</tr>
+<tr class="even">
+<td><p>Try EVERY question yourself first, then check the full solution.</p>
+<p>The goal is to understand your errors, not just copy correct answers.</p></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Check Your Progress 3.1 — Identifying Polynomials</strong></p>
+<p><strong>Q1. State the degree and type of each:</strong></p>
+<p>(a) 3x²−5x+2 (b) 7 (c) x³−1 (d) 4x−7 (e) x⁴+x³−x+5</p>
+<p><strong>Solutions:</strong></p>
+<table>
+<colgroup>
+<col style="width: 29%" />
+<col style="width: 12%" />
+<col style="width: 57%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th><strong>Expression</strong></th>
+<th><strong>Degree</strong></th>
+<th><strong>Type</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>3x²−5x+2</td>
+<td>2</td>
+<td>Quadratic polynomial (trinomial)</td>
+</tr>
+<tr class="even">
+<td>7</td>
+<td>0</td>
+<td>Constant polynomial (monomial)</td>
+</tr>
+<tr class="odd">
+<td>x³−1</td>
+<td>3</td>
+<td>Cubic polynomial (binomial)</td>
+</tr>
+<tr class="even">
+<td>4x−7</td>
+<td>1</td>
+<td>Linear polynomial (binomial)</td>
+</tr>
+<tr class="odd">
+<td>x⁴+x³−x+5</td>
+<td>4</td>
+<td>Degree-4 polynomial</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Q2. Which of these are polynomials? Give reasons for rejections.</strong></p>
+<p>(a) x²+3x+1 (b) x−¹+5 (c) 3√x+1 (d) 5x³−2x+7 (e) 2</p>
+<p><strong>Solutions:</strong></p>
+<blockquote>
+<p>(a) POLYNOMIAL ✔ (all powers non-negative integers)</p>
+<p>(b) NOT a polynomial ✘ (x−¹ has negative power)</p>
+<p>(c) NOT a polynomial ✘ (√x = x¹/² has fractional power)</p>
+<p>(d) POLYNOMIAL ✔ (all powers 3, 1, 0 are non-negative integers)</p>
+<p>(e) POLYNOMIAL ✔ (constant = degree 0 polynomial)</p>
+</blockquote>
+<p><strong>Check Your Progress 3.2 — Operations</strong></p>
+<p><strong>Q1. Add: p(x)=3x³−2x+5 and q(x)=x³+4x²−3x−1</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>= (3x³+x³)+4x²+(−2x−3x)+(5−1)</p>
+<p>= 4x³+4x²−5x+4</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓ Answer: 4x³ + 4x² − 5x + 4</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Q2. Subtract: p(x)=5x²+3x−7 from q(x)=2x²−4x+1</strong></p>
+<p><strong>Solution: q(x) − p(x)</strong></p>
+<blockquote>
+<p>= (2x²−4x+1) − (5x²+3x−7)</p>
+<p>= 2x²−4x+1 − 5x²−3x+7</p>
+<p>= (2−5)x²+(−4−3)x+(1+7)</p>
+<p>= −3x² − 7x + 8</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓ Answer: −3x² − 7x + 8</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Q3. Multiply: (x+2)(x²−3x+1)</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>= x(x²−3x+1)+2(x²−3x+1)</p>
+<p>= x³−3x²+x+2x²−6x+2</p>
+<p>= x³+(−3+2)x²+(1−6)x+2</p>
+<p>= x³ − x² − 5x + 2</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓ Answer: x³ − x² − 5x + 2</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Check Your Progress 3.3 — Remainder &amp; Factor Theorems</strong></p>
+<p><strong>Q1. Find remainder: p(x)=x³+x²−2x+1 divided by (x−1)</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>By Remainder Theorem: substitute x=1</p>
+<p>p(1) = 1+1−2+1 = 1</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓ Answer: Remainder = 1</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Q2. Is (x+2) a factor of p(x)=x³+6x²+11x+6?</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>(x+2) ⇔ (x−(−2)). Test p(−2):</p>
+<p>p(−2) = (−2)³+6(−2)²+11(−2)+6</p>
+<p>= −8+24−22+6 = 0 ✔</p>
+<p>Since p(−2)=0, YES, (x+2) is a factor.</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓ Answer: Yes, (x+2) is a factor</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Q3. Factorise: x³−3x−2</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>Try x=−1: (−1)³−3(−1)−2 = −1+3−2 = 0 ✔</p>
+<p>So (x+1) is a factor.</p>
+<p>Divide x³−3x−2 by (x+1): quotient = x²−x−2</p>
+<p>Factorise x²−x−2 = (x−2)(x+1)</p>
+<p>So x³−3x−2 = (x+1)(x²−x−2) = (x+1)(x−2)(x+1) = (x+1)²(x−2)</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓ Answer: (x+1)²(x−2)</strong></td>
+</tr>
+</tbody>
+</table>
+<h2 class="sec">Terminal Exercise — Complete Solutions</h2>
+<p><strong>T.E. Q1. Simplify: (3x²−2x+1)+(2x³+5x−7)+(x²−3x+4)</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>= 2x³+(3+1)x²+(−2−3)x+(1−7+4)</p>
+<p>= 2x³ + 4x² − 5x − 2</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓ Answer: 2x³ + 4x² − 5x − 2</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>T.E. Q2. Find: (2x³y−5xy²+3) − (x³y−3xy²−7)</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>= 2x³y−5xy²+3 − x³y+3xy²+7</p>
+<p>= (2−1)x³y+(−5+3)xy²+(3+7)</p>
+<p>= x³y − 2xy² + 10</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓ Answer: x³y − 2xy² + 10</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>T.E. Q3. Multiply: (x²+x−1)(x²−x+1)</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>= x²(x²−x+1)+x(x²−x+1)−1(x²−x+1)</p>
+<p>= x⁴−x³+x²+x³−x²+x−x²+x−1</p>
+<p>= x⁴+(0)x³+(−x²)+(2x)−1</p>
+<p>= x⁴ − x² + 2x − 1</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓ Answer: x⁴ − x² + 2x − 1</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>T.E. Q4. Divide: (x³−6x²+11x−6) ÷ (x−1)</strong></p>
+<p><strong>Solution: Long Division</strong></p>
+<blockquote>
+<p>x³−6x²+11x−6 ÷ (x−1):</p>
+<p>→ x² with remainder: (−6+1)x² = −5x²</p>
+<p>→ −5x with remainder: (11−5)x = 6x</p>
+<p>→ 6 with remainder: −6+6 = 0</p>
+<p>Quotient = x² − 5x + 6 = (x−2)(x−3)</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓ Answer: Quotient: x² − 5x + 6 | Remainder: 0 | Full: (x−1)(x−2)(x−3)</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>T.E. Q5. Find remainder: p(x)=2x³−3x²+x−5 divided by (2x−1)</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>2x−1=0 ⇒ x=1/2</p>
+<p>p(1/2)=2(1/8)−3(1/4)+(1/2)−5 = 1/4−3/4+1/2−5</p>
+<p>= 1/4−3/4+2/4−20/4 = (1−3+2−20)/4 = −20/4 = −5</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓ Answer: Remainder = −5</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>T.E. Q6. Show (x−1) is a factor of x¹⁰⁰−1. Then factorise x³−1.</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>p(x)=x¹⁰⁰−1; p(1)=1¹⁰⁰−1=0 ✔ So (x−1) is a factor.</p>
+<p>For x³−1: p(1)=1−1=0 ✔</p>
+<p>Divide x³−1 by (x−1): quotient = x²+x+1</p>
+<p>x³−1 = (x−1)(x²+x+1)</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓ Answer: (x−1)(x²+x+1)</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>T.E. Q7. If both (x−1) and (x+3) are factors of p(x)=px³+x²−qx−6, find p and q.</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>p(1)=0: p+1−q−6=0 ⇒ p−q=5 ...(i)</p>
+<p>p(−3)=0: p(−27)+9+3q−6=0 ⇒ −27p+3q=−3 ⇒ −9p+q=−1 ...(ii)</p>
+<p>Add (i)+(ii): −8p=4 ⇒ p=−1/2</p>
+<p>Wait: from (i): p−q=5; from (ii): −9p+q=−1</p>
+<p>Add: −8p=4 ⇒ p=−1/2. Then q=p−5=−1/2−5=−11/2</p>
+<p>Verify: p(1)=−1/2+1+11/2−6=−1/2+1+11/2−6=(−1+11)/2+1−6=5+1−6=0 ✔</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓ Answer: p = −1/2, q = −11/2</strong></td>
+</tr>
+</tbody>
+</table>
+</section><section class="pane" id="p4"><h2 class="sec">Practice Exercises</h2>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>How to Use This Section</strong></td>
+</tr>
+<tr class="even">
+<td><p>Write your complete working in the dotted-line space provided.</p>
+<p>Check the answer ONLY after you have tried the problem.</p>
+<p>Remember: in NIOS, showing your steps is essential for full marks.</p></td>
+</tr>
+</tbody>
+</table>
+<p><strong>A. Basic Practice — Workout Questions</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q1. Find the degree and type of: (a) 7x⁵−3x²+x (b) 5 (c) x²−1</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> (a) degree 5, polynomial (b) degree 0, constant (c) degree 2, quadratic binomial</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q2. Add: (4x³−3x+2) + (−2x³+5x−1)</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> = (4−2)x³+(3−3... wait: −3x+5x=2x; constants 2−1=1. Answer: 2x³+2x+1</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q3. Subtract: (3x²+5x−7) − (x²−2x+3)</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> = 3x²+5x−7−x²+2x−3 = 2x²+7x−10</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q4. Multiply: (x+5)(x−3)</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> = x²−3x+5x−15 = x²+2x−15</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q5. Evaluate p(x)=x³−4x+1 at x=2 and at x=−1.</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> p(2)=8−8+1=1; p(−1)=−1+4+1=4</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q6. Find remainder: p(x)=x³+2x−5 divided by (x−1).</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> p(1)=1+2−5=−2. Remainder=−2</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q7. Is (x−3) a factor of p(x)=x³−7x+6?</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> p(3)=27−21+6=12≠0. NOT a factor.</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q8. Is (x+2) a factor of p(x)=x³−4x−4?</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> p(−2)=−8+8−4=−4≠0. NOT a factor. Try (x−2): p(2)=8−8−4=−4. Try another.</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q9. Divide: (x²+5x+6) ÷ (x+2) using long division.</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> x²+5x+6=(x+2)(x+3). Quotient=x+3, Remainder=0</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q10. Write a polynomial of degree 3 with roots x=1, x=2, x=−1.</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> (x−1)(x−2)(x+1)=x³−2x²−x+2</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q11. If p(x)=x²−kx+6 and p(3)=0, find k.</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> p(3)=9−3k+6=0 ⇒ 15=3k ⇒ k=5</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q12. State the Division Algorithm for polynomials.</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> p(x) = g(x)×q(x) + r(x), where degree(r) &lt; degree(g), or r=0</td>
+</tr>
+</tbody>
+</table>
+<p><strong>B. Intermediate Practice</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q13. Factorise completely: x³−6x²+11x−6</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> p(1)=1−6+11−6=0 → (x−1) factor. Divide: x²−5x+6=(x−2)(x−3). Answer: (x−1)(x−2)(x−3)</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q14. Divide: (2x³−3x²+x−1) ÷ (x−1) and find quotient and remainder.</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> p(1)=2−3+1−1=−1. Remainder=−1. Long division gives quotient=2x²−x+0 with rem −1. Quotient=2x²−x, Remainder=−1</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q15. If (x−2) and (x+1) are factors of x³+ax²+bx−2, find a and b.</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> p(2)=8+4a+2b−2=0 ⇒ 4a+2b=−6 ⇒ 2a+b=−3 ...(i). p(−1)=−1+a−b−2=0 ⇒ a−b=3 ...(ii). Add: 3a=0 ⇒ a=0, b=−3</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q16. Find value of k if (2x+1) is a factor of 2x³+x²−2kx+1.</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> Set x=−1/2: 2(−1/8)+(1/4)+k+1=0 ⇒ −1/4+1/4+k+1=0 ⇒ k=−1</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q17. Multiply: (x²+x+1)(x²−x+1)</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> =(x²+1+x)(x²+1−x). Let a=x²+1: (a+x)(a−x)=a²−x²=(x²+1)²−x²=x⁴+x²+1</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q18. Find remainder: p(x)=x¹⁰⁰⁰−1 divided by (x+1).</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> p(−1)=(−1)¹⁰⁰⁰−1=1−1=0. Remainder=0 [(x+1) is actually a factor here!]</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q19. Factorise: 6x³+x²−5x+2</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> Try x=1/2: 6(1/8)+(1/4)−5/2+2=3/4+1/4−5/2+2=1−5/2+2=1/2≠0. Try x=2/3: 6(8/27)+(4/9)−10/3+2=16/9+4/9−10/3+2=20/9−30/9+18/9=8/9≠0. Try x=1: 6+1−5+2=4≠0. Try x=−1: −6+1+5+2=2≠0. Factor: (x−1/2)⇒(2x−1). p(1/2)=6/8+1/4−5/2+2=0 ✔. Divide to get 6x²+4x−4=2(3x²+2x−2). 3x²+2x−2=(3x−2)(x+... check: 3×−2=−6; factors sum to 2: 3+(−2)... no: (3x−2)(x+1)=3x²+x−2... not right. Use formula or try (2x−1)(3x²+2x−2). Check later.</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q20. Prove: (x+y) is a factor of xⁿ+yⁿ when n is odd.</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> p(x)=xⁿ+yⁿ; test x=−y: (−y)ⁿ+yⁿ=−yⁿ+yⁿ=0 (since n odd). ∴ (x+y) is factor ✔</td>
+</tr>
+</tbody>
+</table>
+<p><strong>C. Higher-Level Practice</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q21. If x−1/x=3, find x³−1/x³.</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> Cube: (x−1/x)³=x³−3x(1/x)(x−1/x)−1/x³=x³−1/x³−3(3)=27. So x³−1/x³=27+9=36</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q22. Find polynomial of lowest degree with rational coefficients having √2 and −1 as roots.</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> If √2 is root, so is −√2 (conjugate). Roots: √2, −√2, −1. Poly=(x−√2)(x+√2)(x+1)=(x²−2)(x+1)=x³+x²−2x−2</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q23. If p(x)=x⁴+x³−2x²+x+1, find p(1)+p(−1)+p(0).</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> p(1)=1+1−2+1+1=2; p(−1)=1−1−2−1+1=−2; p(0)=1. Sum=2−2+1=1</td>
+</tr>
+</tbody>
+</table>
+<p><strong>D. HOTS</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q24. Without long division, show that (x−1) is a factor of any polynomial of the form xⁿ−nx+(n−1).</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> Let p(x)=xⁿ−nx+(n−1). p(1)=1−n+(n−1)=1−n+n−1=0 ✔. Hence (x−1) is always a factor.</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q25. p(x)=x⁴−1. Find all linear factors over real numbers.</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> x⁴−1=(x²−1)(x²+1)=(x−1)(x+1)(x²+1). Over reals: (x−1)(x+1)(x²+1). x²+1 has no real roots.</td>
+</tr>
+</tbody>
+</table>
+<h2 class="sec">Short Answer</h2>
+<p><strong>A. 1-Mark Questions</strong></p>
+<ol start="37" type="1">
+<li><p>State Remainder Theorem.</p></li>
+</ol>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Answer:</strong></td>
+</tr>
+<tr class="even">
+<td>When p(x) is divided by (x−a), the remainder equals p(a).</td>
+</tr>
+</tbody>
+</table>
+<ol start="38" type="1">
+<li><p>What is the degree of x⁵ + x + 1?</p></li>
+</ol>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Answer:</strong></td>
+</tr>
+<tr class="even">
+<td>Degree 5 (highest power of the variable).</td>
+</tr>
+</tbody>
+</table>
+<ol start="39" type="1">
+<li><p>If p(−2)=0, what can you conclude?</p></li>
+</ol>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Answer:</strong></td>
+</tr>
+<tr class="even">
+<td>(x+2) is a factor of p(x). Also, x=−2 is a root of p(x).</td>
+</tr>
+</tbody>
+</table>
+<ol start="40" type="1">
+<li><p>Is 3 a root of p(x)=x²−5x+6?</p></li>
+</ol>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Answer:</strong></td>
+</tr>
+<tr class="even">
+<td>p(3)=9−15+6=0 ✔. Yes, 3 is a root.</td>
+</tr>
+</tbody>
+</table>
+<ol start="41" type="1">
+<li><p>Write the Division Algorithm for polynomials.</p></li>
+</ol>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Answer:</strong></td>
+</tr>
+<tr class="even">
+<td>p(x) = g(x) × q(x) + r(x), where degree(r) &lt; degree(g).</td>
+</tr>
+</tbody>
+</table>
+<p><strong>B. 2-Mark Questions</strong></p>
+<ol start="42" type="1">
+<li><p>Find the value of k if (x−2) is a factor of x³−2x²+kx≢12.</p></li>
+</ol>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Solution:</strong></td>
+</tr>
+<tr class="even">
+<td>p(2)=8−8+2k−12=0 ⇒ 2k=12 ⇒ k=6.</td>
+</tr>
+</tbody>
+</table>
+<ol start="43" type="1">
+<li><p>Divide x⁴−1 by x+1 and state quotient and remainder.</p></li>
+</ol>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Solution:</strong></td>
+</tr>
+<tr class="even">
+<td><p>x+1=0 ⇒ x=−1. p(−1)=1−1=0, so remainder=0.</p>
+<p>x⁴−1=(x+1)(x³−x²+x−1). Quotient=x³−x²+x−1.</p></td>
+</tr>
+</tbody>
+</table>
+<ol start="44" type="1">
+<li><p>If both x=1 and x=−1 are roots of p(x)=x³+ax²+bx+c, and p(0)=3, find a,b,c.</p></li>
+</ol>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Solution:</strong></td>
+</tr>
+<tr class="even">
+<td><p>p(0)=c=3.</p>
+<p>p(1)=1+a+b+3=0 ⇒ a+b=−4 ...(i)</p>
+<p>p(−1)=−1+a−b+3=0 ⇒ a−b=−2 ...(ii)</p>
+<p>Add: 2a=−6 ⇒ a=−3; b=−1.</p>
+<p>a=−3, b=−1, c=3</p></td>
+</tr>
+</tbody>
+</table>
+<h2 class="sec">Long Answer Questions (5 Marks Each)</h2>
+<p><strong>Q1. (5 marks) Factorise completely using Factor Theorem: 2x³+x²−5x+2</strong></p>
+<p><strong>Step-by-step solution:</strong></p>
+<blockquote>
+<p>Step 1: List factors of constant 2: ±1, ±2, ±1/2</p>
+<p>Test x=1: 2+1−5+2=0 ✔ (x−1) is a factor.</p>
+<p>Step 2: Divide 2x³+x²−5x+2 by (x−1):</p>
+<p>2x³+x²−5x+2 ÷ (x−1)</p>
+<p>First term: 2x³ ÷ x = 2x²; 2x²(x−1)=2x³−2x²</p>
+<p>Remainder: (1+2)x² = 3x²</p>
+<p>Next: 3x² ÷ x = 3x; 3x(x−1)=3x²−3x</p>
+<p>Remainder: (−5+3)x = −2x</p>
+<p>Next: −2x ÷ x = −2; −2(x−1)=−2x+2</p>
+<p>Remainder: 2−2 = 0</p>
+<p>Quotient = 2x²+3x−2</p>
+<p>Step 3: Factorise 2x²+3x−2:</p>
+<p>Product: 2×(−2)=−4; factors summing to 3: 4 and −1</p>
+<p>2x²+4x−x−2 = 2x(x+2)−1(x+2) = (x+2)(2x−1)</p>
+<p>Step 4: Full factorisation:</p>
+<p>2x³+x²−5x+2 = (x−1)(x+2)(2x−1)</p>
+<p>✔ Verify: p(1)=0, p(−2)=−16+4+10+2=0, p(1/2)=2(1/8)+(1/4)−5/2+2=1/4+1/4−5/2+2=0 ✔</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓ Answer: (x−1)(x+2)(2x−1)</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Q2. (5 marks) p(x)=x⁴−2x³+3x²−ax+b leaves remainder 5 when divided by (x−1) and remainder 19 when divided by (x+1). Find a and b. Also find p(2).</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>By Remainder Theorem: p(1)=5 and p(−1)=19.</p>
+<p>p(1)=5: 1−2+3−a+b=5 ⇒ 2−a+b=5 ⇒ −a+b=3 ...(i)</p>
+<p>p(−1)=19: 1+2+3+a+b=19 ⇒ 6+a+b=19 ⇒ a+b=13 ...(ii)</p>
+<p>Solve: (i)+(ii): 2b=16 ⇒ b=8</p>
+<p>(ii)−(i): 2a=10 ⇒ a=5</p>
+<p>p(x) = x⁴−2x³+3x²−5x+8</p>
+<p>p(2)=16−16+12−10+8 = 10</p>
+<p>✔ Verify: p(1)=1−2+3−5+8=5 ✔; p(−1)=1+2+3+5+8=19 ✔</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓ Answer: a=5, b=8, p(2)=10</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Q3. (5 marks) Prove the Factor Theorem from first principles using the Division Algorithm.</strong></p>
+<p><strong>Proof:</strong></p>
+<blockquote>
+<p>Given: polynomial p(x) and (x−a).</p>
+<p>By the Division Algorithm, there exist polynomials q(x) and r(x) such that:</p>
+<p>p(x) = (x−a)×q(x) + r(x)</p>
+<p>Since degree of (x−a) is 1, the degree of remainder r(x) must be less than 1,</p>
+<p>meaning r(x) is a constant. Call it r.</p>
+<p>p(x) = (x−a)×q(x) + r ...(*)</p>
+<p>Step 1: Substitute x=a in (*):</p>
+<p>p(a) = (a−a)×q(a) + r = 0×q(a) + r = r</p>
+<p>Therefore r = p(a). [This proves the Remainder Theorem]</p>
+<p>Step 2: Factor Theorem — Forward direction:</p>
+<p>Assume (x−a) is a factor of p(x).</p>
+<p>Then remainder r = 0, so p(a) = r = 0. ✔</p>
+<p>Step 3: Factor Theorem — Backward direction:</p>
+<p>Assume p(a) = 0.</p>
+<p>From (*): p(x) = (x−a)×q(x) + p(a) = (x−a)×q(x) + 0 = (x−a)×q(x).</p>
+<p>Therefore (x−a) divides p(x), i.e., (x−a) is a factor. ✔</p>
+<p>Hence proved: (x−a) is a factor of p(x) ⇔ p(a)=0. [QED]</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓ Answer: Factor Theorem proved using Division Algorithm</strong></td>
+</tr>
+</tbody>
+</table>
+</section><section class="pane" id="p5"><div id="quiz"></div></section><section class="pane" id="p6"><h2 class="sec">Common Mistakes — Learn From Errors</h2>
+<p><strong>Mistake 1: Not changing ALL signs when subtracting</strong></p>
+<table>
+<colgroup>
+<col style="width: 48%" />
+<col style="width: 51%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✗ WRONG</strong></p>
+<p>(3x²+5x)−(x²−2x) = 3x²+5x−x²−2x = 2x²+3x</p></td>
+<td><p><strong>✓ CORRECT</strong></p>
+<p>(3x²+5x)−(x²−2x) = 3x²+5x−x²+2x = 2x²+7x</p>
+<p>Why: When subtracting, the sign of EVERY term in the bracket must flip. −2x becomes +2x.</p></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Mistake 2: Adding unlike terms</strong></p>
+<table>
+<colgroup>
+<col style="width: 48%" />
+<col style="width: 51%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✗ WRONG</strong></p>
+<p>3x² + 5x = 8x³</p></td>
+<td><p><strong>✓ CORRECT</strong></p>
+<p>3x² + 5x cannot be simplified — they are UNLIKE terms.</p>
+<p>Why: Like terms must have the SAME variable AND the SAME power. x² and x are different.</p></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Mistake 3: Wrong substitution in Remainder Theorem for (x+a)</strong></p>
+<table>
+<colgroup>
+<col style="width: 48%" />
+<col style="width: 51%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✗ WRONG</strong></p>
+<p>Remainder when p(x) divided by (x+3): find p(3)</p></td>
+<td><p><strong>✓ CORRECT</strong></p>
+<p>Divisor (x+3) means x−(−3), so a=−3. Find p(−3), not p(3).</p>
+<p>Why: (x+a) means (x−(−a)). Always set divisor equal to zero: x+3=0 ⇒ x=−3.</p></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Mistake 4: Forgetting placeholder zeros in long division</strong></p>
+<table>
+<colgroup>
+<col style="width: 48%" />
+<col style="width: 51%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✗ WRONG</strong></p>
+<p>Dividing x³+1 by (x−1): writing x³+1 without showing middle terms</p></td>
+<td><p><strong>✓ CORRECT</strong></p>
+<p>Write x³ + 0x² + 0x + 1. Missing terms must be shown as 0 to avoid misalignment.</p>
+<p>Why: Always write ALL terms, even with coefficient 0, to keep columns aligned in long division.</p></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Mistake 5: Degree of sum/product errors</strong></p>
+<table>
+<colgroup>
+<col style="width: 48%" />
+<col style="width: 51%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✗ WRONG</strong></p>
+<p>deg(p)+deg(q) = deg(p+q)</p></td>
+<td><p><strong>✓ CORRECT</strong></p>
+<p>deg(p×q) = deg(p)+deg(q), but deg(p+q) ≤ max(deg p, deg q).</p>
+<p>Why: PRODUCT rule: degrees ADD. SUM rule: take the MAXIMUM (or less if leading terms cancel).</p></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Mistake 6: Confusing Factor Theorem with Remainder Theorem</strong></p>
+<table>
+<colgroup>
+<col style="width: 48%" />
+<col style="width: 51%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✗ WRONG</strong></p>
+<p>p(2)=0 means remainder when dividing by (x−2) is 2</p></td>
+<td><p><strong>✓ CORRECT</strong></p>
+<p>p(2)=0 means REMAINDER IS ZERO, so (x−2) is a FACTOR (not just any remainder).</p>
+<p>Why: Remainder = p(a). When remainder IS zero, then (x−a) is a factor — Factor Theorem.</p></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Mistake 7: Wrong sign when applying generalised Factor Theorem</strong></p>
+<table>
+<colgroup>
+<col style="width: 48%" />
+<col style="width: 51%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✗ WRONG</strong></p>
+<p>For (2x−3): test p(2) since coefficient is 2</p></td>
+<td><p><strong>✓ CORRECT</strong></p>
+<p>Set 2x−3=0 ⇒ x=3/2. Test p(3/2), not p(2) or p(3).</p>
+<p>Why: (ax−b): set ax−b=0 ⇒ x=b/a. Always find x by solving the factor expression = 0.</p></td>
+</tr>
+</tbody>
+</table>
+<h2 class="sec">Quick Revision Sheet</h2>
+<p><strong>10 Key Facts for Exams</strong></p>
+<table>
+<colgroup>
+<col style="width: 4%" />
+<col style="width: 23%" />
+<col style="width: 72%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th><strong>#</strong></th>
+<th><strong>Key Fact</strong></th>
+<th><strong>Quick Reference</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1</td>
+<td>Polynomial definition</td>
+<td>Non-negative integer powers only; written in descending order</td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td>Degree</td>
+<td>Highest power of the variable</td>
+</tr>
+<tr class="odd">
+<td>3</td>
+<td>Like terms</td>
+<td>Same variable AND same power (can be combined)</td>
+</tr>
+<tr class="even">
+<td>4</td>
+<td>Subtraction</td>
+<td>Change sign of EVERY term in the bracket</td>
+</tr>
+<tr class="odd">
+<td>5</td>
+<td>Long division</td>
+<td>Dividend=Divisor×Quotient+Remainder</td>
+</tr>
+<tr class="even">
+<td>6</td>
+<td>Remainder Theorem</td>
+<td>Divide p(x) by (x−a) ⇒ Remainder=p(a)</td>
+</tr>
+<tr class="odd">
+<td>7</td>
+<td>Factor Theorem</td>
+<td>(x−a) is factor ⇔ p(a)=0</td>
+</tr>
+<tr class="even">
+<td>8</td>
+<td>Generalised Factor</td>
+<td>(ax−b) is factor ⇔ p(b/a)=0</td>
+</tr>
+<tr class="odd">
+<td>9</td>
+<td>Finding factors</td>
+<td>Try factors of constant term; use Factor Theorem</td>
+</tr>
+<tr class="even">
+<td>10</td>
+<td>Always verify</td>
+<td>Substitute root values back to check p(a)=0</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>📐 FORMULA BOX</strong></td>
+</tr>
+<tr class="even">
+<td><p>DIVISION ALGORITHM: p(x) = g(x)×q(x) + r(x)</p>
+<p>REMAINDER THEOREM: remainder = p(a) when dividing by (x−a)</p>
+<p>FACTOR THEOREM: (x−a) is factor ⇔ p(a)=0</p>
+<p>GENERALISED: (ax−b) is factor ⇔ p(b/a)=0</p></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Fast Practice (5 questions — 2 minutes each)</strong></p>
+<ol start="45" type="1">
+<li><p>Degree of 4x⁷−3x⁴+x? [Answer: 7]</p></li>
+<li><p>Is (x−2) a factor of x³−8? [Answer: p(2)=8−8=0 ✔ YES]</p></li>
+<li><p>Remainder: x²+3x−2 divided by (x+1)? [Answer: p(−1)=1−3−2=−4]</p></li>
+<li><p>Factorise: x²−5x+6. [Answer: (x−2)(x−3)]</p></li>
+<li><p>Multiply: (x−1)(x+1). [Answer: x²−1]</p></li>
+</ol>
+</section><section class="pane" id="p7"><h2 class="sec">Unit Test — Lesson 3</h2>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Instructions</strong></td>
+</tr>
+<tr class="even">
+<td>Time: 1 Hour | Marks: 40 | Show ALL working | OSH Study Guide — NIOS Mathematics 211</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Section A — Objective [15 Marks]</strong></p>
+<p><strong>A1. MCQ (1 mark each):</strong></p>
+<ol start="50" type="1">
+<li><p>Degree of 7x³−2x⁵+x is: (A)3 (B)5 (C)1 (D)7</p></li>
+<li><p>Which is a polynomial? (A)x¹/²+1 (B)x−¹+x (C)x²−3 (D)√x+2</p></li>
+<li><p>Remainder when x²+3x+1 is divided by (x−2): (A)7 (B)11 (C)3 (D)1</p></li>
+<li><p>If p(−1)=0, then ___ is a factor: (A)(x−1) (B)(x+1) (C)(x−2) (D)(x+2)</p></li>
+<li><p>(x+1) is a factor of x³+1 because: (A)p(1)=0 (B)p(−1)=0 (C)p(0)=0 (D)p(2)=0</p></li>
+</ol>
+<p><strong>A2. Fill in the Blanks (1 mark each):</strong></p>
+<ol start="55" type="1">
+<li><p>x³−8 = (x−2)(___)</p></li>
+<li><p>Degree of the product of degree-2 and degree-4 polynomials is ___</p></li>
+<li><p>Remainder when p(x) is divided by x is ___</p></li>
+<li><p>Factor Theorem: (x−a) is a factor of p(x) ⇔ p(a) = ___</p></li>
+<li><p>A polynomial with 2 terms is called a ___</p></li>
+</ol>
+<p><strong>A3. True or False (1 mark each):</strong></p>
+<ol start="60" type="1">
+<li><p>x²−4=(x+2)(x−2) [T/F]</p></li>
+<li><p>Degree of zero polynomial is 0 [T/F]</p></li>
+<li><p>(2x−3) is a factor of p(x) if p(3/2)=0 [T/F]</p></li>
+<li><p>3x² + 5x = 8x³ [T/F]</p></li>
+<li><p>p(x)=x³−1 has (x−1) as a factor [T/F]</p></li>
+</ol>
+<p><strong>Section B — Short Answer [10 Marks]</strong></p>
+<p><strong>B1 (2 marks): Find remainder when 2x³−5x²+3x−1 is divided by (x−2).</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Work here:</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> p(2)=16−20+6−1=1. Remainder=1</td>
+</tr>
+</tbody>
+</table>
+<p><strong>B2 (2 marks): Show (x−1) is a factor of x³∓6x²+11x−6.</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Work here:</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> p(1)=1−6+11−6=0 ✔. Factor Theorem confirms (x−1) is a factor.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>B3 (2 marks): Add (2x³−3x²+x−4) and (−x³+5x²−7x+9).</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Work here:</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> x³+2x²−6x+5</td>
+</tr>
+</tbody>
+</table>
+<p><strong>B4 (2 marks): Multiply (x²+2)(x−3).</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Work here:</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> x³−3x²+2x−6</td>
+</tr>
+</tbody>
+</table>
+<p><strong>B5 (2 marks): If (x+1) is a factor of x³+3x²+kx+5, find k.</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Work here:</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> p(−1)=−1+3−k+5=0 ⇒ 7−k=0 ⇒ k=7</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Section C — Long Answer [15 Marks]</strong></p>
+<p><strong>C1 (5 marks): Factorise completely: x³−2x²−x+2</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Full factorisation with all steps:</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> p(1)=1−2−1+2=0 ✔. (x−1) is factor. Divide: x²−x−2=(x−2)(x+1). Answer: (x−1)(x−2)(x+1)</td>
+</tr>
+</tbody>
+</table>
+<p><strong>C2 (5 marks): If remainder when px³+4x²−3px+5 is divided by (x+2) is p, find p.</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Work here:</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> p(−2)=p(−8)+4(4)−3p(−2)+5=p. So −8p+16+6p+5=p. 21−2p=p. 21=3p. p=7</td>
+</tr>
+</tbody>
+</table>
+<p><strong>C3 (5 marks): (a) Prove Remainder Theorem. (b) Hence verify: remainder when x³+x−2 is divided by (x−1) is 0.</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Proof + verification:</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> (a) By Division Algo: p(x)=(x−a)q(x)+r. Sub x=a: p(a)=0+r=r. So remainder=p(a) ✔. (b) p(1)=1+1−2=0. Remainder=0. So (x−1) is a factor.</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Section A Answers</strong></td>
+</tr>
+<tr class="even">
+<td><p>A1: B(5) C(11) B(x+1) B(p(−1)=0) B</p>
+<p>A2: x²+2x+4 | 6 | p(0) | 0 | binomial</p>
+<p>A3: T | F(undefined) | T | F | T</p></td>
+</tr>
+</tbody>
+</table>
+<h2 class="sec">Full Exam Practice Paper</h2>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>NIOS-Style Paper — Lesson 3: Algebraic Expressions</strong></td>
+</tr>
+<tr class="even">
+<td>Time: 1h 15min | Marks: 50 | All steps must be shown | OSH Study Guide</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Part I — Objective [15 marks]</strong></p>
+<ol start="65" type="1">
+<li><p>Degree of x⁴y³ is: (A)4 (B)3 (C)7 (D)12</p></li>
+<li><p>Not a polynomial: (A)5 (B)x⁰ (C)x−²+3 (D)x²+x+1</p></li>
+<li><p>Remainder: p(x)=2x³+3 divided by (x+1): (A)1 (B)5 (C)−5 (D)−1</p></li>
+<li><p>(x−4) factor of p(x) means: (A)p(4)=0 (B)p(−4)=0 (C)p(0)=4 (D)p(1)=4</p></li>
+<li><p>(x²−1) factors as: (A)(x+1)² (B)(x−1)² (C)(x+1)(x−1) (D)x(x−1)</p></li>
+<li><p>Coefficient of x in 3x³−7x+5 is: ___</p></li>
+<li><p>If p(a)=0 and p(b)=0, then p(x) has factors ___ and ___</p></li>
+<li><p>(x³−1)÷(x−1)=___</p></li>
+<li><p>Degree of p(x)×q(x) when deg p=2, deg q=3 is ___</p></li>
+<li><p>Remainder when p(x)=c (constant) is divided by any (x−a) is ___</p></li>
+<li><p>x³+y³ is divisible by (x+y) [T/F]</p></li>
+<li><p>p(x)=x²+1 has no real roots [T/F]</p></li>
+<li><p>Subtracting polynomials requires changing only the first sign [T/F]</p></li>
+<li><p>Factor Theorem is a special case of Remainder Theorem [T/F]</p></li>
+<li><p>A degree-3 polynomial can have at most 3 real roots [T/F]</p></li>
+</ol>
+<p><strong>Part II — Short Answer [15 marks]</strong></p>
+<p><strong>Q6 (3): Subtract (5x³−2x+3) from (2x³+4x²−7).</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Work here:</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> (2x³+4x²−7)−(5x³−2x+3)=−3x³+4x²+2x−10</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Q7 (3): Divide: (x³+2x²−x−2) by (x+2).</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Work here:</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> p(−2)=−8+8+2−2=0 ✔. Factor! Divide: quotient=x²−1=(x+1)(x−1). Full: (x+2)(x+1)(x−1)</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Q8 (3): If p(x)=ax³+bx−2, p(1)=1 and p(−1)=−1, find a and b.</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Work here:</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> a+b−2=1 ⇒ a+b=3 ...(i). −a−b−2=−1 ⇒ a+b=−1... check: −a−b−2=−1 ⇒ −(a+b)=1 ⇒ a+b=−1 ...(ii). But (i)+(ii) contradicts unless both are consistent. No: p(−1)=a(−1)+b(−1)−2=−a−b−2=−1 ⇒ a+b=−1. And a+b=3 from (i). Contradiction ⇒ recheck: p(1)=a+b−2=1 ⇒ a+b=3; p(−1)=−a−b−2=−1 ⇒ −(a+b)=1 ⇒ a+b=−1. System inconsistent with a</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Q9 (3): Multiply: (x²+x+1)(x²−x+1). Hint: group middle terms.</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Work here:</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> Let A=x²+1: (A+x)(A−x)=A²−x²=(x²+1)²−x²=x⁴+x²+1</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Q10 (3): Find k so (x−2) and (x+3) are both factors of x³+kx²−11x+6. Does k have a unique value?</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Work here:</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> p(2)=8+4k−22+6=0 ⇒ 4k=8 ⇒ k=2. Check p(−3)=−27+9k+33+6=9k+12=0 ⇒ k=−4/3. Different k values! So BOTH cannot be factors simultaneously (for this specific polynomial as given). If k=2: p(x)=x³+2x²−11x+6; p(−3)=−27+18+33+6=30≠0. Contradiction shows the problem as set is inconsistent.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Part III — Long Answer [20 marks]</strong></p>
+<p><strong>Q11 (5): Factorise: x³−3x²−4x+12. Find all roots.</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Full working:</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> Try x=2: 8−12−8+12=0 ✔. (x−2) is factor. Divide: x²−x−6=(x−3)(x+2). Full: (x−2)(x−3)(x+2). Roots: x=2, 3, −2</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Q12 (5): p(x)=x⁴+4x³+4x². Factorise completely and find all roots.</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Full working:</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> p(x)=x²(x²+4x+4)=x²(x+2)². Roots: x=0 (double), x=−2 (double). All four roots: 0, 0, −2, −2.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Q13 (5): Prove: (x+y) is a factor of xⁿ+yⁿ when n is odd. Demonstrate with n=3.</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Proof + demonstration:</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> Let p(x)=xⁿ+yⁿ. Treat y as constant. Test x=−y: p(−y)=(−y)ⁿ+yⁿ. When n odd: (−y)ⁿ=−yⁿ. So p(−y)=−yⁿ+yⁿ=0 ✔. By Factor Theorem, (x+y) is factor. Demonstration: x³+y³=(x+y)(x²−xy+y²) ✔</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Q14 (5): If x=2 is the only common root of p(x)=x³−ax²+11x−10 and q(x)=x³−bx−6, find a and b.</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Work here:</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> p(2)=8−4a+22−10=0 ⇒ 20−4a=0 ⇒ a=5. q(2)=8−2b−6=0 ⇒ 2−2b=0 ⇒ b=1.</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Part I Answers</strong></td>
+</tr>
+<tr class="even">
+<td><p>MCQ: C(7) C A B</p>
+<p>FIB: −7 | (x−a) and (x−b) | x²+x+1 | 5 | c</p>
+<p>T/F: T T F T T</p></td>
+</tr>
+</tbody>
+</table>
+</section>
+<div class="done"><button class="btn" id="mark">✅ Mark this lesson as done</button></div>
+</main>
+<script>
+const QUIZ = [{"q": "Degree of 5x⁴−3x²+7 is:", "o": {"A": "4", "B": "3", "C": "2", "D": "7"}, "a": "A", "w": "Highest power is 4."}, {"q": "Which is NOT a polynomial?", "o": {"A": "x²+3", "B": "x−¹+2", "C": "5x−3", "D": "7"}, "a": "B", "w": "Negative exponent — not a polynomial."}, {"q": "Number of terms in x³−2x²+x−1 is:", "o": {"A": "3", "B": "4", "C": "2", "D": "1"}, "a": "B", "w": "Four terms: x³, −2x², x, −1."}, {"q": "Remainder when p(x)=x³+2 is divided by (x−1):", "o": {"A": "1", "B": "3", "C": "2", "D": "0"}, "a": "B", "w": "p(1)=1+2=3. By Remainder Theorem."}, {"q": "If p(2)=0, then (x−2) is a ___ of p(x):", "o": {"A": "remainder", "B": "quotient", "C": "factor", "D": "root only"}, "a": "C", "w": "By Factor Theorem: p(a)=0 ⇔ (x−a) is a factor."}, {"q": "(x+3) is a factor of p(x)=x²−9 because:", "o": {"A": "p(3)=0", "B": "p(−3)=0", "C": "p(9)=0", "D": "p(0)=0"}, "a": "B", "w": "(x+3)=(x−(−3)); test x=−3: (−3)²−9=0 ✔"}, {"q": "If p(x)=x²+bx+6 and (x−2) is factor, then b=:", "o": {"A": "−5", "B": "5", "C": "−2", "D": "2"}, "a": "A", "w": "p(2)=0: 4+2b+6=0 ⇒ 2b=−10 ⇒ b=−5."}, {"q": "Degree of product of a degree-2 and degree-3 polynomial is:", "o": {"A": "5", "B": "6", "C": "2", "D": "3"}, "a": "A", "w": "deg(p×q) = deg(p) + deg(q) = 2+3=5."}, {"q": "The zero polynomial has degree:", "o": {"A": "0", "B": "1", "C": "−1", "D": "undefined"}, "a": "D", "w": "The zero polynomial has no degree."}, {"q": "Remainder Theorem says: when p(x) divided by (x−a), remainder is:", "o": {"A": "p(0)", "B": "p(1)", "C": "p(a)", "D": "p(−a)"}, "a": "C", "w": "Remainder Theorem: remainder = p(a)."}];
+const LESSON = 3;
+document.querySelectorAll('.tab').forEach(t => t.onclick = () => {
+  document.querySelectorAll('.tab,.pane').forEach(e => e.classList.remove('on'));
+  t.classList.add('on'); document.getElementById('p' + t.dataset.t).classList.add('on');
+  window.scrollTo({top: 0, behavior: 'smooth'});
+});
+// Quiz
+const qbox = document.getElementById('quiz'); let right = 0, answered = 0;
+if (qbox && QUIZ.length) {
+  qbox.innerHTML = '<p>Tap the answer you think is right. You will see the correct answer and why.</p>' + QUIZ.map((q, i) => `
+    <div class="qcard" data-i="${i}"><div class="qn">Question ${i + 1} of ${QUIZ.length}</div><div class="qt">${q.q}</div>
+    ${Object.entries(q.o).map(([k, v]) => `<button class="opt" data-k="${k}"><b>${k}</b>${v}</button>`).join('')}
+    <div class="why"><b>Answer ${q.a}.</b> ${q.w}</div></div>`).join('') +
+    '<div class="score"><span id="sc">Score: 0 / ' + QUIZ.length + '</span><button class="btn" id="again">Try again</button></div>';
+  qbox.addEventListener('click', e => {
+    const o = e.target.closest('.opt'); if (!o) return; const card = o.closest('.qcard'); if (card.dataset.done) return;
+    const q = QUIZ[card.dataset.i]; card.dataset.done = 1; answered++;
+    card.querySelectorAll('.opt').forEach(b => { if (b.dataset.k === q.a) b.classList.add('right'); });
+    if (o.dataset.k === q.a) right++; else o.classList.add('wrong');
+    card.querySelector('.why').style.display = 'block';
+    document.getElementById('sc').textContent = `Score: ${right} / ${QUIZ.length}`;
+    if (answered === QUIZ.length) try { localStorage.setItem('qa211-quiz-' + LESSON, right + '/' + QUIZ.length); } catch (_) {}
+  });
+  qbox.addEventListener('click', e => { if (e.target.id === 'again') location.reload(); });
+}
+// Progress (saved on this device; account sync comes with paid enrolment)
+const key = 'qa211-done-' + LESSON;
+const showDone = () => { let d = false; try { d = localStorage.getItem(key) === '1'; } catch (_) {} document.getElementById('prog').textContent = d ? '✓ Done' : ''; document.getElementById('mark').textContent = d ? '✓ Lesson done' : '✅ Mark this lesson as done'; };
+document.getElementById('mark').onclick = () => { try { localStorage.setItem(key, '1'); } catch (_) {} showDone(); };
+showDone();
+</script>
+</body>
+</html>

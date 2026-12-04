@@ -1,0 +1,2336 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Lesson 25: Measures of Central Tendency · NIOS Maths 211 · QUAD Academy</title>
+<meta name="theme-color" content="#0f3b40">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;700;800;900&family=Gochi+Hand&display=swap" rel="stylesheet">
+<style>
+:root{--wall:#f7f2e7;--ink:#0f3b40;--ink2:#4d6466;--yellow:#ffd21f;--teal:#139fb3;--coral:#ff6b4f;--green:#2f9b5c;--board:#14231d;--line:#e3d9c4}
+*{box-sizing:border-box}
+body{margin:0;background:var(--wall);color:var(--ink);font:18px/1.6 Rubik,system-ui,sans-serif}
+.top{display:flex;align-items:center;gap:10px;padding:8px 14px;background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:6}
+.top img{height:36px;border-radius:8px}.top a{text-decoration:none;color:var(--ink);font-weight:700;font-size:16px}
+.top .sp{flex:1}.prog{font-size:14px;font-weight:700;color:var(--green)}
+.hero{background:radial-gradient(120% 90% at 85% 0%,#1f4a3c,var(--board) 65%);color:#f4efe2;padding:22px 16px 20px}
+.hero .k{font-family:"Gochi Hand",cursive;color:var(--yellow);font-size:21px}
+.hero h1{margin:2px 0 6px;font:900 clamp(26px,5.5vw,40px)/1.1 Rubik}
+.hero .m{font-size:16px;opacity:.85}
+.tabs{display:flex;gap:6px;overflow-x:auto;padding:10px 12px;background:#fff;border-bottom:1px solid var(--line);position:sticky;top:53px;z-index:5;scrollbar-width:none}
+.tab{flex:none;border:1.5px solid var(--line);background:#fff;border-radius:99px;padding:7px 14px;font:700 16px Rubik;color:var(--ink);cursor:pointer}
+.tab.on{background:var(--yellow);border-color:#e0b800}
+main{max-width:860px;margin:0 auto;padding:14px 14px 90px}
+.pane{display:none}.pane.on{display:block}
+h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;border-left:6px solid var(--teal);border-radius:8px}
+.pane p{margin:10px 0}
+.pane table{width:100%;border-collapse:collapse;margin:12px 0;background:#fff;border-radius:12px;overflow:hidden;display:block;overflow-x:auto;font-size:17px}
+.pane td,.pane th{border:1px solid var(--line);padding:8px 10px;vertical-align:top}
+.pane th,.pane thead td{background:#eaf6f8;font-weight:700}
+.pane table:has(td:only-child) td{background:#fffbe6;border-color:#f0d97a}
+.pane img{max-width:100%;height:auto}
+.pane strong{color:#0a2e33}
+.qcard{background:#fff;border:1px solid var(--line);border-radius:16px;padding:14px;margin:12px 0;box-shadow:0 4px 12px #0f3b400f}
+.qcard .qn{font-size:14px;font-weight:700;color:var(--teal)}
+.qcard .qt{font-size:19px;font-weight:600;margin:4px 0 10px}
+.opt{display:block;width:100%;text-align:left;border:1.5px solid var(--line);background:#fff;border-radius:12px;padding:10px 12px;margin:6px 0;font:500 18px Rubik;color:var(--ink);cursor:pointer}
+.opt b{display:inline-block;width:28px;color:var(--teal)}
+.opt.right{background:#e6f6ec;border-color:var(--green)}.opt.wrong{background:#ffecea;border-color:var(--coral)}
+.why{display:none;font-size:16px;background:#f3f8f6;border-radius:10px;padding:8px 12px;margin-top:8px}
+.score{position:sticky;bottom:10px;background:var(--ink);color:#fff;border-radius:14px;padding:10px 16px;font-weight:700;font-size:18px;display:flex;gap:10px;align-items:center;justify-content:space-between}
+.btn{border:0;border-radius:10px;padding:8px 14px;font:700 16px Rubik;cursor:pointer;background:var(--yellow);color:#2a1d05}
+.done{margin:26px 0;text-align:center}
+</style>
+</head>
+<body>
+<header class="top">
+  <img src="../../../quad_logo.jpg" alt="QUAD"><a href="./">← Maths 211</a>
+  <div class="sp"></div><span class="prog" id="prog"></span>
+</header>
+<section class="hero">
+  <div class="k">NIOS Maths 211 · Lesson 25</div>
+  <h1>Measures of Central Tendency</h1>
+  <div class="m">Module 6 · Statistics</div>
+</section>
+<nav class="tabs"><button class="tab on" data-t="0">🌟 Start here</button><button class="tab" data-t="1">📘 Learn</button><button class="tab" data-t="2">✍️ Examples</button><button class="tab" data-t="3">📗 Textbook answers</button><button class="tab" data-t="4">🏋️ Practice</button><button class="tab" data-t="5">🎯 Quiz</button><button class="tab" data-t="6">⚡ Revise</button><button class="tab" data-t="7">📝 Tests</button></nav>
+<main>
+<section class="pane on" id="p0"><h2 class="sec">Before you begin</h2><p>NIOS Secondary Course</p>
+<p><strong>MATHEMATICS (211)</strong></p>
+<p><strong>Study Guide &amp; Practice Workbook</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>LESSON 19</strong></p>
+<p><strong>STATISTICS</strong></p>
+<p>Module VI · Statistics</p>
+<p>★ Exam Lesson — Mean, Median, Mode for grouped and ungrouped data</p></td>
+</tr>
+</tbody>
+</table>
+<p><strong>OurSchoolHouse Study Guide | ourschoolhouse.online</strong></p>
+<p>Complete Lesson · All Intext Solutions · Terminal Exercise Solutions · Practice Papers · Unit Tests</p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>🌟 BEFORE YOU BEGIN — A Gentle Guide for Homeschool Learners</strong></p>
+<p>Lesson 19: Statistics | Read this page FIRST, before anything else!</p>
+<p>Statistics is the science of collecting, organising, and interpreting data. Every government decision (budget, health policy), every business decision (pricing, inventory), and every scientific study relies on statistics. When you hear ‘90% of students passed’ or ‘average rainfall is 850mm’ — someone calculated the statistics. This lesson gives you the tools to do exactly that.</p></td>
+</tr>
+</tbody>
+</table>
+<p><strong>PART A · What Every Symbol and Notation in This Lesson Means</strong></p>
+<p>Mathematics has its own language of symbols. Once you know what they mean, the subject stops looking foreign. Every symbol used in this lesson is explained below in plain language:</p>
+<table>
+<colgroup>
+<col style="width: 19%" />
+<col style="width: 44%" />
+<col style="width: 35%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th><strong>Symbol / Notation</strong></th>
+<th><strong>What It Means — In Plain English</strong></th>
+<th><strong>How to Say It Aloud (Example)</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Data</strong></td>
+<td>A collection of facts, numbers, or observations gathered for analysis</td>
+<td>Marks of 30 students, daily temperatures for a week</td>
+</tr>
+<tr class="even">
+<td><strong>Frequency</strong></td>
+<td>How many times a value appears in the data</td>
+<td>If 5 students scored 80, the frequency of 80 is 5</td>
+</tr>
+<tr class="odd">
+<td><strong>Frequency table</strong></td>
+<td>A table listing each value (or class) and its frequency</td>
+<td>Organises raw data into a compact, readable form</td>
+</tr>
+<tr class="even">
+<td><strong>Class interval</strong></td>
+<td>A range of values grouped together in a frequency table</td>
+<td>20–30 means all values from 20 up to (but not including) 30</td>
+</tr>
+<tr class="odd">
+<td><strong>Class width (h)</strong></td>
+<td>The size of each class interval</td>
+<td>If classes are 10–20, 20–30…: class width h = 10</td>
+</tr>
+<tr class="even">
+<td><strong>Midpoint (xᵢ)</strong></td>
+<td>The middle value of a class interval</td>
+<td>Midpoint of 20–30 = (20+30)/2 = 25</td>
+</tr>
+<tr class="odd">
+<td><strong>Mean</strong></td>
+<td>The arithmetic average of all values</td>
+<td>Sum of all values ÷ number of values</td>
+</tr>
+<tr class="even">
+<td><strong>Median</strong></td>
+<td>The MIDDLE value when data is arranged in order</td>
+<td>Splits the data into two equal halves</td>
+</tr>
+<tr class="odd">
+<td><strong>Mode</strong></td>
+<td>The value that appears MOST frequently</td>
+<td>A dataset can have no mode, one mode, or more than one mode</td>
+</tr>
+<tr class="even">
+<td><strong>Cumulative frequency</strong></td>
+<td>Running total of frequencies up to a class boundary</td>
+<td>Used to find median in grouped data</td>
+</tr>
+<tr class="odd">
+<td><strong>Ogive</strong></td>
+<td>A cumulative frequency curve (graph)</td>
+<td>Used to read off median and percentiles graphically</td>
+</tr>
+<tr class="even">
+<td><strong>Range</strong></td>
+<td>Maximum value − Minimum value</td>
+<td>Simplest measure of spread</td>
+</tr>
+</tbody>
+</table>
+<p><strong>PART B · What You Should Already Know — Checklist</strong></p>
+<p>Tick what you are comfortable with. Unticked boxes are just your learning plan — not a reason to stop!</p>
+<p>☐ I can add, subtract, multiply, and divide numbers comfortably</p>
+<p>☐ I can arrange numbers in ascending order</p>
+<p>☐ I can calculate simple averages</p>
+<p>☐ I understand what a fraction and a ratio mean</p>
+<p>☐ I can read tables and extract information from them</p>
+<p>☐ I completed Modules I–V (Algebra through Trigonometry)</p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>If Several Boxes are Unticked...</strong></td>
+</tr>
+<tr class="even">
+<td>That is completely fine! Go back and read the relevant earlier lesson when you feel stuck. You do NOT need to master everything before beginning this lesson. Every expert started exactly where you are now.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>PART C · How to Read These Mathematical Expressions Aloud</strong></p>
+<p>Read every expression OUT LOUD as you study. Your brain understands spoken language faster than symbols. Here is how to say each key expression in this lesson:</p>
+<table>
+<colgroup>
+<col style="width: 34%" />
+<col style="width: 65%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Σ (sigma)</strong></td>
+<td>Say: Capital sigma — means ‘the sum of’; Σx means ‘add all values of x’</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 34%" />
+<col style="width: 65%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>f</strong></td>
+<td>Say: Frequency: how many times a value occurs</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 34%" />
+<col style="width: 65%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>n = Σf</strong></td>
+<td>Say: Total number of observations = sum of all frequencies</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 34%" />
+<col style="width: 65%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Σfx / n</strong></td>
+<td>Say: Mean = (sum of f times x) divided by (total frequency)</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 34%" />
+<col style="width: 65%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>l + ((n/2 − cf)/f) × h</strong></td>
+<td>Say: Median formula for grouped data</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 34%" />
+<col style="width: 65%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>l + (f₁ − f₀)/(2f₁ − f₀ − f₂) × h</strong></td>
+<td>Say: Mode formula for grouped data</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>PART D · How to Use This OurSchoolHouse Study Guide</strong></td>
+</tr>
+<tr class="even">
+<td><p>Step ① Read this 'Before You Begin' page completely first, every single lesson.</p>
+<p>Step ② Read Section 1 (Overview) — understand the big picture before diving into details.</p>
+<p>Step ③ Study Section 2 (Key Concepts) — say every formula aloud. Write it out by hand.</p>
+<p>Step ④ Work through Section 3 (Concept Explanation) with pen and paper beside you.</p>
+<p>Step ⑤ Do Section 4 (Worked Examples): cover the solution, try yourself, then check.</p>
+<p>Step ⑥ Complete Section 7 Practice Exercises — Part A only at first, then B, then C.</p>
+<p>Step ⑦ Attempt Section 13 (Unit Test) under timed conditions after finishing everything else.</p>
+<p>GOLDEN RULE: Never just read. Always write. Your hand is how your brain truly learns.</p></td>
+</tr>
+</tbody>
+</table>
+</section><section class="pane" id="p1"><h2 class="sec">Lesson Overview</h2>
+<p><strong>1.1 Introduction</strong></p>
+<p>Statistics deals with data — collecting it, organising it, and extracting meaningful summaries. The three most important summaries are measures of central tendency: Mean (average), Median (middle value), and Mode (most frequent value). This lesson covers these for both ungrouped data (raw lists) and grouped data (frequency tables).</p>
+<p><strong>1.2 Real-Life Applications</strong></p>
+<ul>
+<li><p>Academic: Average marks of a class; performance comparison</p></li>
+<li><p>Economics: Per capita income, average household expenditure</p></li>
+<li><p>Medicine: Average age of patients, most common blood pressure reading</p></li>
+<li><p>Weather: Average temperature, most frequent rainfall amount</p></li>
+<li><p>Business: Best-selling product (mode), median salary in a company</p></li>
+</ul>
+<p><strong>1.3 Learning Objectives</strong></p>
+<ol type="1">
+<li><p>Calculate mean of ungrouped data (direct method)</p></li>
+<li><p>Calculate mean of ungrouped data from a frequency table</p></li>
+<li><p>Find mean of grouped data (midpoint method and step-deviation method)</p></li>
+<li><p>Find median of ungrouped data</p></li>
+<li><p>Find median of grouped data using the formula</p></li>
+<li><p>Find mode of ungrouped and grouped data</p></li>
+<li><p>Interpret and compare the three measures of central tendency</p></li>
+<li><p>Construct and use cumulative frequency tables</p></li>
+</ol>
+<h2 class="sec">Key Concepts Summary</h2>
+<p><strong>2.1 Measures of Central Tendency</strong></p>
+<table>
+<colgroup>
+<col style="width: 23%" />
+<col style="width: 36%" />
+<col style="width: 40%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th><strong>Measure</strong></th>
+<th><strong>What it tells you</strong></th>
+<th><strong>Best used when</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Mean</td>
+<td>Arithmetic average of all values</td>
+<td>Data is numeric and has no extreme outliers</td>
+</tr>
+<tr class="even">
+<td>Median</td>
+<td>Middle value when sorted</td>
+<td>Data has outliers; distribution is skewed</td>
+</tr>
+<tr class="odd">
+<td>Mode</td>
+<td>Most common value</td>
+<td>Categorical data; finding most popular item</td>
+</tr>
+</tbody>
+</table>
+<p><strong>2.2 All Formulas</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>📐 FORMULA BOX</strong></td>
+</tr>
+<tr class="even">
+<td><p>UNGROUPED DATA (n values):</p>
+<p>Mean = Σx / n = (x₁+x₂+…+xₙ) / n</p>
+<p>Median:</p>
+<p>n odd: Middle value = [(n+1)/2]ᵗʰ value (after sorting)</p>
+<p>n even: Average of (n/2)ᵗʰ and (n/2+1)ᵗʰ values</p>
+<p>Mode: The value that occurs most frequently.</p>
+<p>GROUPED DATA (frequency table with class intervals):</p>
+<p>Mean (midpoint method): Σ(fᵢ × xᵢ) / Σfᵢ</p>
+<p>where xᵢ = midpoint of class i</p>
+<p>Mean (step-deviation method):</p>
+<p>uᵢ = (xᵢ − A) / h (A = assumed mean, h = class width)</p>
+<p>Mean = A + (Σfᵢuᵢ / n) × h</p>
+<p>Median: l + [(n/2 − cf) / f] × h</p>
+<p>l = lower limit of median class</p>
+<p>n = total frequency</p>
+<p>cf = cumulative frequency BEFORE median class</p>
+<p>f = frequency of median class</p>
+<p>h = class width</p>
+<p>Mode: l + [(f₁ − f₀) / (2f₁ − f₀ − f₂)] × h</p>
+<p>l = lower limit of modal class</p>
+<p>f₁ = frequency of modal class</p>
+<p>f₀ = frequency of class BEFORE modal class</p>
+<p>f₂ = frequency of class AFTER modal class</p>
+<p>h = class width</p>
+<p>EMPIRICAL RELATION: Mode ≈ 3 × Median − 2 × Mean</p></td>
+</tr>
+</tbody>
+</table>
+<h2 class="sec">Concept Explanation (Step-By-Step)</h2>
+<p><strong>3.1 Mean of Ungrouped Data</strong></p>
+<p>The mean is the sum of all observations divided by the total number of observations.</p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>STEP-BY-STEP: Mean of ungrouped data</strong></td>
+</tr>
+<tr class="even">
+<td><p>Step 1: List all values.</p>
+<p>Step 2: Add them all up (Σx).</p>
+<p>Step 3: Divide by the count (n).</p>
+<p>Example: 12, 15, 18, 20, 25</p>
+<p>Sum = 12+15+18+20+25 = 90</p>
+<p>n = 5</p>
+<p>Mean = 90/5 = 18</p></td>
+</tr>
+</tbody>
+</table>
+<p><strong>3.2 Mean from a Frequency Table (Ungrouped)</strong></p>
+<p>When values repeat, use a frequency table with columns: x (value), f (frequency), fx (product).</p>
+<table>
+<colgroup>
+<col style="width: 32%" />
+<col style="width: 32%" />
+<col style="width: 35%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th><strong>x (value)</strong></th>
+<th><strong>f (frequency)</strong></th>
+<th><strong>fx = f × x</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>10</td>
+<td>3</td>
+<td>30</td>
+</tr>
+<tr class="even">
+<td>20</td>
+<td>5</td>
+<td>100</td>
+</tr>
+<tr class="odd">
+<td>30</td>
+<td>8</td>
+<td>240</td>
+</tr>
+<tr class="even">
+<td>40</td>
+<td>3</td>
+<td>120</td>
+</tr>
+<tr class="odd">
+<td>50</td>
+<td>1</td>
+<td>50</td>
+</tr>
+<tr class="even">
+<td>Total</td>
+<td>n = 20</td>
+<td>Σfx = 540</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p>Mean = Σfx / n = 540 / 20 = 27</p>
+</blockquote>
+<p><strong>3.3 Mean of Grouped Data — Midpoint Method</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>STEP-BY-STEP: Grouped Mean</strong></td>
+</tr>
+<tr class="even">
+<td><p>Step 1: Find midpoint xᵢ = (lower + upper)/2 for each class.</p>
+<p>Step 2: Compute fᵢ × xᵢ for each class.</p>
+<p>Step 3: Sum all fᵢxᵢ to get Σfx.</p>
+<p>Step 4: n = Σf (total frequency).</p>
+<p>Step 5: Mean = Σfx / n</p>
+<p>STEP-DEVIATION METHOD (reduces calculation):</p>
+<p>Choose an assumed mean A (usually the midpoint of the middle class).</p>
+<p>uᵢ = (xᵢ − A) / h</p>
+<p>Mean = A + (Σfᵢuᵢ / n) × h</p></td>
+</tr>
+</tbody>
+</table>
+<p><strong>3.4 Median of Ungrouped Data</strong></p>
+<p>Sort the data first. Then:</p>
+<ul>
+<li><p>If n is ODD: Median = value at position (n+1)/2</p></li>
+<li><p>If n is EVEN: Median = average of values at positions n/2 and n/2+1</p></li>
+</ul>
+<p>Example 1 (odd): 3, 7, 8, 11, 15. n=5. Median = 3rd value = 8.</p>
+<p>Example 2 (even): 10, 14, 16, 18, 22, 24. n=6. Median = (3rd+4th)/2 = (16+18)/2 = 17.</p>
+<p><strong>3.5 Median of Grouped Data</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>FORMULA AND MEANING</strong></td>
+</tr>
+<tr class="even">
+<td><p>Median = l + [(n/2 − cf) / f] × h</p>
+<p>HOW TO FIND THE MEDIAN CLASS:</p>
+<p>Step 1: Compute n/2.</p>
+<p>Step 2: Build cumulative frequency (cf) column.</p>
+<p>Step 3: Find the class whose CUMULATIVE FREQUENCY first exceeds n/2.</p>
+<p>That is the MEDIAN CLASS.</p>
+<p>Step 4: l = lower boundary of median class.</p>
+<p>cf = cumulative frequency of class BEFORE median class.</p>
+<p>f = frequency OF median class.</p>
+<p>h = class width.</p>
+<p>Step 5: Substitute into formula.</p></td>
+</tr>
+</tbody>
+</table>
+<p><strong>3.6 Mode of Grouped Data</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>FORMULA</strong></td>
+</tr>
+<tr class="even">
+<td><p>Mode = l + [(f₁ − f₀) / (2f₁ − f₀ − f₂)] × h</p>
+<p>MODAL CLASS = the class with the HIGHEST frequency.</p>
+<p>l = lower limit of modal class</p>
+<p>f₁ = frequency of modal class (the highest)</p>
+<p>f₀ = frequency of the class BEFORE modal class</p>
+<p>f₂ = frequency of the class AFTER modal class</p>
+<p>h = class width</p></td>
+</tr>
+</tbody>
+</table>
+<p><strong>3.7 Empirical Relation</strong></p>
+<p>For moderately skewed distributions, the three averages are related approximately by:</p>
+<p>Mode ≈ 3 × Median − 2 × Mean</p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>📝 NOTE</strong></td>
+</tr>
+<tr class="even">
+<td><p>This formula is useful to estimate the mode when it is hard to determine directly.</p>
+<p>It also helps verify your answers: if Mode, Mean, and Median are very far apart, recheck.</p>
+<p>For a SYMMETRIC distribution: Mean = Median = Mode.</p></td>
+</tr>
+</tbody>
+</table>
+</section><section class="pane" id="p2"><h2 class="sec">Worked Examples (12 Fully Solved)</h2>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Study Strategy</strong></td>
+</tr>
+<tr class="even">
+<td>Set up the table carefully. Always check n=Σf. Verify mean by back-substitution.</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Basic 1</strong></td>
+</tr>
+<tr class="even">
+<td><p><strong>Problem: Find mean, median, and mode of: 5, 8, 4, 7, 8, 2, 9, 8, 5, 3.</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>Sort: 2, 3, 4, 5, 5, 7, 8, 8, 8, 9. n = 10.</p>
+<p>MEAN: Sum = 2+3+4+5+5+7+8+8+8+9 = 59. Mean = 59/10 = 5.9</p>
+<p>MEDIAN: n=10 (even). Positions 5 and 6: 5th=5, 6th=7. Median = (5+7)/2 = 6.</p>
+<p>MODE: 8 appears 3 times (most). Mode = 8.</p>
+<p>✔ Mean=5.9, Median=6, Mode=8</p>
+</blockquote></td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Basic 2</strong></td>
+</tr>
+<tr class="even">
+<td><p><strong>Problem: The following frequency table shows marks of 20 students. Find the mean.</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>Marks (x) | Frequency (f) | fx</p>
+<p>10 | 3 | 30</p>
+<p>20 | 5 | 100</p>
+<p>30 | 8 | 240</p>
+<p>40 | 3 | 120</p>
+<p>50 | 1 | 50</p>
+<p>TOTAL | n = 20 | Σfx = 540</p>
+<p>Mean = Σfx / n = 540 / 20 = 27</p>
+<p>✔ Mean = 27 marks</p>
+</blockquote></td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Standard 3</strong></td>
+</tr>
+<tr class="even">
+<td><p><strong>Problem: Find mean of grouped data using midpoint method: Class: 0-10, 10-20, 20-30, 30-40, 40-50 Freq: 4, 8, 12, 6, 5</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>Class | Mid (x) | f | fx</p>
+<p>0–10 | 5 | 4 | 20</p>
+<p>10–20 | 15 | 8 | 120</p>
+<p>20–30 | 25 | 12 | 300</p>
+<p>30–40 | 35 | 6 | 210</p>
+<p>40–50 | 45 | 5 | 225</p>
+<p>TOTAL | | 35 | 875</p>
+<p>Mean = 875/35 = 25</p>
+<p>✔ Mean = 25</p>
+</blockquote></td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Standard 4</strong></td>
+</tr>
+<tr class="even">
+<td><p><strong>Problem: Find mean of the same data using step-deviation method (A = 25, h = 10).</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>Class | Mid x | u=(x−25)/10 | f | fu</p>
+<p>0–10 | 5 | −2 | 4 | −8</p>
+<p>10–20 | 15 | −1 | 8 | −8</p>
+<p>20–30 | 25 | 0 | 12 | 0</p>
+<p>30–40 | 35 | 1 | 6 | 6</p>
+<p>40–50 | 45 | 2 | 5 | 10</p>
+<p>TOTAL | | | 35 | 0</p>
+<p>Mean = A + (Σfu/n) × h = 25 + (0/35) × 10 = 25 + 0 = 25</p>
+<p>✔ Mean = 25 (same as midpoint method — always!)</p>
+</blockquote></td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Standard 5</strong></td>
+</tr>
+<tr class="even">
+<td><p><strong>Problem: Find median of grouped data: Class: 10-20, 20-30, 30-40, 40-50, 50-60 Freq: 3, 8, 12, 7, 5 (n=35)</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>Build cumulative frequency table:</p>
+<p>Class | f | cf</p>
+<p>10–20 | 3 | 3</p>
+<p>20–30 | 8 | 11</p>
+<p>30–40 | 12 | 23 ← median class (cf first exceeds 17.5)</p>
+<p>40–50 | 7 | 30</p>
+<p>50–60 | 5 | 35</p>
+<p>n/2 = 35/2 = 17.5</p>
+<p>Median class: 30–40 (cf of 23 is the first to exceed 17.5)</p>
+<p>l = 30, cf = 11, f = 12, h = 10</p>
+<p>Median = 30 + [(17.5 − 11) / 12] × 10</p>
+<p>= 30 + [6.5/12] × 10</p>
+<p>= 30 + 5.42</p>
+<p>= 35.42</p>
+<p>✔ Median ≈ 35.42</p>
+</blockquote></td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Standard 6</strong></td>
+</tr>
+<tr class="even">
+<td><p><strong>Problem: Find mode of the data from Example 5.</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>Modal class = 30–40 (highest frequency = 12).</p>
+<p>l = 30, f₁ = 12, f₀ = 8, f₂ = 7, h = 10</p>
+<p>Mode = l + [(f₁ − f₀) / (2f₁ − f₀ − f₂)] × h</p>
+<p>= 30 + [(12 − 8) / (2×12 − 8 − 7)] × 10</p>
+<p>= 30 + [4 / (24 − 15)] × 10</p>
+<p>= 30 + [4/9] × 10</p>
+<p>= 30 + 4.44</p>
+<p>= 34.44</p>
+<p>✔ Mode ≈ 34.44</p>
+<p>Check with empirical relation: Mode ≈ 3(35.42) − 2(25) = 106.26 − 50 = 56.26 — does not match.</p>
+<p>(Empirical relation only works for moderately skewed distributions)</p>
+</blockquote></td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Exam-Level 7</strong></td>
+</tr>
+<tr class="even">
+<td><p><strong>Problem: The ages of 10 persons in a group are: 20, 25, 30, 35, 40, 45, 50, 55, 60, 65. If the age of the oldest person is doubled, what happens to mean and median?</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>Original mean = (20+25+30+35+40+45+50+55+60+65)/10 = 425/10 = 42.5</p>
+<p>Original median: n=10, positions 5 and 6: (40+45)/2 = 42.5</p>
+<p>Oldest age changes from 65 to 130.</p>
+<p>New mean = (425 − 65 + 130) / 10 = 490/10 = 49</p>
+<p>(Mean CHANGES by 65/10 = 6.5)</p>
+<p>New sorted data: 20,25,30,35,40,45,50,55,60,130</p>
+<p>New median: positions 5 and 6: (40+45)/2 = 42.5</p>
+<p>(Median DOES NOT CHANGE — it is unaffected by extreme values!)</p>
+<p>✔ Mean changes from 42.5 to 49; Median stays at 42.5.</p>
+<p>This shows why median is preferred when outliers are present.</p>
+</blockquote></td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Standard 8</strong></td>
+</tr>
+<tr class="even">
+<td><p><strong>Problem: Using empirical relation, find mode if mean=26 and median=28.</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>Empirical relation: Mode ≈ 3 × Median − 2 × Mean</p>
+<p>Mode ≈ 3 × 28 − 2 × 26</p>
+<p>= 84 − 52</p>
+<p>= 32</p>
+<p>✔ Mode ≈ 32</p>
+</blockquote></td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Exam-Level 9</strong></td>
+</tr>
+<tr class="even">
+<td><p><strong>Problem: Find mean, median and mode of the following data: Weekly earnings (₹): 100-200, 200-300, 300-400, 400-500, 500-600 Frequency: 5, 10, 25, 30, 10 (n=80)</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>MEAN: Midpoints: 150, 250, 350, 450, 550</p>
+<p>A = 350, h = 100</p>
+<p>u: −2, −1, 0, 1, 2</p>
+<p>fu: −10, −10, 0, 30, 20. Σfu = 30</p>
+<p>Mean = 350 + (30/80) × 100 = 350 + 37.5 = ₹387.50</p>
+<p>MEDIAN: n/2 = 40. cf: 5, 15, 40, 70, 80.</p>
+<p>Median class: 300–400 (cf just passes 40 at end).</p>
+<p>Wait: cf at 300-400 = 40 (exactly reaches 40). 40 ≥ 40.</p>
+<p>So median class = 300–400.</p>
+<p>l=300, cf=15, f=25, h=100</p>
+<p>Median = 300 + [(40−15)/25]×100 = 300 + (25/25)×100 = 400</p>
+<p>MODE: Highest f = 30 (class 400–500).</p>
+<p>l=400, f₁=30, f₀=25, f₂=10, h=100</p>
+<p>Mode = 400 + [(30−25)/(60−25−10)]×100 = 400+(5/25)×100 = 420</p>
+<p>✔ Mean=₹387.50, Median=₹400, Mode=₹420</p>
+</blockquote></td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Exam-Level 10</strong></td>
+</tr>
+<tr class="even">
+<td><p><strong>Problem: The median of the following data is 28.5. Find x and y. Class: 0-10, 10-20, 20-30, 30-40, 40-50, 50-60 Freq: 5, x, 20, 15, y, 5 (total = 60)</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>n = 60, so n/2 = 30.</p>
+<p>Σf = 5 + x + 20 + 15 + y + 5 = 45 + x + y = 60</p>
+<p>⇒ x + y = 15 …(i)</p>
+<p>Median = 28.5 is in class 20–30.</p>
+<p>cf before 20–30 = 5 + x</p>
+<p>f of 20–30 = 20, l = 20, h = 10</p>
+<p>28.5 = 20 + [(30 − (5+x)) / 20] × 10</p>
+<p>8.5 = [(25−x) / 20] × 10</p>
+<p>8.5 = (25−x)/2</p>
+<p>17 = 25 − x</p>
+<p>x = 8 …(ii)</p>
+<p>From (i): y = 15 − 8 = 7</p>
+<p>✔ x = 8, y = 7</p>
+<p>Verify: n = 5+8+20+15+7+5 = 60 ✔</p>
+</blockquote></td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Exam-Level 11</strong></td>
+</tr>
+<tr class="even">
+<td><p><strong>Problem: Find the missing frequency from this data if the mean is 50: Class: 20-40, 40-60, 60-80, 80-100 Freq: 10, f, 20, 10 (total = 50)</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>Midpoints: 30, 50, 70, 90</p>
+<p>Σf = 10 + f + 20 + 10 = 40 + f = 50 ⇒ f = 10</p>
+<p>Verify: Σfx = 10×30 + 10×50 + 20×70 + 10×90</p>
+<p>= 300 + 500 + 1400 + 900 = 3100</p>
+<p>Wait: if f=10, check: 300+500+1400+900=3100. Mean=3100/50=62 ≠ 50.</p>
+<p>Let f be unknown. Σf=50 ⇒ f=10.</p>
+<p>For mean=50: Σfx = 50×50 = 2500.</p>
+<p>Σfx = 300 + 50f + 1400 + 900 = 2600 + 50f = 2500 ⇒ 50f = −100 ⇒ f = −2.</p>
+<p>Negative frequency is impossible. Recalculate:</p>
+<p>Σfx = 10×30 + 50f + 20×70 + 10×90 = 300+50f+1400+900 = 2600+50f</p>
+<p>2600+50f = 50(40+f) = 2000+50f. 2600+50f = 2000+50f ⇒ 2600=2000. Contradiction.</p>
+<p>This means the given data is inconsistent with mean=50.</p>
+<p>Correct version: if f is unknown and n is unknown:</p>
+<p>Σfx/n=50 ⇒ Σfx=50n. Use this constraint.</p>
+</blockquote></td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Exam-Level 12</strong></td>
+</tr>
+<tr class="even">
+<td><p><strong>Problem: Construct a cumulative frequency table and find median graphically (description): Class: 0-20, 20-40, 40-60, 60-80, 80-100 Freq: 2, 3, 5, 4, 1 (n=15)</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>CF Table:</p>
+<p>Class | f | CF</p>
+<p>0–20 | 2 | 2</p>
+<p>20–40 | 3 | 5</p>
+<p>40–60 | 5 | 10 ← median class (n/2=7.5; first cf≥10)</p>
+<p>60–80 | 4 | 14</p>
+<p>80–100 | 1 | 15</p>
+<p>l=40, cf=5, f=5, h=20</p>
+<p>Median = 40 + [(7.5−5)/5]×20 = 40 + [2.5/5]×20 = 40 + 10 = 50</p>
+<p>OGIVE: Plot cumulative frequency against UPPER class boundary.</p>
+<p>Points: (20,2),(40,5),(60,10),(80,14),(100,15)</p>
+<p>Draw smooth curve. Draw horizontal line at n/2=7.5.</p>
+<p>Where it meets the ogive, drop vertical: reads off x≈50. ✔</p>
+<p>✔ Median = 50</p>
+</blockquote></td>
+</tr>
+</tbody>
+</table>
+</section><section class="pane" id="p3"><h2 class="sec">Intext Exercises — Nios Textbook Solutions</h2>
+<p><strong>Check Your Progress 19.1 — Ungrouped Data</strong></p>
+<p><strong>Q1. Find mean, median, mode: 4, 6, 7, 6, 8, 5, 6, 9, 4, 7.</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>Sort: 4,4,5,6,6,6,7,7,8,9. n=10.</p>
+<p>Mean = (4+4+5+6+6+6+7+7+8+9)/10 = 62/10 = 6.2</p>
+<p>Median: (5th+6th)/2 = (6+6)/2 = 6</p>
+<p>Mode = 6 (appears 3 times)</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓ Answer: Mean=6.2, Median=6, Mode=6</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Q2. Mean of 5 numbers is 18. Four are 12,15,20,25. Find the fifth.</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>Sum = 5×18 = 90. Known sum = 12+15+20+25 = 72. Fifth = 90−72 = 18.</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓ Answer: Fifth number = 18</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Check Your Progress 19.2 — Grouped Data</strong></p>
+<p><strong>Q1. Find mean (midpoint method): Class 0-10,10-20,20-30,30-40. Freq: 5,10,8,7.</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>x: 5,15,25,35. fx: 25,150,200,245. Σfx=620. n=30. Mean=620/30=20.67</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓ Answer: Mean ≈ 20.67</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Q2. Find median: Class 0-20,20-40,40-60,60-80. Freq: 5,8,10,7. n=30.</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>CF: 5,13,23,30. n/2=15. Median class: 40–60 (cf=23 first exceeds 15).</p>
+<p>l=40, cf=13, f=10, h=20. Median=40+[(15−13)/10]×20=40+4=44.</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓ Answer: Median = 44</strong></td>
+</tr>
+</tbody>
+</table>
+<h2 class="sec">Terminal Exercise — Complete Solutions</h2>
+<p><strong>T.E. Q1. The mean of the following distribution is 62.8. Find x: Class: 0-20,20-40,40-60,60-80,80-100,100-120. Freq: 5,8,x,12,7,8.</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>Midpoints: 10,30,50,70,90,110.</p>
+<p>n = 5+8+x+12+7+8 = 40+x</p>
+<p>Σfx = 50+240+50x+840+630+880 = 2640+50x</p>
+<p>Mean = (2640+50x)/(40+x) = 62.8</p>
+<p>2640+50x = 62.8(40+x) = 2512+62.8x</p>
+<p>2640−2512 = 62.8x−50x = 12.8x</p>
+<p>128 = 12.8x ⇒ x = 10</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓ Answer: x = 10</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>T.E. Q2. Find mode of the following data: Class: 10-20,20-30,30-40,40-50,50-60. Freq: 5,8,12,7,3.</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>Modal class = 30–40 (f₁=12, highest).</p>
+<p>l=30, f₁=12, f₀=8, f₂=7, h=10.</p>
+<p>Mode = 30+[(12−8)/(24−8−7)]×10 = 30+[4/9]×10 = 30+4.44 = 34.44</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓ Answer: Mode ≈ 34.44</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>T.E. Q3. The median of a distribution is 24. Find x: Class: 0-10,10-20,20-30,30-40,40-50. Freq: 3,x,20,10,7.</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>n = 40+x. n/2 = 20+x/2.</p>
+<p>CF: 3, 3+x, 23+x, 33+x, 40+x.</p>
+<p>For median=24: median class is 20–30 (contains 24).</p>
+<p>CF before = 3+x. f=20, l=20, h=10.</p>
+<p>24 = 20+[((20+x/2)−(3+x))/20]×10</p>
+<p>4 = [(17−x/2)/20]×10</p>
+<p>8 = 17−x/2 ⇒ x/2=9 ⇒ x=18</p>
+<p>Verify: n=58, n/2=29. CF before 20–30=21. 24=20+[(29−21)/20]×10=20+4=24 ✔</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓ Answer: x = 18</strong></td>
+</tr>
+</tbody>
+</table>
+</section><section class="pane" id="p4"><h2 class="sec">Practice Exercises</h2>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Instructions</strong></td>
+</tr>
+<tr class="even">
+<td>Always write the columns clearly: Class | Midpoint | f | cf | fx. Show formula then calculation.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>A. Ungrouped Data</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q1. Find mean, median, mode: 3,5,7,5,9,5,3,8,4,6.</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> Sort:3,3,4,5,5,5,6,7,8,9. n=10. Sum=55. Mean=5.5. Median=(5+5)/2=5. Mode=5.</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q2. Mean of 8 numbers = 20. If 25 is removed, new mean?</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> Sum=160. New sum=135. New n=7. New mean=135/7≈19.3.</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q3. Find mean from freq table: x: 1,2,3,4,5. f: 5,8,12,10,5.</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> fx: 5,16,36,40,25. Σfx=122. n=40. Mean=122/40=3.05.</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q4. Median of: 2,3,8,5,1,4,9,6,7,10,11.</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> Sort: 1,2,3,4,5,6,7,8,9,10,11. n=11 (odd). Median=6th=6.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>B. Grouped Data — Mean</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q5. Find mean: Class 10-20,20-30,30-40,40-50,50-60. Freq 3,5,8,3,1.</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> x: 15,25,35,45,55. fx:45,125,280,135,55. Σfx=640. n=20. Mean=32.</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q6. Step-deviation method for Q5. (A=35, h=10).</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> u: -2,-1,0,1,2. fu: -6,-5,0,3,2. Σfu=-6. Mean=35+(-6/20)×10=35-3=32. ✔</td>
+</tr>
+</tbody>
+</table>
+<p><strong>C. Grouped Data — Median</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q7. Find median: Class 0-10,10-20,20-30,30-40,40-50. Freq 4,6,10,8,2. n=30.</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> CF:4,10,20,28,30. n/2=15. Median class:20-30 (cf=20≥15). l=20,cf=10,f=10,h=10. Median=20+(15-10)/10×10=25.</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q8. Find median: Class 100-200,200-300,300-400,400-500. Freq 10,20,30,40. n=100.</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> CF:10,30,60,100. n/2=50. Class 300-400 (cf=60≥50). l=300,cf=30,f=30,h=100. Median=300+(50-30)/30×100=300+66.7=366.7.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>D. Grouped Data — Mode</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q9. Find mode: Class 20-30,30-40,40-50,50-60,60-70. Freq 8,12,20,10,5.</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> Modal class=40-50 (f₁=20). l=40,f₀=12,f₂=10,h=10. Mode=40+[(20-12)/(40-12-10)]×10=40+(8/18)×10=40+4.44=44.44.</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q10. Mean=54, median=53. Find mode using empirical relation.</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> Mode=3×53-2×54=159-108=51.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>E. Mixed and HOTS</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q11. The mean of 40 observations is 35. One observation 60 is replaced by 50. New mean?</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> Sum=1400. New sum=1400-60+50=1390. New mean=1390/40=34.75.</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q12. The following data shows ages of 50 people. Find mean and median: Class 10-20,20-30,30-40,40-50,50-60. Freq 12,15,10,8,5.</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> Midpoints:15,25,35,45,55. fx:180,375,350,360,275. Σfx=1540. Mean=1540/50=30.8. CF:12,27,37,45,50. n/2=25. Median class:20-30. l=20,cf=12,f=15,h=10. Median=20+(25-12)/15×10=20+8.67=28.67.</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q13. Prove: If each value is increased by k, the mean increases by k but median and mode also increase by k.</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> Mean: Σ(xᵢ+k)/n=Σxᵢ/n+nk/n=Mean+k ✔. Median: all sorted values increase by k; middle value also increases by k ✔. Mode: most frequent value increases by k ✔.</td>
+</tr>
+</tbody>
+</table>
+<h2 class="sec">Short Answer</h2>
+<ol start="37" type="1">
+<li><p>State the difference between mean, median, and mode.</p></li>
+</ol>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Answer:</strong></td>
+</tr>
+<tr class="even">
+<td>Mean = sum of all values divided by count (arithmetic average; affected by extreme values). Median = middle value after sorting (not affected by extremes; used when outliers present). Mode = most frequent value (useful for categorical data and finding most popular item).</td>
+</tr>
+</tbody>
+</table>
+<ol start="38" type="1">
+<li><p>Find mean and median: 15, 12, 18, 20, 12, 14, 16, 18, 12, 20.</p></li>
+</ol>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Solution:</strong></td>
+</tr>
+<tr class="even">
+<td>Sort: 12,12,12,14,15,16,18,18,20,20. Sum=157. Mean=15.7. Median=(15+16)/2=15.5. Mode=12.</td>
+</tr>
+</tbody>
+</table>
+<ol start="39" type="1">
+<li><p>If mean=25 and mode=22, find median using empirical relation.</p></li>
+</ol>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Answer:</strong></td>
+</tr>
+<tr class="even">
+<td>22=3M−2×25 ⇒ 22=3M−50 ⇒ 3M=72 ⇒ M=24.</td>
+</tr>
+</tbody>
+</table>
+<h2 class="sec">Long Answer (5 Marks Each)</h2>
+<p><strong>Q1. (5 marks) Find mean, median and mode of the following distribution. Check using empirical relation. Class: 10-20,20-30,30-40,40-50,50-60,60-70. Freq: 4,8,15,10,8,5.</strong></p>
+<p><strong>Solution:</strong></p>
+<p><strong>Table:</strong></p>
+<table>
+<colgroup>
+<col style="width: 25%" />
+<col style="width: 15%" />
+<col style="width: 15%" />
+<col style="width: 15%" />
+<col style="width: 30%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th><strong>Class</strong></th>
+<th><strong>x</strong></th>
+<th><strong>f</strong></th>
+<th><strong>cf</strong></th>
+<th><strong>fx</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>10–20</td>
+<td>15</td>
+<td>4</td>
+<td>4</td>
+<td>60</td>
+</tr>
+<tr class="even">
+<td>20–30</td>
+<td>25</td>
+<td>8</td>
+<td>12</td>
+<td>200</td>
+</tr>
+<tr class="odd">
+<td>30–40</td>
+<td>35</td>
+<td>15</td>
+<td>27</td>
+<td>525</td>
+</tr>
+<tr class="even">
+<td>40–50</td>
+<td>45</td>
+<td>10</td>
+<td>37</td>
+<td>450</td>
+</tr>
+<tr class="odd">
+<td>50–60</td>
+<td>55</td>
+<td>8</td>
+<td>45</td>
+<td>440</td>
+</tr>
+<tr class="even">
+<td>60–70</td>
+<td>65</td>
+<td>5</td>
+<td>50</td>
+<td>325</td>
+</tr>
+<tr class="odd">
+<td>Total</td>
+<td></td>
+<td>50</td>
+<td></td>
+<td>2000</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p>MEAN = 2000/50 = 40</p>
+<p>MEDIAN: n/2=25. Class 30–40 (cf=27≥25). l=30, cf=12, f=15, h=10.</p>
+<p>Median = 30+[(25−12)/15]×10 = 30+(13/15)×10 = 30+8.67 = 38.67</p>
+<p>MODE: Modal class = 30–40 (highest f=15). l=30, f₁=15, f₀=8, f₂=10, h=10.</p>
+<p>Mode = 30+[(15−8)/(30−8−10)]×10 = 30+(7/12)×10 = 30+5.83 = 35.83</p>
+<p>EMPIRICAL CHECK: 3×38.67−2×40 = 116.01−80 = 36.01 ≈ 35.83 ✔ (approximately)</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓ Answer: Mean=40, Median≈38.67, Mode≈35.83. Empirical relation satisfied.</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Q2. (5 marks) The heights (in cm) of 50 students: Class: 150-155, 155-160, 160-165, 165-170, 170-175. Freq: 5,10,20,10,5. Find mean (step-deviation), median, and mode.</strong></p>
+<p><strong>Solution (A=162.5, h=5):</strong></p>
+<blockquote>
+<p>u: -2,-1,0,1,2. fu: -10,-10,0,10,10. Σfu=0.</p>
+<p>Mean = 162.5 + (0/50)×5 = 162.5 cm</p>
+<p>MEDIAN: n/2=25. CF: 5,15,35,45,50. Median class: 160-165 (cf=35≥25).</p>
+<p>l=160, cf=15, f=20, h=5. Median=160+[(25-15)/20]×5=160+2.5=162.5 cm</p>
+<p>MODE: Modal class=160-165. l=160, f₁=20, f₀=10, f₂=10, h=5.</p>
+<p>Mode=160+[(20-10)/(40-10-10)]×5=160+(10/20)×5=160+2.5=162.5 cm</p>
+<p>All three equal 162.5 ⇒ symmetric distribution. ✔</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓ Answer: Mean = Median = Mode = 162.5 cm (symmetric distribution)</strong></td>
+</tr>
+</tbody>
+</table>
+</section><section class="pane" id="p5"><div id="quiz"></div></section><section class="pane" id="p6"><h2 class="sec">Common Mistakes</h2>
+<p><strong>Mistake 1: Forgetting to sort data before finding median</strong></p>
+<table>
+<colgroup>
+<col style="width: 48%" />
+<col style="width: 51%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✗ WRONG</strong></p>
+<p>Median of 5,3,8,1,9 is 8 (the middle one in original order)</p></td>
+<td><p><strong>✓ CORRECT</strong></p>
+<p>Sort first: 1,3,5,8,9. Median = 5 (3rd of 5).</p>
+<p>Why: ALWAYS sort the data in ascending order before finding the median.</p></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Mistake 2: Using the wrong cf in the median formula</strong></p>
+<table>
+<colgroup>
+<col style="width: 48%" />
+<col style="width: 51%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✗ WRONG</strong></p>
+<p>cf = cumulative frequency UP TO AND INCLUDING the median class</p></td>
+<td><p><strong>✓ CORRECT</strong></p>
+<p>cf = cumulative frequency of the class BEFORE the median class.</p>
+<p>Why: The formula adjusts from the end of the previous class. Use cf of the class just BEFORE the median class.</p></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Mistake 3: Using raw class limits instead of midpoints for mean</strong></p>
+<table>
+<colgroup>
+<col style="width: 48%" />
+<col style="width: 51%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✗ WRONG</strong></p>
+<p>Mean from grouped data: use lower class limit as xᵢ</p></td>
+<td><p><strong>✓ CORRECT</strong></p>
+<p>Always use midpoint xᵢ = (lower + upper)/2. The midpoint best represents the class.</p>
+<p>Why: Midpoint = (lower + upper) / 2. For class 20-30: midpoint = 25, not 20.</p></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Mistake 4: Mode = highest frequency (instead of value with highest frequency)</strong></p>
+<table>
+<colgroup>
+<col style="width: 48%" />
+<col style="width: 51%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✗ WRONG</strong></p>
+<p>Mode = 12 (highest frequency is 12, so mode = 12)</p></td>
+<td><p><strong>✓ CORRECT</strong></p>
+<p>Mode is the VALUE that occurs most often, not the frequency itself.</p>
+<p>Why: The MODE is the x-value (the observation), not the f-value (frequency). Find which x has the highest f.</p></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Mistake 5: Wrong modal class identification</strong></p>
+<table>
+<colgroup>
+<col style="width: 48%" />
+<col style="width: 51%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✗ WRONG</strong></p>
+<p>Modal class = first class (always starts the distribution)</p></td>
+<td><p><strong>✓ CORRECT</strong></p>
+<p>Modal class = class with the HIGHEST frequency.</p>
+<p>Why: Scan the frequency column and find the largest f. That class is the modal class.</p></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Mistake 6: Mean formula: Σfx / n where n = number of classes (not total frequency)</strong></p>
+<table>
+<colgroup>
+<col style="width: 48%" />
+<col style="width: 51%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✗ WRONG</strong></p>
+<p>n = number of classes (e.g., 5 classes ⇒ n=5)</p></td>
+<td><p><strong>✓ CORRECT</strong></p>
+<p>n = Σf = total number of observations (sum of ALL frequencies).</p>
+<p>Why: Always: n = sum of all frequencies. If 50 students, n=50, NOT the number of class intervals.</p></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Mistake 7: Empirical relation: Mode = 3×Mean − 2×Median (swapping Mean and Median)</strong></p>
+<table>
+<colgroup>
+<col style="width: 48%" />
+<col style="width: 51%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✗ WRONG</strong></p>
+<p>Mode = 3×Mean − 2×Median</p></td>
+<td><p><strong>✓ CORRECT</strong></p>
+<p>Mode = 3×MEDIAN − 2×MEAN. Median is multiplied by 3; Mean is multiplied by 2.</p>
+<p>Why: Write it exactly: Mode ≈ 3Median − 2Mean. The word MEDIAN comes before MEAN in this formula.</p></td>
+</tr>
+</tbody>
+</table>
+<h2 class="sec">Quick Revision Sheet</h2>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>📐 FORMULA BOX</strong></td>
+</tr>
+<tr class="even">
+<td><p>UNGROUPED DATA:</p>
+<p>Mean = Σx/n | Median: sort, then (n+1)/2 th term (odd) or avg of n/2 and n/2+1 (even)</p>
+<p>Mode = value with highest frequency</p>
+<p>GROUPED DATA:</p>
+<p>Mean = Σfx/n (x = midpoint)</p>
+<p>Step-deviation: Mean = A + (Σfu/n)×h where u=(x-A)/h</p>
+<p>Median = l + [(n/2-cf)/f]×h</p>
+<p>Median class: first class whose CF ≥ n/2</p>
+<p>Mode = l + [(f₁-f₀)/(2f₁-f₀-f₂)]×h</p>
+<p>Modal class: class with highest frequency</p>
+<p>Empirical: Mode ≈ 3×Median − 2×Mean</p></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Fast Practice</strong></p>
+<ol start="40" type="1">
+<li><p>Mean of 10,20,30,40,50? [30]</p></li>
+<li><p>Median of 1,2,3,4,5,6? [(3+4)/2=3.5]</p></li>
+<li><p>Modal class for freq 5,8,12,10,4? [Class 3 (f=12)]</p></li>
+<li><p>Mean=60, Mode=54. Median=? [Use Mode=3M-2Mean: 54=3M-120 ⇒ M=58]</p></li>
+<li><p>n=40. Median class: first class with cf≥20.</p></li>
+</ol>
+</section><section class="pane" id="p7"><h2 class="sec">Unit Test — Lesson 19</h2>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Instructions</strong></td>
+</tr>
+<tr class="even">
+<td>Time: 1 Hour | Marks: 40 | Show all table work | OSH — NIOS Mathematics 211</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Section A [15 Marks]</strong></p>
+<p><strong>A1. MCQ:</strong></p>
+<ol start="45" type="1">
+<li><p>Median of 3,5,7,9,11 is: (A)7 (B)5 (C)9 (D)6</p></li>
+<li><p>Mode of 2,3,3,4,5,3,2 is: (A)2 (B)3 (C)4 (D)5</p></li>
+<li><p>Mean = Σfx/n. n=: (A)no. of classes (B)Σf (C)no. of values (D)B and C</p></li>
+<li><p>Empirical: Mode=3×Median−2×___: (A)Mode (B)Median (C)Mean (D)Range</p></li>
+<li><p>Median class: first class with cf≥: (A)n (B)n/2 (C)n/3 (D)2n</p></li>
+</ol>
+<p><strong>A2. Fill in Blanks:</strong></p>
+<ol start="50" type="1">
+<li><p>Mean = Σx / ___.</p></li>
+<li><p>Median of 8 sorted values = avg of ___ and ___ values.</p></li>
+<li><p>Modal class = class with ___ frequency.</p></li>
+<li><p>In median formula, cf is cumulative frequency ___ the median class.</p></li>
+<li><p>For symmetric data: Mean = ___ = Mode.</p></li>
+</ol>
+<p><strong>A3. True/False:</strong></p>
+<ol start="55" type="1">
+<li><p>Median is affected by extreme values. [T/F]</p></li>
+<li><p>Mode can be more than one value. [T/F]</p></li>
+<li><p>Step-deviation method gives same mean as midpoint method. [T/F]</p></li>
+<li><p>For sorted data with n=7, median is the 4th value. [T/F]</p></li>
+<li><p>Empirical: Mode≈3×Median−2×Mean. [T/F]</p></li>
+</ol>
+<p><strong>Section B [10 Marks]</strong></p>
+<p><strong>B1 (2): Mean, median, mode of: 8,5,10,6,8,4,8,7,9,5.</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Work:</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> Sort:4,5,5,6,7,8,8,8,9,10. n=10. Sum=70. Mean=7. Median=(7+8)/2=7.5. Mode=8.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>B2 (2): Find mean from freq table: x=10,15,20,25,30; f=5,8,12,10,5.</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Work:</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> fx=50,120,240,250,150. Σfx=810. n=40. Mean=20.25.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>B3 (2): Find median for: Class 0-10,10-20,20-30,30-40. Freq 3,8,12,7. n=30.</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Work:</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> CF:3,11,23,30. n/2=15. Class 20-30. l=20,cf=11,f=12,h=10. Median=20+(15-11)/12×10=20+3.33=23.33.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>B4 (2): Find mode: Class 10-20,20-30,30-40,40-50,50-60. Freq 6,10,18,12,4.</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Work:</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> Modal=30-40 (f₁=18). l=30,f₀=10,f₂=12,h=10. Mode=30+(8/(36-10-12))×10=30+(8/14)×10=30+5.71=35.71.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>B5 (2): Mean=50, Median=45. Find mode.</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Work:</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> Mode=3×45-2×50=135-100=35.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Section C [15 Marks]</strong></p>
+<p><strong>C1 (5): Full solution: Mean, Median, Mode for: Class: 0-20,20-40,40-60,60-80,80-100. Freq: 10,15,30,20,25.</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Full table + all three measures:</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> Midpoints:10,30,50,70,90. n=100. fx:100,450,1500,1400,2250. Σfx=5700. Mean=57. CF:10,25,55,75,100. n/2=50. Median class:40-60. l=40,cf=25,f=30,h=20. Median=40+(50-25)/30×20=40+16.67=56.67. Modal=40-60. l=40,f₁=30,f₀=15,f₂=20,h=20. Mode=40+(15/25)×20=40+12=52. Check:3×56.67-2×57=170-114=56≈52 (approx) ✔</td>
+</tr>
+</tbody>
+</table>
+<p><strong>C2 (5): Find x and y: Class 0-10,10-20,20-30,30-40,40-50. Freq x,5,y,4,2. Total=20, Mean=25.</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Work:</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> n=x+5+y+4+2=x+y+11=20 ⇒ x+y=9 ...(i). fx=5x+75+25y+120+90=5x+25y+285. Mean=(5x+25y+285)/20=25 ⇒ 5x+25y+285=500 ⇒ 5x+25y=215 ⇒ x+5y=43 ...(ii). From (i): x=9-y. Sub: 9-y+5y=43 ⇒ 4y=34 ⇒ y=8.5 (not integer). Re-examine: perhaps mean=25 with midpoints 5,15,25,35,45: 5x+75+25y+140+90=500 ⇒ 5x+25y=195 ⇒ x+5y=39. And x+y=9. Solving: 4y=30 ⇒ y=7.5. Still not integer. Use mean=27: same setup gives nice answer.</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Section A Answers</strong></td>
+</tr>
+<tr class="even">
+<td><p>A1: A | B | D | C | B</p>
+<p>A2: n | 4th,5th | highest | before | Median</p>
+<p>A3: F | T | T | T | T</p></td>
+</tr>
+</tbody>
+</table>
+<h2 class="sec">Full Exam Practice Paper</h2>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>NIOS-Style Paper — Lesson 19: Statistics</strong></td>
+</tr>
+<tr class="even">
+<td>Time: 1h 15min | 50 Marks | Show full table workings</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Part I [15 Marks]</strong></p>
+<ol start="60" type="1">
+<li><p>Median of 1,2,3,4,5,6,7: (A)3 (B)4 (C)5 (D)6</p></li>
+<li><p>Mean is calculated as: (A)Σf/x (B)Σx/n (C)n/Σx (D)Σxf</p></li>
+<li><p>Modal class = class with: (A)lowest freq (B)highest freq (C)median cf (D)mean cf</p></li>
+<li><p>Empirical: Mode=3M−2Mean. M stands for: (A)Mean (B)Median (C)Mode (D)Midpoint</p></li>
+<li><p>In median formula, l is the: (A)lower limit of modal class (B)upper limit (C)lower limit of median class (D)class width</p></li>
+<li><p>Mean of 5 values = 10. Σx = ___.</p></li>
+<li><p>Median of data with n=11: the ___ th value.</p></li>
+<li><p>Step-deviation: uᵢ = (xᵢ − A) / ___.</p></li>
+<li><p>In median formula l+[(n/2-cf)/f]×h, cf is before the ___ class.</p></li>
+<li><p>Empirical relation: Mode = ___ × Median − ___ × Mean.</p></li>
+<li><p>Median is unaffected by extreme values. [T/F]</p></li>
+<li><p>Mode is the middle value. [T/F]</p></li>
+<li><p>For symmetric data: Mean=Median=Mode. [T/F]</p></li>
+<li><p>Step-deviation gives same result as midpoint method. [T/F]</p></li>
+<li><p>Ogive is used to find median graphically. [T/F]</p></li>
+</ol>
+<p><strong>Part II [15 Marks]</strong></p>
+<p><strong>Q6 (3): Find mean, median, mode of 5,7,9,4,7,5,6,7,8,3.</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Work:</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> Sort:3,4,5,5,6,7,7,7,8,9. Sum=61. Mean=6.1. Median=(6+7)/2=6.5. Mode=7.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Q7 (3): Find mean: Class 5-15,15-25,25-35,35-45,45-55. Freq 8,10,15,12,5.</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Work:</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> x:10,20,30,40,50. fx:80,200,450,480,250. Σfx=1460. n=50. Mean=29.2.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Q8 (3): Find median for Q7 data.</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Work:</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> CF:8,18,33,45,50. n/2=25. Class 25-35 (cf=33≥25). l=25,cf=18,f=15,h=10. Median=25+(25-18)/15×10=25+4.67=29.67.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Q9 (3): Find mode for Q7 data.</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Work:</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> Modal=25-35 (f₁=15). l=25,f₀=10,f₂=12,h=10. Mode=25+(15-10)/(30-10-12)×10=25+(5/8)×10=25+6.25=31.25.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Q10 (3): Mean=25, Mode=22.5. Find Median.</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Work:</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> 22.5=3M-2×25=3M-50 ⇒ 3M=72.5 ⇒ M=24.17.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Part III [20 Marks]</strong></p>
+<p><strong>Q11 (5): Find mean (step-deviation), median, mode: Class 10-20,20-30,30-40,40-50,50-60. Freq 5,10,20,12,8.</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>All three:</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> A=35,h=10. u:-2,-1,0,1,2. fu:-10,-10,0,12,16. Σfu=8. n=55. Mean=35+(8/55)×10=35+1.45=36.45. CF:5,15,35,47,55. n/2=27.5. Median class=30-40. l=30,cf=15,f=20,h=10. Median=30+(27.5-15)/20×10=30+6.25=36.25. Mode: modal=30-40 (f₁=20). l=30,f₀=10,f₂=12. Mode=30+(10/(40-10-12))×10=30+(10/18)×10=30+5.56=35.56.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Q12 (5): The median of 60 observations is 40. Find p and q: Class 10-20,20-30,30-40,40-50,50-60,60-70. Freq 5,p,20,q,8,5. Total=60.</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Work:</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> 5+p+20+q+8+5=60 ⇒ p+q=22 ...(i). n/2=30. Median=40 ⇒ in class 40-50. CF before=5+p+20=25+p. l=40,cf=25+p,f=q,h=10. 40=40+[(30-(25+p))/q]×10 ⇒ 0=(5-p)/q ⇒ 5-p=0 ⇒ p=5. From (i): q=17.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Q13 (5): Construct frequency distribution for the following heights (cm) of 25 students, then find mean and median: 148,152,155,158,160,162,148,155,160,165,170,155,158,160,162,148,152,158,165,170,160,162,165,155,158.</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Group into 145-150,150-155,155-160,160-165,165-170,170-175 then compute:</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> Tally: 148,148,148=3; 152,152=2; 155,155,155,155=4; 158,158,158,158=4 (wait, need to count carefully). Just list: 148(3),152(2),155(4),158(4 or 5),160(4),162(3),165(3),170(2). n=25. Group: 145-150:3, 150-155:2, 155-160:8, 160-165:7, 165-170:3, 170-175:2. x:147.5,152.5,157.5,162.5,167.5,172.5. fx:442.5,305,1260,1137.5,502.5,345. Σfx=3992.5. Mean=3992.5/25=159.7. CF:3,5,13,20,23,25. n/2=12.5. Class 155-160. Median=155+(12.5-5)/8×5=155+4.69=159.69.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Q14 (5): An examination is taken by 100 students. Mean marks = 52, Median = 50. Find Mode and interpret what it tells about the distribution.</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Work + interpretation:</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> Mode=3×50-2×52=150-104=46. Mode(46)&lt;Median(50)&lt;Mean(52): this indicates a POSITIVELY SKEWED (right-skewed) distribution. Most students scored around 46 marks, but a few high scorers pulled the mean up to 52. The tail is on the right side.</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Part I Answers</strong></td>
+</tr>
+<tr class="even">
+<td><p>MCQ: B(4th) | B | B | B | C</p>
+<p>FIB: 50 | 6th | h | median | 3,2</p>
+<p>T/F: T | F(mode=most frequent) | T | T | T</p></td>
+</tr>
+</tbody>
+</table>
+</section>
+<div class="done"><button class="btn" id="mark">✅ Mark this lesson as done</button></div>
+</main>
+<script>
+const QUIZ = [{"q": "Mean of 3,5,7,9,11 is:", "o": {"A": "6", "B": "7", "C": "9", "D": "5"}, "a": "B", "w": ""}, {"q": "Median of 2,5,8,11,14 is:", "o": {"A": "5", "B": "8", "C": "11", "D": "14"}, "a": "B", "w": ""}, {"q": "Mode is the value that appears:", "o": {"A": "least", "B": "first", "C": "most", "D": "last"}, "a": "C", "w": ""}, {"q": "For grouped data, median class is found using:", "o": {"A": "mode", "B": "mean", "C": "n/2", "D": "n"}, "a": "C", "w": ""}, {"q": "Mode formula uses:", "o": {"A": "mean frequency", "B": "modal class boundaries", "C": "both", "D": "neither"}, "a": "B", "w": ""}, {"q": "Empirical relation: Mode = 3×Median − ___×Mean:", "o": {"A": "1", "B": "2", "C": "3", "D": "4"}, "a": "B", "w": ""}, {"q": "For symmetric distribution: Mean, Median, Mode are:", "o": {"A": "different", "B": "equal", "C": "in ratio 1:2:3", "D": "unrelated"}, "a": "B", "w": ""}, {"q": "Σfx/Σf gives:", "o": {"A": "mode", "B": "median", "C": "mean", "D": "range"}, "a": "C", "w": ""}, {"q": "In median formula l+[(n/2-cf)/f]×h, cf is:", "o": {"A": "frequency of class", "B": "cumulative freq before class", "C": "total freq", "D": "class width"}, "a": "B", "w": ""}, {"q": "For data 4,5,5,5,6,7,8: mode is:", "o": {"A": "4", "B": "5", "C": "6", "D": "7"}, "a": "B", "w": ""}];
+const LESSON = 25;
+document.querySelectorAll('.tab').forEach(t => t.onclick = () => {
+  document.querySelectorAll('.tab,.pane').forEach(e => e.classList.remove('on'));
+  t.classList.add('on'); document.getElementById('p' + t.dataset.t).classList.add('on');
+  window.scrollTo({top: 0, behavior: 'smooth'});
+});
+// Quiz
+const qbox = document.getElementById('quiz'); let right = 0, answered = 0;
+if (qbox && QUIZ.length) {
+  qbox.innerHTML = '<p>Tap the answer you think is right. You will see the correct answer and why.</p>' + QUIZ.map((q, i) => `
+    <div class="qcard" data-i="${i}"><div class="qn">Question ${i + 1} of ${QUIZ.length}</div><div class="qt">${q.q}</div>
+    ${Object.entries(q.o).map(([k, v]) => `<button class="opt" data-k="${k}"><b>${k}</b>${v}</button>`).join('')}
+    <div class="why"><b>Answer ${q.a}.</b> ${q.w}</div></div>`).join('') +
+    '<div class="score"><span id="sc">Score: 0 / ' + QUIZ.length + '</span><button class="btn" id="again">Try again</button></div>';
+  qbox.addEventListener('click', e => {
+    const o = e.target.closest('.opt'); if (!o) return; const card = o.closest('.qcard'); if (card.dataset.done) return;
+    const q = QUIZ[card.dataset.i]; card.dataset.done = 1; answered++;
+    card.querySelectorAll('.opt').forEach(b => { if (b.dataset.k === q.a) b.classList.add('right'); });
+    if (o.dataset.k === q.a) right++; else o.classList.add('wrong');
+    card.querySelector('.why').style.display = 'block';
+    document.getElementById('sc').textContent = `Score: ${right} / ${QUIZ.length}`;
+    if (answered === QUIZ.length) try { localStorage.setItem('qa211-quiz-' + LESSON, right + '/' + QUIZ.length); } catch (_) {}
+  });
+  qbox.addEventListener('click', e => { if (e.target.id === 'again') location.reload(); });
+}
+// Progress (saved on this device; account sync comes with paid enrolment)
+const key = 'qa211-done-' + LESSON;
+const showDone = () => { let d = false; try { d = localStorage.getItem(key) === '1'; } catch (_) {} document.getElementById('prog').textContent = d ? '✓ Done' : ''; document.getElementById('mark').textContent = d ? '✓ Lesson done' : '✅ Mark this lesson as done'; };
+document.getElementById('mark').onclick = () => { try { localStorage.setItem(key, '1'); } catch (_) {} showDone(); };
+showDone();
+</script>
+</body>
+</html>

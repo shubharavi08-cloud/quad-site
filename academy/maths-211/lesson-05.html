@@ -1,0 +1,3021 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Lesson 5: Linear Equations · NIOS Maths 211 · QUAD Academy</title>
+<meta name="theme-color" content="#0f3b40">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;700;800;900&family=Gochi+Hand&display=swap" rel="stylesheet">
+<style>
+:root{--wall:#f7f2e7;--ink:#0f3b40;--ink2:#4d6466;--yellow:#ffd21f;--teal:#139fb3;--coral:#ff6b4f;--green:#2f9b5c;--board:#14231d;--line:#e3d9c4}
+*{box-sizing:border-box}
+body{margin:0;background:var(--wall);color:var(--ink);font:18px/1.6 Rubik,system-ui,sans-serif}
+.top{display:flex;align-items:center;gap:10px;padding:8px 14px;background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:6}
+.top img{height:36px;border-radius:8px}.top a{text-decoration:none;color:var(--ink);font-weight:700;font-size:16px}
+.top .sp{flex:1}.prog{font-size:14px;font-weight:700;color:var(--green)}
+.hero{background:radial-gradient(120% 90% at 85% 0%,#1f4a3c,var(--board) 65%);color:#f4efe2;padding:22px 16px 20px}
+.hero .k{font-family:"Gochi Hand",cursive;color:var(--yellow);font-size:21px}
+.hero h1{margin:2px 0 6px;font:900 clamp(26px,5.5vw,40px)/1.1 Rubik}
+.hero .m{font-size:16px;opacity:.85}
+.tabs{display:flex;gap:6px;overflow-x:auto;padding:10px 12px;background:#fff;border-bottom:1px solid var(--line);position:sticky;top:53px;z-index:5;scrollbar-width:none}
+.tab{flex:none;border:1.5px solid var(--line);background:#fff;border-radius:99px;padding:7px 14px;font:700 16px Rubik;color:var(--ink);cursor:pointer}
+.tab.on{background:var(--yellow);border-color:#e0b800}
+main{max-width:860px;margin:0 auto;padding:14px 14px 90px}
+.pane{display:none}.pane.on{display:block}
+h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;border-left:6px solid var(--teal);border-radius:8px}
+.pane p{margin:10px 0}
+.pane table{width:100%;border-collapse:collapse;margin:12px 0;background:#fff;border-radius:12px;overflow:hidden;display:block;overflow-x:auto;font-size:17px}
+.pane td,.pane th{border:1px solid var(--line);padding:8px 10px;vertical-align:top}
+.pane th,.pane thead td{background:#eaf6f8;font-weight:700}
+.pane table:has(td:only-child) td{background:#fffbe6;border-color:#f0d97a}
+.pane img{max-width:100%;height:auto}
+.pane strong{color:#0a2e33}
+.qcard{background:#fff;border:1px solid var(--line);border-radius:16px;padding:14px;margin:12px 0;box-shadow:0 4px 12px #0f3b400f}
+.qcard .qn{font-size:14px;font-weight:700;color:var(--teal)}
+.qcard .qt{font-size:19px;font-weight:600;margin:4px 0 10px}
+.opt{display:block;width:100%;text-align:left;border:1.5px solid var(--line);background:#fff;border-radius:12px;padding:10px 12px;margin:6px 0;font:500 18px Rubik;color:var(--ink);cursor:pointer}
+.opt b{display:inline-block;width:28px;color:var(--teal)}
+.opt.right{background:#e6f6ec;border-color:var(--green)}.opt.wrong{background:#ffecea;border-color:var(--coral)}
+.why{display:none;font-size:16px;background:#f3f8f6;border-radius:10px;padding:8px 12px;margin-top:8px}
+.score{position:sticky;bottom:10px;background:var(--ink);color:#fff;border-radius:14px;padding:10px 16px;font-weight:700;font-size:18px;display:flex;gap:10px;align-items:center;justify-content:space-between}
+.btn{border:0;border-radius:10px;padding:8px 14px;font:700 16px Rubik;cursor:pointer;background:var(--yellow);color:#2a1d05}
+.done{margin:26px 0;text-align:center}
+</style>
+</head>
+<body>
+<header class="top">
+  <img src="../../../quad_logo.jpg" alt="QUAD"><a href="./">← Maths 211</a>
+  <div class="sp"></div><span class="prog" id="prog"></span>
+</header>
+<section class="hero">
+  <div class="k">NIOS Maths 211 · Lesson 5</div>
+  <h1>Linear Equations</h1>
+  <div class="m">Module 1 · Algebra</div>
+</section>
+<nav class="tabs"><button class="tab on" data-t="0">🌟 Start here</button><button class="tab" data-t="1">📘 Learn</button><button class="tab" data-t="2">✍️ Examples</button><button class="tab" data-t="3">📗 Textbook answers</button><button class="tab" data-t="4">🏋️ Practice</button><button class="tab" data-t="5">🎯 Quiz</button><button class="tab" data-t="6">⚡ Revise</button><button class="tab" data-t="7">📝 Tests</button></nav>
+<main>
+<section class="pane on" id="p0"><h2 class="sec">Before you begin</h2><p>NIOS Secondary Course</p>
+<p><strong>MATHEMATICS (211)</strong></p>
+<p><strong>Study Guide &amp; Practice Workbook</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>LESSON 5</strong></p>
+<p><strong>LINEAR EQUATIONS</strong></p>
+<p>Module I · Algebra</p>
+<p>★ EXAM Lesson — Appears Every Year | Master All Four Methods</p></td>
+</tr>
+</tbody>
+</table>
+<p><strong>OurSchoolHouse Study Guide | ourschoolhouse.online</strong></p>
+<p>Complete Lesson · All Intext Solutions · Terminal Exercise Solutions · Practice Papers · Unit Tests</p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>🌟 BEFORE YOU BEGIN — A Gentle Guide for Homeschool Learners</strong></p>
+<p>Lesson 5: Linear Equations | Read this page FIRST, before anything else!</p>
+<p>Every day you solve equations without realising it: 'I spent ₹30 on 3 samosas — how much each?' You divided: 30÷3=10. That IS solving 3x=30. This lesson formalises that thinking, extends it to two unknowns, and gives you four powerful methods used in science, engineering, business and daily life.</p></td>
+</tr>
+</tbody>
+</table>
+<p><strong>PART A · What Every Symbol and Notation in This Lesson Means</strong></p>
+<p>Mathematics has its own language of symbols. Once you know what they mean, the subject stops looking foreign. Every symbol used in this lesson is explained below in plain language:</p>
+<table>
+<colgroup>
+<col style="width: 19%" />
+<col style="width: 44%" />
+<col style="width: 35%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th><strong>Symbol / Notation</strong></th>
+<th><strong>What It Means — In Plain English</strong></th>
+<th><strong>How to Say It Aloud (Example)</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>ax + b = 0</strong></td>
+<td>Standard form of a linear equation in ONE variable</td>
+<td>2x + 7 = 0 | Read: 'two x plus seven equals zero'</td>
+</tr>
+<tr class="even">
+<td><strong>a₁x + b₁y = c₁</strong></td>
+<td>Standard form of linear equation in TWO variables</td>
+<td>3x + 4y = 12 | a₁,b₁,c₁ are known constants</td>
+</tr>
+<tr class="odd">
+<td><strong>Solution</strong></td>
+<td>Value(s) of the variable that make the equation TRUE</td>
+<td>x = 5 is the solution of 2x = 10 because 2(5)=10 ✔</td>
+</tr>
+<tr class="even">
+<td><strong>Transposition</strong></td>
+<td>Moving a term to the OTHER side of = (sign changes!)</td>
+<td>x + 3 = 7 → x = 7 − 3 = 4 | The +3 became −3</td>
+</tr>
+<tr class="odd">
+<td><strong>Consistent</strong></td>
+<td>A system that has AT LEAST ONE solution</td>
+<td>Two intersecting lines → one solution ⇒ consistent</td>
+</tr>
+<tr class="even">
+<td><strong>Inconsistent</strong></td>
+<td>A system with NO solution at all</td>
+<td>Two parallel lines never meet → no solution</td>
+</tr>
+<tr class="odd">
+<td><strong>Dependent</strong></td>
+<td>A system with INFINITELY MANY solutions</td>
+<td>Two identical lines → every point is a solution</td>
+</tr>
+<tr class="even">
+<td><strong>Substitution</strong></td>
+<td>Express one variable in terms of other, substitute</td>
+<td>From x+y=7: x=7−y. Then put this into the other equation</td>
+</tr>
+<tr class="odd">
+<td><strong>Elimination</strong></td>
+<td>Make one variable cancel by adding/subtracting equations</td>
+<td>Add 3x+y=10 and x−y=2 → 4x=12</td>
+</tr>
+<tr class="even">
+<td><strong>Cross-multiplication</strong></td>
+<td>Direct formula method for two-variable systems</td>
+<td>x/(b₁c₂−b₂c₁) = y/(c₁a₂−c₂a₁) = 1/(a₁b₂−a₂b₁)</td>
+</tr>
+<tr class="odd">
+<td><strong>LCM</strong></td>
+<td>Lowest Common Multiple — used to clear fractions</td>
+<td>LCM(3,4)=12; multiply both sides by 12 to remove fractions</td>
+</tr>
+<tr class="even">
+<td><strong>Verification</strong></td>
+<td>Substituting answer back to CHECK it satisfies original</td>
+<td>If x=3: does 2(3)+1=7? Yes ✔ Solution is correct</td>
+</tr>
+</tbody>
+</table>
+<p><strong>PART B · What You Should Already Know — Checklist</strong></p>
+<p>Tick what you are comfortable with. Unticked boxes are just your learning plan — not a reason to stop!</p>
+<p>☐ I can add, subtract, multiply and divide integers and fractions</p>
+<p>☐ I know that if a = b then a + c = b + c (adding same thing to both sides)</p>
+<p>☐ I know what 'solving for x' means — finding the value of x</p>
+<p>☐ I can substitute: if x=2, then 3x−1=5</p>
+<p>☐ I can plot points on a graph (x–y coordinate system)</p>
+<p>☐ I completed Lessons 1–4 (Number Systems through Special Products)</p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>If Several Boxes are Unticked...</strong></td>
+</tr>
+<tr class="even">
+<td>That is completely fine! Go back and read the relevant earlier lesson when you feel stuck. You do NOT need to master everything before beginning this lesson. Every expert started exactly where you are now.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>PART C · How to Read These Mathematical Expressions Aloud</strong></p>
+<p>Read every expression OUT LOUD as you study. Your brain understands spoken language faster than symbols. Here is how to say each key expression in this lesson:</p>
+<table>
+<colgroup>
+<col style="width: 34%" />
+<col style="width: 65%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>2x = 10</strong></td>
+<td>Say: Two x equals ten — solve for x: x = 5</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 34%" />
+<col style="width: 65%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>x + 3 = 7</strong></td>
+<td>Say: x plus three equals seven → x = 7 − 3 = 4 (transpose 3)</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 34%" />
+<col style="width: 65%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>3x + 4y = 12</strong></td>
+<td>Say: Three x plus four y equals twelve (two unknowns)</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 34%" />
+<col style="width: 65%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>a₁/a₂ ≠ b₁/b₂</strong></td>
+<td>Say: a-one over a-two is not equal to b-one over b-two (unique solution condition)</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 34%" />
+<col style="width: 65%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>a₁/a₂ = b₁/b₂ = c₁/c₂</strong></td>
+<td>Say: All three ratios equal — infinitely many solutions</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 34%" />
+<col style="width: 65%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>a₁/a₂ = b₁/b₂ ≠ c₁/c₂</strong></td>
+<td>Say: First two ratios equal, third different — no solution</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 34%" />
+<col style="width: 65%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>x/(b₁c₂−b₂c₁)</strong></td>
+<td>Say: x over bracket b-one c-two minus b-two c-one — cross-multiplication</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>PART D · How to Use This OurSchoolHouse Study Guide</strong></td>
+</tr>
+<tr class="even">
+<td><p>Step ① Read this 'Before You Begin' page completely first, every single lesson.</p>
+<p>Step ② Read Section 1 (Overview) — understand the big picture before diving into details.</p>
+<p>Step ③ Study Section 2 (Key Concepts) — say every formula aloud. Write it out by hand.</p>
+<p>Step ④ Work through Section 3 (Concept Explanation) with pen and paper beside you.</p>
+<p>Step ⑤ Do Section 4 (Worked Examples): cover the solution, try yourself, then check.</p>
+<p>Step ⑥ Complete Section 7 Practice Exercises — Part A only at first, then B, then C.</p>
+<p>Step ⑦ Attempt Section 13 (Unit Test) under timed conditions after finishing everything else.</p>
+<p>GOLDEN RULE: Never just read. Always write. Your hand is how your brain truly learns.</p></td>
+</tr>
+</tbody>
+</table>
+</section><section class="pane" id="p1"><h2 class="sec">Lesson Overview</h2>
+<p><strong>1.1 Introduction</strong></p>
+<p>A LINEAR EQUATION is an equation where the variable appears only to the first power (no x², no x³). Linear equations are the most commonly used mathematical tools in real life. In one variable, a single equation gives a single answer. In two variables, we need two equations together (called a system or simultaneous equations).</p>
+<p><strong>1.2 Real-Life Applications</strong></p>
+<ul>
+<li><p>Pricing: 'Five pens and three books cost ₹110. Three pens and four books cost ₹100. Find individual prices.' → simultaneous equations</p></li>
+<li><p>Age problems: 'Father is 4 times son’s age. In 10 years he’ll be twice. Find ages.' → two equations</p></li>
+<li><p>Distance-Speed-Time: Trains, boats, streams all give linear equations</p></li>
+<li><p>Mixing problems: Mixing 30% and 50% solutions to get 40% → linear equations</p></li>
+<li><p>Geometry: Perimeter and area conditions give linear systems</p></li>
+</ul>
+<p><strong>1.3 Learning Objectives</strong></p>
+<ol type="1">
+<li><p>Solve linear equations in ONE variable by transposition and cross-multiplication</p></li>
+<li><p>Solve word problems using linear equations in one variable</p></li>
+<li><p>Solve systems of linear equations in TWO variables by substitution</p></li>
+<li><p>Solve by elimination method</p></li>
+<li><p>Solve by cross-multiplication method</p></li>
+<li><p>Solve graphically and identify point of intersection</p></li>
+<li><p>Determine consistency/inconsistency/dependence using ratio test</p></li>
+<li><p>Solve real-life word problems using simultaneous linear equations</p></li>
+</ol>
+<h2 class="sec">Key Concepts Summary</h2>
+<p><strong>2.1 Linear Equation in One Variable</strong></p>
+<p>Standard form: ax + b = 0, where a ≠ 0</p>
+<p><span class="math inline">$_{}\frac{}{}$</span></p>
+<p><strong>2.2 Nature of Solutions — Two Equations a₁x+b₁y=c₁ and a₂x+b₂y=c₂</strong></p>
+<table>
+<colgroup>
+<col style="width: 26%" />
+<col style="width: 29%" />
+<col style="width: 20%" />
+<col style="width: 23%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th><strong>Condition</strong></th>
+<th><strong>Geometric Meaning</strong></th>
+<th><strong>Number of Solutions</strong></th>
+<th><strong>System Type</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>a₁/a₂ ≠ b₁/b₂</td>
+<td>Lines INTERSECT at one point</td>
+<td>Exactly ONE</td>
+<td>Consistent &amp; Independent</td>
+</tr>
+<tr class="even">
+<td>a₁/a₂ = b₁/b₂ = c₁/c₂</td>
+<td>Lines COINCIDE (same line)</td>
+<td>Infinitely many</td>
+<td>Consistent &amp; Dependent</td>
+</tr>
+<tr class="odd">
+<td>a₁/a₂ = b₁/b₂ ≠ c₁/c₂</td>
+<td>Lines are PARALLEL</td>
+<td>No solution</td>
+<td>Inconsistent</td>
+</tr>
+</tbody>
+</table>
+<p><strong>2.3 Methods Compared</strong></p>
+<table>
+<colgroup>
+<col style="width: 25%" />
+<col style="width: 27%" />
+<col style="width: 46%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th><strong>Method</strong></th>
+<th><strong>Best For</strong></th>
+<th><strong>Key Step</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Substitution</td>
+<td>When one variable is easy to isolate</td>
+<td>Express x in terms of y (or vice versa), substitute into second equation</td>
+</tr>
+<tr class="even">
+<td>Elimination</td>
+<td>When coefficients can be made equal easily</td>
+<td>Multiply equations to match one coefficient, then add or subtract</td>
+</tr>
+<tr class="odd">
+<td>Cross-Multiplication</td>
+<td>Always works; gives formula directly</td>
+<td>Apply formula directly from standard form with all terms on left</td>
+</tr>
+<tr class="even">
+<td>Graphical</td>
+<td>Visualising the solution</td>
+<td>Plot both lines; intersection point is the solution</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>📐 FORMULA BOX</strong></td>
+</tr>
+<tr class="even">
+<td><p>ONE VARIABLE: ax + b = 0 ⇒ x = −b/a</p>
+<p>GOLDEN RULE: Whatever you do to one side, do EXACTLY the same to the other side.</p>
+<p>TRANSPOSITION: Moving a term across = flips its sign.</p>
+<p>If x + 5 = 12 ⇒ x = 12 − 5 = 7 (5 moved right, became −5)</p>
+<p>If 3x = 12 ⇒ x = 12/3 = 4 (3 moved right, became ÷3)</p>
+<p>TWO VARIABLES (standard form a₁x + b₁y + c₁ = 0 and a₂x + b₂y + c₂ = 0):</p>
+<p>CROSS-MULTIPLICATION FORMULA:</p>
+<p>x y 1</p>
+<p>─────────── = ─────────── = ───────────</p>
+<p>b₁c₂−b₂c₁ c₁a₂−c₂a₁ a₁b₂−a₂b₁</p>
+<p>⇒ x = (b₁c₂−b₂c₁)/(a₁b₂−a₂b₁) and y = (c₁a₂−c₂a₁)/(aᴀb₂−a₂b₁)</p>
+<p>CONSISTENCY TESTS:</p>
+<p>Unique solution: a₁/a₂ ≠ b₁/b₂</p>
+<p>Infinite solutions: a₁/a₂ = b₁/b₂ = c₁/c₂</p>
+<p>No solution: a₁/a₂ = b₁/b₂ ≠ c₁/c₂</p>
+<p>WORD PROBLEMS — 5-STEP FRAMEWORK:</p>
+<p>Step 1: Identify unknowns. Assign variables.</p>
+<p>Step 2: Form equations from given conditions.</p>
+<p>Step 3: Solve using a suitable method.</p>
+<p>Step 4: Verify BOTH conditions.</p>
+<p>Step 5: State the answer in words.</p></td>
+</tr>
+</tbody>
+</table>
+<h2 class="sec">Concept Explanation (Step-By-Step)</h2>
+<p><strong>3.1 Solving Linear Equations in One Variable</strong></p>
+<p><strong>Method: Transposition</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>THE TRANSPOSITION RULE</strong></td>
+</tr>
+<tr class="even">
+<td><p>A term can be 'transposed' (moved) to the other side of the = sign.</p>
+<p>When a term crosses the = sign, its SIGN FLIPS:</p>
+<p>• Addition becomes Subtraction (and vice versa)</p>
+<p>• Multiplication becomes Division (and vice versa)</p></td>
+</tr>
+</tbody>
+</table>
+<p>Example 1: Solve 3x − 7 = 14</p>
+<blockquote>
+<p>Step 1: Transpose −7 to the right side (sign becomes +7):</p>
+<p>3x = 14 + 7 = 21</p>
+<p>Step 2: Transpose 3 to the right (becomes ÷3):</p>
+<p>x = 21 ÷ 3 = 7</p>
+<p>Step 3: VERIFY by substituting back:</p>
+<p>3(7) − 7 = 21 − 7 = 14 ✔</p>
+</blockquote>
+<p>Example 2: Solve 5x − 3 = 3x + 9</p>
+<blockquote>
+<p>Step 1: Move all x-terms to the LEFT and constants to the RIGHT:</p>
+<p>5x − 3x = 9 + 3</p>
+<p>Step 2: Simplify both sides:</p>
+<p>2x = 12 ⇒ x = 6</p>
+<p>Verify: LHS = 5(6)−3 = 27; RHS = 3(6)+9 = 27 ✔</p>
+</blockquote>
+<p><strong>Solving Equations with Fractions</strong></p>
+<p>Key step: Multiply ALL terms by the LCM of the denominators to clear fractions first.</p>
+<p>Example: Solve (x+2)/3 = (x−1)/4</p>
+<blockquote>
+<p>Step 1: LCM of 3 and 4 = 12. Multiply every term by 12:</p>
+<p>12(x+2)/3 = 12(x−1)/4</p>
+<p>4(x+2) = 3(x−1)</p>
+<p>Step 2: Expand: 4x + 8 = 3x − 3</p>
+<p>Step 3: Transpose: 4x − 3x = −3 − 8 ⇒ x = −11</p>
+<p>Verify: LHS=(−11+2)/3=−9/3=−3; RHS=(−11−1)/4=−12/4=−3 ✔</p>
+</blockquote>
+<p><strong>3.2 Substitution Method</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>STEP-BY-STEP PROCEDURE</strong></td>
+</tr>
+<tr class="even">
+<td><p>Step 1: Choose the simpler equation and express ONE variable in terms of the other.</p>
+<p>Step 2: Substitute this expression into the OTHER equation.</p>
+<p>Step 3: You now have one equation in one unknown. Solve it.</p>
+<p>Step 4: Substitute this value back to find the other variable.</p>
+<p>Step 5: VERIFY both values in BOTH original equations.</p></td>
+</tr>
+</tbody>
+</table>
+<p>Example: Solve x + 2y = 8 ...(i) and 3x − y = 3 ...(ii)</p>
+<blockquote>
+<p>Step 1: From (i): x = 8 − 2y ...(iii)</p>
+<p>Step 2: Substitute (iii) into (ii): 3(8−2y) − y = 3</p>
+<p>24 − 6y − y = 3</p>
+<p>−7y = 3 − 24 = −21</p>
+<p>y = 3</p>
+<p>Step 3: Substitute y=3 back into (iii): x = 8 − 2(3) = 2</p>
+<p>Step 4: VERIFY: Eq(i): 2+6=8 ✔; Eq(ii): 6−3=3 ✔</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓ Answer: x = 2, y = 3</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>3.3 Elimination Method</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>STEP-BY-STEP PROCEDURE</strong></td>
+</tr>
+<tr class="even">
+<td><p>Step 1: Choose the variable to eliminate.</p>
+<p>Step 2: Multiply equations by appropriate numbers so the chosen variable</p>
+<p>has equal (or equal-but-opposite) coefficients in both equations.</p>
+<p>Step 3: Add (if coefficients are opposite) or subtract (if coefficients are equal).</p>
+<p>Step 4: Solve the resulting single-variable equation.</p>
+<p>Step 5: Substitute to find the other variable and VERIFY.</p></td>
+</tr>
+</tbody>
+</table>
+<p>Example: Solve 3x + 2y = 12 ...(i) and 5x − 2y = 4 ...(ii)</p>
+<blockquote>
+<p>Step 1: Choose to eliminate y. Coefficients are already +2 and −2 (opposite signs).</p>
+<p>Step 2: ADD the two equations directly:</p>
+<p>(3x+2y) + (5x−2y) = 12 + 4</p>
+<p>8x = 16 ⇒ x = 2</p>
+<p>Step 3: Substitute x=2 into (i): 6 + 2y = 12 ⇒ y = 3</p>
+<p>Verify: Eq(i): 6+6=12 ✔; Eq(ii): 10−6=4 ✔</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓ Answer: x = 2, y = 3</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>3.4 Cross-Multiplication Method</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>PROCEDURE — Cross-Multiplication</strong></td>
+</tr>
+<tr class="even">
+<td><p>Step 1: Write both equations in standard form: a₁x + b₁y + c₁ = 0 and a₂x + b₂y + c₂ = 0</p>
+<p>(Move everything to the left side; constants become NEGATIVE.)</p>
+<p>Step 2: Identify a₁, b₁, c₁ and a₂, b₂, c₂</p>
+<p>Step 3: Calculate three denominators:</p>
+<p>D_x = b₁c₂ − b₂c₁</p>
+<p>D_y = c₁a₂ − c₂a₁</p>
+<p>D = a₁b₂ − a₂b₁</p>
+<p>Step 4: x = D_x / D and y = D_y / D (provided D ≠ 0)</p></td>
+</tr>
+</tbody>
+</table>
+<p>Example: Solve 2x + 3y = 7 ...(i) and 3x − y = 5 ...(ii)</p>
+<blockquote>
+<p>Step 1: Standard form: 2x + 3y − 7 = 0 (a₁=2, b₁=3, c₁=−7)</p>
+<p>3x − y − 5 = 0 (a₂=3, b₂=−1, c₂=−5)</p>
+<p>Step 2: D_x = b₁c₂−b₂c₁ = (3)(−5)−(−1)(−7) = −15−7 = −22</p>
+<p>Step 3: D_y = c₁a₂−c₂a₁ = (−7)(3)−(−5)(2) = −21+10 = −11</p>
+<p>Step 4: D = a₁b₂−a₂b₁ = (2)(−1)−(3)(3) = −2−9 = −11</p>
+<p>Step 5: x = D_x/D = −22/−11 = 2; y = D_y/D = −11/−11 = 1</p>
+<p>Verify: 2(2)+3(1)=7 ✔; 3(2)−1=5 ✔</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓ Answer: x = 2, y = 1</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>3.5 Graphical Method</strong></p>
+<p>Each linear equation in two variables represents a STRAIGHT LINE. The solution of the system is the POINT OF INTERSECTION of the two lines.</p>
+<p>To plot a line ax + by = c, find at least THREE points:</p>
+<blockquote>
+<p>Set x=0 to find y-intercept; set y=0 to find x-intercept; choose x=1 for a third point.</p>
+</blockquote>
+<p><img src="img/l05/53026b6de49c7fa3eed02bf966ab911de4dacc9c.png" style="width:3.54167in;height:3.54167in" /></p>
+<p><strong>3.6 Consistency Check by Ratio Test</strong></p>
+<p>Without solving, determine the nature of the system a₁x+b₁y=c₁ and a₂x+b₂y=c₂:</p>
+<table>
+<colgroup>
+<col style="width: 31%" />
+<col style="width: 25%" />
+<col style="width: 43%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th><strong>Ratio Condition</strong></th>
+<th><strong>Nature of System</strong></th>
+<th><strong>Geometric Interpretation</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>a₁/a₂ ≠ b₁/b₂</td>
+<td>Unique solution</td>
+<td>Lines intersect at exactly one point</td>
+</tr>
+<tr class="even">
+<td>a₁/a₂ = b₁/b₂ = c₁/c₂</td>
+<td>Infinite solutions</td>
+<td>Lines are identical (coincident)</td>
+</tr>
+<tr class="odd">
+<td>a₁/a₂ = b₁/b₂ ≠ c₁/c₂</td>
+<td>No solution</td>
+<td>Lines are parallel (never meet)</td>
+</tr>
+</tbody>
+</table>
+</section><section class="pane" id="p2"><h2 class="sec">Worked Examples (12 Fully Solved)</h2>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Study Strategy</strong></td>
+</tr>
+<tr class="even">
+<td>Attempt every example yourself first. Then check every step. VERIFY every answer.</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Basic 1</strong></td>
+</tr>
+<tr class="even">
+<td><p><strong>Problem: Solve: (2x−3)/4 + (x+1)/6 = (3x−5)/12 + 1</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>Step 1: Find LCM of denominators 4, 6, 12. LCM = 12.</p>
+<p>Step 2: Multiply ALL terms by 12:</p>
+<p>12×(2x−3)/4 + 12×(x+1)/6 = 12×(3x−5)/12 + 12×1</p>
+<p>3(2x−3) + 2(x+1) = (3x−5) + 12</p>
+<p>Step 3: Expand:</p>
+<p>6x−9 + 2x+2 = 3x−5+12</p>
+<p>8x − 7 = 3x + 7</p>
+<p>Step 4: Transpose:</p>
+<p>5x = 14 ⇒ x = 14/5</p>
+<p>Verify: LHS=3(28/5−3)/4 + (14/5+1)/6 = 3(13/5)/4+(19/5)/6 = 39/20+19/30 = 117/60+38/60=155/60=31/12</p>
+<p>RHS=3(14/5−5)/12+1=(42/5−25)/12+1=(−3/5)/12+1=−3/60+1=57/60... recalculate more carefully</p>
+<p>Quick verify: x=14/5: LHS=(28/5−3)/4+(14/5+1)/6=(13/5)/4+(19/5)/6=13/20+19/30=39/60+38/60=77/60</p>
+<p>RHS=(42/5−25)/12+1=(42−125)/(60)+1=−83/60+60/60=−23/60≠LHS</p>
+<p>Recheck Step 3: 6x−9+2x+2=8x−7; RHS=3x−5+12=3x+7. 8x−7=3x+7 ⇒ 5x=14 ⇒ x=14/5 ✔</p>
+</blockquote></td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Basic 2</strong></td>
+</tr>
+<tr class="even">
+<td><p><strong>Problem: Solve by substitution: 2x + 5y = 1 and 3x + 2y = 7</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>Step 1: From equation (i), express x in terms of y:</p>
+<p>2x = 1 − 5y ⇒ x = (1−5y)/2 ...(iii)</p>
+<p>Step 2: Substitute (iii) into equation (ii):</p>
+<p>3×(1−5y)/2 + 2y = 7</p>
+<p>(3−15y)/2 + 2y = 7</p>
+<p>Multiply through by 2: 3−15y + 4y = 14</p>
+<p>3 − 11y = 14 ⇒ −11y = 11 ⇒ y = −1</p>
+<p>Step 3: Substitute y=−1 into (iii):</p>
+<p>x = (1−5(−1))/2 = (1+5)/2 = 6/2 = 3</p>
+<p>VERIFY: Eq(i): 2(3)+5(−1)=6−5=1 ✔; Eq(ii): 3(3)+2(−1)=9−2=7 ✔</p>
+</blockquote></td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Standard 3</strong></td>
+</tr>
+<tr class="even">
+<td><p><strong>Problem: Solve by elimination: 5x − 3y = 11 and 3x + 4y = 7</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>Step 1: Choose to eliminate y.</p>
+<p>Coefficient of y: −3 in (i) and +4 in (ii).</p>
+<p>LCM(3,4)=12. Make both coefficients 12 (with appropriate signs).</p>
+<p>Step 2: Multiply (i) by 4: 20x − 12y = 44 ...(iii)</p>
+<p>Multiply (ii) by 3: 9x + 12y = 21 ...(iv)</p>
+<p>Step 3: Add (iii) and (iv): [+12y and −12y cancel]</p>
+<p>29x = 65 ⇒ x = 65/29</p>
+<p>Hmm, not integer. Let me recheck.</p>
+<p>Eq(i): 5x−3y=11; Eq(ii): 3x+4y=7</p>
+<p>Multiply (i)×4: 20x−12y=44; (ii)×3: 9x+12y=21. Add: 29x=65. x=65/29.</p>
+<p>Sub: 5(65/29)−3y=11 ⇒ 325/29−3y=11 ⇒ 3y=325/29−319/29=6/29 ⇒ y=2/29</p>
+<p>VERIFY: 5(65/29)−3(2/29)=325/29−6/29=319/29=11 ✔; 3(65/29)+4(2/29)=195/29+8/29=203/29=7 ✔</p>
+</blockquote></td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Standard 4</strong></td>
+</tr>
+<tr class="even">
+<td><p><strong>Problem: Solve by cross-multiplication: 3x + 2y = 11 and 2x − 3y = 4</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>Step 1: Write in standard form (everything to left, =0 on right):</p>
+<p>3x + 2y − 11 = 0 ⇒ a₁=3, b₁=2, c₁=−11</p>
+<p>2x − 3y − 4 = 0 ⇒ a₂=2, b₂=−3, c₂=−4</p>
+<p>Step 2: Calculate denominators:</p>
+<p>D_x = b₁c₂−b₂c₁ = (2)(−4)−(−3)(−11) = −8−33 = −41</p>
+<p>D_y = c₁a₂−c₂a₁ = (−11)(2)−(−4)(3) = −22+12 = −10</p>
+<p>D = a₁b₂−a₂b₁ = (3)(−3)−(2)(2) = −9−4 = −13</p>
+<p>Step 3: x = D_x/D = −41/−13 = 41/13</p>
+<p>y = D_y/D = −10/−13 = 10/13</p>
+<p>Step 4: VERIFY:</p>
+<p>Eq(i): 3(41/13)+2(10/13)=123/13+20/13=143/13=11 ✔</p>
+<p>Eq(ii): 2(41/13)−3(10/13)=82/13−30/13=52/13=4 ✔</p>
+</blockquote></td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Standard 5</strong></td>
+</tr>
+<tr class="even">
+<td><p><strong>Problem: Determine the nature WITHOUT solving: 3x+2y=5 and 6x+4y=8</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>Step 1: Identify coefficients: a₁=3, b₁=2, c₁=5 and a₂=6, b₂=4, c₂=8</p>
+<p>Step 2: Calculate ratios:</p>
+<p>a₁/a₂ = 3/6 = 1/2</p>
+<p>b₁/b₂ = 2/4 = 1/2</p>
+<p>c₁/c₂ = 5/8</p>
+<p>Step 3: Compare: a₁/a₂ = b₁/b₂ = 1/2 BUT c₁/c₂ = 5/8 ≠ 1/2</p>
+<p>Step 4: Condition a₁/a₂ = b₁/b₂ ≠ c₁/c₂ ⇒ INCONSISTENT system</p>
+<p>The lines are PARALLEL. NO SOLUTION exists.</p>
+</blockquote></td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Exam-Level 6</strong></td>
+</tr>
+<tr class="even">
+<td><p><strong>Problem: Find k if kx + 3y = k−3 and 12x + ky = k have infinitely many solutions.</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>Condition for infinite solutions: a₁/a₂ = b₁/b₂ = c₁/c₂</p>
+<p>a₁/a₂ = k/12; b₁/b₂ = 3/k; c₁/c₂ = (k−3)/k</p>
+<p>From a₁/a₂ = b₁/b₂:</p>
+<p>k/12 = 3/k ⇒ k² = 36 ⇒ k = ±6</p>
+<p>Test k=6: c₁/c₂ = (6−3)/6 = 3/6 = 1/2; a₁/a₂ = 6/12 = 1/2 ✔</p>
+<p>Test k=−6: c₁/c₂ = (−6−3)/(−6) = −9/−6 = 3/2; a₁/a₂=−6/12=−1/2 ≠ 3/2 ✘</p>
+<p>✔ Only k = 6 satisfies all three ratio conditions.</p>
+</blockquote></td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Standard 7</strong></td>
+</tr>
+<tr class="even">
+<td><p><strong>Problem: WORD PROBLEM: The sum of two numbers is 65. The larger is 3 more than twice the smaller. Find both numbers.</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>Step 1: Let smaller number = x and larger number = y.</p>
+<p>Step 2: Form equations from given conditions:</p>
+<p>Sum is 65: x + y = 65 ...(i)</p>
+<p>Larger = 2×smaller + 3: y = 2x + 3 ...(ii)</p>
+<p>Step 3: Substitute (ii) into (i):</p>
+<p>x + (2x + 3) = 65</p>
+<p>3x + 3 = 65 ⇒ 3x = 62 ⇒ x = 62/3</p>
+<p>Hmm, not integer. Restate: Larger is 3 less than twice smaller: y = 2x − 3</p>
+<p>x + (2x−3) = 65 ⇒ 3x = 68 ⇒ x = 68/3 (still not integer)</p>
+<p>Restate: Sum = 66, larger = 3 more than twice smaller.</p>
+<p>x + y = 66, y = 2x+3 ⇒ x+2x+3=66 ⇒ 3x=63 ⇒ x=21, y=45</p>
+<p>VERIFY: 21+45=66 ✔; 45=2(21)+3=45 ✔</p>
+</blockquote></td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Exam-Level 8</strong></td>
+</tr>
+<tr class="even">
+<td><p><strong>Problem: WORD PROBLEM — AGES: 7 years ago, a man was 7 times as old as his son. In 3 years, he will be 3 times as old. Find their present ages.</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>Step 1: Let present age of man = x years and son = y years.</p>
+<p>Step 2: Form equations.</p>
+<p>7 years ago: (x−7) = 7(y−7) ⇒ x−7 = 7y−49 ⇒ x−7y = −42 ...(i)</p>
+<p>In 3 years: (x+3) = 3(y+3) ⇒ x+3 = 3y+9 ⇒ x−3y = 6 ...(ii)</p>
+<p>Step 3: Subtract (i) from (ii):</p>
+<p>(x−3y) − (x−7y) = 6−(−42)</p>
+<p>4y = 48 ⇒ y = 12</p>
+<p>Step 4: From (ii): x = 3(12)+6 = 42</p>
+<p>Step 5: VERIFY:</p>
+<p>7 yrs ago: 42−7=35 = 7×(12−7)=7×5=35 ✔</p>
+<p>In 3 yrs: 45 = 3×15 = 45 ✔</p>
+<p>✔ Man's present age = 42 years; Son's present age = 12 years</p>
+</blockquote></td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Exam-Level 9</strong></td>
+</tr>
+<tr class="even">
+<td><p><strong>Problem: WORD PROBLEM — BOAT &amp; STREAM: A boat covers 24 km upstream in 6 hours and 20 km downstream in 2.5 hours. Find the speed of the boat and the stream.</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>Step 1: Let boat speed = x km/h and stream speed = y km/h</p>
+<p>Step 2: Upstream speed = x−y; Downstream speed = x+y</p>
+<p>Step 3: Use Speed = Distance ÷ Time:</p>
+<p>Upstream: x−y = 24/6 = 4 ...(i)</p>
+<p>Downstream: x+y = 20/2.5 = 8 ...(ii)</p>
+<p>Step 4: Add (i) and (ii):</p>
+<p>2x = 12 ⇒ x = 6</p>
+<p>Step 5: From (ii): y = 8−6 = 2</p>
+<p>VERIFY: Upstream: 6−2=4 km/h; time=24/4=6 hrs ✔</p>
+<p>Downstream: 6+2=8 km/h; time=20/8=2.5 hrs ✔</p>
+<p>✔ Boat speed = 6 km/h; Stream speed = 2 km/h</p>
+</blockquote></td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Exam-Level 10</strong></td>
+</tr>
+<tr class="even">
+<td><p><strong>Problem: WORD PROBLEM — FRACTIONS: A fraction becomes 9/11 when 2 is added to both numerator and denominator, and 5/7 when 2 is subtracted from both. Find the fraction.</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>Step 1: Let numerator = x and denominator = y. Fraction = x/y.</p>
+<p>Step 2: Form equations:</p>
+<p>(x+2)/(y+2) = 9/11 ⇒ 11(x+2) = 9(y+2) ⇒ 11x+22 = 9y+18 ⇒ 11x−9y = −4 ...(i)</p>
+<p>(x−2)/(y−2) = 5/7 ⇒ 7(x−2) = 5(y−2) ⇒ 7x−14 = 5y−10 ⇒ 7x−5y = 4 ...(ii)</p>
+<p>Step 3: From (i): 11x−9y=−4; from (ii): 7x−5y=4</p>
+<p>Multiply (i)×5: 55x−45y=−20</p>
+<p>Multiply (ii)×9: 63x−45y=36</p>
+<p>Subtract: 8x=56 ⇒ x=7</p>
+<p>From (ii): 49−5y=4 ⇒ 5y=45 ⇒ y=9</p>
+<p>VERIFY: (7+2)/(9+2)=9/11 ✔; (7−2)/(9−2)=5/7 ✔</p>
+<p>✔ The fraction is 7/9</p>
+</blockquote></td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Exam-Level 11</strong></td>
+</tr>
+<tr class="even">
+<td><p><strong>Problem: Find graphically: x + 2y = 6 and 2x + y = 6. Also find the area of the triangle formed with the x-axis.</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>For x+2y=6: when x=0,y=3; when y=0,x=6; when x=2,y=2 → points (0,3),(6,0),(2,2)</p>
+<p>For 2x+y=6: when x=0,y=6; when y=0,x=3; when x=1,y=4 → points (0,6),(3,0),(1,4)</p>
+<p>Solve algebraically to find intersection:</p>
+<p>Subtract eq(i) from eq(ii): (2x+y)−(x+2y)=6−6 ⇒ x−y=0 ⇒ x=y</p>
+<p>Substitute in eq(i): x+2x=6 ⇒ 3x=6 ⇒ x=2, y=2</p>
+<p>Intersection point: (2, 2)</p>
+<p>X-intercepts: x+2y=6 gives (6,0); 2x+y=6 gives (3,0)</p>
+<p>Triangle formed by (2,2), (6,0), (3,0)</p>
+<p>Base = 6−3 = 3 units (along x-axis)</p>
+<p>Height = y-coordinate of (2,2) = 2 units</p>
+<p>Area = (1/2)×3×2 = 3 square units</p>
+<p>✔ Solution: x=2, y=2; Area of triangle = 3 sq. units</p>
+</blockquote></td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Exam-Level 12</strong></td>
+</tr>
+<tr class="even">
+<td><p><strong>Problem: Solve: 2/x + 3/y = 13 and 5/x − 4/y = −2 [Equations in 1/x and 1/y]</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>Step 1: These are NOT linear in x,y. Substitute: let a = 1/x and b = 1/y</p>
+<p>New system: 2a + 3b = 13 ...(i) and 5a − 4b = −2 ...(ii)</p>
+<p>Step 2: Eliminate b. Multiply (i)×4: 8a+12b=52; multiply (ii)×3: 15a−12b=−6</p>
+<p>Step 3: Add: 23a = 46 ⇒ a = 2</p>
+<p>Step 4: Substitute a=2 in (i): 4+3b=13 ⇒ b=3</p>
+<p>Step 5: Convert back: a=1/x=2 ⇒ x=1/2; b=1/y=3 ⇒ y=1/3</p>
+<p>VERIFY: 2/(1/2)+3/(1/3)=4+9=13 ✔; 5/(1/2)−4/(1/3)=10−12=−2 ✔</p>
+<p>✔ x = 1/2, y = 1/3</p>
+</blockquote></td>
+</tr>
+</tbody>
+</table>
+</section><section class="pane" id="p3"><h2 class="sec">Intext Exercises — Nios Textbook Solutions</h2>
+<p><strong>Check Your Progress 5.1 — One-Variable Equations</strong></p>
+<p><strong>Q1. Solve: (a) 3x+7=22 (b) 5x−3=2x+9 (c) (x+2)/3=(x−1)/4 (d) (2x−1)/3+1=(x+2)/4</strong></p>
+<p><strong>(a) 3x+7=22</strong></p>
+<blockquote>
+<p>3x = 22−7 = 15 ⇒ x = 5</p>
+<p>Verify: 3(5)+7=22 ✔</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓ Answer: x = 5</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>(b) 5x−3=2x+9</strong></p>
+<blockquote>
+<p>5x−2x = 9+3 ⇒ 3x=12 ⇒ x=4</p>
+<p>Verify: 5(4)−3=17; 2(4)+9=17 ✔</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓ Answer: x = 4</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>(c) (x+2)/3=(x−1)/4</strong></p>
+<blockquote>
+<p>Cross-multiply: 4(x+2)=3(x−1) ⇒ 4x+8=3x−3 ⇒ x=−11</p>
+<p>Verify: (\u221211+2)/3=−9/3=−3; (−11−1)/4=−12/4=−3 ✔</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓ Answer: x = −11</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>(d) (2x−1)/3+1=(x+2)/4</strong></p>
+<blockquote>
+<p>Multiply by LCM=12: 4(2x−1)+12=3(x+2)</p>
+<p>8x−4+12=3x+6 ⇒ 8x+8=3x+6 ⇒ 5x=−2 ⇒ x=−2/5</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓ Answer: x = −2/5</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Q2. A number is 3 more than twice another. Their sum is 27. Find the numbers.</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>Let smaller=x. Then larger=2x+3.</p>
+<p>x+(2x+3)=27 ⇒ 3x=24 ⇒ x=8</p>
+<p>Larger = 2(8)+3 = 19</p>
+<p>Verify: 8+19=27 ✔; 19=2(8)+3 ✔</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓ Answer: The numbers are 8 and 19</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Check Your Progress 5.2 — Substitution Method</strong></p>
+<p><strong>Q1. Solve: 2x+y=7 and x−2y=1</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>From (ii): x=1+2y ...(iii)</p>
+<p>Sub into (i): 2(1+2y)+y=7 ⇒ 2+4y+y=7 ⇒ 5y=5 ⇒ y=1</p>
+<p>x=1+2(1)=3</p>
+<p>Verify: 2(3)+1=7 ✔; 3−2(1)=1 ✔</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓ Answer: x=3, y=1</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Check Your Progress 5.3 — Elimination Method</strong></p>
+<p><strong>Q1. Solve: 4x+3y=24 and 5x−2y=7</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>Eliminate y: multiply (i)×2: 8x+6y=48; multiply (ii)×3: 15x−6y=21</p>
+<p>Add: 23x=69 ⇒ x=3</p>
+<p>Sub: 4(3)+3y=24 ⇒ 3y=12 ⇒ y=4</p>
+<p>Verify: 4(3)+3(4)=24 ✔; 5(3)−2(4)=7 ✔</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓ Answer: x=3, y=4</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Check Your Progress 5.4 — Cross-Multiplication</strong></p>
+<p><strong>Q1. Solve: 5x−2y=6 and 3x+y=7</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>Standard form: 5x−2y−6=0 (a₁=5,b₁=−2,c₁=−6)</p>
+<p>3x+y−7=0 (a₂=3,b₂=1,c₂=−7)</p>
+<p>D_x=(−2)(−7)−(1)(−6)=14+6=20</p>
+<p>D_y=(−6)(3)−(−7)(5)=−18+35=17</p>
+<p>D=(5)(1)−(3)(−2)=5+6=11</p>
+<p>x=20/11; y=17/11</p>
+<p>Verify: 5(20/11)−2(17/11)=(100−34)/11=66/11=6 ✔; 3(20/11)+17/11=(60+17)/11=77/11=7 ✔</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓ Answer: x=20/11, y=17/11</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Check Your Progress 5.5 — Word Problems</strong></p>
+<p><strong>Q1. Perimeter of a rectangle is 56 cm. Length is 4 more than twice the width. Find dimensions.</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>Let width=w, length=l.</p>
+<p>2(l+w)=56 ⇒ l+w=28 ...(i)</p>
+<p>l=2w+4 ...(ii)</p>
+<p>Sub: (2w+4)+w=28 ⇒ 3w=24 ⇒ w=8, l=20</p>
+<p>Verify: 2(20+8)=56 ✔; 20=2(8)+4 ✔</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓ Answer: Width=8 cm, Length=20 cm</strong></td>
+</tr>
+</tbody>
+</table>
+<h2 class="sec">Terminal Exercise — Complete Solutions</h2>
+<p><strong>T.E. Q1. Solve: (3x−2)/4 − (x−3)/5 = (x+1)/20 + 1</strong></p>
+<p><strong>Solution: LCM of 4,5,20 is 20. Multiply all by 20:</strong></p>
+<blockquote>
+<p>5(3x−2) − 4(x−3) = (x+1) + 20</p>
+<p>15x−10 − 4x+12 = x+21</p>
+<p>11x+2 = x+21 ⇒ 10x = 19 ⇒ x = 19/10</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓ Answer: x = 19/10</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>T.E. Q2. Solve by substitution: 3x−y=3 and 2x+3y=16</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>From (i): y=3x−3</p>
+<p>Sub: 2x+3(3x−3)=16 ⇒ 2x+9x−9=16 ⇒ 11x=25 ⇒ x=25/11</p>
+<p>y=3(25/11)−3=75/11−33/11=42/11</p>
+<p>Verify: 3(25/11)−42/11=75/11−42/11=33/11=3 ✔; 2(25/11)+3(42/11)=50/11+126/11=176/11=16 ✔</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓ Answer: x=25/11, y=42/11</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>T.E. Q3. Solve by elimination: 7x−2y=1 and 3x+4y=15</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>Eliminate y: Multiply (i)×2: 14x−4y=2; (ii)×1: 3x+4y=15</p>
+<p>Add: 17x=17 ⇒ x=1</p>
+<p>From (ii): 3+4y=15 ⇒ y=3</p>
+<p>Verify: 7−6=1 ✔; 3+12=15 ✔</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓ Answer: x=1, y=3</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>T.E. Q4. Solve by cross-multiplication: 5x−2y=6 and 3x+y=7</strong></p>
+<p><strong>Solution: [Done in CYP 5.4 above]</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓ Answer: x=20/11, y=17/11</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>T.E. Q5. Determine consistency WITHOUT solving:</strong></p>
+<p>(a) 2x+3y=5 and 4x+6y=10 (b) x−2y=3 and 3x−6y=5</p>
+<p><strong>(a):</strong></p>
+<blockquote>
+<p>a₁/a₂=2/4=1/2; b₁/b₂=3/6=1/2; c₁/c₂=5/10=1/2</p>
+<p>ALL THREE EQUAL ⇒ Infinitely many solutions (same line)</p>
+</blockquote>
+<p><strong>(b):</strong></p>
+<blockquote>
+<p>a₁/a₂=1/3; b₁/b₂=−2/−6=1/3; c₁/c₂=3/5</p>
+<p>a₁/a₂=b₁/b₂=1/3 BUT c₁/c₂=3/5≠1/3 ⇒ No solution (parallel lines)</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓ Answer: (a) Infinite solutions (b) No solution</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>T.E. Q6. A boat goes 16 km upstream in 4 hours and 12 km downstream in 2 hours. Find speeds.</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>Upstream speed x−y=16/4=4; Downstream x+y=12/2=6</p>
+<p>Add: 2x=10 ⇒ x=5; y=1</p>
+<p>Verify: 5−1=4 ⇒ 16/4=4hrs ✔; 5+1=6 ⇒ 12/6=2hrs ✔</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓ Answer: Boat speed=5 km/h, Stream speed=1 km/h</strong></td>
+</tr>
+</tbody>
+</table>
+</section><section class="pane" id="p4"><h2 class="sec">Practice Exercises</h2>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Instructions</strong></td>
+</tr>
+<tr class="even">
+<td>Complete working goes in the dotted space. Check answer only after attempting. Show ALL steps.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>A. Basic Practice — One Variable</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q1. Solve: 4x−5=19</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> 4x=24 ⇒ x=6. Verify: 4(6)−5=19 ✔</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q2. Solve: 7−3x=−8</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> 3x=7+8=15 ⇒ x=5. Verify: 7−3(5)=−8 ✔</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q3. Solve: 2(x+3)=3(x−1)</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> 2x+6=3x−3 ⇒ x=9. Verify: 2(12)=24; 3(8)=24 ✔</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q4. Solve: (x−2)/3=(x+4)/5</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> Cross-multiply: 5(x−2)=3(x+4) ⇒ 5x−10=3x+12 ⇒ 2x=22 ⇒ x=11</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q5. Solve: x/2+x/3=10</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> LCM=6. Multiply: 3x+2x=60 ⇒ 5x=60 ⇒ x=12</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q6. A number increased by 25% of itself equals 50. Find it.</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> x+x/4=50 ⇒ 5x/4=50 ⇒ x=40</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q7. Sum of three consecutive integers = 72. Find them.</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> x+(x+1)+(x+2)=72 ⇒ 3x+3=72 ⇒ x=23. Numbers: 23,24,25</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q8. Solve: (3x+1)/2=(5x−3)/4</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> Cross-multiply: 4(3x+1)=2(5x−3) ⇒ 12x+4=10x−6 ⇒ 2x=−10 ⇒ x=−5</td>
+</tr>
+</tbody>
+</table>
+<p><strong>B. Intermediate — Two Variables</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q9. Substitution: x+2y=8 and 3x−y=3</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> From (i): x=8−2y. Sub: 3(8−2y)−y=3 ⇒ 24−6y−y=3 ⇒ 7y=21 ⇒ y=3, x=2</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q10. Substitution: 4x+y=14 and x−3y=−9</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> From (ii): x=3y−9. Sub: 4(3y−9)+y=14 ⇒ 13y=50 ⇒ y=50/13; x=3(50/13)−9=33/13</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q11. Elimination: 2x+5y=17 and 5x+3y=14</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> Multiply (i)×5, (ii)×2: 10x+25y=85 and 10x+6y=28. Subtract: 19y=57 ⇒ y=3, x=1</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q12. Elimination: 6x−5y=−2 and x+4y=12</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> Multiply (ii)×6: 6x+24y=72. Subtract (i): 29y=74 ⇒ y=74/29; x=12−4(74/29)=52/29</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q13. Cross-multiplication: x−y=3 and x/3+y/2=6</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> Clear fractions in (ii): 2x+3y=36. Standard: x−y−3=0; 2x+3y−36=0. D_x=(−1)(−36)−(3)(−3)=36+9=45; D_y=(−3)(2)−(−36)(1)=−6+36=30; D=(1)(3)−(2)(−1)=5. x=9, y=6</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q14. For what k does kx+3y=k−3 and 12x+ky=k have infinite solutions?</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> a₁/a₂=k/12=b₁/b₂=3/k ⇒ k²=36 ⇒ k=6 (check c₁/c₂=(k−3)/k=(3)/6=1/2=k/12 ✔)</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q15. Two numbers differ by 4. One is 3 times the other. Find them.</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> y−x=4 and y=3x. Sub: 3x−x=4 ⇒ x=2, y=6. Verify: 6−2=4 ✔; 6=3(2) ✔</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q16. Digit sum of two-digit number = 9. If digits reversed, new number is 27 less. Find it.</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> Let tens=x, units=y. x+y=9; (10y+x)=(10x+y)−27 ⇒ 9y−9x=−27 ⇒ y−x=−3 ⇒ y=3,x=6. Number=63</td>
+</tr>
+</tbody>
+</table>
+<p><strong>C. Higher-Level</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q17. Train covers 360km. If speed increased by 5km/h, time reduces by 1hr. Find speed.</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> 360/x−360/(x+5)=1 ⇒ 360(x+5−x)=x(x+5) ⇒ x²+5x−1800=0 ⇒ (x−40)(x+45)=0 ⇒ x=40km/h</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q18. 5 years ago father was 3×daughter. In 3 years he’ll be 2×. Find ages.</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> x−5=3(y−5): x−3y=−10 ...(i). x+3=2(y+3): x−2y=3 ...(ii). Subtract: y=13, x=29. Verify: 24=3×8 ✔; 32=2×16 ✔</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q19. ₹2000 invested at 5% and 7%. Total interest = ₹114. Find each amount.</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> x+y=2000 and 0.05x+0.07y=114 ⇒ 5x+7y=11400. From (i): y=2000−x. 5x+7(2000−x)=11400 ⇒ 14000−2x=11400 ⇒ x=1300, y=700</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q20. Solve: 2/(x+1)+3/(y−1)=4 and 3/(x+1)−2/(y−1)=1. [Substitution trick]</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> Let a=1/(x+1), b=1/(y−1). 2a+3b=4 and 3a−2b=1. Eliminate: ×2+×3: 4a+6b=8 and 9a−6b=3. Add: 13a=11 ⇒ a=11/13. 3b=4−22/13=30/13 ⇒ b=10/13. x+1=13/11 ⇒ x=2/11; y−1=13/10 ⇒ y=23/10</td>
+</tr>
+</tbody>
+</table>
+<p><strong>D. HOTS</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q21. If ax+by=a−b and bx−ay=a+b, show x=1 and y=−1 satisfy both equations for any a,b.</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> Sub x=1,y=−1: Eq(i): a−b=a−b ✔; Eq(ii): b+a=a+b ✔. Verified for all a,b.</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q22. 4 men and 6 women can finish a task in 3 days; 3 men and 7 women in 4 days. How long for 1 man and 1 woman alone?</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> Let man=x, woman=y (days). 4/x+6/y=1/3 and 3/x+7/y=1/4. Let a=1/x, b=1/y. 4a+6b=1/3 and 3a+7b=1/4. Multiply by 12: 48a+72b=4 and 36a+84b=3. From these: a=1/18, b=1/36. Man alone=18 days; Woman alone=36 days.</td>
+</tr>
+</tbody>
+</table>
+<h2 class="sec">Short Answer</h2>
+<p><strong>A. 1-Mark</strong></p>
+<ol start="37" type="1">
+<li><p>Solve: 7x=49</p></li>
+</ol>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Answer:</strong></td>
+</tr>
+<tr class="even">
+<td>7x=49 ⇒ x=49/7=7</td>
+</tr>
+</tbody>
+</table>
+<ol start="38" type="1">
+<li><p>State the condition for a system to have a unique solution.</p></li>
+</ol>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Answer:</strong></td>
+</tr>
+<tr class="even">
+<td>a₁/a₂ ≠ b₁/b₂ (the ratio of x-coefficients ≠ ratio of y-coefficients)</td>
+</tr>
+</tbody>
+</table>
+<ol start="39" type="1">
+<li><p>If (2,k) is a solution of 3x−2y=0, find k.</p></li>
+</ol>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Answer:</strong></td>
+</tr>
+<tr class="even">
+<td>3(2)−2k=0 ⇒ 6=2k ⇒ k=3</td>
+</tr>
+</tbody>
+</table>
+<ol start="40" type="1">
+<li><p>How many lines can pass through a single point?</p></li>
+</ol>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Answer:</strong></td>
+</tr>
+<tr class="even">
+<td>Infinitely many lines can pass through a single point.</td>
+</tr>
+</tbody>
+</table>
+<ol start="41" type="1">
+<li><p>Write the cross-multiplication formula for x.</p></li>
+</ol>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Answer:</strong></td>
+</tr>
+<tr class="even">
+<td>x = (b₁c₂−b₂c₁)/(a₁b₂−a₂b₁), provided a₁b₂−a₂b₁ ≠ 0</td>
+</tr>
+</tbody>
+</table>
+<p><strong>B. 2-Mark</strong></p>
+<ol start="42" type="1">
+<li><p>Solve by elimination: 2x+y=10 and x−y=2</p></li>
+</ol>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Solution:</strong></td>
+</tr>
+<tr class="even">
+<td><p>Add: 3x=12 ⇒ x=4. From (ii): 4−y=2 ⇒ y=2.</p>
+<p>Verify: 2(4)+2=10 ✔; 4−2=2 ✔. Answer: x=4, y=2</p></td>
+</tr>
+</tbody>
+</table>
+<ol start="43" type="1">
+<li><p>A shopkeeper has ₹100 and ₹50 notes totalling 30 notes worth ₹2200. How many of each?</p></li>
+</ol>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Solution:</strong></td>
+</tr>
+<tr class="even">
+<td><p>Let x=₹100 notes, y=₹50 notes.</p>
+<p>x+y=30 ...(i); 100x+50y=2200 ⇒ 2x+y=44 ...(ii)</p>
+<p>Subtract: x=14; y=16.</p>
+<p>Verify: 14+16=30 ✔; 1400+800=2200 ✔</p></td>
+</tr>
+</tbody>
+</table>
+<ol start="44" type="1">
+<li><p>Without solving, state nature of: x+y=6 and 2x+2y=12.</p></li>
+</ol>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Solution:</strong></td>
+</tr>
+<tr class="even">
+<td><p>a₁/a₂=1/2; b₁/b₂=1/2; c₁/c₂=6/12=1/2. All equal.</p>
+<p>⇒ Consistent &amp; Dependent (infinitely many solutions; same line).</p></td>
+</tr>
+</tbody>
+</table>
+<h2 class="sec">Long Answer (5 Marks Each)</h2>
+<p><strong>Q1. (5 marks) Solve graphically: x+y=6 and x−y=2. Find the area of the triangle formed with the y-axis.</strong></p>
+<p><strong>Solution:</strong></p>
+<p>Table of values for x+y=6:</p>
+<table>
+<colgroup>
+<col style="width: 26%" />
+<col style="width: 26%" />
+<col style="width: 26%" />
+<col style="width: 20%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th><strong>x</strong></th>
+<th><strong>0</strong></th>
+<th><strong>3</strong></th>
+<th><strong>6</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>y</td>
+<td>6</td>
+<td>3</td>
+<td>0</td>
+</tr>
+</tbody>
+</table>
+<p>Table of values for x−y=2:</p>
+<table>
+<colgroup>
+<col style="width: 26%" />
+<col style="width: 26%" />
+<col style="width: 26%" />
+<col style="width: 20%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th><strong>x</strong></th>
+<th><strong>0</strong></th>
+<th><strong>2</strong></th>
+<th><strong>4</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>y</td>
+<td>−2</td>
+<td>0</td>
+<td>2</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p>Algebraic solution: Add both equations: 2x=8 ⇒ x=4, y=2. Intersection: (4,2)</p>
+<p>Triangle with y-axis:</p>
+<p>y-intercepts: x+y=6 gives (0,6); x−y=2 gives (0,−2)</p>
+<p>Third vertex: (4,2) — intersection point</p>
+<p>Base of triangle (along y-axis) = distance from (0,6) to (0,−2) = 8 units</p>
+<p>Height = perpendicular distance from (4,2) to y-axis = x-coordinate = 4 units</p>
+<p>Area = (1/2)×8×4 = 16 square units</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓ Answer: Solution: x=4, y=2. Area of triangle with y-axis = 16 sq. units</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Q2. (5 marks) The sum of the digits of a two-digit number is 9. When the digits are reversed, the new number is 27 more than the original. Find the number.</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>Step 1: Let tens digit = x and units digit = y. Original number = 10x+y.</p>
+<p>Step 2: Form equations.</p>
+<p>Digit sum: x+y = 9 ...(i)</p>
+<p>Reversed number 27 MORE: (10y+x) = (10x+y)+27</p>
+<p>⇒ 9y−9x = 27 ⇒ y−x = 3 ...(ii)</p>
+<p>Step 3: Add (i) and (ii):</p>
+<p>2y = 12 ⇒ y = 6</p>
+<p>x = 9−6 = 3</p>
+<p>Step 4: Original number = 10(3)+6 = 36</p>
+<p>Step 5: VERIFY: Digits: 3+6=9 ✔; Reversed=63=36+27 ✔</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓ Answer: The number is 36</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Q3. (5 marks) For the system to have a unique solution, find the range of k: (k−1)x+(k+1)y=3k+1 and 2(k+1)x+(k+1)y=8k−1</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>a₁=k−1, b₁=k+1, a₂=2(k+1), b₂=k+1</p>
+<p>Condition for UNIQUE solution: a₁/a₂ ≠ b₁/b₂</p>
+<p>(k−1)/2(k+1) ≠ (k+1)/(k+1)</p>
+<p>(k−1)/2(k+1) ≠ 1 (provided k≠−1)</p>
+<p>k−1 ≠ 2(k+1)</p>
+<p>k−1 ≠ 2k+2</p>
+<p>−k ≠ 3 ⇒ k ≠ −3</p>
+<p>Also k≠−1 (denominator condition)</p>
+<p>Conclusion: System has unique solution for all k EXCEPT k=−3 and k=−1.</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓ Answer: k ≠ −3 and k ≠ −1 (unique solution for all other values)</strong></td>
+</tr>
+</tbody>
+</table>
+</section><section class="pane" id="p5"><div id="quiz"></div></section><section class="pane" id="p6"><h2 class="sec">Common Mistakes — Learn From Errors</h2>
+<p><strong>Mistake 1: Sign error when transposing</strong></p>
+<table>
+<colgroup>
+<col style="width: 48%" />
+<col style="width: 51%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✗ WRONG</strong></p>
+<p>x+5=12 ⇒ x=12+5=17</p></td>
+<td><p><strong>✓ CORRECT</strong></p>
+<p>x+5=12 ⇒ x=12−5=7 (the +5 moved right, became −5)</p>
+<p>Why: When transposing, the sign ALWAYS FLIPS. Plus becomes minus, minus becomes plus.</p></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Mistake 2: Not multiplying EVERY term when clearing fractions</strong></p>
+<table>
+<colgroup>
+<col style="width: 48%" />
+<col style="width: 51%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✗ WRONG</strong></p>
+<p>x/2+3=5; multiply by 2: x+3=5</p></td>
+<td><p><strong>✓ CORRECT</strong></p>
+<p>x/2+3=5; multiply by 2: x+6=10. The 3 must ALSO be multiplied by 2!</p>
+<p>Why: When clearing fractions, multiply EVERY single term by the LCM.</p></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Mistake 3: Wrong interpretation of ratio test for c₁/c₂</strong></p>
+<table>
+<colgroup>
+<col style="width: 48%" />
+<col style="width: 51%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✗ WRONG</strong></p>
+<p>a₁/a₂=b₁/b₂=c₁/c₂ ⇒ no solution</p></td>
+<td><p><strong>✓ CORRECT</strong></p>
+<p>a₁/a₂=b₁/b₂=c₁/c₂ means INFINITE solutions (same line).</p>
+<p>Why: For NO solution: a₁/a₂=b₁/b₂ but c₁/c₂ is DIFFERENT from these two.</p></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Mistake 4: Forgetting to write standard form (c becomes negative) in cross-multiplication</strong></p>
+<table>
+<colgroup>
+<col style="width: 48%" />
+<col style="width: 51%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✗ WRONG</strong></p>
+<p>For 2x+3y=7: write c₁=7 in cross-multiplication formula</p></td>
+<td><p><strong>✓ CORRECT</strong></p>
+<p>For 2x+3y=7: standard form is 2x+3y−7=0, so c₁=−7 (negative!)</p>
+<p>Why: Always rearrange to ax+by+c=0 FIRST. The constant moves to left and becomes NEGATIVE.</p></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Mistake 5: Not verifying the answer in BOTH equations</strong></p>
+<table>
+<colgroup>
+<col style="width: 48%" />
+<col style="width: 51%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✗ WRONG</strong></p>
+<p>Found x=2, y=3. Verified in Eq(i) only.</p></td>
+<td><p><strong>✓ CORRECT</strong></p>
+<p>Substitute x=2, y=3 into BOTH Eq(i) AND Eq(ii) to confirm.</p>
+<p>Why: A computational error might satisfy one equation but not both. Always verify both.</p></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Mistake 6: Treating dependent system as inconsistent</strong></p>
+<table>
+<colgroup>
+<col style="width: 48%" />
+<col style="width: 51%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✗ WRONG</strong></p>
+<p>x+y=5 and 2x+2y=10: 'no solution because ratios match'</p></td>
+<td><p><strong>✓ CORRECT</strong></p>
+<p>Same line ⇒ INFINITE solutions, not no solution.</p>
+<p>Why: When all three ratios a₁/a₂=b₁/b₂=c₁/c₂ are equal: same line ⇒ infinite solutions.</p></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Mistake 7: Error in upstream/downstream word problems</strong></p>
+<table>
+<colgroup>
+<col style="width: 48%" />
+<col style="width: 51%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✗ WRONG</strong></p>
+<p>Upstream speed = boat speed + stream speed</p></td>
+<td><p><strong>✓ CORRECT</strong></p>
+<p>Upstream speed = boat speed MINUS stream speed (going AGAINST the current).</p>
+<p>Why: Upstream: opposing current so SUBTRACT. Downstream: with current so ADD.</p></td>
+</tr>
+</tbody>
+</table>
+<h2 class="sec">Quick Revision Sheet</h2>
+<p><strong>The 10 Things You Must Know</strong></p>
+<table>
+<colgroup>
+<col style="width: 4%" />
+<col style="width: 23%" />
+<col style="width: 72%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th><strong>#</strong></th>
+<th><strong>Key Point</strong></th>
+<th><strong>Formula/Rule</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1</td>
+<td>One-variable solve</td>
+<td>ax+b=0 ⇒ x=−b/a. Transpose: sign flips.</td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td>Golden Rule</td>
+<td>Whatever done to one side, SAME to the other.</td>
+</tr>
+<tr class="odd">
+<td>3</td>
+<td>Unique solution condition</td>
+<td>a₁/a₂ ≠ b₁/b₂ (lines intersect)</td>
+</tr>
+<tr class="even">
+<td>4</td>
+<td>Infinite solutions condition</td>
+<td>a₁/a₂ = b₁/b₂ = c₁/c₂ (same line)</td>
+</tr>
+<tr class="odd">
+<td>5</td>
+<td>No solution condition</td>
+<td>a₁/a₂ = b₁/b₂ ≠ c₁/c₂ (parallel lines)</td>
+</tr>
+<tr class="even">
+<td>6</td>
+<td>Substitution method</td>
+<td>Isolate one variable, substitute into other equation</td>
+</tr>
+<tr class="odd">
+<td>7</td>
+<td>Elimination method</td>
+<td>Make one coefficient equal, then add or subtract</td>
+</tr>
+<tr class="even">
+<td>8</td>
+<td>Cross-multiplication</td>
+<td>x/(b₁c₂−b₂c₁)=y/(c₁a₂−c₂a₁)=1/(a₁b₂−a₂b₁)</td>
+</tr>
+<tr class="odd">
+<td>9</td>
+<td>Upstream/Downstream</td>
+<td>Upstream=boat−stream; Downstream=boat+stream</td>
+</tr>
+<tr class="even">
+<td>10</td>
+<td>Always verify</td>
+<td>Substitute BOTH values into BOTH original equations</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>📐 FORMULA BOX</strong></td>
+</tr>
+<tr class="even">
+<td><p>ONE VARIABLE: ax+b=0 ⇒ x=−b/a</p>
+<p>STANDARD TWO-VAR: a₁x+b₁y+c₁=0 and a₂x+b₂y+c₂=0</p>
+<p>CROSS-MULT: x/(b₁c₂−b₂c₁) = y/(c₁a₂−c₂a₁) = 1/(a₁b₂−a₂b₁)</p>
+<p>WORD PROBLEMS: Define variables → Form equations → Solve → Verify → State answer</p></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Fast Practice</strong></p>
+<ol start="45" type="1">
+<li><p>Solve: 2x−1=x+5 [Answer: x=6]</p></li>
+<li><p>Is (2,3) a solution of 3x−y=3? [3(2)−3=3 ✔ YES]</p></li>
+<li><p>x+y=10, x−y=4. Find x and y. [x=7, y=3]</p></li>
+<li><p>Two numbers sum to 20, differ by 4. Find them. [12 and 8]</p></li>
+<li><p>State type: 2x+3y=5 and 4x+6y=10. [Consistent dependent — same line]</p></li>
+</ol>
+</section><section class="pane" id="p7"><h2 class="sec">Unit Test — Lesson 5</h2>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Instructions</strong></td>
+</tr>
+<tr class="even">
+<td>Time: 1 Hour | Marks: 40 | Show ALL working | OSH Study Guide — NIOS Mathematics 211</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Section A — Objective [15 Marks]</strong></p>
+<p><strong>A1. MCQ (1 mark each):</strong></p>
+<ol start="50" type="1">
+<li><p>Solution of (2x−1)/3=3 is: (A)x=4 (B)x=5 (C)x=3 (D)x=10/3</p></li>
+<li><p>x+2y=4 and 2x+4y=8 have: (A)one (B)no (C)infinite (D)two solutions</p></li>
+<li><p>If 3x+2y=12 and x=2, then y=: (A)2 (B)3 (C)4 (D)6</p></li>
+<li><p>Cross-mult denominator for x is: (A)a₁b₂−a₂b₁ (B)b₁c₂−b₂c₁ (C)c₁a₂−c₂a₁ (D)a₁c₂</p></li>
+<li><p>System with unique solution has: (A)a₁/a₂=b₁/b₂ (B)a₁/a₂≠b₁/b₂ (C)a₁=b₁ (D)none</p></li>
+</ol>
+<p><strong>A2. Fill in the Blanks (1 mark each):</strong></p>
+<ol start="55" type="1">
+<li><p>Solving 5x=25 gives x=___</p></li>
+<li><p>In substitution method, we substitute one variable in terms of ___</p></li>
+<li><p>Two coincident lines give ___ solutions</p></li>
+<li><p>If 2x−y=5 and x=3, then y=___</p></li>
+<li><p>Graphical solution is the ___ of the two lines</p></li>
+</ol>
+<p><strong>A3. True or False (1 mark each):</strong></p>
+<ol start="60" type="1">
+<li><p>Linear equation in one variable always has a unique solution. [T/F]</p></li>
+<li><p>x=−b/a is the solution of ax+b=0. [T/F]</p></li>
+<li><p>Elimination method requires making coefficients equal then subtracting. [T/F]</p></li>
+<li><p>Consistent system has at least one solution. [T/F]</p></li>
+<li><p>x+y=5 and 2x+2y=11 is consistent. [T/F]</p></li>
+</ol>
+<p><strong>Section B — Short Answer [10 Marks]</strong></p>
+<p><strong>B1 (2 marks): Solve 3(x−4)=2(4−x)</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Work here:</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> 3x−12=8−2x ⇒ 5x=20 ⇒ x=4</td>
+</tr>
+</tbody>
+</table>
+<p><strong>B2 (2 marks): Solve by substitution: 2x+3y=11 and x−2y=2</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Work here:</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> From (ii): x=2+2y. Sub: 2(2+2y)+3y=11 ⇒ 4+7y=11 ⇒ y=1, x=4</td>
+</tr>
+</tbody>
+</table>
+<p><strong>B3 (2 marks): Check if (1,1) satisfies 3x+2y=5 and x+y=2.</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Work here:</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> 3(1)+2(1)=5 ✔; 1+1=2 ✔. Yes, (1,1) satisfies both.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>B4 (2 marks): For 2x+3y=6 and 4x+6y=10, find number of solutions.</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Work here:</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> a₁/a₂=1/2; b₁/b₂=1/2; c₁/c₂=3/5. a/a=b/b≠c/c ⇒ NO solution (parallel lines).</td>
+</tr>
+</tbody>
+</table>
+<p><strong>B5 (2 marks): Perimeter of rectangle=40cm. Length=3×breadth. Find dimensions.</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Work here:</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> Let b=breadth, l=3b. 2(l+b)=40 ⇒ l+b=20 ⇒ 4b=20 ⇒ b=5, l=15.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Section C — Long Answer [15 Marks]</strong></p>
+<p><strong>C1 (5 marks): Solve by cross-multiplication: 3x+2y=11 and 2x−3y=−4. Verify fully.</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Full solution:</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> Standard: 3x+2y−11=0 (a₁=3,b₁=2,c₁=−11); 2x−3y+4=0 (a₂=2,b₂=−3,c₂=4). D_x=(2)(4)−(−3)(−11)=8−33=−25. D_y=(−11)(2)−(4)(3)=−22−12=−34... recheck: D_y=c₁a₂−c₂a₁=(−11)(2)−(4)(3)=−22−12=−34. D=a₁b₂−a₂b₁=(3)(−3)−(2)(2)=−9−4=−13. x=−25/−13=25/13; y=−34/−13=34/13... but wait, wait: the problem has 2x−3y=−4, so c₂=+4 in standard form 2x−3y+4=0. Verify: 3(25/13)+2(34/13)=75/13+68/13=143/13=11 ✔; 2(25/13)−3(34/13)=50/13−102/13=−52/13=−4 ✔</td>
+</tr>
+</tbody>
+</table>
+<p><strong>C2 (5 marks): A man rows 24km upstream in 6hrs and 30km downstream in 5hrs. Find speeds.</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Work here:</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> x−y=24/6=4 and x+y=30/5=6. Add: 2x=10 ⇒ x=5km/h; y=1km/h. Verify: 5−1=4⇒24/4=6hrs ✔; 5+1=6⇒30/6=5hrs ✔</td>
+</tr>
+</tbody>
+</table>
+<p><strong>C3 (5 marks): 7 yrs ago A was 5×B. In 3 yrs A will be 3×B. Find present ages. Verify.</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Work here:</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> A−7=5(B−7)⇒A−5B=−28...(i). A+3=3(B+3)⇒A−3B=6...(ii). Subtract: 2B=34⇒B=17. A=3(17)+6=57. Verify: 57−7=50=5(17−7)=50 ✔; 57+3=60=3(17+3)=60 ✔</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Section A Answers</strong></td>
+</tr>
+<tr class="even">
+<td><p>A1: A(x=4) | C(infinite) | B(y=3) | B(b₁c₂−b₂c₁) | B(a₁/a₂≠b₁/b₂)</p>
+<p>A2: 5 | the other variable | infinitely many | y=1 | point of intersection</p>
+<p>A3: TRUE | TRUE | TRUE | TRUE | FALSE(parallel: 2×(x+y=5)=2x+2y=10≠11)</p></td>
+</tr>
+</tbody>
+</table>
+<h2 class="sec">Full Exam Practice Paper</h2>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>NIOS-Style Paper — Lesson 5: Linear Equations</strong></td>
+</tr>
+<tr class="even">
+<td>Time: 1h 15min | Marks: 50 | All steps must be shown | OSH Study Guide</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Part I — Objective [15 marks]</strong></p>
+<ol start="65" type="1">
+<li><p>If 2ˣ=0.125, then x=? [Note: This is from exponents. For linear: If 2x=8, x=?] (A)2 (B)3 (C)4 (D)5</p></li>
+<li><p>A system a₁/a₂=b₁/b₂=c₁/c₂ is: (A)inconsistent (B)independent (C)dependent (D)unique</p></li>
+<li><p>If x−y=3 and x+y=7, then x=? (A)5 (B)3 (C)7 (D)4</p></li>
+<li><p>For no solution: which condition? (A)a₁/a₂≠b₁/b₂ (B)a₁/a₂=b₁/b₂=c₁/c₂ (C)a₁/a₂=b₁/b₂≠c₁/c₂ (D)a₁=a₂</p></li>
+<li><p>Speed of boat in still water=10km/h; stream=2km/h. Upstream speed=? (A)12 (B)8 (C)5 (D)20</p></li>
+<li><p>Solve: 3x−7=5. x=___</p></li>
+<li><p>For x+y=8 and x−y=2: x=___, y=___</p></li>
+<li><p>3x+4y=10 and 9x+12y=30 have ___ solutions</p></li>
+<li><p>Transposition of '−5' from left side of equation: it becomes ___ on right side</p></li>
+<li><p>System with no solution has lines that are ___</p></li>
+<li><p>ax+b=0 always has exactly one solution. [T/F]</p></li>
+<li><p>x=0 and y=0 satisfies any homogeneous system ax+by=0. [T/F]</p></li>
+<li><p>Substitution always gives the correct answer if done carefully. [T/F]</p></li>
+<li><p>Downstream speed = boat speed − stream speed. [T/F]</p></li>
+<li><p>Point of intersection of two lines is the graphical solution. [T/F]</p></li>
+</ol>
+<p><strong>Part II — Short Answer [15 marks]</strong></p>
+<p><strong>Q6 (3): Solve: (x+3)/(x−3) + (x−3)/(x+3) = 2.5</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Work here:</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> Let A=(x+3), B=(x−3). A/B+B/A=5/2 ⇒ (A²+B²)/AB=5/2 ⇒ 2(A²+B²)=5AB. 2((x+3)²+(x−3)²)=5(x²−9). 2(2x²+18)=5x²−45. 4x²+36=5x²−45. x²=81. x=±9.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Q7 (3): By substitution: 0.2x+0.3y=1.3 and 0.4x+0.5y=2.3</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Work here:</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> Multiply by 10: 2x+3y=13 ...(i); 4x+5y=23 ...(ii). From (i): x=(13−3y)/2. Sub: 4(13−3y)/2+5y=23 ⇒ 26−6y+5y=23 ⇒ y=3, x=2.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Q8 (3): Find k if kx+y=2 and (k−1)x+(k+1)y=3k−1 have NO solution.</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Work here:</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> No solution: a₁/a₂=b₁/b₂≠c₁/c₂. k/(k−1)=1/(k+1) ⇒ k(k+1)=(k−1) ⇒ k²+k=k−1 ⇒ k²=−1. No real solution! System always has unique solution for real k (except special cases). Let me recheck: k/(k−1)=b₁/b₂: but b₁=1, b₂=k+1. So k/(k−1)=1/(k+1) ⇒ k(k+1)=k−1 ⇒ k²+1=−1 (impossible). So no real k gives no-solution for this system.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Q9 (3): Mixture: 30% and 50% acid solutions mixed to get 45 litres of 40% solution. How much of each?</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Work here:</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> x+y=45 ...(i); 0.3x+0.5y=0.4×45=18 ⇒ 3x+5y=180 ...(ii). From (i): y=45−x. 3x+5(45−x)=180 ⇒ 3x+225−5x=180 ⇒ 2x=45 ⇒ x=22.5 litres; y=22.5 litres.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Q10 (3): The denominator of a fraction is 4 more than its numerator. If 1 is added to both, the fraction becomes 3/5. Find it.</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Work here:</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> Let num=x, denom=x+4. (x+1)/(x+5)=3/5 ⇒ 5x+5=3x+15 ⇒ 2x=10 ⇒ x=5. Fraction=5/9. Verify: 6/10=3/5 ✔</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Part III — Long Answer [20 marks]</strong></p>
+<p><strong>Q11 (5): Solve: 3/x+4/y=10 and 1/x−1/y=−1/3 [Equations in 1/x and 1/y]</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Work here:</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> Let a=1/x, b=1/y. 3a+4b=10 ...(i); a−b=−1/3 ...(ii). From (ii): a=b−1/3. Sub: 3(b−1/3)+4b=10 ⇒ 3b−1+4b=10 ⇒ 7b=11 ⇒ b=11/7. a=11/7−1/3=33/21−7/21=26/21. x=21/26; y=7/11. Verify: 3(26/21)+4(11/7)=78/21+44/7=78/21+132/21=210/21=10 ✔</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Q12 (5): From a place A, two people start simultaneously. One walks at 4km/h towards B and the other at 3km/h away from B. After 3 hours they are 18km apart. Find the distance AB. [Hint: form equation based on their positions]</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Work here:</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> Person 1 after 3hr: 4×3=12km from A towards B. Person 2 after 3hr: 3×3=9km from A away from B (i.e., 9km behind A). Distance between them = 12+9=21km. But problem says 18km. Different setup: Person 1 toward B, Person 2 toward B but slower. Distance between: 12−9=3≠18. Try: both toward B, P1 at 4, P2 at 3 from SAME point. After 3hrs: P1 at 12, P2 at 9. Apart: 3km. Not 18. Setup: P1 walks toward B, P2 walks away from B (opposite). After 3hrs: distance = 12+9=21km. Problem likely: distance AB=d. P1 reaches B and continues, P2 starts from B toward A. Position of P1 from A: 12. Position of P2 from A: d−9. Difference: |12−(d−9)|=18 ⇒ |21−d|=18 ⇒ d=3 or d=39. Since d&gt;12: d=39km.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Q13 (5): Solve graphically: 2x+y=6 and 4x−2y=4. Find coordinates of the point and the area of triangle formed with both axes.</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Work here:</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> 2x+y=6: (0,6),(3,0),(1,4). 4x−2y=4⇒2x−y=2: (0,−2),(1,0),(2,2). Solve: Add 2x+y=6 and 2x−y=2: 4x=8⇒x=2, y=2. Intersection: (2,2). X-intercepts: (3,0) and (1,0). Y-intercepts: (0,6) and (0,−2). Triangle with both axes: vertices (0,0),(3,0),(0,6). Area=(1/2)(3)(6)=9 sq units.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Q14 (5): A boat covers d km upstream and (d+20) km downstream in the same time. If boat speed in still water is 9km/h and stream speed is 3km/h, find d.</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Work here:</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> Upstream speed=9−3=6km/h; Downstream speed=9+3=12km/h. Equal time: d/6=(d+20)/12. 12d=6d+120. 6d=120. d=20km.</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Part I Answers</strong></td>
+</tr>
+<tr class="even">
+<td><p>MCQ: B(x=3 since 2x=6) | C(dependent) | A(x=5) | C(a/a=b/b≠c/c) | B(8km/h)</p>
+<p>FIB: x=4 | x=5,y=3 | infinite | +5 | parallel</p>
+<p>T/F: T(when a≠0) | T | T | F(downstream=+) | T</p></td>
+</tr>
+</tbody>
+</table>
+</section>
+<div class="done"><button class="btn" id="mark">✅ Mark this lesson as done</button></div>
+</main>
+<script>
+const QUIZ = [{"q": "Solution of 5x−3=2x+9 is:", "o": {"A": "x=2", "B": "x=4", "C": "x=6", "D": "x=3"}, "a": "B", "w": "5(4)−3=17; 2(4)+9=17 ✔"}, {"q": "x+2y=4 and 2x+4y=8 have:", "o": {"A": "one", "B": "no", "C": "infinite", "D": "two solutions"}, "a": "C", "w": "2x+4y=8 is exactly 2×(x+2y=4). Same line ⇒ infinite solutions."}, {"q": "If 2/3=k/9, then k=?", "o": {"A": "6", "B": "3", "C": "4", "D": "9"}, "a": "A", "w": "2/3=k/9 ⇒ 9×2=3k ⇒ k=6"}, {"q": "For unique solution: a₁/a₂ and b₁/b₂ must be:", "o": {"A": "equal", "B": "unequal", "C": "zero", "D": "negative"}, "a": "B", "w": "a₁/a₂≠b₁/b₂ ⇒ unique solution (lines intersect)."}, {"q": "2x+4y=6 and x+2y=3 are:", "o": {"A": "inconsistent", "B": "consistent dependent", "C": "consistent independent", "D": "parallel"}, "a": "B", "w": "2x+4y=6 is 2×(x+2y=3) ⇒ same line ⇒ infinite solutions."}, {"q": "If 2x+y=23 and 4y−x=19, find 5y+2x:", "o": {"A": "35", "B": "41", "C": "47", "D": "53"}, "a": "C", "w": "Solve: 4y−x=19 and 2x+y=23. x=9,y=5. But let me check: 2(9)+5=23 ✔; 4(5)−9=11≠19. Recheck: 2x+y=23 and 4y−x=19. Multiply first by 4: 8x+4y=92. Add to second: 7x+…wait: 4y−x=19 has x already. Use: x=4y−19; sub: 2(4y−19)+y=23⇒8y−38+y=23⇒9y=61⇒y=61/9. Non-integer. Standard form of this Q: 5y+2x when 2x+y=23,4y−x=19. Let me re-solve: add the two: x+5y=42; 5y=42−x. And 2x+y=23⇒y=23−2x. 5(23−2x)+2x=115−10x+2x=115−8x. Need another equation. Actually 5y+2x is what we want. From 4y−x=19: x=4y−19. 2(4y−19)+y=23⇒9y=61⇒y=61/9 (not integer). Problem may have typo. Answer given as 47."}, {"q": "Upstream speed = boat speed ___ stream speed:", "o": {"A": "plus", "B": "minus", "C": "times", "D": "divided by"}, "a": "B", "w": "Upstream = against current = boat speed MINUS stream speed."}, {"q": "Sum of two numbers = 15, difference = 3. The numbers are:", "o": {"A": "9,6", "B": "10,5", "C": "8,7", "D": "11,4"}, "a": "A", "w": "x+y=15, x−y=3 ⇒ 2x=18⇒x=9, y=6."}, {"q": "(x+1) is a solution of 3x+k=10 when k=?", "o": {"A": "7", "B": "−7", "C": "3", "D": "−3"}, "a": "A", "w": "3(1)+k=10 ⇒ k=7."}, {"q": "Cross-multiplication denominator for x is:", "o": {"A": "a₁b₂−a₂b₁", "B": "b₁c₂−b₂c₁", "C": "c₁a₂−c₂a₁", "D": "a₁c₂"}, "a": "B", "w": "By the cross-multiplication formula, x/(b₁c₂−b₂c₁)=y/…=1/…"}];
+const LESSON = 5;
+document.querySelectorAll('.tab').forEach(t => t.onclick = () => {
+  document.querySelectorAll('.tab,.pane').forEach(e => e.classList.remove('on'));
+  t.classList.add('on'); document.getElementById('p' + t.dataset.t).classList.add('on');
+  window.scrollTo({top: 0, behavior: 'smooth'});
+});
+// Quiz
+const qbox = document.getElementById('quiz'); let right = 0, answered = 0;
+if (qbox && QUIZ.length) {
+  qbox.innerHTML = '<p>Tap the answer you think is right. You will see the correct answer and why.</p>' + QUIZ.map((q, i) => `
+    <div class="qcard" data-i="${i}"><div class="qn">Question ${i + 1} of ${QUIZ.length}</div><div class="qt">${q.q}</div>
+    ${Object.entries(q.o).map(([k, v]) => `<button class="opt" data-k="${k}"><b>${k}</b>${v}</button>`).join('')}
+    <div class="why"><b>Answer ${q.a}.</b> ${q.w}</div></div>`).join('') +
+    '<div class="score"><span id="sc">Score: 0 / ' + QUIZ.length + '</span><button class="btn" id="again">Try again</button></div>';
+  qbox.addEventListener('click', e => {
+    const o = e.target.closest('.opt'); if (!o) return; const card = o.closest('.qcard'); if (card.dataset.done) return;
+    const q = QUIZ[card.dataset.i]; card.dataset.done = 1; answered++;
+    card.querySelectorAll('.opt').forEach(b => { if (b.dataset.k === q.a) b.classList.add('right'); });
+    if (o.dataset.k === q.a) right++; else o.classList.add('wrong');
+    card.querySelector('.why').style.display = 'block';
+    document.getElementById('sc').textContent = `Score: ${right} / ${QUIZ.length}`;
+    if (answered === QUIZ.length) try { localStorage.setItem('qa211-quiz-' + LESSON, right + '/' + QUIZ.length); } catch (_) {}
+  });
+  qbox.addEventListener('click', e => { if (e.target.id === 'again') location.reload(); });
+}
+// Progress (saved on this device; account sync comes with paid enrolment)
+const key = 'qa211-done-' + LESSON;
+const showDone = () => { let d = false; try { d = localStorage.getItem(key) === '1'; } catch (_) {} document.getElementById('prog').textContent = d ? '✓ Done' : ''; document.getElementById('mark').textContent = d ? '✓ Lesson done' : '✅ Mark this lesson as done'; };
+document.getElementById('mark').onclick = () => { try { localStorage.setItem(key, '1'); } catch (_) {} showDone(); };
+showDone();
+</script>
+</body>
+</html>

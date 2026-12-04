@@ -1,0 +1,2517 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Lesson 13: Quadrilaterals · NIOS Maths 211 · QUAD Academy</title>
+<meta name="theme-color" content="#0f3b40">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;700;800;900&family=Gochi+Hand&display=swap" rel="stylesheet">
+<style>
+:root{--wall:#f7f2e7;--ink:#0f3b40;--ink2:#4d6466;--yellow:#ffd21f;--teal:#139fb3;--coral:#ff6b4f;--green:#2f9b5c;--board:#14231d;--line:#e3d9c4}
+*{box-sizing:border-box}
+body{margin:0;background:var(--wall);color:var(--ink);font:18px/1.6 Rubik,system-ui,sans-serif}
+.top{display:flex;align-items:center;gap:10px;padding:8px 14px;background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:6}
+.top img{height:36px;border-radius:8px}.top a{text-decoration:none;color:var(--ink);font-weight:700;font-size:16px}
+.top .sp{flex:1}.prog{font-size:14px;font-weight:700;color:var(--green)}
+.hero{background:radial-gradient(120% 90% at 85% 0%,#1f4a3c,var(--board) 65%);color:#f4efe2;padding:22px 16px 20px}
+.hero .k{font-family:"Gochi Hand",cursive;color:var(--yellow);font-size:21px}
+.hero h1{margin:2px 0 6px;font:900 clamp(26px,5.5vw,40px)/1.1 Rubik}
+.hero .m{font-size:16px;opacity:.85}
+.tabs{display:flex;gap:6px;overflow-x:auto;padding:10px 12px;background:#fff;border-bottom:1px solid var(--line);position:sticky;top:53px;z-index:5;scrollbar-width:none}
+.tab{flex:none;border:1.5px solid var(--line);background:#fff;border-radius:99px;padding:7px 14px;font:700 16px Rubik;color:var(--ink);cursor:pointer}
+.tab.on{background:var(--yellow);border-color:#e0b800}
+main{max-width:860px;margin:0 auto;padding:14px 14px 90px}
+.pane{display:none}.pane.on{display:block}
+h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;border-left:6px solid var(--teal);border-radius:8px}
+.pane p{margin:10px 0}
+.pane table{width:100%;border-collapse:collapse;margin:12px 0;background:#fff;border-radius:12px;overflow:hidden;display:block;overflow-x:auto;font-size:17px}
+.pane td,.pane th{border:1px solid var(--line);padding:8px 10px;vertical-align:top}
+.pane th,.pane thead td{background:#eaf6f8;font-weight:700}
+.pane table:has(td:only-child) td{background:#fffbe6;border-color:#f0d97a}
+.pane img{max-width:100%;height:auto}
+.pane strong{color:#0a2e33}
+.qcard{background:#fff;border:1px solid var(--line);border-radius:16px;padding:14px;margin:12px 0;box-shadow:0 4px 12px #0f3b400f}
+.qcard .qn{font-size:14px;font-weight:700;color:var(--teal)}
+.qcard .qt{font-size:19px;font-weight:600;margin:4px 0 10px}
+.opt{display:block;width:100%;text-align:left;border:1.5px solid var(--line);background:#fff;border-radius:12px;padding:10px 12px;margin:6px 0;font:500 18px Rubik;color:var(--ink);cursor:pointer}
+.opt b{display:inline-block;width:28px;color:var(--teal)}
+.opt.right{background:#e6f6ec;border-color:var(--green)}.opt.wrong{background:#ffecea;border-color:var(--coral)}
+.why{display:none;font-size:16px;background:#f3f8f6;border-radius:10px;padding:8px 12px;margin-top:8px}
+.score{position:sticky;bottom:10px;background:var(--ink);color:#fff;border-radius:14px;padding:10px 16px;font-weight:700;font-size:18px;display:flex;gap:10px;align-items:center;justify-content:space-between}
+.btn{border:0;border-radius:10px;padding:8px 14px;font:700 16px Rubik;cursor:pointer;background:var(--yellow);color:#2a1d05}
+.done{margin:26px 0;text-align:center}
+</style>
+</head>
+<body>
+<header class="top">
+  <img src="../../../quad_logo.jpg" alt="QUAD"><a href="./">← Maths 211</a>
+  <div class="sp"></div><span class="prog" id="prog"></span>
+</header>
+<section class="hero">
+  <div class="k">NIOS Maths 211 · Lesson 13</div>
+  <h1>Quadrilaterals</h1>
+  <div class="m">Module 3 · Geometry</div>
+</section>
+<nav class="tabs"><button class="tab on" data-t="0">🌟 Start here</button><button class="tab" data-t="1">📘 Learn</button><button class="tab" data-t="2">✍️ Examples</button><button class="tab" data-t="3">📗 Textbook answers</button><button class="tab" data-t="4">🏋️ Practice</button><button class="tab" data-t="5">🎯 Quiz</button><button class="tab" data-t="6">⚡ Revise</button><button class="tab" data-t="7">📝 Tests</button></nav>
+<main>
+<section class="pane on" id="p0"><h2 class="sec">Before you begin</h2><p>NIOS Secondary Course</p>
+<p><strong>MATHEMATICS (211)</strong></p>
+<p><strong>Study Guide &amp; Practice Workbook</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>LESSON 14</strong></p>
+<p><strong>QUADRILATERALS</strong></p>
+<p>Module III · Geometry</p>
+<p>★ Exam Lesson — Properties of parallelogram, rhombus, rectangle and trapezium</p></td>
+</tr>
+</tbody>
+</table>
+<p><strong>OurSchoolHouse Study Guide | ourschoolhouse.online</strong></p>
+<p>Complete Lesson · All Intext Solutions · Terminal Exercise Solutions · Practice Papers · Unit Tests</p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>🌟 BEFORE YOU BEGIN — A Gentle Guide for Homeschool Learners</strong></p>
+<p>Lesson 14: Quadrilaterals | Read this page FIRST, before anything else!</p>
+<p>Every room, window, door, and book is a quadrilateral. The parallelogram is the workhorse of geometry — rectangles, rhombuses, and squares are all special parallelograms. Understanding their properties lets you calculate areas, design structures, and solve angle problems instantly. The Midpoint Theorem, proved here, is also one of the most elegant results in geometry.</p></td>
+</tr>
+</tbody>
+</table>
+<p><strong>PART A · What Every Symbol and Notation in This Lesson Means</strong></p>
+<p>Mathematics has its own language of symbols. Once you know what they mean, the subject stops looking foreign. Every symbol used in this lesson is explained below in plain language:</p>
+<table>
+<colgroup>
+<col style="width: 19%" />
+<col style="width: 44%" />
+<col style="width: 35%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th><strong>Symbol / Notation</strong></th>
+<th><strong>What It Means — In Plain English</strong></th>
+<th><strong>How to Say It Aloud (Example)</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Quadrilateral</strong></td>
+<td>A polygon with FOUR sides, FOUR angles, and FOUR vertices</td>
+<td>Rectangle, square, rhombus, parallelogram, trapezium</td>
+</tr>
+<tr class="even">
+<td><strong>Parallelogram</strong></td>
+<td>Both pairs of opposite sides are parallel</td>
+<td>ABCD with AB∥DC and AD∥BC</td>
+</tr>
+<tr class="odd">
+<td><strong>Rectangle</strong></td>
+<td>A parallelogram with all angles = 90°</td>
+<td>All four corners are right angles</td>
+</tr>
+<tr class="even">
+<td><strong>Rhombus</strong></td>
+<td>A parallelogram with all four sides equal</td>
+<td>Like a tilted square; diagonals bisect at 90°</td>
+</tr>
+<tr class="odd">
+<td><strong>Square</strong></td>
+<td>A rectangle AND a rhombus (all sides equal + all angles 90°)</td>
+<td>The most ‘special’ parallelogram</td>
+</tr>
+<tr class="even">
+<td><strong>Trapezium</strong></td>
+<td>Exactly ONE pair of parallel sides</td>
+<td>AB∥CD but AD is not parallel to BC</td>
+</tr>
+<tr class="odd">
+<td><strong>Kite</strong></td>
+<td>Two pairs of adjacent sides are equal</td>
+<td>Like a kite shape; one diagonal bisects the other</td>
+</tr>
+<tr class="even">
+<td><strong>Diagonal</strong></td>
+<td>A line joining two NON-ADJACENT vertices of a quadrilateral</td>
+<td>Rectangle has 2 equal diagonals; rhombus has perpendicular diagonals</td>
+</tr>
+<tr class="odd">
+<td><strong>Midpoint Theorem</strong></td>
+<td>Line joining midpoints of two sides of a Δ is parallel to third side and half its length</td>
+<td>If D,E are midpoints of AB,AC then DE∥BC and DE=BC/2</td>
+</tr>
+<tr class="even">
+<td><strong>Converse Midpoint</strong></td>
+<td>A line through midpoint of one side parallel to another side bisects the third</td>
+<td>Used to prove midpoint results</td>
+</tr>
+<tr class="odd">
+<td><strong>Interior angles</strong></td>
+<td>Sum of all interior angles of any quadrilateral = 360°</td>
+<td>For n-sided polygon: (n−2)×180°</td>
+</tr>
+<tr class="even">
+<td><strong>Isosceles trapezium</strong></td>
+<td>Trapezium with equal non-parallel sides (legs)</td>
+<td>Base angles are equal; diagonals are equal</td>
+</tr>
+</tbody>
+</table>
+<p><strong>PART B · What You Should Already Know — Checklist</strong></p>
+<p>Tick what you are comfortable with. Unticked boxes are just your learning plan — not a reason to stop!</p>
+<p>☐ I know angle sum of triangle = 180° (Lesson 10)</p>
+<p>☐ I know properties of parallel lines (Lesson 10)</p>
+<p>☐ I can use congruent triangles (Lesson 11)</p>
+<p>☐ I understand perpendicular bisector and midpoint</p>
+<p>☐ I know what a diagonal of a shape is</p>
+<p>☐ I completed Lessons 10–13 (geometry)</p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>If Several Boxes are Unticked...</strong></td>
+</tr>
+<tr class="even">
+<td>That is completely fine! Go back and read the relevant earlier lesson when you feel stuck. You do NOT need to master everything before beginning this lesson. Every expert started exactly where you are now.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>PART C · How to Read These Mathematical Expressions Aloud</strong></p>
+<p>Read every expression OUT LOUD as you study. Your brain understands spoken language faster than symbols. Here is how to say each key expression in this lesson:</p>
+<table>
+<colgroup>
+<col style="width: 34%" />
+<col style="width: 65%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>AB∥DC</strong></td>
+<td>Say: AB is parallel to DC (opposite sides of parallelogram)</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 34%" />
+<col style="width: 65%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>∠A+∠B=180°</strong></td>
+<td>Say: Adjacent angles in parallelogram sum to 180° (co-interior angles)</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 34%" />
+<col style="width: 65%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>d²=l²+b²</strong></td>
+<td>Say: Rectangle diagonal = √(length²+breadth²) (by Pythagoras)</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 34%" />
+<col style="width: 65%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>DE=BC/2</strong></td>
+<td>Say: Midpoint theorem: line joining midpoints is half the third side</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 34%" />
+<col style="width: 65%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Area=b×h</strong></td>
+<td>Say: Area of parallelogram = base × perpendicular height</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 34%" />
+<col style="width: 65%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Area=d₁×d₂/2</strong></td>
+<td>Say: Area of rhombus = (diagonal 1 × diagonal 2) / 2</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 34%" />
+<col style="width: 65%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Area=½(a+b)×h</strong></td>
+<td>Say: Area of trapezium = half the sum of parallel sides × height</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>PART D · How to Use This OurSchoolHouse Study Guide</strong></td>
+</tr>
+<tr class="even">
+<td><p>Step ① Read this 'Before You Begin' page completely first, every single lesson.</p>
+<p>Step ② Read Section 1 (Overview) — understand the big picture before diving into details.</p>
+<p>Step ③ Study Section 2 (Key Concepts) — say every formula aloud. Write it out by hand.</p>
+<p>Step ④ Work through Section 3 (Concept Explanation) with pen and paper beside you.</p>
+<p>Step ⑤ Do Section 4 (Worked Examples): cover the solution, try yourself, then check.</p>
+<p>Step ⑥ Complete Section 7 Practice Exercises — Part A only at first, then B, then C.</p>
+<p>Step ⑦ Attempt Section 13 (Unit Test) under timed conditions after finishing everything else.</p>
+<p>GOLDEN RULE: Never just read. Always write. Your hand is how your brain truly learns.</p></td>
+</tr>
+</tbody>
+</table>
+</section><section class="pane" id="p1"><h2 class="sec">Lesson Overview</h2>
+<p><strong>1.1 Introduction</strong></p>
+<p>A quadrilateral is any polygon with four sides. The angle sum is always 360°. By imposing conditions on the sides (parallel, equal) and angles (equal, right), we get special quadrilaterals: parallelogram, rectangle, rhombus, square, trapezium, and kite.</p>
+<p>The Midpoint Theorem — connecting midpoints of two sides of a triangle — is a beautiful application of parallelogram properties.</p>
+<p><strong>1.2 Real-Life Applications</strong></p>
+<ul>
+<li><p>Architecture: Floor plans, window frames, roof panels — all quadrilaterals</p></li>
+<li><p>Engineering: Parallelogram linkages in machines, rhombus-shaped jack mechanisms</p></li>
+<li><p>Art and design: Tiling patterns use rhombuses and parallelograms</p></li>
+<li><p>Maps: Trapezoidal surveying sections</p></li>
+<li><p>Technology: LED screens use rectangular pixel arrays</p></li>
+</ul>
+<p><strong>1.3 Learning Objectives</strong></p>
+<ol type="1">
+<li><p>State the angle sum of a quadrilateral (360°)</p></li>
+<li><p>List and prove properties of a parallelogram</p></li>
+<li><p>Distinguish rectangle, rhombus, and square as special parallelograms</p></li>
+<li><p>State and use properties of trapezium and kite</p></li>
+<li><p>Prove and apply the Midpoint Theorem</p></li>
+<li><p>Solve problems using quadrilateral properties</p></li>
+<li><p>Calculate areas of parallelograms, rhombuses, and trapeziums</p></li>
+</ol>
+<h2 class="sec">Key Concepts Summary</h2>
+<p><strong>2.1 Family Tree of Quadrilaterals</strong></p>
+<table style="width:100%;">
+<colgroup>
+<col style="width: 25%" />
+<col style="width: 29%" />
+<col style="width: 44%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th><strong>Quadrilateral</strong></th>
+<th><strong>Special Condition</strong></th>
+<th><strong>Properties</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Trapezium</td>
+<td>One pair of parallel sides</td>
+<td>One pair opposite sides parallel only</td>
+</tr>
+<tr class="even">
+<td>Parallelogram</td>
+<td>Both pairs opposite sides parallel</td>
+<td>Opposite sides equal; opposite angles equal; diagonals bisect each other</td>
+</tr>
+<tr class="odd">
+<td>Rectangle</td>
+<td>Parallelogram + all angles 90°</td>
+<td>Parallelogram + equal diagonals</td>
+</tr>
+<tr class="even">
+<td>Rhombus</td>
+<td>Parallelogram + all sides equal</td>
+<td>Parallelogram + diagonals bisect each other at 90°</td>
+</tr>
+<tr class="odd">
+<td>Square</td>
+<td>Rectangle + Rhombus</td>
+<td>All sides equal + all angles 90° + diagonals equal and perpendicular</td>
+</tr>
+<tr class="even">
+<td>Kite</td>
+<td>Two pairs of adjacent equal sides</td>
+<td>One diagonal bisects the other; one pair of opposite angles equal</td>
+</tr>
+</tbody>
+</table>
+<p><strong>2.2 Properties of Parallelogram — Summary</strong></p>
+<table>
+<colgroup>
+<col style="width: 21%" />
+<col style="width: 40%" />
+<col style="width: 38%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th><strong>Property</strong></th>
+<th><strong>Statement</strong></th>
+<th><strong>Used to prove</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Sides</td>
+<td>Opposite sides are equal: AB=DC, AD=BC</td>
+<td>Area, congruence</td>
+</tr>
+<tr class="even">
+<td>Angles</td>
+<td>Opposite angles are equal: ∠A=∠C, ∠B=∠D</td>
+<td>Finding unknown angles</td>
+</tr>
+<tr class="odd">
+<td>Adjacent angles</td>
+<td>Adjacent angles are supplementary: ∠A+∠B=180°</td>
+<td>Finding adjacent angles</td>
+</tr>
+<tr class="even">
+<td>Diagonals</td>
+<td>Diagonals bisect each other: AO=OC, BO=OD</td>
+<td>Midpoint and congruence proofs</td>
+</tr>
+</tbody>
+</table>
+<p><strong>2.3 Midpoint Theorem</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>MIDPOINT THEOREM</strong></td>
+</tr>
+<tr class="even">
+<td><p>If D and E are the midpoints of sides AB and AC of ΔABC,</p>
+<p>then DE ∥ BC and DE = BC/2.</p>
+<p>CONVERSE: If a line drawn through the midpoint of one side of a triangle</p>
+<p>is parallel to another side, it bisects the third side.</p></td>
+</tr>
+</tbody>
+</table>
+<p><strong>2.4 Area Formulas</strong></p>
+<table>
+<colgroup>
+<col style="width: 23%" />
+<col style="width: 31%" />
+<col style="width: 44%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th><strong>Shape</strong></th>
+<th><strong>Area Formula</strong></th>
+<th><strong>Notes</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Parallelogram</td>
+<td>Base × Height (perpendicular)</td>
+<td>Height ⊥ base</td>
+</tr>
+<tr class="even">
+<td>Rectangle</td>
+<td>Length × Breadth</td>
+<td>l × b</td>
+</tr>
+<tr class="odd">
+<td>Rhombus</td>
+<td>½ × d₁ × d₂</td>
+<td>d₁,d₂ = diagonals</td>
+</tr>
+<tr class="even">
+<td>Square</td>
+<td>Side² or ½×diagonal²</td>
+<td>s² or d²/2</td>
+</tr>
+<tr class="odd">
+<td>Trapezium</td>
+<td>½ × (a+b) × h</td>
+<td>a,b=parallel sides; h=height</td>
+</tr>
+<tr class="even">
+<td>Kite</td>
+<td>½ × d₁ × d₂</td>
+<td>same as rhombus formula</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>📐 FORMULA BOX</strong></td>
+</tr>
+<tr class="even">
+<td><p>ANGLE SUM: Sum of interior angles of any quadrilateral = 360°</p>
+<p>PARALLELOGRAM:</p>
+<p>Opposite sides equal; opposite angles equal</p>
+<p>Adjacent angles supplementary (sum 180°)</p>
+<p>Diagonals bisect each other (but not necessarily equal or perpendicular)</p>
+<p>Area = base × perpendicular height</p>
+<p>RECTANGLE: All parallelogram properties PLUS equal diagonals</p>
+<p>RHOMBUS: All parallelogram properties PLUS diagonals perpendicular and bisecting each other</p>
+<p>SQUARE: All rectangle + rhombus properties</p>
+<p>TRAPEZIUM:</p>
+<p>Area = ½(a+b)h where a,b = parallel sides, h = perpendicular height</p>
+<p>MIDPOINT THEOREM:</p>
+<p>D,E midpoints of AB,AC in ΔABC ⇒ DE∥BC and DE = BC/2</p>
+<p>RHOMBUS DIAGONAL SHORTCUT:</p>
+<p>Side² = (d₁/2)² + (d₂/2)² (from Pythagoras in right triangle at intersection)</p></td>
+</tr>
+</tbody>
+</table>
+<h2 class="sec">Concept Explanation (Step-By-Step)</h2>
+<p><strong>3.1 Angle Sum of a Quadrilateral</strong></p>
+<p>Draw diagonal AC in quadrilateral ABCD. It splits into two triangles.</p>
+<p>Angle sum = sum of angles of ΔABC + sum of angles of ΔACD = 180° + 180° = 360°.</p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>📝 NOTE</strong></td>
+</tr>
+<tr class="even">
+<td><p>This works for ANY quadrilateral (even non-convex ones).</p>
+<p>For a polygon with n sides: angle sum = (n−2)×180°</p>
+<p>Quadrilateral: (4−2)×180=360°; Pentagon: (5−2)×180=540°</p></td>
+</tr>
+</tbody>
+</table>
+<p><strong>3.2 Properties of Parallelogram — Proofs</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>THEOREM: In a parallelogram ABCD, opposite sides are equal (AB=DC, AD=BC).</strong></td>
+</tr>
+<tr class="even">
+<td><p>Given: ABCD parallelogram (AB∥DC, AD∥BC). Draw diagonal BD.</p>
+<p>In ΔABD and ΔCDB:</p>
+<p>∠ABD = ∠CDB (alternate interior angles, AB∥DC)</p>
+<p>∠ADB = ∠CBD (alternate interior angles, AD∥BC)</p>
+<p>BD = BD (common side)</p>
+<p>∴ ΔABD ≅ ΔCDB (by AAS)</p>
+<p>∴ AB = DC and AD = BC (CPCT) ✔</p></td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>THEOREM: Diagonals of a parallelogram bisect each other.</strong></td>
+</tr>
+<tr class="even">
+<td><p>Given: ABCD parallelogram, diagonals AC and BD meet at O.</p>
+<p>To prove: AO=OC and BO=OD.</p>
+<p>In ΔAOB and ΔCOD:</p>
+<p>AB = CD (opposite sides of parallelogram)</p>
+<p>∠OAB = ∠OCD (alternate int. angles, AB∥CD)</p>
+<p>∠OBA = ∠ODC (alternate int. angles)</p>
+<p>∴ ΔAOB ≅ ΔCOD (by AAS)</p>
+<p>∴ AO = OC and BO = OD (CPCT) ✔</p></td>
+</tr>
+</tbody>
+</table>
+<p><strong>3.3 Rectangle, Rhombus, Square</strong></p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 22%" />
+<col style="width: 22%" />
+<col style="width: 22%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th><strong>Property</strong></th>
+<th><strong>Rectangle</strong></th>
+<th><strong>Rhombus</strong></th>
+<th><strong>Square</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>All sides equal</td>
+<td>No</td>
+<td>Yes</td>
+<td>Yes</td>
+</tr>
+<tr class="even">
+<td>All angles 90°</td>
+<td>Yes</td>
+<td>No</td>
+<td>Yes</td>
+</tr>
+<tr class="odd">
+<td>Diagonals equal</td>
+<td>Yes</td>
+<td>No</td>
+<td>Yes</td>
+</tr>
+<tr class="even">
+<td>Diagonals bisect at 90°</td>
+<td>No</td>
+<td>Yes</td>
+<td>Yes</td>
+</tr>
+<tr class="odd">
+<td>Diagonals bisect angles</td>
+<td>No</td>
+<td>Yes</td>
+<td>Yes</td>
+</tr>
+<tr class="even">
+<td>Each diagonal bisects the other</td>
+<td>Yes</td>
+<td>Yes</td>
+<td>Yes</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Finding Diagonal of Rectangle:</strong></p>
+<p>Rectangle with length l and breadth b. Diagonal d = √(l²+b²) (Pythagoras).</p>
+<p>Example: l=6cm, b=8cm ⇒ d=√(36+64)=√100=10cm.</p>
+<p><strong>Finding Side of Rhombus from Diagonals:</strong></p>
+<p>Diagonals of rhombus bisect at 90°. Each side = √((d₁/2)²+(d₂/2)²).</p>
+<p>Example: d₁=6cm, d₂=8cm ⇒ side=√(3²+4²)=√25=5cm.</p>
+<p><strong>3.4 Midpoint Theorem — Proof</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>PROOF OF MIDPOINT THEOREM</strong></td>
+</tr>
+<tr class="even">
+<td><p>Given: D midpoint of AB, E midpoint of AC in ΔABC.</p>
+<p>To prove: DE∥BC and DE=BC/2.</p>
+<p>Construction: Extend DE to F such that DE=EF. Join CF.</p>
+<p>In ΔADE and ΔCFE:</p>
+<p>AE = CE (E is midpoint of AC)</p>
+<p>DE = FE (by construction)</p>
+<p>∠AED = ∠CEF (vertically opposite)</p>
+<p>∴ ΔADE ≅ ΔCFE (by SAS)</p>
+<p>∴ AD = CF and ∠DAE = ∠FCE (CPCT)</p>
+<p>Since ∠DAE = ∠FCE: these are alternate interior angles ⇒ AD∥CF.</p>
+<p>Also AD = DB (D is midpoint of AB) and AD = CF (proved above).</p>
+<p>So DB = CF and DB∥CF.</p>
+<p>Therefore BCFD is a parallelogram (one pair of sides equal and parallel).</p>
+<p>Hence DF∥BC and DF=BC.</p>
+<p>Since DE=DF/2 (E is midpoint of DF by construction): DE=BC/2 ✔</p>
+<p>And DE∥BC (as DF∥BC) ✔</p></td>
+</tr>
+</tbody>
+</table>
+</section><section class="pane" id="p2"><h2 class="sec">Worked Examples (12 Fully Solved)</h2>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Proof format</strong></td>
+</tr>
+<tr class="even">
+<td>Name the property used in each step. For parallelogram problems, start by listing which properties apply.</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Basic 1</strong></td>
+</tr>
+<tr class="even">
+<td><p><strong>Problem: In parallelogram ABCD, ∠A = 70°. Find all four angles.</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>Opposite angles of parallelogram are equal:</p>
+<p>∠C = ∠A = 70°</p>
+<p>Adjacent angles are supplementary:</p>
+<p>∠B = 180° − ∠A = 110°</p>
+<p>∠D = ∠B = 110° (opposite angles)</p>
+<p>✔ Verify: 70+110+70+110 = 360° ✔</p>
+</blockquote></td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Basic 2</strong></td>
+</tr>
+<tr class="even">
+<td><p><strong>Problem: In parallelogram ABCD, AB=(3x−10)cm, DC=(x+30)cm. Find x and AB.</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>Opposite sides of parallelogram are equal: AB = DC</p>
+<p>3x − 10 = x + 30</p>
+<p>2x = 40</p>
+<p>x = 20</p>
+<p>AB = 3(20)−10 = 50cm</p>
+<p>✔ Verify: DC = 20+30 = 50cm = AB ✔</p>
+</blockquote></td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Standard 3</strong></td>
+</tr>
+<tr class="even">
+<td><p><strong>Problem: ABCD is a rectangle with AB=6cm, BC=8cm. Find the diagonal AC and ∠ACB.</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>In rectangle, all angles = 90°. Using Pythagoras in ΔABC:</p>
+<p>AC² = AB² + BC² = 36 + 64 = 100</p>
+<p>AC = 10cm</p>
+<p>For ∠ACB: tan(∠ACB) = AB/BC = 6/8 = 3/4</p>
+<p>∠ACB = tan⁻¹(0.75) ≈ 36.87°</p>
+<p>✔ Diagonal = 10cm; ∠ACB ≈ 37°</p>
+</blockquote></td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Standard 4</strong></td>
+</tr>
+<tr class="even">
+<td><p><strong>Problem: Rhombus ABCD has diagonals AC=12cm and BD=16cm. Find the side AB and area.</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>Diagonals of rhombus bisect each other at 90°.</p>
+<p>AO = 6cm, BO = 8cm (halves of diagonals)</p>
+<p>In right ΔAOB (∠AOB=90°):</p>
+<p>AB² = AO² + BO² = 36 + 64 = 100</p>
+<p>AB = 10cm</p>
+<p>Area = (1/2)×d₁×d₂ = (1/2)×12×16 = 96 cm²</p>
+<p>✔ Side = 10cm; Area = 96cm²</p>
+<p>Verify: 3²+4²=5² (scaled 6:8:10=3:4:5) ✔</p>
+</blockquote></td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Standard 5</strong></td>
+</tr>
+<tr class="even">
+<td><p><strong>Problem: In parallelogram ABCD, adjacent angles are (3x−10)° and (x+30)°. Find x and both angles.</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>Adjacent angles in parallelogram sum to 180°:</p>
+<p>(3x−10) + (x+30) = 180</p>
+<p>4x + 20 = 180</p>
+<p>4x = 160 ⇒ x = 40</p>
+<p>Angles: 3(40)−10 = 110° and 40+30 = 70°</p>
+<p>✔ Verify: 110+70 = 180° ✔</p>
+</blockquote></td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Standard 6</strong></td>
+</tr>
+<tr class="even">
+<td><p><strong>Problem: The diagonals of a parallelogram ABCD bisect at O. If AO = 5cm, find AC. If BO = 7cm, find BD.</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>Diagonals of parallelogram bisect each other: AO=OC and BO=OD.</p>
+<p>AO = 5cm ⇒ OC = 5cm ⇒ AC = AO+OC = 10cm</p>
+<p>BO = 7cm ⇒ OD = 7cm ⇒ BD = BO+OD = 14cm</p>
+<p>✔ AC = 10cm; BD = 14cm</p>
+</blockquote></td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Standard 7</strong></td>
+</tr>
+<tr class="even">
+<td><p><strong>Problem: D and E are midpoints of AB and AC in ΔABC. If DE=4.5cm, find BC.</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>By Midpoint Theorem: DE = BC/2</p>
+<p>4.5 = BC/2</p>
+<p>BC = 9cm</p>
+<p>Also DE∥BC.</p>
+<p>✔ BC = 9cm</p>
+</blockquote></td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Standard 8</strong></td>
+</tr>
+<tr class="even">
+<td><p><strong>Problem: In trapezium ABCD, AB∥DC, AB=15cm, DC=9cm, height=8cm. Find area.</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>Area of trapezium = ½(a+b)×h</p>
+<p>= ½(15+9)×8</p>
+<p>= ½×24×8</p>
+<p>= 96 cm²</p>
+<p>✔ Area = 96 cm²</p>
+</blockquote></td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Exam-Level 9</strong></td>
+</tr>
+<tr class="even">
+<td><p><strong>Problem: Prove: The diagonals of a rectangle are equal.</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>Given: Rectangle ABCD (all angles 90°).</p>
+<p>To prove: AC = BD.</p>
+<p>In ΔABC and ΔDCB:</p>
+<p>AB = DC (opposite sides of rectangle, which is a parallelogram)</p>
+<p>∠ABC = ∠DCB = 90° (angles of rectangle)</p>
+<p>BC = BC (common side)</p>
+<p>∴ ΔABC ≅ ΔDCB (by SAS)</p>
+<p>∴ AC = DB (CPCT) ✔</p>
+<p>(The diagonals of a rectangle are equal in length.)</p>
+</blockquote></td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Exam-Level 10</strong></td>
+</tr>
+<tr class="even">
+<td><p><strong>Problem: Prove: If the diagonals of a quadrilateral bisect each other, it is a parallelogram.</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>Given: Diagonals AC and BD of quad ABCD bisect each other at O (AO=OC, BO=OD).</p>
+<p>To prove: ABCD is a parallelogram.</p>
+<p>In ΔAOB and ΔCOD:</p>
+<p>AO = CO (given)</p>
+<p>BO = DO (given)</p>
+<p>∠AOB = ∠COD (vertically opposite angles)</p>
+<p>∴ ΔAOB ≅ ΔCOD (by SAS)</p>
+<p>∴ AB = CD and ∠OAB = ∠OCD (CPCT)</p>
+<p>Since ∠OAB = ∠OCD are alternate interior angles: AB∥CD.</p>
+<p>So AB = CD and AB∥CD ⇒ ABCD is a parallelogram. ✔</p>
+</blockquote></td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Exam-Level 11</strong></td>
+</tr>
+<tr class="even">
+<td><p><strong>Problem: D, E, F are midpoints of sides BC, CA, AB of ΔABC. Prove BDEF is a parallelogram.</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>By Midpoint Theorem in ΔABC:</p>
+<p>FE∥BC and FE = BC/2 (F midpoint AB, E midpoint CA)</p>
+<p>DE∥AB and DE = AB/2 (D midpoint BC, E midpoint CA)</p>
+<p>But also FD = BC/2 (F midpoint AB, D midpoint BC, so FD joins midpoints... wait.)</p>
+<p>In ΔABC: By Midpoint Theorem:</p>
+<p>D,E midpoints of BC,CA ⇒ DE∥AB and DE=AB/2 ⇒ DE∥BF and DE=BF</p>
+<p>(since BF=AB/2, F is midpoint of AB)</p>
+<p>One pair of sides DE and BF are equal and parallel ⇒ BDEF is a parallelogram. ✔</p>
+</blockquote></td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Exam-Level 12</strong></td>
+</tr>
+<tr class="even">
+<td><p><strong>Problem: ABCD is a rhombus. ∠DAB = 60°. Find all angles and show diagonals bisect vertex angles.</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>∠DAB = 60° (given)</p>
+<p>Opposite angles equal: ∠BCD = 60°</p>
+<p>Adjacent supplementary: ∠ABC = ∠ADC = 120°</p>
+<p>Diagonals bisect vertex angles:</p>
+<p>Diagonal AC bisects ∠DAB ⇒ ∠DAC = ∠BAC = 30°</p>
+<p>Diagonal BD bisects ∠ABC ⇒ ∠ABD = ∠CBD = 60°</p>
+<p>Proof: In ΔDAB, DA=AB (all sides of rhombus equal) ⇒ isosceles.</p>
+<p>So diagonal from A bisects ∠DAB (apex angle of isosceles Δ). ✔</p>
+<p>✔ Angles: 60°, 120°, 60°, 120°</p>
+</blockquote></td>
+</tr>
+</tbody>
+</table>
+</section><section class="pane" id="p3"><h2 class="sec">Intext Exercises — Nios Textbook Solutions</h2>
+<p><strong>Check Your Progress 14.1 — Parallelogram</strong></p>
+<p><strong>Q1. PQRS is a parallelogram. PQ=5cm, PS=8cm, ∠P=60°. Find all sides and angles.</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>Opposite sides: QR=PS=8cm, SR=PQ=5cm.</p>
+<p>Opposite angles: ∠R=∠P=60°.</p>
+<p>Adjacent: ∠Q=∠S=120°.</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓ Answer: Sides: PQ=SR=5, PS=QR=8; Angles: P=R=60°, Q=S=120°</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Q2. In parallelogram ABCD, ∠A:(∠B+∠C) = 1:3. Find all angles.</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>∠A+∠B=180° (adjacent). Let ∠A=x.</p>
+<p>Also ∠C=∠A=x (opposite). So ∠A:(∠B+∠C)=x:(∠B+x)=1:3.</p>
+<p>3x=∠B+x ⇒ 2x=∠B. Also x+2x=180 ⇒ 3x=180 ⇒ x=60°</p>
+<p>∠A=∠C=60°, ∠B=∠D=120°</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓ Answer: ∠A=C=60°, ∠B=D=120°</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Check Your Progress 14.2 — Special Parallelograms</strong></p>
+<p><strong>Q1. Rectangle has sides 10cm and 24cm. Find diagonal.</strong></p>
+<p><strong>Solution: d=√(100+576)=√676=26cm</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓ Answer: Diagonal = 26cm</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Q2. Rhombus with diagonals 10cm and 24cm. Find side.</strong></p>
+<p><strong>Solution: side=√(5²+12²)=√(25+144)=√169=13cm</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓ Answer: Side = 13cm</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Check Your Progress 14.3 — Midpoint Theorem</strong></p>
+<p><strong>Q1. D,E midpoints of AB, AC. BC=14cm. Find DE.</strong></p>
+<p><strong>Solution: DE=BC/2=7cm</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓ Answer: DE = 7cm</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Q2. In ΔPQR, L is midpoint of PQ. LM∥QR (M on PR). If QR=18cm, find LM.</strong></p>
+<p><strong>Solution: By Midpoint Theorem, LM=QR/2=9cm.</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓ Answer: LM = 9cm</strong></td>
+</tr>
+</tbody>
+</table>
+<h2 class="sec">Terminal Exercise — Complete Solutions</h2>
+<p><strong>T.E. Q1. Prove: The diagonals of a rhombus bisect each other at right angles.</strong></p>
+<p><strong>Given: Rhombus ABCD with AB=BC=CD=DA. Diagonals AC and BD meet at O.</strong></p>
+<blockquote>
+<p>ABCD is a parallelogram (rhombus has both pairs of opposite sides parallel).</p>
+<p>∴ Diagonals bisect each other: AO=OC, BO=OD.</p>
+<p>To prove ∠AOB = 90°:</p>
+<p>In ΔAOB and ΔCOB:</p>
+<p>AO = CO (diagonals bisect each other)</p>
+<p>AB = CB (all sides of rhombus equal)</p>
+<p>OB = OB (common)</p>
+<p>∴ ΔAOB ≅ ΔCOB (SSS)</p>
+<p>∴ ∠AOB = ∠COB (CPCT)</p>
+<p>∠AOB + ∠COB = 180° (linear pair on line AC)</p>
+<p>∴ ∠AOB = 90° ✔</p>
+</blockquote>
+<p><strong>T.E. Q2. ABCD is a parallelogram with P the midpoint of CD. If area=120cm², find area of ΔAPB.</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>ΔAPB has base AB and height = height of parallelogram (perpendicular between AB and DC).</p>
+<p>Area(ΔAPB) = ½ × AB × h = ½ × Area(parallelogram) = 60cm²</p>
+<p>(This uses: area of triangle = half area of parallelogram with same base and height.)</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓ Answer: Area of ΔAPB = 60 cm²</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>T.E. Q3. Trapezium ABCD: AB∥DC, AB=30cm, DC=12cm, height=10cm. E is midpoint of AD, F is midpoint of BC. Find EF.</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>EF is the midsegment (median) of trapezium.</p>
+<p>EF = (AB+DC)/2 = (30+12)/2 = 21cm</p>
+<p>(Midline of trapezium = average of parallel sides)</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓ Answer: EF = 21cm</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>T.E. Q4. In quad ABCD, P,Q,R,S are midpoints of AB,BC,CD,DA. Prove PQRS is a parallelogram.</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>Draw diagonal AC. In ΔABC: P,Q midpoints of AB,BC ⇒ PQ∥AC and PQ=AC/2 (Midpoint Thm).</p>
+<p>Draw diagonal AC. In ΔACD: S,R midpoints of DA,CD ⇒ SR∥AC and SR=AC/2.</p>
+<p>So PQ∥SR and PQ=SR (both parallel to AC and equal to AC/2).</p>
+<p>One pair of sides equal and parallel ⇒ PQRS is a parallelogram. ✔</p>
+</blockquote>
+</section><section class="pane" id="p4"><h2 class="sec">Practice Exercises</h2>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Instructions</strong></td>
+</tr>
+<tr class="even">
+<td>Name the property used. For parallelogram proofs: draw the diagonal to split into triangles.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>A. Basic Practice — Angle Problems</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q1. Parallelogram ABCD: ∠A=65°. Find ∠B, ∠C, ∠D.</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> ∠C=65° (opp); ∠B=∠D=115° (adjacent supp). Check: 65+115+65+115=360° ✔</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q2. Quad ABCD: ∠A=90°, ∠B=80°, ∠C=70°. Find ∠D.</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> ∠D=360−90−80−70=120°.</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q3. Parallelogram ABCD: Adjacent angles in ratio 2:3. Find all angles.</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> 2x+3x=180 ⇒ x=36. Angles: 72°, 108°, 72°, 108°.</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q4. Rhombus ABCD: ∠A=70°. Find all angles.</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> ∠C=70° (opp); ∠B=∠D=110° (adjacent supp). Diagonals bisect: half-angles 35° each at vertex.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>B. Finding Sides and Diagonals</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q5. Rectangle: length=5cm, breadth=12cm. Find diagonal.</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> d=√(25+144)=√169=13cm.</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q6. Rhombus: diagonals 18cm and 24cm. Find side.</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> side=√(9²+12²)=√(81+144)=√225=15cm.</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q7. Parallelogram: AB=8cm, BC=5cm. Diagonals 10cm and 6cm. Verify using parallelogram diagonal formula.</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> Para. diag law: d₁²+d₂²=2(AB²+BC²). 100+36=136; 2(64+25)=178. Not equal ⇒ not valid (diagonal law applies differently). For this problem: just state AB=8, BC=5, d₁=10, d₂=6 given.</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q8. Square with side 7cm. Find diagonal.</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> d=7√2≂9.9cm. Or d²=49+49=98 ⇒ d=7√2.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>C. Proofs</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q9. Prove: Opposite angles of a parallelogram are equal.</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> In para ABCD, draw diagonal AC. By alternate int. ∠s (AB∥DC): ∠BAC=∠DCA. By alternate int. ∠s (AD∥BC): ∠BCA=∠DAC. In ΔABC and ΔCDA: ∠BAC=∠DCA, ∠BCA=∠DAC, AC common. AAS: ΔABC≅ΔCDA. ∴ ∠B=∠D (CPCT). Similarly ∠A=∠C. ✔</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q10. Show ABCD is a parallelogram if AB=DC and AB∥DC.</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> In ΔABD and ΔCDB: AB=CD (given); ∠ABD=∠CDB (alt int ∠s, AB∥CD); BD=BD (common). By SAS: ΔABD≅ΔCDB. ∴ AD=CB (CPCT) and ∠ADB=∠CBD ⇒ AD∥CB (alt int). Both pairs parallel ⇒ parallelogram. ✔</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q11. D and E are midpoints of AB and BC of ΔABC. DE∥AC, DE=AC/2. Find ∠ADE if ∠A=70°.</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> DE∥AC ⇒ ∠ADE=∠DAC=∠A=70° (corresponding angles, DE∥AC with transversal AB). ✔</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q12. Area of trapezium ABCD (AB∥DC): AB=20, DC=12, perpendicular height=7cm.</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> Area=½(20+12)×7=½×32×7=112 cm².</td>
+</tr>
+</tbody>
+</table>
+<p><strong>D. Mixed and HOTS</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q13. The midsegment of a trapezium is 15cm. One parallel side is 12cm. Find the other.</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> Midsegment=(a+b)/2=15 ⇒ a+b=30 ⇒ b=30−12=18cm.</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q14. Three vertices of a parallelogram are (1,2), (3,6), (5,2). Find the fourth vertex.</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> Let A=(1,2),B=(3,6),C=(5,2). D=A+C−B=(1+5−3,2+2−6)=(3,−2). Check: midpoint AC=(3,2)=midpoint BD: midpt of B(3,6) and D(3,−2)=(3,2) ✔</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q15. In ΔABC, D is midpoint of BC. E is midpoint of AD. BF passes through E and meets AC at F. Prove AF=AC/3.</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> Draw DG∥BF (G on AC). D midpoint BC; DG∥BF ⇒ G is midpoint of CF (converse midpoint thm in ΔBCF). So CG=GF. In ΔADG: E midpoint AD; EF∥DG ⇒ F midpoint AG. So AF=FG=GC=AC/3. ✔</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q16. Prove: The quadrilateral formed by joining midpoints of any quadrilateral is a parallelogram (Varignon's theorem).</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> Let ABCD be quad; P,Q,R,S midpoints of AB,BC,CD,DA. Draw diagonal BD. In ΔABD: P,S midpoints AB,AD ⇒ PS∥BD,PS=BD/2. In ΔCBD: Q,R midpoints BC,CD ⇒ QR∥BD,QR=BD/2. So PS∥QR and PS=QR ⇒ PQRS is parallelogram. ✔</td>
+</tr>
+</tbody>
+</table>
+<h2 class="sec">Short Answer</h2>
+<ol start="36" type="1">
+<li><p>State two properties that distinguish a rhombus from a parallelogram.</p></li>
+</ol>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Answer:</strong></td>
+</tr>
+<tr class="even">
+<td>1. All four sides are equal (in parallelogram only opposite sides are equal). 2. Diagonals bisect each other at 90° (in parallelogram diagonals need not be perpendicular).</td>
+</tr>
+</tbody>
+</table>
+<ol start="37" type="1">
+<li><p>Find the area of a rhombus whose diagonals are 20cm and 15cm.</p></li>
+</ol>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Answer:</strong></td>
+</tr>
+<tr class="even">
+<td>Area = ½ × 20 × 15 = 150 cm²</td>
+</tr>
+</tbody>
+</table>
+<ol start="38" type="1">
+<li><p>ABCD parallelogram. Diagonal BD=12cm. If O is intersection point, find OB.</p></li>
+</ol>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Answer:</strong></td>
+</tr>
+<tr class="even">
+<td>Diagonals bisect each other ⇒ OB = BD/2 = 6cm.</td>
+</tr>
+</tbody>
+</table>
+<ol start="39" type="1">
+<li><p>Triangle with sides 14cm, 10cm, 8cm. Midpoints joined to form a triangle. Find perimeter of inner triangle.</p></li>
+</ol>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Answer:</strong></td>
+</tr>
+<tr class="even">
+<td>Midpoint triangle has sides = half of each side of original: 7+5+4 = 16cm.</td>
+</tr>
+</tbody>
+</table>
+<ol start="40" type="1">
+<li><p>Prove: Adjacent angles of a parallelogram are supplementary.</p></li>
+</ol>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Answer:</strong></td>
+</tr>
+<tr class="even">
+<td>In para ABCD, AB∥DC. Transversal AD: ∠A+∠D=180° (co-interior angles). Similarly all other adjacent pairs. ✔</td>
+</tr>
+</tbody>
+</table>
+<h2 class="sec">Long Answer (5 Marks Each)</h2>
+<p><strong>Q1. (5 marks) Prove: A quadrilateral is a parallelogram if its diagonals bisect each other.</strong></p>
+<p><strong>Given: Diagonals AC, BD bisect each other at O. To prove: ABCD is a parallelogram.</strong></p>
+<blockquote>
+<p>In ΔAOB and ΔCOD:</p>
+<p>AO=CO, BO=DO (given bisection)</p>
+<p>∠AOB=∠COD (vertically opposite)</p>
+<p>∴ ΔAOB≅ΔCOD (SAS)</p>
+<p>∴ AB=CD and ∠OAB=∠OCD (CPCT) ⇒ AB∥CD</p>
+<p>In ΔAOD and ΔCOB:</p>
+<p>AO=CO, DO=BO, ∠AOD=∠COB (V.O.)</p>
+<p>∴ ΔAOD≅ΔCOB (SAS) ⇒ AD=BC and ∠OAD=∠OCB ⇒ AD∥BC</p>
+<p>Both pairs of opposite sides parallel ⇒ ABCD is a parallelogram. ✔</p>
+</blockquote>
+<p><strong>Q2. (5 marks) Prove the Midpoint Theorem. Use it to find DE if D,E are midpoints of AB,AC in ΔABC with BC=14cm.</strong></p>
+<p><strong>Proof: (See Section 3.4 for full proof)</strong></p>
+<blockquote>
+<p>Extend DE to F (DE=EF). Join CF.</p>
+<p>By SAS: ΔADE≅ΔCFE. So AD=CF, ∠DAE=∠FCE ⇒ AD∥CF.</p>
+<p>AD=DB (midpoint) and CF=AD ⇒ DB=CF, DB∥CF ⇒ BCFD parallelogram.</p>
+<p>DE∥BC and DE=DF/2=BC/2. ✔</p>
+<p>Application: DE = 14/2 = 7cm.</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓ Answer: Midpoint theorem proved; DE = 7cm</strong></td>
+</tr>
+</tbody>
+</table>
+</section><section class="pane" id="p5"><div id="quiz"></div></section><section class="pane" id="p6"><h2 class="sec">Common Mistakes</h2>
+<p><strong>Mistake 1: Confusing opposite and adjacent angles in parallelogram</strong></p>
+<table>
+<colgroup>
+<col style="width: 48%" />
+<col style="width: 51%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✗ WRONG</strong></p>
+<p>In para ABCD, ∠A=70 ⇒ ∠B=70 (opposite)</p></td>
+<td><p><strong>✓ CORRECT</strong></p>
+<p>∠B is ADJACENT to ∠A. Adjacent angles are supplementary: ∠B=110°. OPPOSITE ∠C=70°.</p>
+<p>Why: Opposite angles are EQUAL. Adjacent angles SUM TO 180°. Draw the parallelogram to identify which is which.</p></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Mistake 2: Rhombus diagonals are equal (confusing with rectangle)</strong></p>
+<table>
+<colgroup>
+<col style="width: 48%" />
+<col style="width: 51%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✗ WRONG</strong></p>
+<p>Diagonals of rhombus are equal</p></td>
+<td><p><strong>✓ CORRECT</strong></p>
+<p>Diagonals of RECTANGLE are equal. Rhombus diagonals are PERPENDICULAR but NOT necessarily equal.</p>
+<p>Why: Remember: Rectangle = equal diagonals; Rhombus = perpendicular diagonals; Square = both.</p></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Mistake 3: Midpoint theorem: DE=BC instead of BC/2</strong></p>
+<table>
+<colgroup>
+<col style="width: 48%" />
+<col style="width: 51%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✗ WRONG</strong></p>
+<p>D,E midpoints of AB,AC ⇒ DE=BC</p></td>
+<td><p><strong>✓ CORRECT</strong></p>
+<p>DE = BC/2 (HALF of BC, not equal to BC).</p>
+<p>Why: Midpoint Theorem gives DE=BC/2 AND DE∥BC. The line is HALF the third side.</p></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Mistake 4: Area of trapezium using only one parallel side</strong></p>
+<table>
+<colgroup>
+<col style="width: 48%" />
+<col style="width: 51%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✗ WRONG</strong></p>
+<p>Area of trapezium = base × height</p></td>
+<td><p><strong>✓ CORRECT</strong></p>
+<p>Area = ½(sum of BOTH parallel sides) × height. Both parallel sides must be included.</p>
+<p>Why: Trapezium area: ½(a+b)h. Take the AVERAGE of the two parallel sides, then multiply by height.</p></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Mistake 5: All quadrilaterals with equal diagonals are squares</strong></p>
+<table>
+<colgroup>
+<col style="width: 48%" />
+<col style="width: 51%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✗ WRONG</strong></p>
+<p>Diagonals equal ⇒ square or rhombus</p></td>
+<td><p><strong>✓ CORRECT</strong></p>
+<p>Equal diagonals ⇒ rectangle (not necessarily square). Square has both equal AND perpendicular diagonals.</p>
+<p>Why: Only SQUARE has diagonals that are equal AND perpendicular. Rectangle: equal but not perp. Rhombus: perp but not equal.</p></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Mistake 6: Angle sum of quadrilateral = 180° (confusing with triangle)</strong></p>
+<table>
+<colgroup>
+<col style="width: 48%" />
+<col style="width: 51%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✗ WRONG</strong></p>
+<p>Quad angle sum = 180°</p></td>
+<td><p><strong>✓ CORRECT</strong></p>
+<p>Quad angle sum = 360°. Triangle = 180°. Pentagon = 540°.</p>
+<p>Why: Quad splits into 2 triangles: 2×180=360°. Always write ‘sum of angles of quadrilateral = 360°’ first.</p></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Mistake 7: Calling every parallelogram a rectangle</strong></p>
+<table>
+<colgroup>
+<col style="width: 48%" />
+<col style="width: 51%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✗ WRONG</strong></p>
+<p>ABCD has opposite sides parallel ⇒ it is a rectangle</p></td>
+<td><p><strong>✓ CORRECT</strong></p>
+<p>Opposite sides parallel ⇒ PARALLELOGRAM. Rectangle needs ALL FOUR angles = 90°.</p>
+<p>Why: Parallelogram ⊃ rectangle ⊃ square. Each is a special case of the previous. State the correct name.</p></td>
+</tr>
+</tbody>
+</table>
+<h2 class="sec">Quick Revision Sheet</h2>
+<table style="width:81%;">
+<colgroup>
+<col style="width: 20%" />
+<col style="width: 36%" />
+<col style="width: 25%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th><strong>Shape</strong></th>
+<th><strong>Key Properties</strong></th>
+<th><strong>Area</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Parallelogram</td>
+<td>Opp sides =, opp ∠s =, adj ∠s supp, diag bisect each other</td>
+<td>b×h</td>
+</tr>
+<tr class="even">
+<td>Rectangle</td>
+<td>Para + all ∠s=90°, diagonals equal</td>
+<td>l×b</td>
+</tr>
+<tr class="odd">
+<td>Rhombus</td>
+<td>Para + all sides equal, diagonals⊥</td>
+<td>d₁×d₂/2</td>
+</tr>
+<tr class="even">
+<td>Square</td>
+<td>Rect+Rhombus: all sides equal + all ∠s=90°</td>
+<td>s²</td>
+</tr>
+<tr class="odd">
+<td>Trapezium</td>
+<td>One pair of parallel sides</td>
+<td>½(a+b)h</td>
+</tr>
+<tr class="even">
+<td>Kite</td>
+<td>Two pairs adjacent equal sides</td>
+<td>½d₁d₂</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>📐 FORMULA BOX</strong></td>
+</tr>
+<tr class="even">
+<td><p>ANGLE SUM: Any quad = 360°</p>
+<p>MIDPOINT THEOREM: DE∥BC, DE=BC/2 (D,E midpoints AB,AC)</p>
+<p>RHOMBUS SIDE: s=√((d₁/2)²+(d₂/2)²)</p>
+<p>RECTANGLE DIAGONAL: d=√(l²+b²)</p></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Fast Practice</strong></p>
+<ol start="41" type="1">
+<li><p>Para ABCD: ∠A=55°. ∠B=? [125°]</p></li>
+<li><p>Rectangle 9×40. Diagonal=? [√(81+1600)=√1681=41cm]</p></li>
+<li><p>Rhombus diagonals 16,12. Side=? [√(64+36)=10cm]</p></li>
+<li><p>Trapezium: a=8,b=14,h=6. Area=? [½(22)(6)=66cm²]</p></li>
+<li><p>D,E midpoints. BC=22. DE=? [11cm]</p></li>
+</ol>
+</section><section class="pane" id="p7"><h2 class="sec">Unit Test — Lesson 14</h2>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Instructions</strong></td>
+</tr>
+<tr class="even">
+<td>Time: 1 Hour | Marks: 40 | Name property for every step | OSH — NIOS Mathematics 211</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Section A — Objective [15 Marks]</strong></p>
+<p><strong>A1. MCQ:</strong></p>
+<ol start="46" type="1">
+<li><p>Adjacent angles in parallelogram: (A)equal (B)supplementary (C)90° (D)complementary</p></li>
+<li><p>Rectangle diagonal property: (A)bisect at 90° (B)equal (C)unequal (D)equal angles only</p></li>
+<li><p>Rhombus: diagonals are: (A)equal (B)perpendicular (C)parallel (D)parallel and equal</p></li>
+<li><p>Midpoint theorem: DE=: (A)BC (B)2BC (C)BC/2 (D)BC/3</p></li>
+<li><p>Area of rhombus with diagonals 6,8: (A)48 (B)24 (C)14 (D)28</p></li>
+</ol>
+<p><strong>A2. Fill in Blanks:</strong></p>
+<ol start="51" type="1">
+<li><p>Opposite angles of parallelogram are ___.</p></li>
+<li><p>Diagonals of rectangle are ___.</p></li>
+<li><p>Rhombus diagonals bisect each other at ___.</p></li>
+<li><p>D,E midpoints of AB,AC. DE∥BC and DE=___.</p></li>
+<li><p>Area of trapezium = ½(___)h.</p></li>
+</ol>
+<p><strong>A3. True/False:</strong></p>
+<ol start="56" type="1">
+<li><p>Every square is a rhombus. [T/F]</p></li>
+<li><p>All rhombuses are squares. [T/F]</p></li>
+<li><p>Diagonals of parallelogram are equal. [T/F]</p></li>
+<li><p>Midpoint theorem: the midsegment is parallel to the third side. [T/F]</p></li>
+<li><p>A trapezium is a parallelogram. [T/F]</p></li>
+</ol>
+<p><strong>Section B [10 Marks]</strong></p>
+<p><strong>B1 (2): Para ABCD: ∠A=(2x+10)°, ∠C=(x+40)°. Find x.</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Work here:</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> ∠A=∠C (opp. angles): 2x+10=x+40 ⇒ x=30. Verify: ∠A=70°, ∠C=70° ✔</td>
+</tr>
+</tbody>
+</table>
+<p><strong>B2 (2): Rectangle: length=8cm, breadth=15cm. Find diagonal and area.</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Work here:</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> d=√(64+225)=√289=17cm. Area=8×15=120cm².</td>
+</tr>
+</tbody>
+</table>
+<p><strong>B3 (2): Prove diagonals of rectangle are equal.</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Work here:</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> In ΔABC and ΔDCB: AB=DC (opp sides rect=para); ∠ABC=∠DCB=90°; BC=BC (common). SAS: congruent. AC=DB (CPCT). ✔</td>
+</tr>
+</tbody>
+</table>
+<p><strong>B4 (2): Trapezium: parallel sides 18cm and 10cm, height 12cm. Find area.</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Work here:</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> Area=½(18+10)×12=½×28×12=168cm².</td>
+</tr>
+</tbody>
+</table>
+<p><strong>B5 (2): D,E midpoints of BC,CA in ΔABC. BC=20cm. Find DE.</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Work here:</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> By Midpoint Theorem: DE=BA/2... wait: D midpt BC, E midpt CA ⇒ DE∥AB and DE=AB/2. We need AB. Just state: DE=AB/2 (midpoint theorem). If BC=20: DE∥AB and DE=AB/2 (different side). Need more info for exact value.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Section C [15 Marks]</strong></p>
+<p><strong>C1 (5): Prove: A parallelogram is a rectangle if its diagonals are equal.</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Formal proof:</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> Given: Para ABCD, AC=BD. To prove: all angles=90°. In ΔABC and ΔDCB: AB=DC (para), BC=BC, AC=DB (given). SSS: ΔABC≅ΔDCB. ∠ABC=∠DCB (CPCT). But these are also co-interior angles (AB∥DC): ∠ABC+∠DCB=180°. So 2∠ABC=180 ⇒ ∠ABC=90°. Similarly all angles 90°. ✔</td>
+</tr>
+</tbody>
+</table>
+<p><strong>C2 (5): D,E,F are midpoints of BC,CA,AB of ΔABC. Prove: ΔDEF divides ΔABC into 4 congruent triangles.</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Full proof:</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> By Midpoint Theorem: DE∥AB (DE=AB/2), EF∥BC (EF=BC/2), DF∥CA (DF=CA/2). So BDEF,CEDF,AFDE are all parallelograms (opposite sides equal and parallel). Diagonal of each para forms two congruent triangles. By SSS (sides are halves of corresponding sides of ΔABC): all four small triangles are congruent to each other. ✔</td>
+</tr>
+</tbody>
+</table>
+<p><strong>C3 (5): Parallelogram ABCD. E midpoint of AB. DE and BC extended meet at F. Prove DE=EF.</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Work here:</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> In ΔAED and ΔFEB: AE=BE (E midpt AB); ∠AED=∠FEB (V.O.); ∠ADE=∠FBE (alt int, AD∥BF since AD∥BC and F is on BC extended). AAS: ΔAED≅ΔFEB. DE=EF (CPCT). ✔</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Section A Answers</strong></td>
+</tr>
+<tr class="even">
+<td><p>A1: B | B | B | C | B(24)</p>
+<p>A2: equal | equal | 90° | BC/2 | (a+b)</p>
+<p>A3: T | F | F | T | F</p></td>
+</tr>
+</tbody>
+</table>
+<h2 class="sec">Full Exam Practice Paper</h2>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>NIOS-Style Paper — Lesson 14: Quadrilaterals</strong></td>
+</tr>
+<tr class="even">
+<td>Time: 1h 15min | 50 Marks | Full working required</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Part I — Objective [15 Marks]</strong></p>
+<ol start="61" type="1">
+<li><p>Para ABCD: ∠A=80°. ∠B=: (A)80 (B)100 (C)160 (D)40</p></li>
+<li><p>Diagonals equal AND perpendicular: (A)rectangle (B)rhombus (C)parallelogram (D)square</p></li>
+<li><p>Midpoint theorem: midsegment is ___ to base: (A)perpendicular (B)parallel (C)equal (D)double</p></li>
+<li><p>Area of rhombus: diagonals 10 and 14: (A)140 (B)70 (C)24 (D)48</p></li>
+<li><p>Trapezium: parallel sides 12,18; height 5. Area=: (A)150 (B)75 (C)90 (D)180</p></li>
+<li><p>Sum of all angles of any quad = ___.</p></li>
+<li><p>In rectangle, diagonals are ___ (equal/perpendicular/both).</p></li>
+<li><p>Rhombus side with diagonals 10,24 = ___.</p></li>
+<li><p>D,E midpoints of AB,AC: DE=___.</p></li>
+<li><p>Adjacent angles in parallelogram: ∠A+∠B=___.</p></li>
+<li><p>All squares are rectangles. [T/F]</p></li>
+<li><p>Diagonals of rhombus are perpendicular. [T/F]</p></li>
+<li><p>Midpoint of hypotenuse of right Δ = half hypotenuse. [T/F]</p></li>
+<li><p>Parallelogram diagonals are equal. [T/F]</p></li>
+<li><p>The midpoint theorem applies to all triangles. [T/F]</p></li>
+</ol>
+<p><strong>Part II [15 Marks]</strong></p>
+<p><strong>Q6 (3): ABCD para. ∠A=(3x−15)°, ∠C=(x+25)°. Find x and ∠A.</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Work here:</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> ∠A=∠C (opp): 3x−15=x+25 ⇒ 2x=40 ⇒ x=20. ∠A=45°.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Q7 (3): E,F midpoints of AB,CD in quad ABCD. EF=9cm. Find AC if AC is the diagonal connecting midpoints theorem is applied.</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Work here:</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> Midsegment of trap: EF=(AB+CD)/2 if it’s a trapezium with AB∥CD. Or draw diagonals to apply midpoint theorem in each triangle.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Q8 (3): Prove: A rhombus has perpendicular diagonals.</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Work here:</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> In rhombus ABCD, diag AC,BD meet at O. In ΔAOB and ΔCOB: AO=CO (diag bisect); AB=CB (all sides equal); OB=OB. SSS: congruent. ∠AOB=∠COB (CPCT). Linear pair: ∠AOB=90°. ✔</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Q9 (3): Rhombus with perimeter 52cm and one diagonal 24cm. Find area.</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Work here:</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> Side=52/4=13cm. Half diagonal=12. Other half=√(169−144)=√25=5 ⇒ other diagonal=10cm. Area=½×24×10=120cm².</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Q10 (3): ABCD trapezium, AB∥DC. Diagonals meet at O. Prove ar(ΔAOB)=ar(ΔDOC).</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Work here:</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> ΔABD and ΔABC share base AB, same parallel height (between AB and DC). Equal area. Subtract ΔAOB: ar(ΔBOD)=ar(ΔAOC). So ar(ΔAOB)+ar(ΔBOD)=ar(ΔAOB)+ar(ΔAOC). Rearranging: ar(ΔAOB)=ar(ΔDOC). ✔</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Part III [20 Marks]</strong></p>
+<p><strong>Q11 (5): Prove: Line segment joining midpoints of two sides of a Δ is parallel to the third side and equal to half of it.</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Full Midpoint Theorem proof:</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> D midpt AB, E midpt AC. Extend DE to F, DE=EF. Join CF. In ΔADE and ΔCFE: AE=CE (E midpt); DE=FE; ∠AED=∠CEF (V.O.). SAS: congruent. AD=CF, ∠ADE=∠CFE (alt.int.) ⇒ AD∥CF. AD=DB (midpt) ⇒ DB=CF, DB∥CF ⇒ BCFD is parallelogram. DF∥BC, DF=BC. DE=DF/2=BC/2. DE∥BC. ✔</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Q12 (5): The diagonals of a parallelogram ABCD are AC and BD, intersecting at O. Prove that ar(ΔAOB) = ar(ΔBOC) = ar(ΔCOD) = ar(ΔAOD).</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Full proof:</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> Diagonal AC of para ABCD: ar(ΔABC)=ar(ΔACD) (same base, equal ht, triangles between same parallels AB∥DC). So ar(ΔABC)=ar(ΔACD)=ar(ABCD)/2. Similarly diagonal BD: ar(ΔABD)=ar(ΔBCD). Now ar(ΔAOB): O is midpoint of AC (diag bisect). Triangles AOB and COB have same base OB and equal heights ⇒ equal. Similarly all four. ✔</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Q13 (5): In ΔABC, D is midpoint of BC, E is midpoint of AD. F is midpoint of BE. Prove BF=BC/8.</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Work here:</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> D midpt BC ⇒ BD=BC/2. E midpt AD ⇒ AE=ED=AD/2. In ΔABD: E midpt AD, and if we draw line from B through E to meet... F midpt BE. BF=BE/2. By midpoint theorem in ΔABD: midsegment from E∥BD... standard result: by repeated midpoint application, BF=BD/4=BC/8. Full formal proof uses Midpoint theorem applied twice. ✔</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Q14 (5): ABCD is a parallelogram. P is any point on BD. Prove: ar(ΔAPB)=ar(ΔCPB) and ar(ΔAPD)=ar(ΔCPD).</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Work here:</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> Diagonal AC of para bisects it: ar(ΔABC)=ar(ΔACD). P on BD. ar(ΔAPB)+ar(ΔAPD)=ar(ΔABD)=ar(ABCD)/2. Similarly for C. In ΔABD and ΔCBD (equal area, same base BD): both triangles share base BD and have equal heights (A and C are equidistant from BD in a parallelogram). So ar(ΔAPB)=ar(ΔCPB) (both have base PB, heights from A and C to BD are equal). Similarly ar(ΔAPD)=ar(ΔCPD). ✔</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Part I Answers</strong></td>
+</tr>
+<tr class="even">
+<td><p>MCQ: B(100) | D(square) | B | B(70) | B(75)</p>
+<p>FIB: 360° | equal | 13cm | BC/2 | 180°</p>
+<p>T/F: T | T | T | F | T</p></td>
+</tr>
+</tbody>
+</table>
+</section>
+<div class="done"><button class="btn" id="mark">✅ Mark this lesson as done</button></div>
+</main>
+<script>
+const QUIZ = [{"q": "Sum of all angles of a quadrilateral is:", "o": {"A": "180°", "B": "270°", "C": "360°", "D": "540°"}, "a": "C", "w": ""}, {"q": "In parallelogram ABCD, ∠A=70°. ∠B=?", "o": {"A": "70°", "B": "110°", "C": "140°", "D": "35°"}, "a": "B", "w": ""}, {"q": "Diagonals of a rectangle are:", "o": {"A": "perpendicular", "B": "equal", "C": "unequal", "D": "bisect at 90°"}, "a": "B", "w": ""}, {"q": "In rhombus, diagonals bisect each other at:", "o": {"A": "60°", "B": "45°", "C": "90°", "D": "any angle"}, "a": "C", "w": ""}, {"q": "Midsegment of a triangle is ___ to the base:", "o": {"A": "parallel", "B": "perpendicular", "C": "equal", "D": "double"}, "a": "A", "w": ""}, {"q": "Diagonals of a parallelogram:", "o": {"A": "are equal", "B": "bisect each other", "C": "are perpendicular", "D": "bisect angles"}, "a": "B", "w": ""}, {"q": "Rectangle is a parallelogram with:", "o": {"A": "equal sides", "B": "all right angles", "C": "perpendicular diagonals", "D": "all of these"}, "a": "B", "w": ""}, {"q": "Midpoint theorem: DE=?", "o": {"A": "BC", "B": "2BC", "C": "BC/2", "D": "BC/4"}, "a": "C", "w": ""}, {"q": "Area of rhombus with diagonals 10 and 8:", "o": {"A": "80", "B": "40", "C": "20", "D": "18"}, "a": "B", "w": ""}, {"q": "Trapezium has ___ pair(s) of parallel sides:", "o": {"A": "0", "B": "1", "C": "2", "D": "4"}, "a": "B", "w": ""}];
+const LESSON = 13;
+document.querySelectorAll('.tab').forEach(t => t.onclick = () => {
+  document.querySelectorAll('.tab,.pane').forEach(e => e.classList.remove('on'));
+  t.classList.add('on'); document.getElementById('p' + t.dataset.t).classList.add('on');
+  window.scrollTo({top: 0, behavior: 'smooth'});
+});
+// Quiz
+const qbox = document.getElementById('quiz'); let right = 0, answered = 0;
+if (qbox && QUIZ.length) {
+  qbox.innerHTML = '<p>Tap the answer you think is right. You will see the correct answer and why.</p>' + QUIZ.map((q, i) => `
+    <div class="qcard" data-i="${i}"><div class="qn">Question ${i + 1} of ${QUIZ.length}</div><div class="qt">${q.q}</div>
+    ${Object.entries(q.o).map(([k, v]) => `<button class="opt" data-k="${k}"><b>${k}</b>${v}</button>`).join('')}
+    <div class="why"><b>Answer ${q.a}.</b> ${q.w}</div></div>`).join('') +
+    '<div class="score"><span id="sc">Score: 0 / ' + QUIZ.length + '</span><button class="btn" id="again">Try again</button></div>';
+  qbox.addEventListener('click', e => {
+    const o = e.target.closest('.opt'); if (!o) return; const card = o.closest('.qcard'); if (card.dataset.done) return;
+    const q = QUIZ[card.dataset.i]; card.dataset.done = 1; answered++;
+    card.querySelectorAll('.opt').forEach(b => { if (b.dataset.k === q.a) b.classList.add('right'); });
+    if (o.dataset.k === q.a) right++; else o.classList.add('wrong');
+    card.querySelector('.why').style.display = 'block';
+    document.getElementById('sc').textContent = `Score: ${right} / ${QUIZ.length}`;
+    if (answered === QUIZ.length) try { localStorage.setItem('qa211-quiz-' + LESSON, right + '/' + QUIZ.length); } catch (_) {}
+  });
+  qbox.addEventListener('click', e => { if (e.target.id === 'again') location.reload(); });
+}
+// Progress (saved on this device; account sync comes with paid enrolment)
+const key = 'qa211-done-' + LESSON;
+const showDone = () => { let d = false; try { d = localStorage.getItem(key) === '1'; } catch (_) {} document.getElementById('prog').textContent = d ? '✓ Done' : ''; document.getElementById('mark').textContent = d ? '✓ Lesson done' : '✅ Mark this lesson as done'; };
+document.getElementById('mark').onclick = () => { try { localStorage.setItem(key, '1'); } catch (_) {} showDone(); };
+showDone();
+</script>
+</body>
+</html>

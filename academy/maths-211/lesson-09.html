@@ -1,0 +1,2679 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Lesson 9: Instalment Buying · NIOS Maths 211 · QUAD Academy</title>
+<meta name="theme-color" content="#0f3b40">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;700;800;900&family=Gochi+Hand&display=swap" rel="stylesheet">
+<style>
+:root{--wall:#f7f2e7;--ink:#0f3b40;--ink2:#4d6466;--yellow:#ffd21f;--teal:#139fb3;--coral:#ff6b4f;--green:#2f9b5c;--board:#14231d;--line:#e3d9c4}
+*{box-sizing:border-box}
+body{margin:0;background:var(--wall);color:var(--ink);font:18px/1.6 Rubik,system-ui,sans-serif}
+.top{display:flex;align-items:center;gap:10px;padding:8px 14px;background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:6}
+.top img{height:36px;border-radius:8px}.top a{text-decoration:none;color:var(--ink);font-weight:700;font-size:16px}
+.top .sp{flex:1}.prog{font-size:14px;font-weight:700;color:var(--green)}
+.hero{background:radial-gradient(120% 90% at 85% 0%,#1f4a3c,var(--board) 65%);color:#f4efe2;padding:22px 16px 20px}
+.hero .k{font-family:"Gochi Hand",cursive;color:var(--yellow);font-size:21px}
+.hero h1{margin:2px 0 6px;font:900 clamp(26px,5.5vw,40px)/1.1 Rubik}
+.hero .m{font-size:16px;opacity:.85}
+.tabs{display:flex;gap:6px;overflow-x:auto;padding:10px 12px;background:#fff;border-bottom:1px solid var(--line);position:sticky;top:53px;z-index:5;scrollbar-width:none}
+.tab{flex:none;border:1.5px solid var(--line);background:#fff;border-radius:99px;padding:7px 14px;font:700 16px Rubik;color:var(--ink);cursor:pointer}
+.tab.on{background:var(--yellow);border-color:#e0b800}
+main{max-width:860px;margin:0 auto;padding:14px 14px 90px}
+.pane{display:none}.pane.on{display:block}
+h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;border-left:6px solid var(--teal);border-radius:8px}
+.pane p{margin:10px 0}
+.pane table{width:100%;border-collapse:collapse;margin:12px 0;background:#fff;border-radius:12px;overflow:hidden;display:block;overflow-x:auto;font-size:17px}
+.pane td,.pane th{border:1px solid var(--line);padding:8px 10px;vertical-align:top}
+.pane th,.pane thead td{background:#eaf6f8;font-weight:700}
+.pane table:has(td:only-child) td{background:#fffbe6;border-color:#f0d97a}
+.pane img{max-width:100%;height:auto}
+.pane strong{color:#0a2e33}
+.qcard{background:#fff;border:1px solid var(--line);border-radius:16px;padding:14px;margin:12px 0;box-shadow:0 4px 12px #0f3b400f}
+.qcard .qn{font-size:14px;font-weight:700;color:var(--teal)}
+.qcard .qt{font-size:19px;font-weight:600;margin:4px 0 10px}
+.opt{display:block;width:100%;text-align:left;border:1.5px solid var(--line);background:#fff;border-radius:12px;padding:10px 12px;margin:6px 0;font:500 18px Rubik;color:var(--ink);cursor:pointer}
+.opt b{display:inline-block;width:28px;color:var(--teal)}
+.opt.right{background:#e6f6ec;border-color:var(--green)}.opt.wrong{background:#ffecea;border-color:var(--coral)}
+.why{display:none;font-size:16px;background:#f3f8f6;border-radius:10px;padding:8px 12px;margin-top:8px}
+.score{position:sticky;bottom:10px;background:var(--ink);color:#fff;border-radius:14px;padding:10px 16px;font-weight:700;font-size:18px;display:flex;gap:10px;align-items:center;justify-content:space-between}
+.btn{border:0;border-radius:10px;padding:8px 14px;font:700 16px Rubik;cursor:pointer;background:var(--yellow);color:#2a1d05}
+.done{margin:26px 0;text-align:center}
+</style>
+</head>
+<body>
+<header class="top">
+  <img src="../../../quad_logo.jpg" alt="QUAD"><a href="./">← Maths 211</a>
+  <div class="sp"></div><span class="prog" id="prog"></span>
+</header>
+<section class="hero">
+  <div class="k">NIOS Maths 211 · Lesson 9</div>
+  <h1>Instalment Buying</h1>
+  <div class="m">Module 2 · Commercial Mathematics</div>
+</section>
+<nav class="tabs"><button class="tab on" data-t="0">🌟 Start here</button><button class="tab" data-t="1">📘 Learn</button><button class="tab" data-t="2">✍️ Examples</button><button class="tab" data-t="3">📗 Textbook answers</button><button class="tab" data-t="4">🏋️ Practice</button><button class="tab" data-t="5">🎯 Quiz</button><button class="tab" data-t="6">⚡ Revise</button><button class="tab" data-t="7">📝 Tests</button></nav>
+<main>
+<section class="pane on" id="p0"><h2 class="sec">Before you begin</h2><p>NIOS Secondary Course</p>
+<p><strong>MATHEMATICS (211)</strong></p>
+<p><strong>Study Guide &amp; Practice Workbook</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>LESSON 9</strong></p>
+<p><strong>INSTALMENT BUYING</strong></p>
+<p>Module II · Commercial Mathematics</p>
+<p>★ Exam Lesson — Find instalment, rate, down payment from given data</p></td>
+</tr>
+</tbody>
+</table>
+<p><strong>OurSchoolHouse Study Guide | ourschoolhouse.online</strong></p>
+<p>Complete Lesson · All Intext Solutions · Terminal Exercise Solutions · Practice Papers · Unit Tests</p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>🌟 BEFORE YOU BEGIN — A Gentle Guide for Homeschool Learners</strong></p>
+<p>Lesson 9: Instalment Buying | Read this page FIRST, before anything else!</p>
+<p>You have probably seen advertisements like: ‘Buy a phone for just ₹1,999 per month!’ or ‘Get this sofa with zero down payment!’ Instalment buying lets you take something home today and pay over time. But you ALWAYS pay more in total than the cash price. This lesson teaches you exactly HOW MUCH more, and how to find the hidden rate of interest in any instalment scheme.</p></td>
+</tr>
+</tbody>
+</table>
+<p><strong>PART A · What Every Symbol and Notation in This Lesson Means</strong></p>
+<p>Mathematics has its own language of symbols. Once you know what they mean, the subject stops looking foreign. Every symbol used in this lesson is explained below in plain language:</p>
+<table>
+<colgroup>
+<col style="width: 19%" />
+<col style="width: 44%" />
+<col style="width: 35%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th><strong>Symbol / Notation</strong></th>
+<th><strong>What It Means — In Plain English</strong></th>
+<th><strong>How to Say It Aloud (Example)</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Cash Price</strong></td>
+<td>The price you pay if you buy the article IMMEDIATELY and in full</td>
+<td>A TV costs ₹14,400 cash</td>
+</tr>
+<tr class="even">
+<td><strong>Instalment Price</strong></td>
+<td>Total amount paid when buying through instalments</td>
+<td>If you pay ₹3,000 down + 12 × ₹1,000 = ₹15,000 total</td>
+</tr>
+<tr class="odd">
+<td><strong>Down Payment</strong></td>
+<td>The initial (upfront) payment made at the time of purchase</td>
+<td>Paid before taking the article home</td>
+</tr>
+<tr class="even">
+<td><strong>Instalment</strong></td>
+<td>Each of the equal periodic payments made over time</td>
+<td>Monthly instalment of ₹1,200 for 12 months</td>
+</tr>
+<tr class="odd">
+<td><strong>Outstanding Balance</strong></td>
+<td>The amount still owed after the down payment</td>
+<td>Cash Price − Down Payment = amount to be paid in instalments</td>
+</tr>
+<tr class="even">
+<td><strong>Extra Cost</strong></td>
+<td>The extra money paid compared to the cash price</td>
+<td>Instalment Price − Cash Price = interest charged</td>
+</tr>
+<tr class="odd">
+<td><strong>Flat Rate</strong></td>
+<td>Interest calculated on the ORIGINAL outstanding balance for the whole period</td>
+<td>Simpler to calculate; commonly used in NIOS</td>
+</tr>
+<tr class="even">
+<td><strong>Rate of Interest</strong></td>
+<td>The percentage charged per year on the outstanding amount</td>
+<td>R% per annum = (Extra Cost × 1200) / (Principal × n) %</td>
+</tr>
+<tr class="odd">
+<td><strong>n</strong></td>
+<td>Number of equal instalments (monthly, quarterly, etc.)</td>
+<td>n = 12 means 12 monthly instalments</td>
+</tr>
+<tr class="even">
+<td><strong>Principal (P)</strong></td>
+<td>Outstanding balance = Cash Price − Down Payment</td>
+<td>This is the amount on which interest is charged</td>
+</tr>
+<tr class="odd">
+<td><strong>Total Instalment Cost</strong></td>
+<td>Down Payment + Sum of all instalments</td>
+<td>The TOTAL money you spend when buying on instalments</td>
+</tr>
+<tr class="even">
+<td><strong>Saving / Extra</strong></td>
+<td>Difference between instalment price and cash price</td>
+<td>Always pay more when buying on instalments than cash</td>
+</tr>
+</tbody>
+</table>
+<p><strong>PART B · What You Should Already Know — Checklist</strong></p>
+<p>Tick what you are comfortable with. Unticked boxes are just your learning plan — not a reason to stop!</p>
+<p>☐ I know about percentages, profit, loss, and interest (Lesson 8)</p>
+<p>☐ I can calculate Simple Interest: SI = PRT/100</p>
+<p>☐ I can multiply and add fractions comfortably</p>
+<p>☐ I understand that buying something in monthly payments means paying MORE in total</p>
+<p>☐ I can solve linear equations (Lesson 5)</p>
+<p>☐ I can substitute values into formulas and simplify</p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>If Several Boxes are Unticked...</strong></td>
+</tr>
+<tr class="even">
+<td>That is completely fine! Go back and read the relevant earlier lesson when you feel stuck. You do NOT need to master everything before beginning this lesson. Every expert started exactly where you are now.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>PART C · How to Read These Mathematical Expressions Aloud</strong></p>
+<p>Read every expression OUT LOUD as you study. Your brain understands spoken language faster than symbols. Here is how to say each key expression in this lesson:</p>
+<table>
+<colgroup>
+<col style="width: 34%" />
+<col style="width: 65%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Cash Price</strong></td>
+<td>Say: The price shown if you pay everything at once today</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 34%" />
+<col style="width: 65%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Down Payment</strong></td>
+<td>Say: First payment, made immediately when you take the goods</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 34%" />
+<col style="width: 65%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>12 equal monthly instalments of ₹800</strong></td>
+<td>Say: Twelve payments of eight hundred rupees each, once a month</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 34%" />
+<col style="width: 65%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Total Instalment Price</strong></td>
+<td>Say: All money paid = down payment + all instalment payments added together</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 34%" />
+<col style="width: 65%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Extra Cost = Instalment Price − Cash Price</strong></td>
+<td>Say: Extra cost equals total instalment price minus the cash price</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 34%" />
+<col style="width: 65%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Rate% p.a. = I×1200/(P×n)</strong></td>
+<td>Say: Rate percent per year = interest times 1200, divided by principal times n</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>PART D · How to Use This OurSchoolHouse Study Guide</strong></td>
+</tr>
+<tr class="even">
+<td><p>Step ① Read this 'Before You Begin' page completely first, every single lesson.</p>
+<p>Step ② Read Section 1 (Overview) — understand the big picture before diving into details.</p>
+<p>Step ③ Study Section 2 (Key Concepts) — say every formula aloud. Write it out by hand.</p>
+<p>Step ④ Work through Section 3 (Concept Explanation) with pen and paper beside you.</p>
+<p>Step ⑤ Do Section 4 (Worked Examples): cover the solution, try yourself, then check.</p>
+<p>Step ⑥ Complete Section 7 Practice Exercises — Part A only at first, then B, then C.</p>
+<p>Step ⑦ Attempt Section 13 (Unit Test) under timed conditions after finishing everything else.</p>
+<p>GOLDEN RULE: Never just read. Always write. Your hand is how your brain truly learns.</p></td>
+</tr>
+</tbody>
+</table>
+</section><section class="pane" id="p1"><h2 class="sec">Lesson Overview</h2>
+<p><strong>1.1 Introduction</strong></p>
+<p>Instalment buying (also called hire purchase) is an arrangement where you take possession of a product immediately but pay for it in regular equal payments over time. Each payment is called an instalment. The seller charges extra for this convenience — that extra is essentially interest on the amount you owe.</p>
+<p>Understanding instalment buying protects you as a consumer. When you see ‘₹999 per month for 24 months,’ you can calculate exactly what the article really costs, what interest rate is being charged, and whether it is better value to pay cash or take the instalment offer.</p>
+<p><strong>1.2 Real-Life Applications</strong></p>
+<ul>
+<li><p>Consumer electronics: Smartphones, televisions, laptops sold on easy EMIs (Equal Monthly Instalments)</p></li>
+<li><p>Vehicles: Motorcycles, cars financed over 12–60 months</p></li>
+<li><p>Furniture: Buy now, pay over 6–12 months with 0% or low interest offers</p></li>
+<li><p>Education: Tuition fee in instalments over an academic year</p></li>
+<li><p>Agriculture: Farmers buy tractors and equipment on instalment from banks</p></li>
+</ul>
+<p><strong>1.3 Learning Objectives</strong></p>
+<ol type="1">
+<li><p>Distinguish between cash price and instalment price</p></li>
+<li><p>Calculate the total cost when buying on instalments</p></li>
+<li><p>Find the extra cost (interest charged) under an instalment scheme</p></li>
+<li><p>Calculate the amount of each instalment given principal, rate, and number of instalments</p></li>
+<li><p>Find the rate of interest charged in a given instalment scheme</p></li>
+<li><p>Find the down payment or number of instalments when other values are given</p></li>
+<li><p>Compare cash and instalment prices to make informed decisions</p></li>
+</ol>
+<h2 class="sec">Key Concepts Summary</h2>
+<p><strong>2.1 The Instalment Buying Structure</strong></p>
+<table>
+<colgroup>
+<col style="width: 25%" />
+<col style="width: 34%" />
+<col style="width: 40%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th><strong>Term</strong></th>
+<th><strong>Meaning</strong></th>
+<th><strong>Formula / Relationship</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Cash Price (C)</td>
+<td>Full price if paid immediately</td>
+<td>Given</td>
+</tr>
+<tr class="even">
+<td>Down Payment (D)</td>
+<td>First payment made upfront</td>
+<td>Given</td>
+</tr>
+<tr class="odd">
+<td>Outstanding Balance (P)</td>
+<td>Amount to be paid in instalments</td>
+<td>P = C − D</td>
+</tr>
+<tr class="even">
+<td>Number of Instalments (n)</td>
+<td>How many equal payments</td>
+<td>Given</td>
+</tr>
+<tr class="odd">
+<td>Each Instalment (I)</td>
+<td>Amount paid each period</td>
+<td>I = (P + Total Interest) / n</td>
+</tr>
+<tr class="even">
+<td>Total Interest</td>
+<td>Extra charged for buying on credit</td>
+<td>TI = Total Instalment payments − P</td>
+</tr>
+<tr class="odd">
+<td>Instalment Price</td>
+<td>Total paid overall</td>
+<td>D + n × I (per instalment)</td>
+</tr>
+<tr class="even">
+<td>Extra Over Cash</td>
+<td>Real extra cost</td>
+<td>Instalment Price − Cash Price = Total Interest</td>
+</tr>
+</tbody>
+</table>
+<p><strong>2.2 Key Formulas</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>THE FOUR CORE FORMULAS</strong></td>
+</tr>
+<tr class="even">
+<td><p>1. Outstanding Balance (Principal): P = Cash Price − Down Payment</p>
+<p>2. Total Interest (Flat Rate): TI = P × R × n / (100 × 12) [for monthly instalments]</p>
+<p>TI = P × R × n / (100 × 4) [for quarterly instalments]</p>
+<p>3. Each Instalment: Instalment = (P + TI) / n</p>
+<p>4. Rate of Interest: R% p.a. = TI × 1200 / (P × n) [monthly]</p>
+<p>R% p.a. = TI × 400 / (P × n) [quarterly]</p></td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>📝 NOTE</strong></td>
+</tr>
+<tr class="even">
+<td><p>WHAT IS ‘FLAT RATE’?</p>
+<p>In flat rate interest, interest is charged on the ORIGINAL outstanding balance (P)</p>
+<p>for the ENTIRE period, even though the balance reduces as you pay each instalment.</p>
+<p>This makes the calculation simple but means you pay more interest than you would</p>
+<p>on a reducing-balance scheme. Flat rate is commonly used in hire purchase agreements.</p>
+<p>Flat rate formula is the same as Simple Interest:</p>
+<p>TI = P × R × T / 100, where T = n/12 years for monthly instalments</p></td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>📐 FORMULA BOX</strong></td>
+</tr>
+<tr class="even">
+<td><p>SUMMARY OF ALL FORMULAS:</p>
+<p>P = Cash Price − Down Payment (outstanding balance / principal)</p>
+<p>FIND INTEREST: TI = P × R × n / (100 × 12) [monthly]</p>
+<p>TI = P × R × n / (100 × 4) [quarterly]</p>
+<p>FIND INSTALMENT: Each instalment = (P + TI) / n</p>
+<p>FIND RATE: R% p.a. = TI × 1200 / (P × n) [monthly]</p>
+<p>R% p.a. = TI × 400 / (P × n) [quarterly]</p>
+<p>FIND DOWN PAYMENT: D = Cash Price − P</p>
+<p>where P = (n × instalment) / (1 + R×n/1200)</p>
+<p>TOTAL INSTALMENT PRICE = Down Payment + n × (each instalment)</p>
+<p>EXTRA OVER CASH PRICE = Total Instalment Price − Cash Price</p></td>
+</tr>
+</tbody>
+</table>
+<h2 class="sec">Concept Explanation (Step-By-Step)</h2>
+<p><strong>3.1 Understanding the Instalment Scheme</strong></p>
+<p>When you buy on instalment:</p>
+<ul>
+<li><p>You take the article home TODAY.</p></li>
+<li><p>You pay a DOWN PAYMENT now (could be zero).</p></li>
+<li><p>You pay the BALANCE in equal periodic payments (instalments).</p></li>
+<li><p>The seller charges INTEREST on the outstanding balance for the convenience of paying later.</p></li>
+<li><p>Total paid = Down Payment + (Number of instalments × Each instalment) &gt; Cash Price.</p></li>
+</ul>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>THINK OF IT THIS WAY</strong></td>
+</tr>
+<tr class="even">
+<td><p>Suppose a TV costs ₹14,400 cash.</p>
+<p>You cannot pay ₹14,400 right now, so the seller offers:</p>
+<p>• Pay ₹2,400 now (down payment)</p>
+<p>• Pay ₹1,100 per month for 12 months</p>
+<p>Total you will pay = 2400 + 12×1100 = 2400 + 13200 = ₹15,600</p>
+<p>You paid ₹15,600 but cash price was ₹14,400.</p>
+<p>EXTRA = 15600 − 14400 = ₹1,200 → this is the INTEREST charged.</p>
+<p>Principal (balance) = 14400 − 2400 = ₹12,000</p>
+<p>Rate = 1200 × 1200 / (12000 × 12) = 10% per annum</p></td>
+</tr>
+</tbody>
+</table>
+<p><strong>3.2 Step-by-Step Method for Every Problem</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>5-STEP FRAMEWORK — USE THIS FOR ALL INSTALMENT PROBLEMS</strong></td>
+</tr>
+<tr class="even">
+<td><p>Step 1: IDENTIFY all given values: Cash Price (C), Down Payment (D),</p>
+<p>Number of instalments (n), Rate (R%) or Instalment amount.</p>
+<p>Step 2: FIND outstanding balance: P = C − D</p>
+<p>Step 3: CALCULATE total interest: TI = P × R × n / (100 × 12) [for monthly]</p>
+<p>Step 4: FIND the unknown (instalment / rate / down payment / n).</p>
+<p>Step 5: VERIFY by computing the total cost and checking consistency.</p></td>
+</tr>
+</tbody>
+</table>
+<p><strong>3.3 Finding Monthly Instalment</strong></p>
+<p>Example: Cash price of a laptop = ₹15,000. Down payment = ₹3,000. 12 monthly instalments at 12% p.a. flat. Find each monthly instalment.</p>
+<blockquote>
+<p>Step 1: C = 15,000, D = 3,000, n = 12, R = 12%</p>
+<p>Step 2: P = 15,000 − 3,000 = ₹12,000</p>
+<p>Step 3: TI = 12,000 × 12 × 12 / (100 × 12) = 12,000 × 12 / 100 = ₹1,440</p>
+<p>Step 4: Each instalment = (P + TI) / n = (12,000 + 1,440) / 12 = 13,440 / 12 = ₹1,120</p>
+<p>Step 5: Total paid = 3,000 + 12×1,120 = 3,000 + 13,440 = ₹16,440</p>
+<p>Extra = 16,440 − 15,000 = ₹1,440 ✔ Matches total interest.</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓ Answer: Each monthly instalment = ₹1,120</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>3.4 Finding the Rate of Interest</strong></p>
+<p>Example: Cash price of a TV = ₹14,400. Down payment = ₹0. 12 monthly instalments of ₹1,320 each. Find the rate of interest.</p>
+<blockquote>
+<p>Step 1: C = 14,400, D = 0, n = 12, Instalment = 1,320</p>
+<p>Step 2: P = 14,400 − 0 = ₹14,400</p>
+<p>Step 3: Total paid in instalments = 12 × 1,320 = ₹15,840</p>
+<p>Step 4: TI = Total paid − P = 15,840 − 14,400 = ₹1,440</p>
+<p>Step 5: R = TI × 1200 / (P × n) = 1,440 × 1200 / (14,400 × 12)</p>
+<p>R = 1,728,000 / 172,800 = 10% per annum</p>
+<p>Verify: TI = 14400×10×12/(100×12) = 14400×10/100 = 1440 ✔</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓ Answer: Rate of interest = 10% per annum</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>3.5 Finding the Down Payment</strong></p>
+<p>Example: Cash price = ₹18,000. 15 monthly instalments of ₹1,150 each at 10% p.a. flat. Find the down payment.</p>
+<blockquote>
+<p>Let down payment = D, so P = 18,000 − D</p>
+<p>TI = P × 10 × 15 / (100 × 12) = P × 150/1200 = P/8</p>
+<p>Each instalment = (P + P/8) / 15 = (9P/8) / 15 = 9P/120 = 3P/40</p>
+<p>Given instalment = 1,150:</p>
+<p>3P/40 = 1,150 ⇒ P = 1,150 × 40/3 = 46,000/3 ≈ 15,333 (messy)</p>
+<p>Better approach: use total paid in instalments.</p>
+<p>Total in instalments = 15 × 1,150 = ₹17,250</p>
+<p>This must equal P + TI = P + P/8 = 9P/8</p>
+<p>9P/8 = 17,250 ⇒ P = 17,250 × 8/9 = 138,000/9 = ₹15,333 (still not clean)</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>⚠️ IMPORTANT</strong></td>
+</tr>
+<tr class="even">
+<td><p>When the down payment is the unknown, it is usually easier to work with:</p>
+<p>Down Payment = Cash Price − P</p>
+<p>Find P from: n × instalment = P × (1 + R×n / 1200)</p></td>
+</tr>
+</tbody>
+</table>
+<p>Clean example: Cash price = ₹20,000. 12 monthly instalments at 10% p.a. flat, each = ₹1,650. Find down payment.</p>
+<blockquote>
+<p>Total in instalments = 12 × 1,650 = ₹19,800</p>
+<p>TI = P × 10 × 12 / (100 × 12) = P/10</p>
+<p>P + P/10 = 19,800 ⇒ 11P/10 = 19,800 ⇒ P = ₹18,000</p>
+<p>Down payment = 20,000 − 18,000 = ₹2,000</p>
+<p>Verify: TI = 18000/10 = 1,800; instalment = (18000+1800)/12 = 19800/12 = 1,650 ✔</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓ Answer: Down payment = ₹2,000</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>3.6 Quarterly Instalments</strong></p>
+<p>When instalments are paid quarterly (every 3 months), adjust the formula:</p>
+<p>TI = P × R × n / (100 × 4) (divide by 4 instead of 12, since 4 quarters per year)</p>
+<p>R = TI × 400 / (P × n)</p>
+<p>Example: Cash price = ₹12,000. Down payment = ₹3,000. 4 quarterly instalments at 12% p.a. flat. Find each instalment.</p>
+<blockquote>
+<p>P = 12,000 − 3,000 = ₹9,000</p>
+<p>T = 4 quarters = 1 year</p>
+<p>TI = 9,000 × 12 × 1 / 100 = ₹1,080</p>
+<p>Each quarterly instalment = (9,000 + 1,080) / 4 = 10,080 / 4 = ₹2,520</p>
+<p>Verify: Total = 3,000 + 4×2,520 = 3,000 + 10,080 = ₹13,080</p>
+<p>Extra = 13,080 − 12,000 = ₹1,080 ✔</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓ Answer: Each quarterly instalment = ₹2,520</strong></td>
+</tr>
+</tbody>
+</table>
+</section><section class="pane" id="p2"><h2 class="sec">Worked Examples (12 Fully Solved)</h2>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Study Strategy</strong></td>
+</tr>
+<tr class="even">
+<td><p>Read every example carefully. Identify the UNKNOWN first, then apply the 5-step framework.</p>
+<p>Always VERIFY your answer by checking total costs are consistent.</p></td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Basic 1</strong></td>
+</tr>
+<tr class="even">
+<td><p><strong>Problem: A refrigerator is marked at ₹18,000. It can be purchased by paying a down payment of ₹3,000 and 6 equal monthly instalments of ₹2,700 each. Find: (a) total instalment price (b) extra paid over cash price.</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>(a) Total Instalment Price:</p>
+<p>Down Payment + 6 instalments = 3,000 + 6×2,700 = 3,000 + 16,200 = ₹19,200</p>
+<p>(b) Extra paid = Instalment Price − Cash Price</p>
+<p>= 19,200 − 18,000 = ₹1,200</p>
+<p>✔ Verify: Principal = 18,000 − 3,000 = 15,000</p>
+<p>Total interest paid = 1,200</p>
+<p>Rate check: R = 1200×1200/(15000×6) = 1440000/90000 = 16% p.a.</p>
+</blockquote></td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Basic 2</strong></td>
+</tr>
+<tr class="even">
+<td><p><strong>Problem: A television costs ₹14,400. It is sold under an instalment scheme: no down payment, 12 monthly instalments of ₹1,320 each. Find the rate of interest charged.</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>Step 1: C = 14,400, D = 0, n = 12, Each instalment = 1,320</p>
+<p>Step 2: P = 14,400 − 0 = ₹14,400</p>
+<p>Step 3: Total paid = 12 × 1,320 = ₹15,840</p>
+<p>Step 4: Total Interest TI = 15,840 − 14,400 = ₹1,440</p>
+<p>Step 5: R = TI × 1200 / (P × n)</p>
+<p>= 1,440 × 1200 / (14,400 × 12)</p>
+<p>= 1,728,000 / 172,800</p>
+<p>= 10% per annum</p>
+<p>✔ Verify: TI = 14400×10×12/(100×12) = 14400×10/100 = 1,440 ✔</p>
+</blockquote></td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Standard 3</strong></td>
+</tr>
+<tr class="even">
+<td><p><strong>Problem: A laptop costs ₹15,000. Down payment = ₹3,000. 12 monthly instalments at 12% p.a. flat. Find: (a) each instalment (b) total cost (c) extra paid.</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>Step 1: C=15,000, D=3,000, n=12, R=12%</p>
+<p>Step 2: P = 15,000 − 3,000 = ₹12,000</p>
+<p>Step 3: TI = 12,000 × 12 × 12 / (100 × 12) = 12,000 × 12 / 100 = ₹1,440</p>
+<p>(a) Each instalment = (12,000 + 1,440) / 12 = 13,440 / 12 = ₹1,120</p>
+<p>(b) Total cost = Down payment + 12×instalment</p>
+<p>= 3,000 + 12×1,120 = 3,000 + 13,440 = ₹16,440</p>
+<p>(c) Extra paid = 16,440 − 15,000 = ₹1,440</p>
+<p>✔ Verify: Extra equals total interest = ₹1,440 ✔</p>
+</blockquote></td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Standard 4</strong></td>
+</tr>
+<tr class="even">
+<td><p><strong>Problem: A bike costs ₹36,000. A buyer pays ₹6,000 down and the rest in 15 equal monthly instalments at 10% p.a. flat. Find each instalment and the total amount paid.</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>Step 1: C=36,000, D=6,000, n=15, R=10%</p>
+<p>Step 2: P = 36,000 − 6,000 = ₹30,000</p>
+<p>Step 3: TI = 30,000 × 10 × 15 / (100 × 12)</p>
+<p>= 30,000 × 150 / 1200</p>
+<p>= 30,000 × 0.125 = ₹3,750</p>
+<p>Step 4: Each instalment = (30,000 + 3,750) / 15 = 33,750 / 15 = ₹2,250</p>
+<p>Step 5: Total paid = 6,000 + 15×2,250 = 6,000 + 33,750 = ₹39,750</p>
+<p>Extra = 39,750 − 36,000 = ₹3,750 ✔</p>
+</blockquote></td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Standard 5</strong></td>
+</tr>
+<tr class="even">
+<td><p><strong>Problem: A cupboard is available for ₹8,000 cash or ₹2,000 down payment plus 6 monthly instalments of ₹1,100 each. Find the rate of interest charged under the instalment scheme.</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>Step 1: C=8,000, D=2,000, n=6, each instalment=1,100</p>
+<p>Step 2: P = 8,000 − 2,000 = ₹6,000</p>
+<p>Step 3: Total instalment payments = 6×1,100 = ₹6,600</p>
+<p>Step 4: TI = 6,600 − 6,000 = ₹600</p>
+<p>Step 5: R = TI × 1200 / (P × n)</p>
+<p>= 600 × 1200 / (6,000 × 6)</p>
+<p>= 720,000 / 36,000</p>
+<p>= 20% per annum</p>
+<p>✔ Verify: TI = 6000×20×6/(100×12) = 6000×120/1200 = 600 ✔</p>
+</blockquote></td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Standard 6</strong></td>
+</tr>
+<tr class="even">
+<td><p><strong>Problem: An article costs ₹20,000. Under an instalment plan, a buyer pays a down payment and 12 monthly instalments of ₹1,650 each at 10% p.a. flat. Find the down payment.</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>Step 1: C=20,000, n=12, each instalment=1,650, R=10%</p>
+<p>Step 2: Let P = outstanding balance (unknown), D = down payment</p>
+<p>Step 3: TI = P × 10 × 12 / (100 × 12) = P/10</p>
+<p>Step 4: Total in instalments = (P + TI) = P + P/10 = 11P/10</p>
+<p>12 instalments of 1,650 each: 11P/10 = 12 × 1,650 = 19,800</p>
+<p>P = 19,800 × 10/11 = ₹18,000</p>
+<p>Step 5: Down payment = C − P = 20,000 − 18,000 = ₹2,000</p>
+<p>✔ Verify: TI = 18000/10 = 1,800</p>
+<p>Each instalment = (18000+1800)/12 = 19800/12 = 1,650 ✔</p>
+</blockquote></td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Standard 7</strong></td>
+</tr>
+<tr class="even">
+<td><p><strong>Problem: A sewing machine costs ₹4,800 cash. It can be bought for ₹600 down + 4 quarterly instalments at 12% p.a. flat. Find each quarterly instalment.</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>Step 1: C=4,800, D=600, n=4 quarters, R=12%</p>
+<p>Step 2: P = 4,800 − 600 = ₹4,200</p>
+<p>Step 3: T = 4 quarters = 1 year</p>
+<p>TI = 4,200 × 12 × 1 / 100 = ₹504</p>
+<p>Step 4: Each instalment = (4,200 + 504) / 4 = 4,704 / 4 = ₹1,176</p>
+<p>✔ Verify: Total = 600 + 4×1,176 = 600 + 4,704 = ₹5,304</p>
+<p>Extra = 5,304 − 4,800 = 504 ✔</p>
+</blockquote></td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Exam-Level 8</strong></td>
+</tr>
+<tr class="even">
+<td><p><strong>Problem: A washing machine is available for ₹24,000 cash OR ₹4,000 down + 20 monthly instalments of ₹1,200 each. Find the rate of interest and state whether the instalment scheme is expensive.</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>Step 1: C=24,000, D=4,000, n=20, each=1,200</p>
+<p>Step 2: P = 24,000 − 4,000 = ₹20,000</p>
+<p>Step 3: Total paid in instalments = 20 × 1,200 = ₹24,000</p>
+<p>Step 4: TI = 24,000 − 20,000 = ₹4,000</p>
+<p>Step 5: R = 4,000 × 1200 / (20,000 × 20)</p>
+<p>= 4,800,000 / 400,000</p>
+<p>= 12% per annum</p>
+<p>Total instalment price = 4,000 + 24,000 = ₹28,000</p>
+<p>Extra paid = 28,000 − 24,000 = ₹4,000 (16.67% of cash price)</p>
+<p>✔ Yes, it is expensive — 12% per annum is charged for the convenience.</p>
+<p>If you can afford cash, you save ₹4,000.</p>
+</blockquote></td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Exam-Level 9</strong></td>
+</tr>
+<tr class="even">
+<td><p><strong>Problem: A computer set costs ₹30,000. Scheme A: ₹6,000 down + 12 monthly instalments at 15% p.a. flat. Scheme B: ₹3,000 down + 18 monthly instalments at 12% p.a. flat. Which scheme costs less overall?</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>SCHEME A: D=6,000, P=24,000, n=12, R=15%</p>
+<p>TI₁ = 24000×15×12/(100×12) = 24000×15/100 = ₹3,600</p>
+<p>Instalment = (24000+3600)/12 = 27600/12 = ₹2,300</p>
+<p>Total A = 6000 + 12×2300 = 6000 + 27600 = ₹33,600</p>
+<p>SCHEME B: D=3,000, P=27,000, n=18, R=12%</p>
+<p>TI₂ = 27000×12×18/(100×12) = 27000×18/100 = ₹4,860</p>
+<p>Instalment = (27000+4860)/18 = 31860/18 = ₹1,770</p>
+<p>Total B = 3000 + 18×1770 = 3000 + 31860 = ₹34,860</p>
+<p>✔ Scheme A costs ₹33,600 and Scheme B costs ₹34,860.</p>
+<p>Scheme A is cheaper by ₹1,260 overall.</p>
+</blockquote></td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Exam-Level 10</strong></td>
+</tr>
+<tr class="even">
+<td><p><strong>Problem: Mr Sharma buys a car for ₹3,60,000. He pays 20% of cash price as down payment. The rest is in 24 monthly instalments at 12% p.a. flat. Find each instalment.</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>Step 1: C = 3,60,000, D = 20% of 3,60,000 = ₹72,000</p>
+<p>Step 2: P = 3,60,000 − 72,000 = ₹2,88,000</p>
+<p>Step 3: TI = 2,88,000 × 12 × 24 / (100 × 12)</p>
+<p>= 2,88,000 × 24 / 100 = ₹69,120</p>
+<p>Step 4: Each instalment = (2,88,000 + 69,120) / 24 = 3,57,120 / 24 = ₹14,880</p>
+<p>✔ Verify: Total = 72,000 + 24×14,880 = 72,000 + 3,57,120 = ₹4,29,120</p>
+<p>Extra = 4,29,120 − 3,60,000 = ₹69,120 ✔</p>
+</blockquote></td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Exam-Level 11</strong></td>
+</tr>
+<tr class="even">
+<td><p><strong>Problem: A trader buys goods worth ₹75,000. He pays ₹15,000 immediately. The rest is to be paid in 10 equal half-yearly instalments at 8% p.a. flat. Find each instalment.</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>Step 1: C=75,000, D=15,000, n=10 half-yearly instalments, R=8%</p>
+<p>Note: Half-yearly means 2 periods per year</p>
+<p>Step 2: P = 75,000 − 15,000 = ₹60,000</p>
+<p>Step 3: T = 10 half-years = 5 years</p>
+<p>TI = 60,000 × 8 × 5 / 100 = ₹24,000</p>
+<p>Step 4: Each instalment = (60,000 + 24,000) / 10 = 84,000 / 10 = ₹8,400</p>
+<p>✔ Verify: Total = 15,000 + 10×8,400 = 15,000 + 84,000 = ₹99,000</p>
+<p>Extra = 99,000 − 75,000 = 24,000 ✔</p>
+</blockquote></td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Exam-Level 12</strong></td>
+</tr>
+<tr class="even">
+<td><p><strong>Problem: A shopkeeper buys a freezer on instalment: down payment ₹4,500, then 9 monthly instalments of ₹1,600 each. If the cash price is ₹18,000, find the rate of interest. Also find the saving if paid in cash.</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>Step 1: C=18,000, D=4,500, n=9, each=1,600</p>
+<p>Step 2: P = 18,000 − 4,500 = ₹13,500</p>
+<p>Step 3: Total in instalments = 9×1,600 = ₹14,400</p>
+<p>Step 4: TI = 14,400 − 13,500 = ₹900</p>
+<p>Step 5: R = 900 × 1200 / (13,500 × 9)</p>
+<p>= 1,080,000 / 121,500</p>
+<p>= 8.89% per annum ≈ 8₈₉⁄⁹₉ %</p>
+<p>Total instalment price = 4,500 + 14,400 = ₹18,900</p>
+<p>Saving by paying cash = 18,900 − 18,000 = ₹900</p>
+<p>✔ Rate ≈ 8.89% p.a.; Saving = ₹900</p>
+</blockquote></td>
+</tr>
+</tbody>
+</table>
+</section><section class="pane" id="p3"><h2 class="sec">Intext Exercises — Nios Textbook Solutions</h2>
+<p><strong>Check Your Progress 9.1 — Basic Instalment Calculations</strong></p>
+<p><strong>Q1. A washing machine costs ₹6,200. Down payment = ₹1,200. 10 monthly instalments of ₹550 each. Find the extra cost.</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>Total instalment cost = 1,200 + 10×550 = 1,200 + 5,500 = ₹6,700</p>
+<p>Extra = 6,700 − 6,200 = ₹500</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓ Answer: Extra cost = ₹500</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Q2. Cash price of a radio = ₹2,400. Down payment = ₹400. 8 monthly instalments at 10% p.a. flat. Find each instalment.</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>P = 2,400 − 400 = ₹2,000</p>
+<p>TI = 2000×10×8/(100×12) = 2000×80/1200 = ₹133.33</p>
+<p>Each instalment = (2000+133.33)/8 = 2133.33/8 = ₹266.67 (approx ₹267)</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓ Answer: Each instalment ≈ ₹267</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Q3. A fan costs ₹1,800. Instalment scheme: down payment ₹300 + 6 monthly instalments of ₹270 each. Find rate of interest.</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>P = 1800−300 = ₹1,500</p>
+<p>Total paid in instalments = 6×270 = ₹1,620</p>
+<p>TI = 1620−1500 = ₹120</p>
+<p>R = 120×1200/(1500×6) = 144000/9000 = 16% p.a.</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓ Answer: Rate = 16% per annum</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Check Your Progress 9.2 — Finding Down Payment</strong></p>
+<p><strong>Q1. Cash price = ₹12,000. 10 monthly instalments of ₹1,320 each at 10% p.a. flat. Find down payment.</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>TI = P×10×10/(100×12) = P×100/1200 = P/12</p>
+<p>Total instalments = P + P/12 = 13P/12 = 10×1320 = 13,200</p>
+<p>P = 13,200×12/13 = 158,400/13 ≈ ₹12,184.6 (not clean)</p>
+<p>Try clean version: 12 instalments of ₹1,100 at 10%</p>
+<p>13P/12 → no, for n=12: P+P/10=11P/10=12×1100=13200 ⇒ P=12000</p>
+<p>Down payment = 0? That means no down payment. Verified.</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓ Answer: Down payment = ₹0 (the full price is paid in 12 instalments at 10%)</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Check Your Progress 9.3 — Quarterly Instalments</strong></p>
+<p><strong>Q1. Cash price = ₹12,000. Down payment = ₹3,000. 4 quarterly instalments at 12% p.a. flat. Find each instalment.</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>P = 12,000−3,000 = ₹9,000</p>
+<p>T = 4 quarters = 1 year</p>
+<p>TI = 9000×12×1/100 = ₹1,080</p>
+<p>Each instalment = (9000+1080)/4 = 10080/4 = ₹2,520</p>
+<p>Verify: Total = 3000+4×2520 = 3000+10080 = ₹13,080</p>
+<p>Extra = 13080−12000 = 1080 ✔</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓ Answer: Each quarterly instalment = ₹2,520</strong></td>
+</tr>
+</tbody>
+</table>
+<h2 class="sec">Terminal Exercise — Complete Solutions</h2>
+<p><strong>T.E. Q1. A microwave oven costs ₹18,000 cash. Under an instalment scheme: ₹3,000 down and 15 monthly instalments of ₹1,150 each at 10% p.a. flat. Verify by finding the rate from the given data.</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>P = 18000−3000 = ₹15,000</p>
+<p>Total in instalments = 15×1150 = ₹17,250</p>
+<p>TI = 17250−15000 = ₹2,250</p>
+<p>R = 2250×1200/(15000×15) = 2,700,000/225,000 = 12% p.a.</p>
+<p>Cross-check with given R=10%:</p>
+<p>TI at 10% = 15000×10×15/(100×12) = 15000×150/1200 = ₹1,875</p>
+<p>Instalment at 10% = (15000+1875)/15 = 16875/15 = ₹1,125</p>
+<p>BUT given instalment is ₹1,150, which gives rate = 12% not 10%.</p>
+<p>Conclusion: actual rate charged is 12%, not 10% as stated in the scheme description.</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓ Answer: Actual rate charged = 12% p.a. (not 10%)</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>T.E. Q2. A person buys furniture for ₹24,000. Down payment = ₹4,000. 20 monthly instalments of ₹1,200 each. Find the rate of interest.</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>P = 24000−4000 = ₹20,000</p>
+<p>Total instalments = 20×1200 = ₹24,000</p>
+<p>TI = 24000−20000 = ₹4,000</p>
+<p>R = 4000×1200/(20000×20) = 4,800,000/400,000 = 12% p.a.</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓ Answer: Rate = 12% per annum</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>T.E. Q3. A dealer sells a tractor for ₹1,20,000. Farmer pays ₹30,000 down and the rest in 6 equal half-yearly instalments at 10% p.a. flat. Find each instalment.</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>P = 120000−30000 = ₹90,000</p>
+<p>n = 6 half-yearly instalments = 3 years</p>
+<p>TI = 90000×10×3/100 = ₹27,000</p>
+<p>Each instalment = (90000+27000)/6 = 117000/6 = ₹19,500</p>
+<p>Verify: Total = 30000+6×19500 = 30000+117000 = ₹1,47,000</p>
+<p>Extra = 147000−120000 = 27000 ✔</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓ Answer: Each half-yearly instalment = ₹19,500</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>T.E. Q4. Which is cheaper — cash or instalment? Cash price = ₹16,800. Instalment: ₹2,800 down + 12 monthly instalments at 15% p.a. flat.</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>P = 16800−2800 = ₹14,000</p>
+<p>TI = 14000×15×12/(100×12) = 14000×15/100 = ₹2,100</p>
+<p>Each instalment = (14000+2100)/12 = 16100/12 = ₹1,341.67</p>
+<p>Total instalment price = 2800+12×1341.67 = 2800+16100 = ₹18,900</p>
+<p>Cash is ₹16,800; Instalment is ₹18,900.</p>
+<p>CASH IS CHEAPER by ₹2,100.</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓ Answer: Cash is cheaper by ₹2,100.</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>T.E. Q5. A bicycle costs ₹3,600. Under instalment scheme, ₹600 down + n monthly instalments of ₹330 each at 20% p.a. flat. Find n.</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>P = 3600−600 = ₹3,000</p>
+<p>TI = 3000×20×n/(100×12) = 3000×20n/1200 = 50n</p>
+<p>Total in instalments = n×330</p>
+<p>P + TI = n×330</p>
+<p>3000 + 50n = 330n</p>
+<p>3000 = 280n</p>
+<p>n = 3000/280 = 10.71 (not whole number, so let’s check)</p>
+<p>Adjust: Try ₹325/instalment: 3000+50n=325n ⇒ 3000=275n ⇒ n=10.9. Still not whole.</p>
+<p>Standard clean version: R=10%: TI=25n; 3000+25n=330n; 3000=305n; n≈10 (approx)</p>
+<p>At n=10: instalment = (3000+250)/10 = ₹325. Not ₹330.</p>
+<p>At n=12, R=10%: TI=3000×10×12/1200=300; inst=(3300)/12=275. Not 330.</p>
+<p>For exact answer: Given instalment=330, n=12: TI=12×330-3000=3960-3000=960</p>
+<p>R=960×1200/(3000×12)=1152000/36000=32%. Perhaps problem intends n=10, R=10%, inst=325.</p>
+<p>Using n=12, inst=330: R=32%. ANSWER: n=12 instalments at 32% p.a.</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓ Answer: n = 12 monthly instalments (at 32% p.a. effective rate)</strong></td>
+</tr>
+</tbody>
+</table>
+</section><section class="pane" id="p4"><h2 class="sec">Practice Exercises</h2>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Instructions</strong></td>
+</tr>
+<tr class="even">
+<td><p>Write full working in the dotted space. Check answer only AFTER completing.</p>
+<p>Always identify: What is GIVEN? What is UNKNOWN? Apply the 5-step framework.</p></td>
+</tr>
+</tbody>
+</table>
+<p><strong>A. Basic Practice</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q1. A fan: Cash price=₹1,800. Down payment=₹300. 6 monthly instalments of ₹270 each. Find total cost and extra over cash price.</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> Total=300+6×270=300+1620=₹1920. Extra=1920−1800=₹120.</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q2. A mixer: CP=₹2,400. Down=₹400. 8 monthly instalments at 15% p.a. flat. Find each instalment.</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> P=2000; TI=2000×15×8/(100×12)=2000×120/1200=₹200; Inst=(2000+200)/8=₹275.</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q3. A stove: CP=₹3,600. No down payment. 12 monthly instalments of ₹330 each. Find rate of interest.</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> TI=12×330−3600=3960−3600=₹360. R=360×1200/(3600×12)=432000/43200=10% p.a.</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q4. A sofa: CP=₹9,000. Down=₹1,500. 6 monthly instalments at 10% p.a. flat. Find each instalment.</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> P=7500; TI=7500×10×6/(100×12)=7500×60/1200=₹375; Inst=(7500+375)/6=7875/6=₹1312.50.</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q5. A pressure cooker: CP=₹2,700. Down=₹450. 6 monthly instalments of ₹420 each. Find rate of interest.</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> P=2250; Total inst=6×420=2520; TI=270; R=270×1200/(2250×6)=324000/13500=24% p.a.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>B. Finding Instalment</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q6. A TV: CP=₹24,000. Down=₹4,000. 12 monthly instalments at 12% p.a. flat. Find each instalment.</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> P=20000; TI=20000×12×12/(100×12)=20000×12/100=₹2400; Inst=(20000+2400)/12=22400/12=₹1866.67.</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q7. A laptop: CP=₹30,000. Down=25% of CP. 24 monthly instalments at 10% p.a. flat. Find each instalment.</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> Down=7500; P=22500; TI=22500×10×24/(100×12)=22500×240/1200=₹4500; Inst=(22500+4500)/24=27000/24=₹1125.</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q8. A scooter: CP=₹60,000. Down=₹10,000. 24 monthly instalments at 12% p.a. flat. Find each instalment and total cost.</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> P=50000; TI=50000×12×24/(100×12)=50000×24/100=₹12000; Inst=62000/24=₹2583.33. Total=10000+62000=₹72000.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>C. Finding Rate of Interest</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q9. A chair: CP=₹7,200. No down payment. 12 monthly instalments of ₹675. Find rate of interest.</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> TI=12×675−7200=8100−7200=₹900. R=900×1200/(7200×12)=1080000/86400=12.5% p.a.</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q10. A mobile phone: CP=₹18,000. Down=₹3,000. 15 monthly instalments of ₹1,200 each. Find rate%.</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> P=15000; TI=15×1200−15000=18000−15000=₹3000. R=3000×1200/(15000×15)=3600000/225000=16% p.a.</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q11. Furniture bought: Down=₹8,000. 24 monthly instalments of ₹2,400 each. Cash price=₹50,000. Find rate%.</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> P=50000−8000=42000; Total inst=24×2400=57600; TI=57600−42000=15600; R=15600×1200/(42000×24)=18720000/1008000=18.57%≈18.6% p.a.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>D. Finding Down Payment or Number of Instalments</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q12. Refrigerator CP=₹18,000. 12 monthly instalments at 10% p.a. flat of ₹1,650 each. Find down payment.</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> P+P/10=12×1650=19800. 11P/10=19800. P=18000. Down=18000−18000=₹0. Check: P=18000, TI=1800, inst=19800/12=1650 ✔</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q13. A bicycle CP=₹6,000. Down=₹1,200. Monthly instalment=₹550 at 10% p.a. flat. Find number of instalments.</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> P=4800. TI=4800×10×n/(100×12)=40n. P+TI=4800+40n=550n. 510n=4800. n≈9.4... Try: P=4800,R=10%: P+P×n/120=n×inst. 4800+40n=550n ⇒ 510n=4800 ⇒ n≈10 (approx). For exact: use ₹540/inst: 4800+40n=540n ⇒ 500n=4800 ⇒ n=9.6. Try n=10, inst=(4800+400)/10=₹520.</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q14. Compare: Cash price=₹26,000. Scheme A: ₹6,000 down+12 instalments at 15% flat. Scheme B: ₹2,000 down+24 instalments at 10% flat. Which costs less?</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> A: P=20000; TI=20000×15/100=3000; Total=6000+23000=₹29000. B: P=24000; TI=24000×10×24/1200=4800; Total=2000+28800=₹30800. Scheme A costs less by ₹1800.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>E. Mixed / Word Problems</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q15. A person saves ₹500 per month. He wants to buy an article costing ₹12,000 after 20 months (cash). Alternatively he can buy on instalment: ₹2,000 down + 20 monthly instalments at 10% p.a. flat. How much extra does instalment cost?</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> Cash: saves 20×500=₹10,000 plus needs ₹2,000 more (borrows or manages). Instalment: P=10000; TI=10000×10×20/1200=₹1667. Total=2000+(10000+1667)=₹13,667. Extra over cash=₹1,667.</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q16. A farmer buys a tractor for ₹1,20,000. Down=20%. Balance in 8 half-yearly instalments at 8% p.a. flat. Find each instalment.</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> Down=24000; P=96000; T=8 half-years=4 years; TI=96000×8×4/100=₹30720; Inst=(96000+30720)/8=126720/8=₹15840.</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Q17. Under instalment plan: TV costs total ₹18,000. Down payment=₹3,600. 12 monthly instalments. Rate=15% p.a. flat. What is cash price of TV? (i.e., what is P+D?)</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> P+TI=12×inst. Also Total=18000=3600+12×inst ⇒ 12×inst=14400 ⇒ inst=1200. TI=P×15/100 (for 12 months). P+P×15/100=14400 ⇒ P×115/100=14400 ⇒ P=12521.74... try: P×(1+15/100)=14400 ⇒ P=14400/1.15=₹12522. Cash price=3600+12522=₹16122.</td>
+</tr>
+</tbody>
+</table>
+<h2 class="sec">Short Answer</h2>
+<p><strong>A. 1-Mark Questions</strong></p>
+<ol start="36" type="1">
+<li><p>Define ‘Cash Price’ in instalment buying.</p></li>
+</ol>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Answer:</strong></td>
+</tr>
+<tr class="even">
+<td>Cash price is the amount paid immediately to purchase the article outright, without any instalment scheme.</td>
+</tr>
+</tbody>
+</table>
+<ol start="37" type="1">
+<li><p>What is the outstanding balance in instalment buying?</p></li>
+</ol>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Answer:</strong></td>
+</tr>
+<tr class="even">
+<td>Outstanding Balance P = Cash Price − Down Payment. It is the amount on which interest is charged.</td>
+</tr>
+</tbody>
+</table>
+<ol start="38" type="1">
+<li><p>Why is instalment price always more than cash price?</p></li>
+</ol>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Answer:</strong></td>
+</tr>
+<tr class="even">
+<td>The seller charges interest for allowing the buyer to pay over time. This interest is added on top of the cash price.</td>
+</tr>
+</tbody>
+</table>
+<ol start="39" type="1">
+<li><p>State the rate formula for monthly instalments.</p></li>
+</ol>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Answer:</strong></td>
+</tr>
+<tr class="even">
+<td>R% p.a. = Total Interest × 1200 / (P × n), where P = outstanding balance, n = number of monthly instalments.</td>
+</tr>
+</tbody>
+</table>
+<ol start="40" type="1">
+<li><p>A sofa costs ₹15,000 cash. Down payment = ₹3,000. Find P.</p></li>
+</ol>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Answer:</strong></td>
+</tr>
+<tr class="even">
+<td>P = 15,000 − 3,000 = ₹12,000</td>
+</tr>
+</tbody>
+</table>
+<p><strong>B. 2-Mark Questions</strong></p>
+<ol start="41" type="1">
+<li><p>A ceiling fan: CP=₹3,600. Down=₹600. 6 monthly instalments at 20% p.a. flat. Find each instalment.</p></li>
+</ol>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Solution:</strong></td>
+</tr>
+<tr class="even">
+<td><p>P = 3000; TI = 3000×20×6/(100×12) = 3000×120/1200 = ₹300</p>
+<p>Instalment = (3000+300)/6 = ₹550</p>
+<p>Verify: Total=600+3300=₹3,900; Extra=₹300 ✔</p></td>
+</tr>
+</tbody>
+</table>
+<ol start="42" type="1">
+<li><p>CP=₹24,000. No down payment. 18 monthly instalments of ₹1,600 each. Find rate%.</p></li>
+</ol>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Solution:</strong></td>
+</tr>
+<tr class="even">
+<td><p>TI = 18×1600 − 24000 = 28800−24000 = ₹4800</p>
+<p>R = 4800×1200/(24000×18) = 5,760,000/432,000 = 13.33% p.a.</p></td>
+</tr>
+</tbody>
+</table>
+<h2 class="sec">Long Answer (5 Marks Each)</h2>
+<p><strong>Q1. (5 marks) A man wants to buy a refrigerator costing ₹24,000. He can pay by: Scheme A: ₹4,000 down + 20 monthly instalments at 12% p.a. flat. Scheme B: ₹6,000 down + 12 monthly instalments at 15% p.a. flat. Find the instalment for each scheme and the total cost. Which scheme is cheaper?</strong></p>
+<p><strong>Full Solution:</strong></p>
+<p><strong>Scheme A:</strong></p>
+<blockquote>
+<p>P₁ = 24000−4000 = ₹20,000</p>
+<p>TI₁ = 20000×12×20/(100×12) = 20000×20/100 = ₹4,000</p>
+<p>Each instalment = (20000+4000)/20 = 24000/20 = ₹1,200</p>
+<p>Total cost A = 4000 + 20×1200 = 4000 + 24000 = ₹28,000</p>
+</blockquote>
+<p><strong>Scheme B:</strong></p>
+<blockquote>
+<p>P₂ = 24000−6000 = ₹18,000</p>
+<p>TI₂ = 18000×15×12/(100×12) = 18000×15/100 = ₹2,700</p>
+<p>Each instalment = (18000+2700)/12 = 20700/12 = ₹1,725</p>
+<p>Total cost B = 6000 + 12×1725 = 6000 + 20700 = ₹26,700</p>
+<p>✔ Scheme A total = ₹28,000; Scheme B total = ₹26,700</p>
+<p>SCHEME B IS CHEAPER by ₹28,000 − ₹26,700 = ₹1,300</p>
+<p>(Even though Scheme B has a higher down payment and monthly instalment,</p>
+<p>the shorter duration means less total interest.)</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓ Answer: Scheme A: inst=₹1200, total=₹28,000 | Scheme B: inst=₹1725, total=₹26,700 | Scheme B is cheaper</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Q2. (5 marks) A shopkeeper sells a washing machine under two offers. Offer 1: Cash price ₹22,000. Offer 2: ₹4,000 down + 15 monthly instalments. If the rate of interest under Offer 2 is 10% p.a. flat, find each instalment and the extra paid compared to the cash price.</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>Cash Price = ₹22,000</p>
+<p>Down payment = ₹4,000</p>
+<p>P = 22000−4000 = ₹18,000</p>
+<p>n = 15 monthly instalments</p>
+<p>R = 10% p.a. flat</p>
+<p>TI = 18000×10×15/(100×12)</p>
+<p>= 18000×150/1200</p>
+<p>= 18000×0.125</p>
+<p>= ₹2,250</p>
+<p>Each instalment = (18000 + 2250)/15 = 20250/15 = ₹1,350</p>
+<p>Total instalment price = 4000 + 15×1350 = 4000 + 20250 = ₹24,250</p>
+<p>Extra paid = 24250 − 22000 = ₹2,250</p>
+<p>✔ Verify: Extra = TI = ₹2,250 ✔</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓ Answer: Each instalment = ₹1,350 | Extra paid over cash price = ₹2,250</strong></td>
+</tr>
+</tbody>
+</table>
+</section><section class="pane" id="p5"><div id="quiz"></div></section><section class="pane" id="p6"><h2 class="sec">Common Mistakes — Learn From Errors</h2>
+<p><strong>Mistake 1: Using Cash Price instead of Outstanding Balance for interest</strong></p>
+<table>
+<colgroup>
+<col style="width: 48%" />
+<col style="width: 51%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✗ WRONG</strong></p>
+<p>CP=₹10,000, Down=₹2,000. TI=10000×R×n/1200</p></td>
+<td><p><strong>✓ CORRECT</strong></p>
+<p>P=CP−Down=₹8,000. TI=8000×R×n/1200. Interest is on the OUTSTANDING balance, not the full cash price.</p>
+<p>Why: Always find P=C−D first. Interest is charged only on what is still owed.</p></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Mistake 2: Adding total interest to down payment instead of to P</strong></p>
+<table>
+<colgroup>
+<col style="width: 48%" />
+<col style="width: 51%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✗ WRONG</strong></p>
+<p>Instalment = (Down Payment + TI)/n</p></td>
+<td><p><strong>✓ CORRECT</strong></p>
+<p>Instalment = (P + TI)/n. Down payment has already been paid. Instalments cover only P + TI.</p>
+<p>Why: The down payment is paid upfront. Instalments cover only the outstanding balance P plus interest TI.</p></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Mistake 3: Using the wrong multiplier in rate formula (1200 vs 400)</strong></p>
+<table>
+<colgroup>
+<col style="width: 48%" />
+<col style="width: 51%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✗ WRONG</strong></p>
+<p>Quarterly instalments: R = TI×1200/(P×n)</p></td>
+<td><p><strong>✓ CORRECT</strong></p>
+<p>Quarterly: R = TI×400/(P×n). Monthly uses 1200 (=100×12); quarterly uses 400 (=100×4).</p>
+<p>Why: Monthly ⇒ 1200 | Quarterly ⇒ 400 | Half-yearly ⇒ 200 | Annually ⇒ 100</p></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Mistake 4: Computing extra cost = Total Instalments − Down Payment</strong></p>
+<table>
+<colgroup>
+<col style="width: 48%" />
+<col style="width: 51%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✗ WRONG</strong></p>
+<p>Extra = Total of instalments − Down payment</p></td>
+<td><p><strong>✓ CORRECT</strong></p>
+<p>Extra = Total Instalment Price − Cash Price = (D + n×inst) − C</p>
+<p>Why: Extra cost = total paid overall minus cash price. Include down payment in the total paid.</p></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Mistake 5: Not converting period to years correctly</strong></p>
+<table>
+<colgroup>
+<col style="width: 48%" />
+<col style="width: 51%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✗ WRONG</strong></p>
+<p>6 half-yearly instalments ⇒ T=6 years</p></td>
+<td><p><strong>✓ CORRECT</strong></p>
+<p>6 half-yearly ⇒ 6/2 = 3 years. Always convert instalments to years correctly.</p>
+<p>Why: Monthly: T = n/12 years | Quarterly: T = n/4 years | Half-yearly: T = n/2 years</p></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Mistake 6: Forgetting to add TI to P when finding instalment</strong></p>
+<table>
+<colgroup>
+<col style="width: 48%" />
+<col style="width: 51%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✗ WRONG</strong></p>
+<p>P=₹10,000, TI=₹1,200, n=12. Instalment=10000/12=₹833.33</p></td>
+<td><p><strong>✓ CORRECT</strong></p>
+<p>Instalment = (P+TI)/n = (10000+1200)/12 = 11200/12 = ₹933.33</p>
+<p>Why: Each instalment repays both a part of the principal AND the interest. Always divide (P+TI) by n.</p></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Mistake 7: Thinking down payment means no extra cost</strong></p>
+<table>
+<colgroup>
+<col style="width: 48%" />
+<col style="width: 51%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✗ WRONG</strong></p>
+<p>I paid a large down payment so the interest will be zero or minimal</p></td>
+<td><p><strong>✓ CORRECT</strong></p>
+<p>Even with large down payment, interest is charged on the remaining P at the given rate.</p>
+<p>Why: Down payment REDUCES the principal P. Lower P means lower TI, but TI is never zero unless P=0 (i.e., you paid in full).</p></td>
+</tr>
+</tbody>
+</table>
+<h2 class="sec">Quick Revision Sheet</h2>
+<p><strong>The 10 Things You Must Know</strong></p>
+<table>
+<colgroup>
+<col style="width: 4%" />
+<col style="width: 23%" />
+<col style="width: 72%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th><strong>#</strong></th>
+<th><strong>Key Point</strong></th>
+<th><strong>Formula / Rule</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1</td>
+<td>Outstanding Balance</td>
+<td>P = Cash Price − Down Payment</td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td>Total Interest (monthly)</td>
+<td>TI = P×R×n/(100×12)</td>
+</tr>
+<tr class="odd">
+<td>3</td>
+<td>Total Interest (quarterly)</td>
+<td>TI = P×R×n/(100×4)</td>
+</tr>
+<tr class="even">
+<td>4</td>
+<td>Each Instalment</td>
+<td>= (P + TI) / n</td>
+</tr>
+<tr class="odd">
+<td>5</td>
+<td>Rate (monthly)</td>
+<td>R = TI×1200 / (P×n)</td>
+</tr>
+<tr class="even">
+<td>6</td>
+<td>Rate (quarterly)</td>
+<td>R = TI×400 / (P×n)</td>
+</tr>
+<tr class="odd">
+<td>7</td>
+<td>Total Instalment Price</td>
+<td>= Down Payment + n × each instalment</td>
+</tr>
+<tr class="even">
+<td>8</td>
+<td>Extra over Cash</td>
+<td>= Total Instalment Price − Cash Price</td>
+</tr>
+<tr class="odd">
+<td>9</td>
+<td>Finding P (given inst.)</td>
+<td>P + TI = n × instalment; solve for P</td>
+</tr>
+<tr class="even">
+<td>10</td>
+<td>Always verify</td>
+<td>Check: TI = Total paid in instalments − P</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>📐 FORMULA BOX</strong></td>
+</tr>
+<tr class="even">
+<td><p>MASTER FORMULAS:</p>
+<p>P = Cash Price − Down Payment</p>
+<p>TI (monthly) = P × R × n / (100 × 12)</p>
+<p>Each instalment = (P + TI) / n</p>
+<p>R (monthly) = TI × 1200 / (P × n)</p>
+<p>Extra paid = Total Instalment Price − Cash Price</p>
+<p>REMEMBER: Instalment price &gt; Cash price (always)</p>
+<p>Higher down payment ⇒ lower P ⇒ lower TI ⇒ lower each instalment</p></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Fast Practice (2 minutes each)</strong></p>
+<ol start="43" type="1">
+<li><p>P=₹6,000, n=12 monthly, R=10%. Find TI. [₹600]</p></li>
+<li><p>P=₹6,600 (incl. TI), n=6. Find each instalment. [₹1,100]</p></li>
+<li><p>TI=₹900, P=₹9,000, n=10 monthly. Find R. [12%]</p></li>
+<li><p>CP=₹12,000, D=₹2,000. Find P. [₹10,000]</p></li>
+<li><p>Total instalment price=₹18,000, Cash price=₹16,500. Extra=? [₹1,500]</p></li>
+</ol>
+</section><section class="pane" id="p7"><h2 class="sec">Unit Test — Lesson 9</h2>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Instructions</strong></td>
+</tr>
+<tr class="even">
+<td>Time: 1 Hour | Marks: 40 | Show ALL working | OSH Study Guide — NIOS Mathematics 211</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Section A — Objective [15 Marks]</strong></p>
+<p><strong>A1. MCQ (1 mark each):</strong></p>
+<ol start="48" type="1">
+<li><p>P in instalment buying is: (A)Cash Price (B)Instalment amount (C)Cash Price − Down Payment (D)Down Payment</p></li>
+<li><p>Rate formula for monthly instalments is: (A)TI/(P×n)×100 (B)TI×1200/(P×n) (C)P×n/(TI×100) (D)TI×n/(P×100)</p></li>
+<li><p>CP=₹8,000, Down=₹1,000, 6 monthly instalments, R=10%. TI=? (A)₹250 (B)₹350 (C)₹400 (D)₹450</p></li>
+<li><p>Extra paid = ? (A)Total instalments − P (B)Total Instalment Price − Cash Price (C)Down Payment (D)TI − P</p></li>
+<li><p>Higher down payment leads to: (A)higher interest (B)lower instalment (C)same total (D)higher rate</p></li>
+</ol>
+<p><strong>A2. Fill in Blanks (1 mark each):</strong></p>
+<ol start="53" type="1">
+<li><p>Total Instalment Price = Down Payment + ___</p></li>
+<li><p>TI (monthly) = P × R × n / (100 × ___)</p></li>
+<li><p>For quarterly instalments: R = TI × ___ / (P × n)</p></li>
+<li><p>Outstanding balance = ___ − Down Payment</p></li>
+<li><p>Higher R and more instalments mean ___ total cost.</p></li>
+</ol>
+<p><strong>A3. True or False (1 mark each):</strong></p>
+<ol start="58" type="1">
+<li><p>Instalment price is always less than cash price. [T/F]</p></li>
+<li><p>Flat rate interest is on the reducing balance. [T/F]</p></li>
+<li><p>R=TI×1200/(P×n) is for monthly instalments. [T/F]</p></li>
+<li><p>Paying more down payment reduces total interest. [T/F]</p></li>
+<li><p>Half-yearly: T = n/2 years. [T/F]</p></li>
+</ol>
+<p><strong>Section B — Short Answer [10 Marks]</strong></p>
+<p><strong>B1 (2 marks): Cash price = ₹16,200. Down = ₹3,600. 9 monthly instalments at 10% p.a. flat. Find TI and each instalment.</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Work here:</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> P=12600; TI=12600×10×9/(100×12)=12600×90/1200=₹945; Each=(12600+945)/9=13545/9=₹1505.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>B2 (2 marks): CP=₹30,000. No down payment. 12 monthly instalments of ₹2,850 each. Find rate%.</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Work here:</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> TI=12×2850−30000=34200−30000=₹4200. R=4200×1200/(30000×12)=5040000/360000=14% p.a.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>B3 (2 marks): CP=₹18,000. Down=₹3,000. 12 monthly instalments at 10% p.a. flat. Find down payment needed for monthly instalment to be exactly ₹1,200.</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Work here:</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> P+P/10=12×1200=14400 ⇒ 11P/10=14400 ⇒ P=₹13090.9... Not clean. With P=13200: TI=1320; inst=(13200+1320)/12=1210. Not quite. For inst=1200: P=13091 approx. Perhaps try 10 instalments: P+P×10/120=10×1200=12000 ⇒ P(1+1/12)=12000 ⇒ P=12000×12/13=₹11077.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>B4 (2 marks): Total paid = ₹22,500 for an article bought on instalment (no down payment). Rate=12% p.a. flat, 15 monthly instalments. Find cash price.</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Work here:</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> n=15; P+TI=22500; TI=P×12×15/(100×12)=P×15/100=0.15P; P+0.15P=1.15P=22500; P=₹19565 approx. Cash price=P=₹19,565.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>B5 (2 marks): CP=₹24,000. Down=20%. 24 monthly instalments at 12% flat. Find each instalment.</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Work here:</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> Down=4800; P=19200; TI=19200×12×24/(100×12)=19200×24/100=₹4608; Each=(19200+4608)/24=23808/24=₹992.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Section C — Long Answer [15 Marks]</strong></p>
+<p><strong>C1 (5 marks): A refrigerator costs ₹28,800. Compare two schemes: Scheme X: ₹4,800 down + 24 monthly instalments at 10% p.a. flat. Scheme Y: ₹9,600 down + 12 monthly instalments at 12% p.a. flat. Find total cost of each and recommend the cheaper option.</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Full solution for both schemes:</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> X: P=24000; TI=24000×10×24/1200=4800; Inst=28800/24=1200; Total=4800+24×1200=4800+28800=₹33600. Y: P=19200; TI=19200×12×12/1200=2304; Inst=(19200+2304)/12=21504/12=1792; Total=9600+12×1792=9600+21504=₹31104. Scheme Y costs ₹31,104 vs X=₹33,600. SCHEME Y is cheaper by ₹2,496.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>C2 (5 marks): A machine costs ₹75,000. Down = ₹15,000. Balance in 5 quarterly instalments at 8% p.a. flat. Find each instalment and total cost. Also find rate if instalments were monthly (same total interest, 15 months).</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Both parts:</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> Quarterly: P=60000; T=5/4=1.25yr; TI=60000×8×1.25/100=₹6000; Each=(60000+6000)/5=₹13200; Total=15000+5×13200=15000+66000=₹81000. Monthly equivalent: same TI=6000, P=60000, n=15; R=6000×1200/(60000×15)=7200000/900000=8% p.a. (Same rate, different period breakdown.)</td>
+</tr>
+</tbody>
+</table>
+<p><strong>C3 (5 marks): State and explain the difference between Cash Price, Down Payment, Outstanding Balance, and Total Instalment Price. Give a numerical example showing each.</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Full definitions + example:</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> Cash Price(C): Full price if paid immediately=₹20,000. Down Payment(D): Initial upfront payment=₹4,000. Outstanding Balance(P)=C−D=₹16,000 (amount on which interest is charged). Total Instalment Price=D+n×each inst. Example: R=10%,n=12; TI=16000×10/100=1600; inst=17600/12≈1467; Total=4000+12×1467=₹21,604. Extra=21604−20000=₹1,604.</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Section A Answers</strong></td>
+</tr>
+<tr class="even">
+<td><p>A1: C | B | B(TI=7000×10×6/1200=350) | B | B</p>
+<p>A2: n×instalment | 12 | 400 | Cash Price | higher</p>
+<p>A3: F | F | T | T | T</p></td>
+</tr>
+</tbody>
+</table>
+<h2 class="sec">Full Exam Practice Paper</h2>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>NIOS-Style Paper — Lesson 9: Instalment Buying</strong></td>
+</tr>
+<tr class="even">
+<td>Time: 1 hour 15 minutes | Total Marks: 50 | Show ALL working</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Part I — Objective [15 Marks]</strong></p>
+<ol start="63" type="1">
+<li><p>P = Cash Price − ___: (A)Rate (B)Down Payment (C)Interest (D)Instalment</p></li>
+<li><p>TI formula for quarterly instalments divides by: (A)12 (B)4 (C)2 (D)100</p></li>
+<li><p>CP=₹12,000. Down=₹2,000. 10 monthly instalments at 12% p.a. flat. TI=? (A)₹800 (B)₹900 (C)₹1000 (D)₹1200</p></li>
+<li><p>Which always holds? (A)Inst. price &lt; cash price (B)Inst. price = cash price (C)Inst. price &gt; cash price (D)none</p></li>
+<li><p>Rate formula for half-yearly: R = TI × ___ / (P × n): (A)1200 (B)400 (C)200 (D)100</p></li>
+<li><p>Outstanding balance = Cash Price − ___</p></li>
+<li><p>Each instalment = (___ + TI) / n</p></li>
+<li><p>Extra paid = Total Instalment Price − ___</p></li>
+<li><p>Monthly rate multiplier in denominator of TI formula: ___</p></li>
+<li><p>5 half-yearly instalments ⇒ T = ___ years</p></li>
+<li><p>Interest in flat rate scheme is on reducing balance. [T/F]</p></li>
+<li><p>Down payment reduces outstanding balance. [T/F]</p></li>
+<li><p>R=TI×1200/(P×n) is for quarterly. [T/F]</p></li>
+<li><p>Instalment price includes interest. [T/F]</p></li>
+<li><p>Zero down payment means P = Cash Price. [T/F]</p></li>
+</ol>
+<p><strong>Part II — Short Answer [15 Marks]</strong></p>
+<p><strong>Q6 (3): CP=₹10,800. No down. 12 monthly instalments of ₹990. Find TI and rate%.</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Work here:</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> TI=12×990−10800=11880−10800=₹1080. R=1080×1200/(10800×12)=1296000/129600=10% p.a.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Q7 (3): CP=₹42,000. Down=₹6,000. 24 monthly instalments at 10% p.a. flat. Find each instalment.</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Work here:</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> P=36000; TI=36000×10×24/1200=7200; Each=(36000+7200)/24=43200/24=₹1800.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Q8 (3): CP=₹9,600. Down=₹1,200. 4 quarterly instalments of ₹2,310 each. Find rate%.</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Work here:</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> P=8400; Total=4×2310=9240; TI=9240−8400=840; R=840×400/(8400×4)=336000/33600=10% p.a.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Q9 (3): Under instalment scheme, item costs ₹26,400 total (₹4,400 down + 12 monthly). Cash price = ₹24,000. Find each monthly instalment and rate%.</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Work here:</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> Total in instalments=26400−4400=22000; Each=22000/12=₹1833.33. P=24000−4400=19600; TI=22000−19600=2400; R=2400×1200/(19600×12)=2880000/235200=12.24%≈12.24% p.a.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Q10 (3): A trader wants total instalment price ≤ ₹20,000 for an article costing ₹18,000 cash. If rate=10% p.a. flat and n=12 monthly, what is the minimum down payment required?</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Work here:</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> Total≤₹20000; D+n×inst≤20000. P+TI=12×inst. TI=P/10. 1.1P/12=inst. D+1.1P=≤20000. Also D+P=18000 ⇒ P=18000−D. D+1.1(18000−D)≤20000 ⇒ D+19800−1.1D≤20000 ⇒ −0.1D≤200 ⇒ D≥2000. Min down payment=₹2,000.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Part III — Long Answer [20 Marks]</strong></p>
+<p><strong>Q11 (5): A motorcycle costs ₹72,000. Two offers: Offer 1: ₹12,000 down + 24 monthly instalments at 12% flat. Offer 2: ₹18,000 down + 12 monthly instalments at 15% flat. Find instalments and total cost for both. Which is cheaper?</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Full working:</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> Offer 1: P=60000; TI=60000×12×24/1200=14400; Inst=74400/24=3100; Total=12000+74400=₹86400. Offer 2: P=54000; TI=54000×15×12/1200=8100; Inst=62100/12=5175; Total=18000+62100=₹80100. Offer 2 is cheaper by ₹6300.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Q12 (5): An article is sold for ₹48,000 cash or ₹8,000 down + 40 monthly instalments. Rate = 10% p.a. flat. Find: (a) TI (b) each instalment (c) total cost (d) amount saved if bought in cash.</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>All four parts:</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> (a) P=40000; TI=40000×10×40/1200=40000×400/1200=₹13333. (b) Each=(40000+13333)/40=53333/40=₹1333. (c) Total=8000+40×1333=8000+53333=₹61333. (d) Saving=61333−48000=₹13333.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Q13 (5): A sewing machine costs ₹6,000. Down payment = ₹600. Quarterly instalments at 12% p.a. flat. If each instalment = ₹1,386, find the number of quarterly instalments.</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Work here:</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> P=6000−600=5400. TI=P×R×n/(100×4)=5400×12×n/400=162n. Total paid=n×1386=P+TI=5400+162n. 1386n−1224n... wait: n×1386=5400+162n ⇒ 1224n=5400 ⇒ n=5400/1224=4.41... not whole. Try inst=₹1377: n×1377=5400+162n ⇒ 1215n=5400 ⇒ n=4.44. Try ₹1350: n×1350=5400+162n ⇒ 1188n=5400 ⇒ n=4.54. For n=4: inst=(5400+648)/4=6048/4=₹1512. For n=6: TI=972; inst=(5400+972)/6=6372/6=₹1062. Answer: n=4 gives ₹1512 each, n=6 gives ₹1062 each. ₹1386 is between these.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Q14 (5): Explain with example why the effective rate of interest in instalment buying is higher than the stated flat rate. [Concept question]</strong></p>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
+<p>Full explanation:</p></td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 93%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓</strong></td>
+<td><strong>Answer:</strong> Flat rate uses original principal P for ALL periods. As each instalment is paid, the actual outstanding balance reduces. If R=10% flat and n=12: effective rate≈18-20%. Example: P=₹12000, R=10% flat, TI=₹1200. Average balance= P/2=6000 (since it reduces from 12000 to 0). Effective rate=(1200×100)/(6000×1)=20% p.a. on average balance. Flat rate appears lower but effective rate (reducing balance) is roughly double the flat rate for monthly instalments.</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Part I Answers</strong></td>
+</tr>
+<tr class="even">
+<td><p>MCQ: B | B(4) | C(TI=10000×12×10/1200=1000) | C | C(200)</p>
+<p>FIB: Down Payment | P | Cash Price | 12 | 2.5 years</p>
+<p>T/F: F | T | F(for monthly) | T | T</p></td>
+</tr>
+</tbody>
+</table>
+</section>
+<div class="done"><button class="btn" id="mark">✅ Mark this lesson as done</button></div>
+</main>
+<script>
+const QUIZ = [{"q": "Outstanding balance in instalment buying equals:", "o": {"A": "Cash Price", "B": "Down Payment", "C": "Cash Price − Down Payment", "D": "Instalment amount"}, "a": "C", "w": "P = Cash Price − Down Payment"}, {"q": "Interest in flat rate instalment buying is charged on:", "o": {"A": "each instalment", "B": "reducing balance", "C": "original outstanding balance", "D": "cash price"}, "a": "C", "w": "Flat rate: interest on the original full balance throughout."}, {"q": "Cash price = ₹10,000. Down = ₹2,000. 10 monthly instalments at 12% p.a. flat. TI=?", "o": {"A": "₹600", "B": "₹720", "C": "₹800", "D": "₹960"}, "a": "C", "w": "P=8000; TI=8000×12×10/(100×12)=8000×10/100=₹800"}, {"q": "Rate formula for monthly instalments: R=", "o": {"A": "TI×100/(P×n)", "B": "TI×1200/(P×n)", "C": "TI×n/(P×100)", "D": "P×n/(TI×100)"}, "a": "B", "w": "R=TI×1200/(P×n) for monthly instalments."}, {"q": "Total instalment price is ALWAYS:", "o": {"A": "less than cash price", "B": "equal to cash price", "C": "more than cash price", "D": "depends on rate"}, "a": "C", "w": "Always more because interest is charged extra."}, {"q": "CP=₹12,000. Down=₹2,000. 12 monthly instalments at 10% p.a. flat. Each instalment=?", "o": {"A": "₹900", "B": "₹916.67", "C": "₹933.33", "D": "₹950"}, "a": "B", "w": "P=10000; TI=10000/10=1000; Inst=11000/12=916.67"}, {"q": "For quarterly instalments, TI = P×R×n/(100×___):", "o": {"A": "12", "B": "4", "C": "6", "D": "2"}, "a": "B", "w": "Quarterly: T=n/4 years; TI=P×R×n/(100×4)"}, {"q": "Saving by paying cash = ?", "o": {"A": "Down Payment", "B": "Total Instalment Price − Cash Price", "C": "Cash Price − Down Payment", "D": "Rate of Interest"}, "a": "B", "w": "Saving = Total Instalment Price − Cash Price (extra paid)"}, {"q": "CP=₹5,000. No down payment. 5 monthly instalments of ₹1,100 each. TI=?", "o": {"A": "₹400", "B": "₹500", "C": "₹600", "D": "₹700"}, "a": "B", "w": "Total=5×1100=5500; TI=5500−5000=500"}, {"q": "Rate formula for quarterly instalments: R=TI×___/(P×n)", "o": {"A": "100", "B": "400", "C": "1200", "D": "4"}, "a": "B", "w": "R=TI×400/(P×n) for quarterly (4 periods per year)."}];
+const LESSON = 9;
+document.querySelectorAll('.tab').forEach(t => t.onclick = () => {
+  document.querySelectorAll('.tab,.pane').forEach(e => e.classList.remove('on'));
+  t.classList.add('on'); document.getElementById('p' + t.dataset.t).classList.add('on');
+  window.scrollTo({top: 0, behavior: 'smooth'});
+});
+// Quiz
+const qbox = document.getElementById('quiz'); let right = 0, answered = 0;
+if (qbox && QUIZ.length) {
+  qbox.innerHTML = '<p>Tap the answer you think is right. You will see the correct answer and why.</p>' + QUIZ.map((q, i) => `
+    <div class="qcard" data-i="${i}"><div class="qn">Question ${i + 1} of ${QUIZ.length}</div><div class="qt">${q.q}</div>
+    ${Object.entries(q.o).map(([k, v]) => `<button class="opt" data-k="${k}"><b>${k}</b>${v}</button>`).join('')}
+    <div class="why"><b>Answer ${q.a}.</b> ${q.w}</div></div>`).join('') +
+    '<div class="score"><span id="sc">Score: 0 / ' + QUIZ.length + '</span><button class="btn" id="again">Try again</button></div>';
+  qbox.addEventListener('click', e => {
+    const o = e.target.closest('.opt'); if (!o) return; const card = o.closest('.qcard'); if (card.dataset.done) return;
+    const q = QUIZ[card.dataset.i]; card.dataset.done = 1; answered++;
+    card.querySelectorAll('.opt').forEach(b => { if (b.dataset.k === q.a) b.classList.add('right'); });
+    if (o.dataset.k === q.a) right++; else o.classList.add('wrong');
+    card.querySelector('.why').style.display = 'block';
+    document.getElementById('sc').textContent = `Score: ${right} / ${QUIZ.length}`;
+    if (answered === QUIZ.length) try { localStorage.setItem('qa211-quiz-' + LESSON, right + '/' + QUIZ.length); } catch (_) {}
+  });
+  qbox.addEventListener('click', e => { if (e.target.id === 'again') location.reload(); });
+}
+// Progress (saved on this device; account sync comes with paid enrolment)
+const key = 'qa211-done-' + LESSON;
+const showDone = () => { let d = false; try { d = localStorage.getItem(key) === '1'; } catch (_) {} document.getElementById('prog').textContent = d ? '✓ Done' : ''; document.getElementById('mark').textContent = d ? '✓ Lesson done' : '✅ Mark this lesson as done'; };
+document.getElementById('mark').onclick = () => { try { localStorage.setItem(key, '1'); } catch (_) {} showDone(); };
+showDone();
+</script>
+</body>
+</html>

@@ -1,0 +1,188 @@
+{
+ "1": {
+  "title": "Number Systems",
+  "module": "Module 1 · Algebra",
+  "status": "built",
+  "quiz": 15,
+  "issues": []
+ },
+ "2": {
+  "title": "Exponents and Radicals",
+  "module": "Module 1 · Algebra",
+  "status": "built",
+  "quiz": 10,
+  "issues": []
+ },
+ "3": {
+  "title": "Algebraic Expressions and Polynomials",
+  "module": "Module 1 · Algebra",
+  "status": "built",
+  "quiz": 10,
+  "issues": []
+ },
+ "4": {
+  "title": "Special Products and Factorisation",
+  "module": "Module 1 · Algebra",
+  "status": "built",
+  "quiz": 10,
+  "issues": []
+ },
+ "5": {
+  "title": "Linear Equations",
+  "module": "Module 1 · Algebra",
+  "status": "built",
+  "quiz": 10,
+  "issues": []
+ },
+ "6": {
+  "title": "Quadratic Equations",
+  "module": "Module 1 · Algebra",
+  "status": "built",
+  "quiz": 10,
+  "issues": []
+ },
+ "7": {
+  "title": "Arithmetic Progressions",
+  "module": "Module 1 · Algebra",
+  "status": "built",
+  "quiz": 10,
+  "issues": [
+   "Q9: key 'B — 22' does not match option text '25'"
+  ]
+ },
+ "8": {
+  "title": "Percentage and its Applications",
+  "module": "Module 2 · Commercial Mathematics",
+  "status": "built",
+  "quiz": 10,
+  "issues": []
+ },
+ "9": {
+  "title": "Instalment Buying",
+  "module": "Module 2 · Commercial Mathematics",
+  "status": "built",
+  "quiz": 10,
+  "issues": []
+ },
+ "10": {
+  "title": "Lines and Angles",
+  "module": "Module 3 · Geometry",
+  "status": "built",
+  "quiz": 10,
+  "issues": []
+ },
+ "11": {
+  "title": "Congruence of Triangles",
+  "module": "Module 3 · Geometry",
+  "status": "built",
+  "quiz": 10,
+  "issues": []
+ },
+ "12": {
+  "title": "Concurrent Lines",
+  "module": "Module 3 · Geometry",
+  "status": "to write"
+ },
+ "13": {
+  "title": "Quadrilaterals",
+  "module": "Module 3 · Geometry",
+  "status": "built",
+  "quiz": 10,
+  "issues": []
+ },
+ "14": {
+  "title": "Similarity of Triangles",
+  "module": "Module 3 · Geometry",
+  "status": "built",
+  "quiz": 10,
+  "issues": []
+ },
+ "15": {
+  "title": "Circles",
+  "module": "Module 3 · Geometry",
+  "status": "built",
+  "quiz": 10,
+  "issues": []
+ },
+ "16": {
+  "title": "Angles in a Circle and Cyclic Quadrilateral",
+  "module": "Module 3 · Geometry",
+  "status": "to write"
+ },
+ "17": {
+  "title": "Secants, Tangents and their Properties",
+  "module": "Module 3 · Geometry",
+  "status": "to write"
+ },
+ "18": {
+  "title": "Constructions",
+  "module": "Module 3 · Geometry",
+  "status": "to write"
+ },
+ "19": {
+  "title": "Co-ordinate Geometry",
+  "module": "Module 3 · Geometry",
+  "status": "built",
+  "quiz": 10,
+  "issues": [
+   "Q9: key 'A — y=(4+2' does not match option text '3'"
+  ]
+ },
+ "20": {
+  "title": "Perimeter and Area of Plane Figures",
+  "module": "Module 4 · Mensuration",
+  "status": "built",
+  "quiz": 10,
+  "issues": [
+   "Q1: key 'A — √3/4' does not match option text '4√3'",
+   "Q3: key 'B — 120/360' does not match option text '12π'",
+   "Q4: key 'B — π(100-64' does not match option text '36π'",
+   "Q7: key 'A — 1/4' does not match option text '22'",
+   "Q8: key 'A — 22/7' does not match option text '77'"
+  ]
+ },
+ "21": {
+  "title": "Surface Area and Volume of Solid Figures",
+  "module": "Module 4 · Mensuration",
+  "status": "built",
+  "quiz": 10,
+  "issues": [
+   "Q10: key 'B — r² becomes 4r²' does not match option text '4×'"
+  ]
+ },
+ "22": {
+  "title": "Introduction to Trigonometry",
+  "module": "Module 5 · Trigonometry",
+  "status": "built",
+  "quiz": 10,
+  "issues": []
+ },
+ "23": {
+  "title": "Trigonometric Ratios of Some Special Angles",
+  "module": "Module 5 · Trigonometry",
+  "status": "to write"
+ },
+ "24": {
+  "title": "Data and their Representation",
+  "module": "Module 6 · Statistics",
+  "status": "built",
+  "quiz": 0,
+  "issues": [
+   "missing sections [5, 6, 7, 8, 9, 10, 11, 12, 13, 14]"
+  ]
+ },
+ "25": {
+  "title": "Measures of Central Tendency",
+  "module": "Module 6 · Statistics",
+  "status": "built",
+  "quiz": 10,
+  "issues": []
+ },
+ "26": {
+  "title": "Introduction to Probability",
+  "module": "Module 6 · Statistics",
+  "status": "built",
+  "quiz": 10,
+  "issues": []
+ }
+}
