@@ -50,7 +50,7 @@ Each one is marked below.
 ### Q7. Price ₹14,000. ₹7200 down, then ₹1400 monthly at 12% p.a. Find the number of instalments.
 - B = 6800. Monthly rate = 0.01. Let the number of instalments be n.
 - 1400n − 6800 = 0.01 × [6800n − 1400 × n(n − 1)/2]
-- This simplifies to 7n² + 1353n − 6800 = 0 → (n − 5)(7n + 1360) = 0 → **n = 5**
+- This simplifies to 7n² + 1325n − 6800 = 0 → (n − 5)(7n + 1360) = 0 → **n = 5**
 
 ### Q8. Cash ₹30,000, or ₹15,000 down + 4 monthly instalments at 33⅓% p.a. Find each instalment.
 - B = 15000. Monthly rate = 1/36
