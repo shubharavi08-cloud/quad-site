@@ -1,0 +1,32 @@
+// QUAD Academy by OSH — course catalogue. Edit prices/status here only.
+// status: "open" (can enrol), "soon" (waitlist), "planned"
+window.QA_COURSES = [
+  { id:"nios10-maths", level:"NIOS Class 10", code:"211", title:"Mathematics", emoji:"📐",
+    color:"#139fb3", price:999, status:"soon",
+    blurb:"Every chapter explained step by step, with exam-style practice and full answer keys.",
+    langs:["English","Hindi"] },
+  { id:"nios10-science", level:"NIOS Class 10", code:"212", title:"Science and Technology", emoji:"🔬",
+    color:"#2f9b5c", price:999, status:"soon",
+    blurb:"Clear concept videos, diagrams you can draw in the exam, and chapter tests.",
+    langs:["English","Hindi"] },
+  { id:"nios10-english", level:"NIOS Class 10", code:"202", title:"English", emoji:"📖",
+    color:"#ff6b4f", price:999, status:"soon",
+    blurb:"Lessons, grammar and writing practice with model answers for every question type.",
+    langs:["English"] },
+  { id:"nios-passpack", level:"NIOS Class 10", code:"5 subjects", title:"Pass Pack", emoji:"🎒",
+    color:"#9a6f00", price:3999, status:"soon",
+    blurb:"Five subjects together at a lower price. Study at your own pace.",
+    langs:["English","Hindi"] },
+  { id:"nios-ai-assistant", level:"New NIOS course", code:"Vocational", title:"AI Assistant", emoji:"🤖",
+    color:"#6c45a8", price:null, status:"planned",
+    blurb:"Prepare for NIOS's new AI Assistant certificate: AI basics, tools, prompting and safe use.",
+    langs:["English"] },
+  { id:"nios-bharatabhijnanam", level:"New NIOS course", code:"Indian Knowledge", title:"Bharatabhijnanam", emoji:"🪔",
+    color:"#c0392b", price:null, status:"planned",
+    blurb:"Guided reading, projects and fieldwork for NIOS's Indian Knowledge Traditions course.",
+    langs:["English","Hindi"] },
+  { id:"nios-ayurveda", level:"New NIOS course", code:"Ayurvedashastra", title:"Ayurveda for Daily Life", emoji:"🌿",
+    color:"#1d6b2f", price:null, status:"planned",
+    blurb:"Prepare for NIOS's Ayurvedashastra course: healthy living, food, yoga and wellness.",
+    langs:["English","Hindi"] }
+];

@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>QUAD Academy by OSH · NIOS Courses</title>
+<meta name="theme-color" content="#0f3b40">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="../quad_logo.jpg">
+<link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;700;800;900&family=Gochi+Hand&display=swap" rel="stylesheet">
+<style>
+:root{--wall:#f7f2e7;--ink:#0f3b40;--ink2:#4d6466;--gold:#9a6f00;--yellow:#ffd21f;--teal:#139fb3;--coral:#ff6b4f;--green:#2f9b5c;--board:#14231d;--chalk:#f4efe2;--line:#e3d9c4}
+*{box-sizing:border-box}
+body{margin:0;background:var(--wall);color:var(--ink);font:18px/1.5 Rubik,system-ui,sans-serif}
+a{color:inherit}
+.top{display:flex;align-items:center;gap:10px;padding:10px 16px;background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}
+.top img{height:40px;border-radius:8px}
+.top b{font:800 19px Rubik}
+.top small{display:block;font-size:13px;color:var(--ink2);font-weight:500}
+.top .sp{flex:1}
+.btn{border:0;border-radius:10px;padding:9px 16px;font:700 16px Rubik;cursor:pointer;background:var(--yellow);color:#2a1d05;box-shadow:0 2px 0 #c9a200;text-decoration:none;display:inline-flex;align-items:center;gap:6px}
+.btn.ghost{background:#fff;border:1.5px solid var(--line);box-shadow:none;color:var(--ink)}
+.btn.teal{background:var(--teal);color:#fff;box-shadow:0 2px 0 #0d7584}
+.hero{background:radial-gradient(120% 90% at 80% 0%,#1f4a3c 0%,var(--board) 60%);color:var(--chalk);padding:28px 18px 34px;position:relative;overflow:hidden}
+.hero h1{font:900 clamp(30px,6vw,46px)/1.08 Rubik;margin:0 0 8px}
+.hero h1 span{color:var(--yellow)}
+.hero p{font-size:19px;margin:0 0 16px;max-width:34ch;color:#e9e3cf}
+.chalk{font-family:"Gochi Hand",cursive;color:var(--yellow);font-size:22px}
+.hero .doodle{position:absolute;right:-10px;bottom:-14px;font-size:120px;opacity:.18;transform:rotate(-12deg)}
+.pills{display:flex;gap:8px;flex-wrap:wrap}
+.pill{background:#ffffff1a;border:1px solid #ffffff33;border-radius:99px;padding:5px 12px;font-size:15px;font-weight:600}
+main{max-width:1100px;margin:0 auto;padding:16px}
+h2{font:800 24px Rubik;margin:24px 0 10px;display:flex;align-items:center;gap:8px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px}
+.card{background:#fff;border-radius:18px;border:1px solid var(--line);overflow:hidden;display:flex;flex-direction:column;box-shadow:0 6px 16px #0f3b4012}
+.card .band{padding:16px;color:#fff;display:flex;gap:12px;align-items:center}
+.card .em{font-size:40px;background:#ffffff2e;border-radius:14px;width:62px;height:62px;display:grid;place-items:center;flex:none}
+.card .lv{font-size:14px;font-weight:600;opacity:.9}
+.card h3{margin:2px 0 0;font:800 21px/1.15 Rubik}
+.card .body{padding:14px 16px 16px;display:flex;flex-direction:column;gap:10px;flex:1}
+.card .body p{margin:0;font-size:17px;color:var(--ink2)}
+.meta{display:flex;gap:6px;flex-wrap:wrap}
+.tag{font-size:14px;font-weight:700;background:#f2ede0;border-radius:99px;padding:3px 10px}
+.row{display:flex;align-items:center;gap:10px;margin-top:auto}
+.price{font:900 24px Rubik}
+.price small{font:500 14px Rubik;color:var(--ink2)}
+.status{font-size:14px;font-weight:700;color:var(--gold)}
+.why{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:12px}
+.why div{background:#fff;border:1px solid var(--line);border-radius:16px;padding:14px;font-size:17px}
+.why b{display:block;font-size:19px;margin-top:4px}
+.premier{margin:26px 0;background:linear-gradient(135deg,#0f5258,#139fb3);color:#fff;border-radius:20px;padding:20px;display:flex;gap:16px;align-items:center;flex-wrap:wrap}
+.premier h3{margin:0;font:800 23px Rubik}
+.premier p{margin:4px 0 0;font-size:17px;opacity:.95}
+.note{font-size:15px;color:var(--ink2);background:#fff;border:1px dashed var(--line);border-radius:14px;padding:12px 14px;margin-top:20px}
+footer{text-align:center;color:var(--ink2);font-size:15px;padding:26px 12px 40px}
+.toast{position:fixed;left:50%;bottom:22px;transform:translateX(-50%);background:var(--ink);color:#fff;padding:11px 18px;border-radius:12px;font-weight:600;font-size:16px;z-index:20;display:none}
+.user{display:flex;align-items:center;gap:8px;font-size:15px;font-weight:600}
+.user img{width:34px;height:34px;border-radius:50%}
+#install{display:none}
+</style>
+</head>
+<body>
+<header class="top">
+  <img src="../quad_logo.jpg" alt="QUAD Academy logo">
+  <div><b>QUAD Academy</b><small>by OurSchoolHouse</small></div>
+  <div class="sp"></div>
+  <button class="btn ghost" id="install">⬇ Install app</button>
+  <div id="who"></div>
+</header>
+
+<section class="hero">
+  <div class="chalk">For NIOS learners, everywhere</div>
+  <h1>Study NIOS at <span>your own pace</span>.<br>Pass with confidence.</h1>
+  <p>Video lessons, practice and full answers for every chapter, in English and Hindi. On your phone or computer, even offline.</p>
+  <div class="pills"><span class="pill">🎥 Video lessons</span><span class="pill">📝 Chapter tests</span><span class="pill">📴 Study offline</span><span class="pill">🏅 OSH certificate</span></div>
+  <div class="doodle">✏️</div>
+</section>
+
+<main>
+  <h2>📚 NIOS Class 10 courses</h2>
+  <div class="grid" id="g10"></div>
+
+  <h2>✨ New NIOS certificate courses</h2>
+  <div class="grid" id="gnew"></div>
+
+  <h2>Why learners choose QUAD</h2>
+  <div class="why">
+    <div>🧑‍🏫<b>Made by OSH</b>Homeschooling support for six years, built around NIOS.</div>
+    <div>🗣️<b>English and Hindi</b>Learn in the language you think in.</div>
+    <div>📱<b>Any device</b>Install it like an app on phone or computer.</div>
+    <div>✅<b>Checked answers</b>Every key matched with the official NIOS syllabus.</div>
+  </div>
+
+  <div class="premier">
+    <div style="font-size:46px">🌟</div>
+    <div style="flex:1;min-width:220px">
+      <h3>Want a personal mentor?</h3>
+      <p>OSH Premier gives one-to-one sessions, daily planning and weekly tests. Fees you paid for courses in the last 60 days count towards Premier.</p>
+    </div>
+    <a class="btn" href="https://ourschoolhouse.in" target="_blank" rel="noopener">Know more</a>
+  </div>
+
+  <div class="note">QUAD Academy by OSH helps you prepare for NIOS. Your official NIOS certificate comes from NIOS after you register with NIOS and pass its exam. Our own completion certificate shows you finished our course.</div>
+</main>
+<footer>© QUAD Academy by OurSchoolHouse · <a href="../">quadacademy.org</a> · <a href="https://ourschoolhouse.in">ourschoolhouse.in</a></footer>
+<div class="toast" id="toast"></div>
+
+<script src="courses.js"></script>
+<script>
+const toast = m => { const t=document.getElementById('toast'); t.textContent=m; t.style.display='block'; clearTimeout(t._h); t._h=setTimeout(()=>t.style.display='none',3200); };
+const rupees = n => '₹' + n.toLocaleString('en-IN');
+
+function card(c){
+  const el = document.createElement('div'); el.className='card';
+  const action = c.status==='open' ? `<button class="btn teal" data-buy="${c.id}">Enrol</button>`
+    : c.status==='soon' ? `<button class="btn" data-wait="${c.id}">🔔 Notify me</button>`
+    : `<button class="btn ghost" data-wait="${c.id}">🔔 Interested</button>`;
+  el.innerHTML = `
+    <div class="band" style="background:linear-gradient(135deg,${c.color},${c.color}cc)">
+      <div class="em">${c.emoji}</div>
+      <div><div class="lv">${c.level} · ${c.code}</div><h3>${c.title}</h3></div>
+    </div>
+    <div class="body">
+      <p>${c.blurb}</p>
+      <div class="meta">${c.langs.map(l=>`<span class="tag">${l}</span>`).join('')}</div>
+      <div class="row">
+        ${c.price ? `<div class="price">${rupees(c.price)} <small>one time</small></div>` : `<div class="status">Coming soon</div>`}
+        <div style="flex:1"></div>${action}
+      </div>
+      ${c.status==='soon' ? '<div class="status">Opening soon</div>' : ''}
+    </div>`;
+  return el;
+}
+const g10=document.getElementById('g10'), gnew=document.getElementById('gnew');
+QA_COURSES.forEach(c => (c.level==='NIOS Class 10' ? g10 : gnew).appendChild(card(c)));
+
+window.qaToast=toast;
+</script>
+<script type="module">
+import { initializeApp } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-app.js";
+import { getAuth, GoogleAuthProvider, signInWithPopup, onAuthStateChanged, signOut } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-auth.js";
+import { getFirestore, doc, setDoc, serverTimestamp } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore.js";
+import { firebaseConfig } from "./firebase-config.js";
+
+const app = initializeApp(firebaseConfig);
+const auth = getAuth(app);
+const db = getFirestore(app);
+let user = null;
+
+async function ensureUser(){
+  if (user) return user;
+  const r = await signInWithPopup(auth, new GoogleAuthProvider());
+  return r.user;
+}
+
+document.addEventListener('click', async e => {
+  const w = e.target.closest('[data-wait]');
+  if (w){
+    try{
+      const u = await ensureUser();
+      await setDoc(doc(db,'waitlist', u.uid + '_' + w.dataset.wait), {
+        uid:u.uid, email:u.email, name:u.displayName||'', course:w.dataset.wait, at:serverTimestamp()
+      });
+      qaToast("Done! We'll tell you as soon as it opens.");
+      w.textContent='✓ On the list'; w.disabled=true;
+    }catch(err){ console.error(err); qaToast('Could not save. Please try again.'); }
+  }
+  if (e.target.id==='out'){ await signOut(auth); qaToast('Signed out'); }
+});
+
+onAuthStateChanged(auth, u => {
+  user = u;
+  document.getElementById('who').innerHTML = u
+    ? `<div class="user">${u.photoURL?`<img src="${u.photoURL}" alt="">`:''}<span>${(u.displayName||'').split(' ')[0]}</span><button class="btn ghost" id="out">Sign out</button></div>`
+    : `<button class="btn ghost" id="in">Sign in</button>`;
+  const b=document.getElementById('in'); if(b) b.onclick=()=>ensureUser().catch(()=>qaToast('Sign-in was cancelled'));
+});
+
+// Install as app
+let deferred;
+window.addEventListener('beforeinstallprompt', e => { e.preventDefault(); deferred=e; document.getElementById('install').style.display='inline-flex'; });
+document.getElementById('install').onclick = async () => { if(!deferred) return; deferred.prompt(); deferred=null; document.getElementById('install').style.display='none'; };
+if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js');
+</script>
+</body>
+</html>
