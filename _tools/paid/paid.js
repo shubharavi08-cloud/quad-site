@@ -1,5 +1,5 @@
 // QUAD Academy paid-access client helper (ES module). Set WORKER after deploying the Worker.
-export const WORKER = "https://qa-access.YOUR-SUBDOMAIN.workers.dev";
+export const WORKER = "https://qa-access.shubharavi08.workers.dev";
 export const deviceId = () => { let d = localStorage.getItem("qa_dev"); if (!d) { d = crypto.randomUUID(); localStorage.setItem("qa_dev", d); } return d; };
 const hdr = async user => ({ authorization: "Bearer " + await user.getIdToken(), "x-device-id": deviceId(), "content-type": "application/json" });
 export const myCourses = async user => (await fetch(WORKER + "/api/me", { headers: await hdr(user) })).json();

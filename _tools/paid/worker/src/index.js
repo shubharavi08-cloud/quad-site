@@ -1,7 +1,7 @@
 // QUAD Academy paid-access Worker (Cloudflare free plan + KV). No secrets in this file.
 // Secrets (set by Shubha in Cloudflare): RAZORPAY_KEY_ID, RAZORPAY_KEY_SECRET, RAZORPAY_WEBHOOK_SECRET
 // Binding: KV (namespace QA). Vars: FIREBASE_PROJECT, ALLOWED_ORIGIN
-export const PRICES = { "nios-maths-211": 99900, "nios-science-212": 99900, "nios-english-202": 99900 }; // paise (INR 999)
+export const PRICES = { "nios-maths-211": 99900, "nios-science-212": 99900, "nios-english-202": 99900, "nios-ai-assistant": 99900 }; // paise (INR 999)
 export const FREE_LESSONS = { "nios-maths-211": [1] };
 export const DAYS = 365, MAX_DEVICES = 2;
 const enc = new TextEncoder();
