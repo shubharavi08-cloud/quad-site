@@ -145,8 +145,7 @@
   "status": "built",
   "quiz": 10,
   "issues": [
-   "Q10: key 'B — r² becomes 4r²' does not match option text '4×'",
-   "terminal exercise NOT yet matched to official NIOS"
+   "Q10: key 'B — r² becomes 4r²' does not match option text '4×'"
   ]
  },
  "22": {
