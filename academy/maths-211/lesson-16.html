@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Lesson 16: Angles in a Circle and Cyclic Quadrilateral · NIOS Maths 211 · QUAD Academy</title>
+<meta name="theme-color" content="#0f3b40">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;700;800;900&family=Gochi+Hand&display=swap" rel="stylesheet">
+<style>
+:root{--wall:#f7f2e7;--ink:#0f3b40;--ink2:#4d6466;--yellow:#ffd21f;--teal:#139fb3;--coral:#ff6b4f;--green:#2f9b5c;--board:#14231d;--line:#e3d9c4}
+*{box-sizing:border-box}
+body{margin:0;background:var(--wall);color:var(--ink);font:18px/1.6 Rubik,system-ui,sans-serif}
+.top{display:flex;align-items:center;gap:10px;padding:8px 14px;background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:6}
+.top img{height:36px;border-radius:8px}.top a{text-decoration:none;color:var(--ink);font-weight:700;font-size:16px}
+.top .sp{flex:1}.prog{font-size:14px;font-weight:700;color:var(--green)}
+.hero{background:radial-gradient(120% 90% at 85% 0%,#1f4a3c,var(--board) 65%);color:#f4efe2;padding:22px 16px 20px}
+.hero .k{font-family:"Gochi Hand",cursive;color:var(--yellow);font-size:21px}
+.hero h1{margin:2px 0 6px;font:900 clamp(26px,5.5vw,40px)/1.1 Rubik}
+.hero .m{font-size:16px;opacity:.85}
+.tabs{display:flex;gap:6px;overflow-x:auto;padding:10px 12px;background:#fff;border-bottom:1px solid var(--line);position:sticky;top:53px;z-index:5;scrollbar-width:none}
+.tab{flex:none;border:1.5px solid var(--line);background:#fff;border-radius:99px;padding:7px 14px;font:700 16px Rubik;color:var(--ink);cursor:pointer}
+.tab.on{background:var(--yellow);border-color:#e0b800}
+main{max-width:860px;margin:0 auto;padding:14px 14px 90px}
+.pane{display:none}.pane.on{display:block}
+h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;border-left:6px solid var(--teal);border-radius:8px}
+.pane p{margin:10px 0}
+.pane table{width:100%;border-collapse:collapse;margin:12px 0;background:#fff;border-radius:12px;overflow:hidden;display:block;overflow-x:auto;font-size:17px}
+.pane td,.pane th{border:1px solid var(--line);padding:8px 10px;vertical-align:top}
+.pane th,.pane thead td{background:#eaf6f8;font-weight:700}
+.pane table:has(td:only-child) td{background:#fffbe6;border-color:#f0d97a}
+.pane img{max-width:100%;height:auto}
+.pane strong{color:#0a2e33}
+.qcard{background:#fff;border:1px solid var(--line);border-radius:16px;padding:14px;margin:12px 0;box-shadow:0 4px 12px #0f3b400f}
+.qcard .qn{font-size:14px;font-weight:700;color:var(--teal)}
+.qcard .qt{font-size:19px;font-weight:600;margin:4px 0 10px}
+.opt{display:block;width:100%;text-align:left;border:1.5px solid var(--line);background:#fff;border-radius:12px;padding:10px 12px;margin:6px 0;font:500 18px Rubik;color:var(--ink);cursor:pointer}
+.opt b{display:inline-block;width:28px;color:var(--teal)}
+.opt.right{background:#e6f6ec;border-color:var(--green)}.opt.wrong{background:#ffecea;border-color:var(--coral)}
+.why{display:none;font-size:16px;background:#f3f8f6;border-radius:10px;padding:8px 12px;margin-top:8px}
+.score{position:sticky;bottom:10px;background:var(--ink);color:#fff;border-radius:14px;padding:10px 16px;font-weight:700;font-size:18px;display:flex;gap:10px;align-items:center;justify-content:space-between}
+.btn{border:0;border-radius:10px;padding:8px 14px;font:700 16px Rubik;cursor:pointer;background:var(--yellow);color:#2a1d05}
+.done{margin:26px 0;text-align:center}
+</style>
+</head>
+<body>
+<header class="top">
+  <img src="../../../quad_logo.jpg" alt="QUAD"><a href="./">← Maths 211</a>
+  <div class="sp"></div><span class="prog" id="prog"></span>
+</header>
+<section class="hero">
+  <div class="k">NIOS Maths 211 · Lesson 16</div>
+  <h1>Angles in a Circle and Cyclic Quadrilateral</h1>
+  <div class="m">Module 3 · Geometry</div>
+</section>
+<nav class="tabs"><button class="tab on" data-t="0">🌟 Start here</button><button class="tab" data-t="1">📘 Learn</button><button class="tab" data-t="2">✍️ Examples</button><button class="tab" data-t="3">📗 NIOS exercises</button><button class="tab" data-t="4">🏋️ Practice</button><button class="tab" data-t="5">🎯 Quiz</button><button class="tab" data-t="6">⚡ Revise</button><button class="tab" data-t="7">📝 Tests</button></nav>
+<main>
+<section class="pane on" id="p0"><h2 class="sec">Before you begin</h2><p>NIOS Secondary Course</p>
+<p><strong>MATHEMATICS (211)</strong></p>
+<p><strong>Study Guide &amp; Practice Workbook</strong></p>
+<p><strong>LESSON 16 · ANGLES IN A CIRCLE AND CYCLIC QUADRILATERAL</strong> — Module III · Geometry</p>
+<p><strong>🌟 BEFORE YOU BEGIN — A Gentle Guide for Homeschool Learners</strong></p>
+<p>Stand anywhere on the edge of a round pond and look at two posts on the far edge. Surprisingly, the angle between the two posts looks the same from every spot on your side of the pond. That is one of the four beautiful facts in this lesson. Each fact turns a hard-looking angle question into one line of working.</p>
+<p><strong>Words in this lesson</strong></p>
+<table>
+<colgroup>
+<col style="width: 50%" />
+<col style="width: 50%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th><strong>Word</strong></th>
+<th><strong>Plain-English meaning</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Arc</td>
+<td>A part of the circle’s edge</td>
+</tr>
+<tr class="even">
+<td>Central angle</td>
+<td>The angle an arc makes at the <strong>centre</strong> O</td>
+</tr>
+<tr class="odd">
+<td>Inscribed angle</td>
+<td>The angle an arc makes at a point <strong>on the circle</strong></td>
+</tr>
+<tr class="even">
+<td>Segment</td>
+<td>The region between a chord and an arc</td>
+</tr>
+<tr class="odd">
+<td>Semicircle</td>
+<td>Half a circle; its chord is a diameter</td>
+</tr>
+<tr class="even">
+<td>Concyclic points</td>
+<td>Points that all lie on one circle</td>
+</tr>
+<tr class="odd">
+<td>Cyclic quadrilateral</td>
+<td>A quadrilateral whose four vertices lie on one circle</td>
+</tr>
+</tbody>
+</table>
+</section><section class="pane" id="p1"><h2 class="sec">Lesson Overview</h2>
+<p><strong>What you will learn</strong></p>
+<ul>
+<li>The angle an arc makes at the centre is <strong>double</strong> the angle it makes on the circle.</li>
+<li>Angles in the <strong>same segment</strong> are equal.</li>
+<li>The angle in a <strong>semicircle</strong> is 90°.</li>
+<li>In a <strong>cyclic quadrilateral</strong>, opposite angles add to 180°. The converse is also true.</li>
+<li>An exterior angle of a cyclic quadrilateral equals the <strong>interior opposite</strong> angle.</li>
+</ul>
+<p><strong>Exam tip:</strong> NIOS asks 1–2 angle-finding questions and one short proof. Always write the reason in brackets after each step.</p>
+<h2 class="sec">Key Concepts Summary</h2>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th><strong>Theorem</strong></th>
+<th><strong>What it says</strong></th>
+<th><strong>How to spot it</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Centre angle</td>
+<td>∠AOB = 2 ∠ACB</td>
+<td>Lines go from the ends of an arc to the centre AND to a point on the circle</td>
+</tr>
+<tr class="even">
+<td>Same segment</td>
+<td>∠APB = ∠AQB</td>
+<td>Two angles stand on the same chord, on the same side</td>
+</tr>
+<tr class="odd">
+<td>Semicircle</td>
+<td>∠ACB = 90° when AB is a diameter</td>
+<td>A triangle with one side through the centre</td>
+</tr>
+<tr class="even">
+<td>Cyclic quadrilateral</td>
+<td>∠A + ∠C = 180°, ∠B + ∠D = 180°</td>
+<td>Four corners all on the circle</td>
+</tr>
+<tr class="odd">
+<td>Converse</td>
+<td>If one pair of opposite angles adds to 180°, the quadrilateral is cyclic</td>
+<td>To <em>prove</em> four points lie on a circle</td>
+</tr>
+<tr class="even">
+<td>Exterior angle</td>
+<td>Exterior angle = interior opposite angle</td>
+<td>One side of a cyclic quadrilateral is extended</td>
+</tr>
+<tr class="odd">
+<td>Equal chords</td>
+<td>Equal chords make equal angles at the centre</td>
+<td>Two equal chords marked</td>
+</tr>
+</tbody>
+</table>
+<h2 class="sec">Concept Explanation (Step-By-Step)</h2>
+<p><strong>3.1 Angle at the centre is double the angle at the circle</strong></p>
+<p><img src="img/l16/rId20.png" style="width:3.89333in;height:4.42667in" alt="The angle at the centre is twice the angle at the circle" /></p>
+<p>The angle at the centre is twice the angle at the circle</p>
+<p>Join C to O and extend it to D. OA = OC (radii), so ∠OAC = ∠OCA, and the exterior angle ∠AOD = 2∠OCA. In the same way, ∠BOD = 2∠OCB. Adding the two gives <strong>∠AOB = 2∠ACB</strong>.</p>
+<p><strong>3.2 Angles in the same segment are equal</strong></p>
+<p><img src="img/l16/rId23.png" style="width:3.8in;height:4.42667in" alt="Angles in the same segment are equal" /></p>
+<p>Angles in the same segment are equal</p>
+<p>Each of ∠APB, ∠AQB and ∠ARB is half of ∠AOB, so they are all equal.</p>
+<p><strong>3.3 The angle in a semicircle is a right angle</strong></p>
+<p><img src="img/l16/rId26.png" style="width:3.66in;height:4.42667in" alt="The angle in a semicircle is 90 degrees" /></p>
+<p>The angle in a semicircle is 90 degrees</p>
+<p>If AB is a diameter, then ∠AOB = 180° (a straight angle). So ∠ACB = ½ × 180° = <strong>90°</strong>.</p>
+<p><strong>3.4 Cyclic quadrilateral</strong></p>
+<p><img src="img/l16/rId29.png" style="width:4.78in;height:4.42667in" alt="In a cyclic quadrilateral, opposite angles add to 180 degrees" /></p>
+<p>In a cyclic quadrilateral, opposite angles add to 180 degrees</p>
+<p>∠P stands on arc QRS and ∠R stands on arc QPS. The two arcs together make the whole circle (360° at the centre). So ∠P + ∠R = ½ × 360° = <strong>180°</strong>.</p>
+<ul>
+<li><strong>Converse:</strong> if ∠P + ∠R = 180° (or ∠Q + ∠S = 180°), then P, Q, R and S lie on one circle.</li>
+<li><strong>Exterior angle:</strong> extend PS to E. Then ∠RSE = 180° − ∠PSR = ∠Q.</li>
+<li>A <strong>cyclic parallelogram is a rectangle</strong>: its opposite angles are both equal and supplementary, so each is 90°.</li>
+</ul>
+</section><section class="pane" id="p2"><h2 class="sec">Worked Examples (12 Fully Solved)</h2>
+<p><strong>Example 1.</strong> Arc AB makes ∠ACB = 35° at the circle. Find ∠AOB.</p>
+<blockquote>
+<p>∠AOB = 2 × 35° = <strong>70°</strong> (the angle at the centre is double).</p>
+</blockquote>
+<p><strong>Example 2.</strong> ∠AOB = 140°. Find the angle the arc makes at a point on the major arc.</p>
+<blockquote>
+<p>½ × 140° = <strong>70°</strong>.</p>
+</blockquote>
+<p><strong>Example 3.</strong> In ΔOPQ, O is the centre and ∠POQ = 70°. Find ∠OPQ.</p>
+<blockquote>
+<p>OP = OQ (radii), so ∠OPQ = ∠OQP = (180° − 70°)/2 = <strong>55°</strong>.</p>
+</blockquote>
+<p><strong>Example 4.</strong> BC is a diameter and AD bisects ∠BAC. Find ∠BCD.</p>
+<blockquote>
+<p>∠BAC = 90° (semicircle), so ∠BAD = 45°. ∠BCD = ∠BAD (same segment) = <strong>45°</strong>.</p>
+</blockquote>
+<p><strong>Example 5.</strong> ∠POQ = 70° and PS ⊥ OQ at M. Find ∠MQS.</p>
+<blockquote>
+<p>∠PSQ = ½ × 70° = 35°. In ΔSMQ: ∠MQS = 180° − 90° − 35° = <strong>55°</strong>.</p>
+</blockquote>
+<p><strong>Example 6.</strong> ABCD is cyclic and ∠A = 110°. Find ∠C.</p>
+<blockquote>
+<p>∠C = 180° − 110° = <strong>70°</strong>.</p>
+</blockquote>
+<p><strong>Example 7.</strong> PQRS is cyclic with ∠Q = ∠R = 65°. Find ∠P and ∠S.</p>
+<blockquote>
+<p>∠P = 180° − ∠R = <strong>115°</strong>; ∠S = 180° − ∠Q = <strong>115°</strong>.</p>
+</blockquote>
+<p><strong>Example 8.</strong> In cyclic PQRS, the diagonals meet at A, ∠SQR = 80° and ∠QPR = 30°. Find ∠SRQ.</p>
+<blockquote>
+<p>∠SPR = ∠SQR = 80° (same segment), so ∠SPQ = 80° + 30° = 110°. ∠SRQ = 180° − 110° = <strong>70°</strong>.</p>
+</blockquote>
+<p><strong>Example 9.</strong> Side AB of cyclic ABCD is extended to E, and ∠CBE = 100°. Find ∠ADC.</p>
+<blockquote>
+<p>∠ABC = 80°, so ∠ADC = 180° − 80° = <strong>100°</strong> (= the exterior angle, as expected).</p>
+</blockquote>
+<p><strong>Example 10.</strong> Show that a cyclic parallelogram is a rectangle.</p>
+<blockquote>
+<p>In parallelogram ABCD, ∠A = ∠C. Since it is cyclic, ∠A + ∠C = 180°. So 2∠A = 180° and ∠A = 90°. A parallelogram with a right angle is a rectangle.</p>
+</blockquote>
+<p><strong>Example 11.</strong> In ΔABC inscribed in a circle, AB is a diameter and ∠ABC = 35°. Find ∠BAC.</p>
+<blockquote>
+<p>∠ACB = 90° (semicircle), so ∠BAC = 180° − 90° − 35° = <strong>55°</strong>.</p>
+</blockquote>
+<p><strong>Example 12.</strong> In a quadrilateral, ∠A = 75° and ∠C = 105°. Is it cyclic?</p>
+<blockquote>
+<p>75° + 105° = 180°, so <strong>yes</strong> (by the converse).</p>
+</blockquote>
+</section><section class="pane" id="p3"><h2 class="sec">NIOS Terminal Exercise — Every Question Solved</h2><p><strong>All 6 questions of the official NIOS Terminal Exercise (Lesson 16), solved step by step.</strong> Every answer was checked, and all four answers in the NIOS key (Q1, Q4, Q5, Q6) are correct.</p>
+<h3 id="q1.-a-square-pqrs-is-inscribed-in-a-circle-with-centre-o.-what-angle-does-each-side-subtend-at-o">Q1. A square PQRS is inscribed in a circle with centre O. What angle does each side subtend at O?</h3>
+<ul>
+<li>The 4 equal sides share the 360° at the centre equally: 360° ÷ 4 = <strong>90°</strong></li>
+<li>(Also, each diagonal of the square is a diameter, and the diagonals of a square are perpendicular.)</li>
+</ul>
+<h3 id="q2.-circles-with-centres-o₁-and-o₂-meet-at-a-and-b-and-o₁o₂-meets-ab-at-m.-show-that-i-δo₁ao₂-δo₁bo₂-ii-m-is-the-mid-point-of-ab-iii-ab-o₁o₂.">Q2. Circles with centres O₁ and O₂ meet at A and B, and O₁O₂ meets AB at M. Show that (i) ΔO₁AO₂ ≅ ΔO₁BO₂ (ii) M is the mid-point of AB (iii) AB ⊥ O₁O₂.</h3>
+<ul>
+<li><ol type="i">
+<li>O₁A = O₁B (radii of C₁), O₂A = O₂B (radii of C₂), and O₁O₂ is common → <strong>ΔO₁AO₂ ≅ ΔO₁BO₂ (SSS)</strong>. So ∠1 = ∠2, that is, ∠AO₁M = ∠BO₁M (CPCT).</li>
+</ol></li>
+<li><ol start="2" type="i">
+<li>In ΔAO₁M and ΔBO₁M: O₁A = O₁B, ∠AO₁M = ∠BO₁M, and O₁M is common → congruent (<strong>SAS</strong>). So <strong>AM = BM</strong>, and M is the mid-point of AB.</li>
+</ol></li>
+<li><ol start="3" type="i">
+<li>From the same congruence, ∠AMO₁ = ∠BMO₁. These add to 180°, so each is 90° → <strong>AB ⊥ O₁O₂</strong>.</li>
+</ol></li>
+</ul>
+<h3 id="q3.-two-circles-meet-at-a-and-b-and-ac-and-ad-are-diameters-of-the-two-circles.-prove-that-c-b-and-d-are-collinear.">Q3. Two circles meet at A and B, and AC and AD are diameters of the two circles. Prove that C, B and D are collinear.</h3>
+<ul>
+<li>Join AB, CB and DB.</li>
+<li>∠ABC = 90° (angle in a semicircle, since AC is a diameter)</li>
+<li>∠ABD = 90° (angle in a semicircle, since AD is a diameter)</li>
+<li>∠CBD = ∠ABC + ∠ABD = 180°, so <strong>C, B and D lie on one straight line</strong>. Proved.</li>
+</ul>
+<h3 id="q4.-ab-is-a-chord-with-centre-o-and-acb-40.-find-oab.">Q4. AB is a chord with centre O, and ∠ACB = 40°. Find ∠OAB.</h3>
+<ul>
+<li>∠AOB = 2 × 40° = 80° (the angle at the centre is double)</li>
+<li>OA = OB (radii), so ∠OAB = ∠OBA = (180° − 80°)/2 = <strong>50°</strong></li>
+</ul>
+<h3 id="q5.-o-is-the-centre-and-pqr-115.-find-por.">Q5. O is the centre and ∠PQR = 115°. Find ∠POR.</h3>
+<ul>
+<li>∠PQR stands on the major arc PR, so the reflex angle POR = 2 × 115° = 230°</li>
+<li>∠POR = 360° − 230° = <strong>130°</strong></li>
+</ul>
+<h3 id="q6.-o-is-the-centre-aob-80-and-pqb-70-where-q-is-the-point-where-chord-ap-meets-ob.-find-pbo.">Q6. O is the centre, ∠AOB = 80° and ∠PQB = 70°, where Q is the point where chord AP meets OB. Find ∠PBO.</h3>
+<ul>
+<li>∠APB = ½ × ∠AOB = 40° (angle at the circle on arc AB)</li>
+<li>In ΔPQB: ∠QPB = 40° and ∠PQB = 70°, so ∠PBQ = 180° − 40° − 70° = <strong>70°</strong></li>
+<li>Q lies on OB, so <strong>∠PBO = 70°</strong></li>
+</ul>
+<h2 class="sec">Intext Exercises — Nios Textbook Solutions</h2>
+<p><strong>Check Your Progress 16.1</strong></p>
+<p><strong>Q1. ADB is an arc with centre O and ∠ACB = 35°. Find ∠AOB.</strong></p>
+<blockquote>
+<p>∠AOB = 2∠ACB = <strong>70°</strong>.</p>
+</blockquote>
+<p><strong>Q2. AOB is a diameter. Is ∠APB = ∠AQB = 90°?</strong></p>
+<blockquote>
+<p><strong>Yes.</strong> Each is an angle in a semicircle, so each is a right angle.</p>
+</blockquote>
+<p><strong>Q3. PQR is an arc and ∠PTR = 35°. Find ∠PSR.</strong></p>
+<blockquote>
+<p>∠PSR = ∠PTR (angles in the same segment) = <strong>35°</strong>.</p>
+</blockquote>
+<p><strong>Q4. ∠AOB = 60°. Find ∠ADB.</strong></p>
+<blockquote>
+<p>∠ADB = ½∠AOB = <strong>30°</strong>.</p>
+</blockquote>
+<p><strong>Check Your Progress 16.2</strong></p>
+<p><strong>Q1. AB and CD are equal chords and ∠AOB = 55°. Find ∠COD.</strong></p>
+<blockquote>
+<p>Equal chords make equal angles at the centre, so ∠COD = <strong>55°</strong>.</p>
+</blockquote>
+<p><strong>Q2. PQRS is cyclic, PS is extended to A, and ∠PQR = 80°. Find ∠ASR.</strong></p>
+<blockquote>
+<p>∠PSR = 180° − 80° = 100°, so ∠ASR = 180° − 100° = <strong>80°</strong> (the exterior angle = the interior opposite angle).</p>
+</blockquote>
+<p><strong>Q3. ABCD is cyclic, ∠ACB = 50° and ∠ABC = 110°. Find ∠BDC.</strong></p>
+<blockquote>
+<p>In ΔABC: ∠BAC = 180° − 50° − 110° = 20°. ∠BDC = ∠BAC (same segment) = <strong>20°</strong>.</p>
+</blockquote>
+<p><strong>Q4. In ABCD, ∠A = ∠BCE (where E is on DC extended). Is ABCD cyclic?</strong></p>
+<blockquote>
+<p>∠BCD = 180° − ∠BCE = 180° − ∠A. So ∠A + ∠BCD = 180°. One pair of opposite angles is supplementary, so <strong>yes, ABCD is cyclic</strong>.</p>
+</blockquote>
+</section><section class="pane" id="p4"><h2 class="sec">Practice Exercises</h2>
+<ol type="1">
+<li>∠ACB = 48° at the circle. Find ∠AOB.</li>
+<li>∠AOB = 130°. Find the angle at a point on the major arc.</li>
+<li>AB is a diameter and ∠CAB = 28°. Find ∠ABC.</li>
+<li>ABCD is cyclic and ∠B = 64°. Find ∠D.</li>
+<li>PQRS is cyclic, ∠P = (2x + 10)° and ∠R = (3x + 20)°. Find x and ∠P.</li>
+<li>Side BC of cyclic ABCD is extended to E, and ∠DCE = 75°. Find ∠A.</li>
+<li>O is the centre and ∠OAB = 25°. Find ∠ACB, where C is on the major arc.</li>
+<li>Is a quadrilateral with angles 70°, 95°, 110° and 85° (in order) cyclic?</li>
+</ol>
+<p><strong>Answers:</strong> 1) 96° 2) 65° 3) 62° 4) 116° 5) x = 30, ∠P = 70° 6) 75° 7) ∠AOB = 130°, so ∠ACB = 65° 8) 70° + 110° = 180°, so yes</p>
+<h2 class="sec">Extra Solved Questions</h2>
+<p>(See the NIOS exercises tab.)</p>
+<h2 class="sec">Short Answer</h2>
+<p><strong>Q1. ∠AOB = 2∠ACB. State the condition under which this holds.</strong></p>
+<blockquote>
+<p>Both angles must stand on the same arc AB, and C must lie on the remaining part of the circle (not on arc AB itself).</p>
+</blockquote>
+<p><strong>Q2. Prove that the angle in a semicircle is 90°.</strong></p>
+<blockquote>
+<p>AB is a diameter, so ∠AOB = 180°. The angle at the circle is half of that, so ∠ACB = 90°.</p>
+</blockquote>
+<p><strong>Q3. A, B, C, D are points on a circle and ∠ACB = 40°. Find ∠ADB if D is on the same side of AB as C.</strong></p>
+<blockquote>
+<p>Same segment → <strong>40°</strong>.</p>
+</blockquote>
+<h2 class="sec">Long Answer (5 Marks Each)</h2>
+<p><strong>Q1. Prove that the opposite angles of a cyclic quadrilateral are supplementary.</strong></p>
+<blockquote>
+<p>Let ABCD be cyclic with centre O. Join OB and OD. ∠BAD = ½ (the angle BOD on the arc BCD) and ∠BCD = ½ (the reflex angle BOD on the arc BAD). Adding: ∠A + ∠C = ½ (∠BOD + reflex ∠BOD) = ½ × 360° = 180°. In the same way, ∠B + ∠D = 180°.</p>
+</blockquote>
+<p><strong>Q2. Two circles meet at A and B. AC and AD are diameters. Prove that C, B and D are collinear.</strong></p>
+<blockquote>
+<p>Join AB, CB and DB. ∠ABC = 90° (semicircle of the first circle) and ∠ABD = 90° (semicircle of the second circle). So ∠CBD = ∠ABC + ∠ABD = 180°, and C, B and D lie on a straight line.</p>
+</blockquote>
+</section><section class="pane" id="p5"><div id="quiz"></div></section><section class="pane" id="p6"><h2 class="sec">Common Mistakes</h2>
+<table>
+<colgroup>
+<col style="width: 50%" />
+<col style="width: 50%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th><strong>Mistake</strong></th>
+<th><strong>Correct idea</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Halving the wrong way</td>
+<td>Centre angle = <strong>2 ×</strong> angle at the circle</td>
+</tr>
+<tr class="even">
+<td>Using the “same segment” rule for angles on opposite sides of the chord</td>
+<td>On opposite sides, the angles add to 180° (cyclic quadrilateral)</td>
+</tr>
+<tr class="odd">
+<td>Saying the opposite angles of a cyclic quadrilateral are equal</td>
+<td>They are <strong>supplementary</strong> (add to 180°)</td>
+</tr>
+<tr class="even">
+<td>Forgetting the reflex angle</td>
+<td>For an angle at the centre of more than 180°, use the reflex angle</td>
+</tr>
+<tr class="odd">
+<td>Not writing reasons</td>
+<td>Write (same segment), (semicircle) and so on after each step</td>
+</tr>
+</tbody>
+</table>
+<h2 class="sec">Quick Revision Sheet</h2>
+<ul>
+<li>Centre angle = 2 × circle angle on the same arc.</li>
+<li>Same segment → equal angles.</li>
+<li>Semicircle → 90°.</li>
+<li>Cyclic quadrilateral → opposite angles add to 180°; the exterior angle = the interior opposite angle.</li>
+<li>Converse: opposite angles add to 180° → the quadrilateral is cyclic.</li>
+<li>Cyclic parallelogram = rectangle.</li>
+</ul>
+</section><section class="pane" id="p7"><h2 class="sec">Unit Test — Lesson 16</h2>
+<p>Time: 40 minutes · Marks: 25</p>
+<ol type="1">
+<li>∠ACB = 55° at the circle. Find ∠AOB. (1)</li>
+<li>ABCD is cyclic with ∠A = 72°. Find ∠C. (1)</li>
+<li>AB is a diameter and ∠ABC = 40°. Find ∠BAC. (2)</li>
+<li>O is the centre and ∠AOB = 120°. Find ∠OAB. (2)</li>
+<li>PQRS is cyclic and side QR is extended to T, with ∠SRT = 85°. Find ∠P. (2)</li>
+<li>∠A = (x + 20)° and ∠C = (2x + 10)° in cyclic ABCD. Find x. (2)</li>
+<li>Prove that the angle in a semicircle is 90°. (5)</li>
+<li>Prove that a cyclic parallelogram is a rectangle. (5)</li>
+<li>ABCD is cyclic with diagonals meeting at E. ∠DBC = 70° and ∠BAC = 30°. Find ∠BCD. (5)</li>
+</ol>
+<p><strong>Answers:</strong> 1) 110° 2) 108° 3) 50° 4) 30° 5) 85° 6) x = 50 7) see Section 9 Q2 8) see Example 10 9) ∠BAD = ∠BAC + ∠CAD = 30° + 70° (∠CAD = ∠DBC, same segment) = 100°, so ∠BCD = 80°</p>
+<h2 class="sec">Full Exam Practice Paper</h2>
+<p>Time: 1 hour · Marks: 40</p>
+<ol type="1">
+<li>Define a cyclic quadrilateral. (1)</li>
+<li>State the converse of the cyclic-quadrilateral theorem. (1)</li>
+<li>∠AOB = 96°. Find the angle the arc makes at a point on the major arc. (2)</li>
+<li>In cyclic ABCD, ∠B = 3∠D. Find ∠B and ∠D. (3)</li>
+<li>AB is a diameter and C is on the circle with AC = 6 cm and BC = 8 cm. Find AB and the radius. (3)</li>
+<li>A square is inscribed in a circle. What angle does each side make at the centre? (2)</li>
+<li>Prove that angles in the same segment are equal. (5)</li>
+<li>Two circles meet at A and B, and AC and AD are diameters. Prove that C, B and D are collinear. (5)</li>
+<li>O is the centre, ∠AOB = 80° and ∠PQB = 70°, where Q is where chord AP meets OB. Find ∠PBO. (5)</li>
+</ol>
+<p><strong>Answers:</strong> 1) a quadrilateral with all four vertices on one circle 2) if a pair of opposite angles is supplementary, the quadrilateral is cyclic 3) 48° 4) ∠D = 45°, ∠B = 135° 5) ∠ACB = 90°, so AB = 10 cm and the radius = 5 cm 6) 90° 7) each angle = ½ the same central angle 8) see Section 10 Q2 9) 70° (see the NIOS exercises tab, Q6)</p>
+</section>
+<div class="done"><button class="btn" id="mark">✅ Mark this lesson as done</button></div>
+</main>
+<script>
+const QUIZ = [{"q": "The angle subtended by an arc at the centre is ___ the angle at the circle:", "o": {"A": "equal to", "B": "half", "C": "double", "D": "three times"}, "a": "C", "w": "∠AOB = 2∠ACB."}, {"q": "The angle in a semicircle is:", "o": {"A": "45°", "B": "60°", "C": "90°", "D": "180°"}, "a": "C", "w": "Half of 180°."}, {"q": "In a cyclic quadrilateral, opposite angles are:", "o": {"A": "equal", "B": "complementary", "C": "supplementary", "D": "right angles"}, "a": "C", "w": "They add to 180°."}, {"q": "∠AOB = 100°. The angle on the major arc is:", "o": {"A": "50°", "B": "100°", "C": "130°", "D": "200°"}, "a": "A", "w": "½ × 100°."}, {"q": "In cyclic ABCD, ∠A = 80°. Then ∠C is:", "o": {"A": "80°", "B": "100°", "C": "90°", "D": "280°"}, "a": "B", "w": "180° − 80°."}, {"q": "Angles in the same segment of a circle are:", "o": {"A": "supplementary", "B": "equal", "C": "complementary", "D": "always 90°"}, "a": "B", "w": "Each is half the same central angle."}, {"q": "A cyclic parallelogram is always a:", "o": {"A": "rhombus", "B": "square", "C": "rectangle", "D": "trapezium"}, "a": "C", "w": "Opposite angles are equal and supplementary, so each is 90°."}, {"q": "An exterior angle of a cyclic quadrilateral equals the:", "o": {"A": "adjacent interior angle", "B": "interior opposite angle", "C": "angle at the centre", "D": "90°"}, "a": "B", "w": "180° − (the adjacent interior angle)."}, {"q": "O is the centre, OA = OB and ∠AOB = 80°. ∠OAB is:", "o": {"A": "40°", "B": "50°", "C": "80°", "D": "100°"}, "a": "B", "w": "(180° − 80°)/2."}, {"q": "Quadrilateral angles in order: 85°, 70°, 95°, 110°. It is:", "o": {"A": "cyclic", "B": "not cyclic", "C": "a rectangle", "D": "a square"}, "a": "A", "w": "85° + 95° = 180°."}];
+const LESSON = 16;
+document.querySelectorAll('.tab').forEach(t => t.onclick = () => {
+  document.querySelectorAll('.tab,.pane').forEach(e => e.classList.remove('on'));
+  t.classList.add('on'); document.getElementById('p' + t.dataset.t).classList.add('on');
+  window.scrollTo({top: 0, behavior: 'smooth'});
+});
+// Quiz
+const qbox = document.getElementById('quiz'); let right = 0, answered = 0;
+if (qbox && QUIZ.length) {
+  qbox.innerHTML = '<p>Tap the answer you think is right. You will see the correct answer and why.</p>' + QUIZ.map((q, i) => `
+    <div class="qcard" data-i="${i}"><div class="qn">Question ${i + 1} of ${QUIZ.length}</div><div class="qt">${q.q}</div>
+    ${Object.entries(q.o).map(([k, v]) => `<button class="opt" data-k="${k}"><b>${k}</b>${v}</button>`).join('')}
+    <div class="why"><b>Answer ${q.a}.</b> ${q.w}</div></div>`).join('') +
+    '<div class="score"><span id="sc">Score: 0 / ' + QUIZ.length + '</span><button class="btn" id="again">Try again</button></div>';
+  qbox.addEventListener('click', e => {
+    const o = e.target.closest('.opt'); if (!o) return; const card = o.closest('.qcard'); if (card.dataset.done) return;
+    const q = QUIZ[card.dataset.i]; card.dataset.done = 1; answered++;
+    card.querySelectorAll('.opt').forEach(b => { if (b.dataset.k === q.a) b.classList.add('right'); });
+    if (o.dataset.k === q.a) right++; else o.classList.add('wrong');
+    card.querySelector('.why').style.display = 'block';
+    document.getElementById('sc').textContent = `Score: ${right} / ${QUIZ.length}`;
+    if (answered === QUIZ.length) try { localStorage.setItem('qa211-quiz-' + LESSON, right + '/' + QUIZ.length); } catch (_) {}
+  });
+  qbox.addEventListener('click', e => { if (e.target.id === 'again') location.reload(); });
+}
+// Progress (saved on this device; account sync comes with paid enrolment)
+const key = 'qa211-done-' + LESSON;
+const showDone = () => { let d = false; try { d = localStorage.getItem(key) === '1'; } catch (_) {} document.getElementById('prog').textContent = d ? '✓ Done' : ''; document.getElementById('mark').textContent = d ? '✓ Lesson done' : '✅ Mark this lesson as done'; };
+document.getElementById('mark').onclick = () => { try { localStorage.setItem(key, '1'); } catch (_) {} showDone(); };
+showDone();
+</script>
+</body>
+</html>
