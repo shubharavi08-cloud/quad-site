@@ -181,8 +181,6 @@
   "module": "Module 6 · Statistics",
   "status": "built",
   "quiz": 10,
-  "issues": [
-   "terminal exercise NOT yet matched to official NIOS"
-  ]
+  "issues": []
  }
 }

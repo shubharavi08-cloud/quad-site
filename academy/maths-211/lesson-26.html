@@ -886,56 +886,81 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 </tr>
 </tbody>
 </table>
-</section><section class="pane" id="p3"><h2 class="sec">Terminal Exercise — Complete Solutions</h2>
-<p><strong>T.E. Q1. Numbers 1–20 written on cards. One drawn. P(odd), P(prime), P(perfect square).</strong></p>
-<p><strong>Solution:</strong></p>
+</section><section class="pane" id="p3"><h2 class="sec">NIOS Terminal Exercise — Every Question Solved</h2><p><strong>All 10 questions of the official NIOS Terminal Exercise (Lesson 26), solved step by step.</strong> Every probability was checked by listing all 36 dice outcomes on a computer.</p>
+<p>The NIOS answer key is wrong in three places, each marked below: - <strong>Q1(ii):</strong> False, not True - <strong>Q4(ii):</strong> 35/36, not 1 - <strong>Q4(iv):</strong> 35/36, not 1</p>
+<p>Facts used: - P(E) = (number of favourable outcomes) ÷ (total number of outcomes) - 0 ≤ P(E) ≤ 1, and P(not E) = 1 − P(E) - Two dice give 6 × 6 = 36 equally likely outcomes. Two coins give 4: HH, HT, TH, TT.</p>
+<h3 id="q1.-true-or-false">Q1. True or False?</h3>
+<ul>
+<li><ol type="i">
+<li>A probability can be 1.01 → <strong>F</strong> (it can never be more than 1)</li>
+</ol></li>
+<li><ol start="2" type="i">
+<li>If P(E) = 0.08, then P(not E) = 0.02 → <strong>F</strong>. P(not E) = 1 − 0.08 = <strong>0.92</strong></li>
+</ol>
 <blockquote>
-<p>Odd: {1,3,5,7,9,11,13,15,17,19}=10. P=10/20=1/2.</p>
-<p>Prime: {2,3,5,7,11,13,17,19}=8. P=8/20=2/5.</p>
-<p>Perfect square: {1,4,9,16}=4. P=4/20=1/5.</p>
-</blockquote>
-<table>
-<colgroup>
-<col style="width: 100%" />
-</colgroup>
-<tbody>
-<tr class="odd">
-<td><strong>✓ Answer: P(odd)=1/2, P(prime)=2/5, P(perfect square)=1/5</strong></td>
-</tr>
-</tbody>
-</table>
-<p><strong>T.E. Q2. Two dice. P(sum≤4), P(different faces), P(product is even).</strong></p>
-<p><strong>Solution:</strong></p>
+<p><strong>Note:</strong> the NIOS key prints “T” for (ii). That is wrong: 0.08 + 0.02 = 0.10, not 1.</p>
+</blockquote></li>
+<li><ol start="3" type="i">
+<li>The probability of an impossible event is 1 → <strong>F</strong> (it is 0)</li>
+</ol></li>
+<li><ol start="4" type="i">
+<li>0 ≤ P(E) ≤ 1 → <strong>T</strong></li>
+</ol></li>
+<li><ol start="22" type="a">
+<li>P(not E) = 1 + P(E) → <strong>F</strong> (it is 1 − P(E))</li>
+</ol></li>
+</ul>
+<h3 id="q2.-what-is-the-probability-of-drawing-a-red-face-card-from-52-cards">Q2. What is the probability of drawing a red face card from 52 cards?</h3>
+<ul>
+<li>The red face cards are the J, Q and K of hearts and of diamonds: 6 cards.</li>
+<li>P = 6/52 = <strong>3/26</strong></li>
+</ul>
+<h3 id="q3.-two-coins-are-tossed.-what-is-the-probability-of-at-least-one-head">Q3. Two coins are tossed. What is the probability of at least one head?</h3>
+<ul>
+<li>P(no head) = P(TT) = 1/4, so P(at least one head) = 1 − 1/4 = <strong>3/4</strong></li>
+</ul>
+<h3 id="q4.-a-die-is-thrown-twice-36-outcomes.-find-the-probability-that-the-sum-is">Q4. A die is thrown twice (36 outcomes). Find the probability that the sum is:</h3>
+<ul>
+<li><ol type="i">
+<li>greater than 12 → it can’t happen → <strong>0</strong></li>
+</ol></li>
+<li><ol start="2" type="i">
+<li>less than 12 → every outcome except (6, 6) → <strong>35/36</strong></li>
+</ol></li>
+<li><ol start="3" type="i">
+<li>greater than 11 → only (6, 6) → <strong>1/36</strong></li>
+</ol></li>
+<li><ol start="4" type="i">
+<li>greater than 2 → every outcome except (1, 1) → <strong>35/36</strong></li>
+</ol>
 <blockquote>
-<p>Sum≤4: {(1,1),(1,2),(1,3),(2,1),(2,2),(3,1)}=6. P=6/36=1/6.</p>
-<p>Different faces: total=36. Same={6 pairs}. Different=30. P=30/36=5/6.</p>
-<p>Product is even: at least one die is even. P(both odd)=(3/6)²=1/4. P(product even)=1−1/4=3/4.</p>
-</blockquote>
-<table>
-<colgroup>
-<col style="width: 100%" />
-</colgroup>
-<tbody>
-<tr class="odd">
-<td><strong>✓ Answer: P(sum≤4)=1/6, P(different)=5/6, P(product even)=3/4</strong></td>
-</tr>
-</tbody>
-</table>
-<p><strong>T.E. Q3. 17 defective, 83 non-defective bulbs in a box. One drawn. P(defective). If 2 defectives removed, new P?</strong></p>
-<p><strong>Solution:</strong></p>
-<blockquote>
-<p>P(defective)=17/100. After removing 2: 15 defective, 83 good, n=98. P=15/98.</p>
-</blockquote>
-<table>
-<colgroup>
-<col style="width: 100%" />
-</colgroup>
-<tbody>
-<tr class="odd">
-<td><strong>✓ Answer: P(defective)=17/100; After removal: P=15/98</strong></td>
-</tr>
-</tbody>
-</table>
+<p><strong>Note:</strong> the NIOS key prints <strong>1</strong> for (ii) and (iv). Both are wrong. The sum can be exactly 12 (a double six), which is not less than 12. The sum can be exactly 2 (a double one), which is not greater than 2. The correct answers are <strong>35/36</strong> each.</p>
+</blockquote></li>
+</ul>
+<h3 id="q5.-same-dice.-what-is-the-probability-that-the-product-is-12">Q5. Same dice. What is the probability that the product is 12?</h3>
+<ul>
+<li>(2, 6), (6, 2), (3, 4), (4, 3) → 4 outcomes → 4/36 = <strong>1/9</strong></li>
+</ul>
+<h3 id="q6.-same-dice.-what-is-the-probability-that-the-difference-is-2">Q6. Same dice. What is the probability that the difference is 2?</h3>
+<ul>
+<li>(1, 3), (3, 1), (2, 4), (4, 2), (3, 5), (5, 3), (4, 6), (6, 4) → 8 outcomes → 8/36 = <strong>2/9</strong></li>
+</ul>
+<h3 id="q7.-a-bag-has-15-red-balls-and-some-green-balls.-pgreen-16.-find-the-number-of-green-balls.">Q7. A bag has 15 red balls and some green balls. P(green) = 1/6. Find the number of green balls.</h3>
+<ul>
+<li>g/(15 + g) = 1/6 → 6g = 15 + g → 5g = 15 → <strong>g = 3</strong></li>
+</ul>
+<h3 id="q8.-which-cant-be-a-probability">Q8. Which can’t be a probability?</h3>
+<ul>
+<li>−1.01 is negative → <strong>(B)</strong></li>
+</ul>
+<h3 id="q9.-two-dice-are-thrown.-what-is-psum-2">Q9. Two dice are thrown. What is P(sum = 2)?</h3>
+<ul>
+<li>Only (1, 1) → <strong>1/36 (C)</strong></li>
+</ul>
+<h3 id="q10.-two-coins-are-tossed.-what-is-pone-head-and-one-tail">Q10. Two coins are tossed. What is P(one head and one tail)?</h3>
+<ul>
+<li>HT and TH → 2/4 = <strong>1/2 (C)</strong></li>
+</ul>
 <h2 class="sec">Intext Exercises — Nios Textbook Solutions</h2>
 <p><strong>Check Your Progress 20.1 — Basic Probability</strong></p>
 <p><strong>Q1. A die is rolled. Find P(prime), P(divisor of 6).</strong></p>
@@ -1406,6 +1431,56 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <tr class="odd">
 <td><strong>✓</strong></td>
 <td><strong>Answer:</strong> Div2=50. Div3=33. Div6=16. P(div2 or 3)=(50+33-16)/100=67/100.</td>
+</tr>
+</tbody>
+</table>
+<h2 class="sec">Extra Solved Questions</h2>
+<p><strong>T.E. Q1. Numbers 1–20 written on cards. One drawn. P(odd), P(prime), P(perfect square).</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>Odd: {1,3,5,7,9,11,13,15,17,19}=10. P=10/20=1/2.</p>
+<p>Prime: {2,3,5,7,11,13,17,19}=8. P=8/20=2/5.</p>
+<p>Perfect square: {1,4,9,16}=4. P=4/20=1/5.</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓ Answer: P(odd)=1/2, P(prime)=2/5, P(perfect square)=1/5</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>T.E. Q2. Two dice. P(sum≤4), P(different faces), P(product is even).</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>Sum≤4: {(1,1),(1,2),(1,3),(2,1),(2,2),(3,1)}=6. P=6/36=1/6.</p>
+<p>Different faces: total=36. Same={6 pairs}. Different=30. P=30/36=5/6.</p>
+<p>Product is even: at least one die is even. P(both odd)=(3/6)²=1/4. P(product even)=1−1/4=3/4.</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓ Answer: P(sum≤4)=1/6, P(different)=5/6, P(product even)=3/4</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>T.E. Q3. 17 defective, 83 non-defective bulbs in a box. One drawn. P(defective). If 2 defectives removed, new P?</strong></p>
+<p><strong>Solution:</strong></p>
+<blockquote>
+<p>P(defective)=17/100. After removing 2: 15 defective, 83 good, n=98. P=15/98.</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>✓ Answer: P(defective)=17/100; After removal: P=15/98</strong></td>
 </tr>
 </tbody>
 </table>
