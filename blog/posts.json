@@ -1,6 +1,12 @@
 {
  "posts": [
   {
+   "title": "Electricity Class 10: 7 Must-Do Board Questions, Solved (CBSE Science Chapter 11, Ohm's Law, Resistors and Power)",
+   "url": "https://quadacademy.org/blog/electricity-board-questions/",
+   "date": "2026-12-04",
+   "description": "CBSE Class 10 Science Chapter 11 solved: ammeter and voltmeter, Ohm's law with a fixed battery, the fuse and heater question, the V-I graph, resistors in series and parallel, R = ρl/A and Joule's law, with traps and try-its."
+  },
+  {
    "title": "Magnetic Effects of Electric Current Class 10: 7 Must-Do Board Questions, Solved (CBSE Science Chapter 12, Hand Rules and Solenoid)",
    "url": "https://quadacademy.org/blog/magnetic-effects-of-electric-current-board-questions/",
    "date": "2026-12-02",
@@ -173,6 +179,12 @@
      "blogPost": [
       {
        "@type": "BlogPosting",
+       "headline": "Electricity Class 10: 7 Must-Do Board Questions, Solved (CBSE Science Chapter 11, Ohm's Law, Resistors and Power)",
+       "url": "https://quadacademy.org/blog/electricity-board-questions/",
+       "datePublished": "2026-12-04"
+      },
+      {
+       "@type": "BlogPosting",
        "headline": "Magnetic Effects of Electric Current Class 10: 7 Must-Do Board Questions, Solved (CBSE Science Chapter 12, Hand Rules and Solenoid)",
        "url": "https://quadacademy.org/blog/magnetic-effects-of-electric-current-board-questions/",
        "datePublished": "2026-12-02"
@@ -328,6 +340,47 @@
        "datePublished": "2026-11-06"
       }
      ]
+    }
+   ]
+  },
+  {
+   "path": "blog/electricity-board-questions/index.html",
+   "priority": 0.6,
+   "jsonld": [
+    {
+     "@type": "BlogPosting",
+     "headline": "Electricity Class 10: 7 Must-Do Board Questions, Solved (CBSE Science Chapter 11, Ohm's Law, Resistors and Power)",
+     "description": "CBSE Class 10 Science Chapter 11 solved: ammeter and voltmeter, Ohm's law with a fixed battery, the fuse and heater question, the V-I graph, resistors in series and parallel, R = ρl/A and Joule's law, with traps and try-its.",
+     "url": "https://quadacademy.org/blog/electricity-board-questions/",
+     "mainEntityOfPage": "https://quadacademy.org/blog/electricity-board-questions/",
+     "datePublished": "2026-12-04",
+     "dateModified": "2026-12-04",
+     "inLanguage": "en-IN",
+     "wordCount": 1500,
+     "author": {
+      "@type": "Organization",
+      "name": "Team QUAD",
+      "@id": "https://quadacademy.org/#org"
+     },
+     "publisher": {
+      "@id": "https://quadacademy.org/#org"
+     },
+     "educationalLevel": "Class 10",
+     "keywords": "Science, Chapter 11, Electricity, Ohm's law, resistance, resistivity, ammeter, voltmeter, V-I graph, series and parallel, electric power, fuse, Joule's law of heating, CBSE board questions",
+     "image": "https://i.ytimg.com/vi/JYtaKy0aaJE/hqdefault.jpg",
+     "isPartOf": {
+      "@type": "Blog",
+      "url": "https://quadacademy.org/blog/"
+     },
+     "video": {
+      "@type": "VideoObject",
+      "name": "Electricity Class 10 Important Questions: 7 must-do + Ohm's law tricks",
+      "description": "CBSE Class 10 Science Chapter 11 solved: ammeter and voltmeter, Ohm's law with a fixed battery, the fuse and heater question, the V-I graph, resistors in series and parallel, R = ρl/A and Joule's law, with traps and try-its.",
+      "thumbnailUrl": "https://i.ytimg.com/vi/JYtaKy0aaJE/hqdefault.jpg",
+      "uploadDate": "2026-12-04",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/JYtaKy0aaJE",
+      "contentUrl": "https://www.youtube.com/watch?v=JYtaKy0aaJE"
+     }
     }
    ]
   },
