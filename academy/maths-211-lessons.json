@@ -53,9 +53,7 @@
   "module": "Module 2 · Commercial Mathematics",
   "status": "built",
   "quiz": 10,
-  "issues": [
-   "terminal exercise NOT yet matched to official NIOS"
-  ]
+  "issues": []
  },
  "9": {
   "title": "Instalment Buying",
