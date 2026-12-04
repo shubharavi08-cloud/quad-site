@@ -92,6 +92,29 @@ footer{text-align:center;color:var(--ink2);font-size:15px;padding:26px 12px 40px
     <div>✅<b>Checked answers</b>Every key matched with the official NIOS syllabus.</div>
   </div>
 
+  <h2>🧪 Labs (opening soon)</h2>
+  <div class="grid">
+    <div class="card" style="padding:16px 18px"><div style="font-size:40px">➗</div><h3>Maths Lab</h3><p>Hands-on activities for every lesson. ₹999 a year. 1 free try per activity for enrolled learners.</p><div class="status">Opening soon</div></div>
+    <div class="card" style="padding:16px 18px"><div style="font-size:40px">🔬</div><h3>Science Lab</h3><p>Virtual experiments you can repeat. ₹999 a year.</p><div class="status">Opening soon</div></div>
+    <div class="card" style="padding:16px 18px"><div style="font-size:40px">🔭</div><h3>Astronomy Lab</h3><p>Explore the sky and space. ₹999 a year.</p><div class="status">Opening soon</div></div>
+  </div>
+
+  <div class="premier" id="tuition" style="background:linear-gradient(135deg,#0f3b40,#139fb3)">
+    <div style="font-size:46px">🎓</div>
+    <div style="flex:1;min-width:220px">
+      <h3>Group classes &amp; one-to-one tuition</h3>
+      <p>Tell us your class and subject. We reply on WhatsApp.</p>
+      <label style="display:flex;gap:8px;align-items:flex-start;font-size:15px;margin-top:8px"><input type="checkbox" id="tc" style="margin-top:4px"><span>I agree that QUAD Academy may message me on WhatsApp about tuition and share my enquiry with its teaching partner.</span></label>
+    </div>
+    <a class="btn" id="tbtn" href="#" style="opacity:.5;pointer-events:none">WhatsApp us</a>
+  </div>
+  <script>
+  (function(){var c=document.getElementById('tc'),b=document.getElementById('tbtn');
+  function u(){var on=c.checked;b.style.opacity=on?1:.5;b.style.pointerEvents=on?'auto':'none';
+   b.href=on?'https://wa.me/918088443156?text='+encodeURIComponent('Hi QUAD Academy, I want group / one-to-one tuition. Class: ___  Subject: ___'):'#';b.target='_blank';b.rel='noopener';}
+  c.addEventListener('change',u);u();})();
+  </script>
+
   <div class="premier">
     <div style="font-size:46px">🌟</div>
     <div style="flex:1;min-width:220px">
