@@ -42,3 +42,4 @@ Firebase project: quad-academy-by-osh (Google account quadacademy4@gmail.com), F
 - GUARD (added after L9 Q7 slip): for every "simplifies to" line, put the final answer back into that line with Python before publishing.
 - Quiz-key warnings for L19 Q9 and L20 Q1,Q3,Q4,Q7,Q8 checked by hand on 4 Dec: all keys correct (the warning reads the working text, not the option). False positives.
 - L21 quiz Q10 warning checked 4 Dec: key 4× is correct (false positive).
+- L12 Concurrent Lines WRITTEN 4 Dec from official NIOS Chapter-12 (source: _tools/academy/written/l12/lesson12.md + figs.py → docx in /home/claude/src/g211/211/). All numbers checked; 5 accurate diagrams; phone render tested. build_all.py now also updates the course index.

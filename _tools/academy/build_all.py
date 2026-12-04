@@ -16,7 +16,7 @@ L = {
  9:("Instalment Buying",C,"NIOS_Math211_Lesson9_InstalmentBuying.docx"),
  10:("Lines and Angles",G,"NIOS_Math211_Lesson10_LinesAndAngles.docx"),
  11:("Congruence of Triangles",G,"NIOS_Math211_Lesson11_CongruentTriangles.docx"),
- 12:("Concurrent Lines",G,None),
+ 12:("Concurrent Lines",G,"NIOS_Math211_Lesson12_ConcurrentLines_OSH.docx"),
  13:("Quadrilaterals",G,"NIOS_Math211_Lesson14_Quadrilaterals.docx"),
  14:("Similarity of Triangles",G,"NIOS_Math211_Lesson12_SimilarTriangles.docx"),
  15:("Circles",G,"NIOS_Math211_Lesson13_Circles.docx"),
@@ -39,3 +39,11 @@ for n,(t,m,f) in L.items():
     report[n] = {"title":t,"module":m,"status":"built","quiz":nq,"issues":iss}
 json.dump(report, open(OUT+'/../maths-211-lessons.json','w'), ensure_ascii=False, indent=1)
 for n,r in report.items(): print(n, r['status'], r.get('quiz',''), r['title'], '|', '; '.join(r.get('issues',[]))[:220])
+# keep the course index in step with the report: built lessons become links
+import re
+idx = pathlib.Path(OUT) / 'index.html'; h = idx.read_text()
+for n, r in report.items():
+    if r['status'] == 'built':
+        h = re.sub(r'<div class="les off"><span class="no">%d</span><span class="t">([^<]*)</span><span class="st">Being written</span></div>' % n,
+                   r'<a class="les" href="lesson-%02d.html"><span class="no">%d</span><span class="t">\1</span><span class="st" data-n="%d">Open →</span></a>' % (n, n, n), h)
+idx.write_text(h)
