@@ -123,8 +123,7 @@
   "status": "built",
   "quiz": 10,
   "issues": [
-   "Q9: key 'A — y=(4+2' does not match option text '3'",
-   "terminal exercise NOT yet matched to official NIOS"
+   "Q9: key 'A — y=(4+2' does not match option text '3'"
   ]
  },
  "20": {
