@@ -40,3 +40,4 @@ Firebase project: quad-academy-by-osh (Google account quadacademy4@gmail.com), F
 - Syllabus check vs official NIOS text (4 Dec): L3 has polynomial division but NOT remainder/factor theorem by name (keep as "extra"; NIOS practice paper uses factor idea). L19 official = distance, section formula, centroid only → replaced quiz Q4, Q6, Q8 (slope/area removed). L25 official = mean/median/mode of simple & frequency data only → replaced quiz Q4, Q5, Q6, Q9 (grouped formulas/empirical removed). Lesson notes for L19/L25 still contain off-syllabus parts: mark them "Beyond NIOS" when editing those lessons.
 
 - GUARD (added after L9 Q7 slip): for every "simplifies to" line, put the final answer back into that line with Python before publishing.
+- Quiz-key warnings for L19 Q9 and L20 Q1,Q3,Q4,Q7,Q8 checked by hand on 4 Dec: all keys correct (the warning reads the working text, not the option). False positives.
