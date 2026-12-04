@@ -51,3 +51,4 @@ Firebase project: quad-academy-by-osh (Google account quadacademy4@gmail.com), F
 - WORKSHEETS: engine + ws_1_6.py in _tools/academy/worksheets/ (answers computed by sympy). ws-01..06 BUILT & TESTED (phone + A4 PDF: 2 question pages + key page). Links on lesson pages + index section.
 - ws-07..12 BUILT & TESTED 4 Dec.
 - ws-13..19 BUILT & TESTED 4 Dec.
+- ws-20..26 BUILT & TESTED 4 Dec — all 26 worksheets done.
