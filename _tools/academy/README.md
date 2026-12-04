@@ -25,3 +25,9 @@ Firebase project: quad-academy-by-osh (Google account quadacademy4@gmail.com), F
 - Maths Lab: after a learner completes a topic, they get ONE free lab practice access for that topic; more access is a paid extra.
 - Price ₹999 per subject, Pass Pack ₹3,999; course must not cheapen OSH Premier (60-day fee credit to Premier).
 - Large readable text, rich colourful design. Never ship a first draft; quality first.
+
+## QC log — 4 Dec 2026 (session 2): quiz answers hand-checked for all 21 built lessons
+- Fixed (in quiz_fixes.json): L2 Q9 messy reasoning; L4 Q3 duplicate options; L5 Q6 unsolvable system replaced, Q9 garbled; L6 Q5 wrong key (A), Q9 wrong key (D); L7 Q6 wrong key (A), Q7 correct answer missing from options, Q9 wrong key (A); L13 Q8 missing context; L14 Q9 garbled + duplicate options.
+- Checked correct: L1, L3, L8, L9, L10, L11, L15, L19, L20, L21, L22, L25, L26 (checker flags on 19/20/21 are false positives).
+- Still to verify against official NIOS syllabus: L3 quiz includes remainder/factor theorem; L19 includes slope/area of triangle; L25 empirical mode relation.
+- L24 has no quiz yet (source thin).

@@ -46,9 +46,7 @@
   "module": "Module 1 · Algebra",
   "status": "built",
   "quiz": 10,
-  "issues": [
-   "Q9: key 'B — 22' does not match option text '25'"
-  ]
+  "issues": []
  },
  "8": {
   "title": "Percentage and its Applications",

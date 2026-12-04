@@ -69,6 +69,10 @@ def build(docx, lesson_no, title, module, out_dir):
     h = FIX(h); md = FIX(md)
     parts = split_sections(h)
     quiz, issues = parse_mcq(md)
+    fx = json.load(open(pathlib.Path(__file__).with_name('quiz_fixes.json'))).get(str(lesson_no), {})
+    for qn, f in fx.items():  # hand-checked corrections (QC log)
+        if int(qn) <= len(quiz): quiz[int(qn)-1].update(f)
+    issues = [i for i in issues if not any(i.startswith(f'Q{q}:') for q in fx)]
     missing = [n for n in range(1, 15) if n not in parts]
     if missing: issues.append(f"missing sections {missing}")
     tabs = []
