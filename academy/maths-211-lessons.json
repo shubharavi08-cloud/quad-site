@@ -11,9 +11,7 @@
   "module": "Module 1 · Algebra",
   "status": "built",
   "quiz": 10,
-  "issues": [
-   "terminal exercise NOT yet matched to official NIOS"
-  ]
+  "issues": []
  },
  "3": {
   "title": "Algebraic Expressions and Polynomials",
