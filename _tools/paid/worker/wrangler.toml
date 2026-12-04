@@ -1,0 +1,9 @@
+name = "qa-access"
+main = "src/index.js"
+compatibility_date = "2026-11-01"
+[vars]
+FIREBASE_PROJECT = "quad-academy-by-osh"
+ALLOWED_ORIGIN = "https://quadacademy.org"
+[[kv_namespaces]]
+binding = "KV"
+id = "PASTE_KV_ID_AFTER_CREATING"
