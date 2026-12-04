@@ -22,7 +22,7 @@ L = {
  15:("Circles",G,"NIOS_Math211_Lesson13_Circles.docx"),
  16:("Angles in a Circle and Cyclic Quadrilateral",G,"NIOS_Math211_Lesson16_AnglesInCircle_OSH.docx"),
  17:("Secants, Tangents and their Properties",G,"NIOS_Math211_Lesson17_SecantsTangents_OSH.docx"),
- 18:("Constructions",G,None),
+ 18:("Constructions",G,"NIOS_Math211_Lesson18_Constructions_OSH.docx"),
  19:("Co-ordinate Geometry",G,"NIOS_Math211_Lesson16_CoordinateGeometry.docx"),
  20:("Perimeter and Area of Plane Figures",ME,"NIOS_Math211_Lesson15_Areas.docx"),
  21:("Surface Area and Volume of Solid Figures",ME,"NIOS_Math211_Lesson17_SurfaceAreasVolumes.docx"),

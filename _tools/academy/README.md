@@ -47,3 +47,4 @@ Firebase project: quad-academy-by-osh (Google account quadacademy4@gmail.com), F
 - L16 Angles in a Circle WRITTEN 4 Dec (official CYP 16.1–16.2 + TE solved; NIOS key correct). Source _tools/academy/written/l16/.
 - L17 Secants & Tangents WRITTEN 4 Dec. NIOS issues: CYP17.2 Q1 4.3→4.5; TE Q4 figure 30° vs lengths; TE Q6 misprint ∠ABC→∠BAC.
 - L23 Special Angles WRITTEN 4 Dec. NIOS key errors: CYP23.1 Q1(iii) printed expr = 4−2√2 not 0; TE Q1(iii) 10/33 not 40/121; TE Q8 866 m not 433 m.
+- L18 Constructions WRITTEN 4 Dec (check-values computed for every construction). ALL 26 LESSONS BUILT; all 26 pages tested (no broken images, no JS errors, 10-question quiz each).

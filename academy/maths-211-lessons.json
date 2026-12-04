@@ -121,7 +121,9 @@
  "18": {
   "title": "Constructions",
   "module": "Module 3 · Geometry",
-  "status": "to write"
+  "status": "built",
+  "quiz": 10,
+  "issues": []
  },
  "19": {
   "title": "Co-ordinate Geometry",
