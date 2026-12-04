@@ -164,7 +164,9 @@
  "23": {
   "title": "Trigonometric Ratios of Some Special Angles",
   "module": "Module 5 · Trigonometry",
-  "status": "to write"
+  "status": "built",
+  "quiz": 10,
+  "issues": []
  },
  "24": {
   "title": "Data and their Representation",

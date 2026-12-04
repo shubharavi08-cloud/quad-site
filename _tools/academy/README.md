@@ -46,3 +46,4 @@ Firebase project: quad-academy-by-osh (Google account quadacademy4@gmail.com), F
 - L24 sections 5–14 WRITTEN 4 Dec (official intext CYP 24.1–24.5 solved; NIOS key errors: CYP24.2 Q5 counts 230–250=6, 270–290=1, total 28; CYP24.3 Q2 146 not 140). Pie chart/ogive marked extra. Source _tools/academy/written/l24/.
 - L16 Angles in a Circle WRITTEN 4 Dec (official CYP 16.1–16.2 + TE solved; NIOS key correct). Source _tools/academy/written/l16/.
 - L17 Secants & Tangents WRITTEN 4 Dec. NIOS issues: CYP17.2 Q1 4.3→4.5; TE Q4 figure 30° vs lengths; TE Q6 misprint ∠ABC→∠BAC.
+- L23 Special Angles WRITTEN 4 Dec. NIOS key errors: CYP23.1 Q1(iii) printed expr = 4−2√2 not 0; TE Q1(iii) 10/33 not 40/121; TE Q8 866 m not 433 m.
