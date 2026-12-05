@@ -72,7 +72,7 @@ code,kbd{font-family:"DejaVu Sans Mono",Consolas,monospace;background:#ffffff14;
 <script>
 "use strict";
 /* ---------- task data ---------- */
-const UNITS={"0":"Unit 0 · Start here","1":"Unit 1 · Operating systems"};
+const UNITS={"0":"Unit 0 · Start here","1":"Unit 1 · Operating systems","2":"Unit 2 · Computer networks"};
 const TASKS=[
  {id:"u0a",unit:"0",lesson:"0.2",t:"Hello, terminal!",mode:"linux",d:"Type <code>whoami</code> and press Enter to see who is logged in.",hint:"Type the word whoami, all joined, then Enter.",check:(S)=>S.ran(/^whoami$/)},
  {id:"u0b",unit:"0",lesson:"0.2",t:"Where am I?",mode:"linux",d:"Show the folder you are in with <code>pwd</code>, then list what's inside it with <code>ls</code>.",hint:"Run pwd, then run ls.",check:(S)=>S.ran(/^pwd$/)&&S.ran(/^ls\b/)},
@@ -101,6 +101,23 @@ const TASKS=[
  {id:"o15",unit:"1",lesson:"1.5",t:"Install order",mode:"order",d:"Put the Windows install steps in the right order.",items:["Back up files and make a bootable USB","Open BIOS/UEFI and put USB first in boot order","Boot from USB, choose language → Install now","Choose Custom: Install Windows only","Pick the drive and wait while files copy","Set region, network and a user with a strong password","Install drivers and run Windows Update"]},
  {id:"q15a",unit:"1",lesson:"1.5",t:"BIOS key",mode:"quiz",d:"Which keys usually open the BIOS / UEFI settings while the computer starts?",opts:["Ctrl + Alt + T","F2, F12 or DEL","Windows + R","Esc + Enter"],ans:1,why:"It depends on the brand, but F2, F12 or DEL are the usual keys."},
  {id:"q15b",unit:"1",lesson:"1.5",t:"Bootable USB tool",mode:"quiz",d:"Which free tool can make a bootable USB drive?",opts:["Rufus","Excel","Notepad","Paint"],ans:0,why:"Rufus (also Ventoy, UNetbootin, Universal USB Installer)."},
+ {id:"q21a",unit:"2",lesson:"2.1",t:"Which device?",mode:"quiz",d:"Which device converts digital data to analog signals and back?",opts:["Switch","Modem","Hub","RJ45"],ans:1,why:"A modem (modulator–demodulator) converts digital ↔ analog."},
+ {id:"q21b",unit:"2",lesson:"2.1",t:"Hub or switch?",mode:"quiz",d:"Which device sends a message only to the computer it is meant for, using MAC addresses?",opts:["Hub","Switch","Modem","Bridge"],ans:1,why:"A switch reads MAC addresses. A hub sends to every port, which makes snooping easy."},
+ {id:"q21c",unit:"2",lesson:"2.1",t:"Network types",mode:"quiz",d:"Your school's private staff portal, only for teachers, is an…",opts:["Internet","Intranet","Extranet","WAN"],ans:1,why:"An intranet is private to one organisation."},
+ {id:"q21d",unit:"2",lesson:"2.1",t:"Guided or unguided?",mode:"quiz",d:"Which of these is a <b>guided</b> (cable) medium?",opts:["Wi‑Fi","Bluetooth","Optical fibre","Satellite"],ans:2,why:"Optical fibre is a cable that carries light. The others travel through the air."},
+ {id:"q22a",unit:"2",lesson:"2.2",t:"Valid address?",mode:"quiz",d:"Which is a <b>valid</b> IPv4 address?",opts:["192.168.1.300","10.0.0.256","172.16.4.20","192.168.1"],ans:2,why:"Four octets, each 0–255. Only 172.16.4.20 fits."},
+ {id:"q22b",unit:"2",lesson:"2.2",t:"Private or public?",mode:"quiz",d:"Which address is <b>private</b>?",opts:["8.8.8.8","142.250.183.14","192.168.0.10","103.21.244.0"],ans:2,why:"192.168.x.x is a private range (so are 10.x and 172.16–31.x)."},
+ {id:"n22a",unit:"2",lesson:"2.2",t:"Find the router",mode:"win",d:"Find your router's address: run <code>ipconfig</code> and look for the Default Gateway. Then type it as <code>echo 192.168…</code>",hint:"Run ipconfig, read the Default Gateway line, then: echo 192.168.1.1",check:(S)=>S.ran(/^ipconfig/i)&&S.ran(/^echo\s+192\.168\.1\.1$/i)},
+ {id:"n22b",unit:"2",lesson:"2.2",t:"Ask the phone book",mode:"linux",d:"Ask DNS for the IP address of <code>ourschoolhouse.in</code>.",hint:"nslookup ourschoolhouse.in",check:(S)=>S.ran(/^nslookup\s+ourschoolhouse\.in$/)},
+ {id:"o23",unit:"2",lesson:"2.3",t:"Stack the OSI layers",mode:"order",d:"Put the 7 OSI layers in order, from <b>Layer 1 (bottom)</b> to <b>Layer 7 (top)</b>. Tip: Please Do Not Throw Sausage Pizza Away!",items:["Physical","Data link","Network","Transport","Session","Presentation","Application"]},
+ {id:"q23a",unit:"2",lesson:"2.3",t:"Secure web port",mode:"quiz",d:"Which port does HTTPS use?",opts:["22","80","443","3389"],ans:2,why:"HTTPS uses 443. HTTP uses 80."},
+ {id:"q23b",unit:"2",lesson:"2.3",t:"Remote login port",mode:"quiz",d:"Which service listens on port 22?",opts:["SSH, secure remote login","SMTP, email","DNS","RDP, remote desktop"],ans:0,why:"22 = SSH. 25 = SMTP, 53 = DNS, 3389 = RDP."},
+ {id:"q23c",unit:"2",lesson:"2.3",t:"TCP or UDP?",mode:"quiz",d:"Which protocol sets up a connection first and makes sure every piece arrives in order?",opts:["UDP","TCP","ICMP","ARP"],ans:1,why:"TCP is connection-oriented and reliable. UDP is faster but does no checking."},
+ {id:"n24a",unit:"2",lesson:"2.4",t:"Follow the path",mode:"win",d:"Show every hop on the way to <code>google.com</code>.",hint:"tracert google.com",check:(S)=>S.ran(/^tracert\s+google\.com$/i)},
+ {id:"n24b",unit:"2",lesson:"2.4",t:"Spot the open door",mode:"win",d:"Run <code>netstat -an</code>. One port is LISTENING that is used for Windows Remote Desktop. Type its number as <code>echo …</code>",hint:"Run netstat -an. Remote Desktop (RDP) uses port 3389 → echo 3389",check:(S)=>S.ran(/^netstat\s+-an$/i)&&S.ran(/^echo\s+3389$/i)},
+ {id:"n24c",unit:"2",lesson:"2.4",t:"Fix the internet!",mode:"win",scn:"dns",d:"A customer says: “Websites won't open!” Run the 2-minute check: <code>ipconfig</code>, <code>ping 192.168.1.1</code>, <code>ping 8.8.8.8</code>, <code>nslookup google.com</code>. What's broken? Type <code>echo wifi</code>, <code>echo isp</code> or <code>echo dns</code>.",hint:"If the router and 8.8.8.8 reply, but names don't work, the problem is DNS → echo dns",check:(S)=>S.ran(/^ping\s+8\.8\.8\.8$/i)&&S.ran(/^nslookup\b/i)&&S.ran(/^echo\s+dns$/i)},
+ {id:"r25",unit:"2",lesson:"2.5",t:"Secure the router",mode:"router",d:"This is a <b>pretend</b> router settings page. Choose the safest setting for every row, then press Check."},
+ {id:"q25a",unit:"2",lesson:"2.5",t:"Wi‑Fi security",mode:"quiz",d:"Which Wi‑Fi security setting should you choose?",opts:["Open (no password)","WEP","WPA3 (or WPA2)","WPS button only"],ans:2,why:"WPA3, or WPA2 for older devices. Open and WEP are unsafe."},
 ];
 
 /* ---------- storage (safe) ---------- */
@@ -118,8 +135,8 @@ function winFS(){return {type:"d",kids:{C:{type:"d",kids:{Users:{type:"d",kids:{
   Desktop:{type:"d",kids:{}},Documents:{type:"d",kids:{}},Downloads:{type:"d",kids:{}},"notes.txt":{type:"f",txt:"Cyber notes: use strong passwords."}}}}},Windows:{type:"d",kids:{}}}}}}}
 
 const M={};          // machine state
-function boot(mode){
-  M.mode=mode;M.hist=[];M.cmds=[];
+function boot(mode,scn){
+  M.mode=mode;M.scn=scn||"";M.hist=[];M.cmds=[];
   if(mode==="win"){M.fs=winFS();M.cwd="C:\\Users\\Asha"}else{M.fs=linuxFS();M.cwd="/home/asha"}
   M.users={asha:["asha","sudo"],oldstaff:["oldstaff"]};
 }
@@ -201,6 +218,8 @@ function run(line){
     case "free": out(/h/.test(flags)?"               total        used        free\nMem:           3.8Gi       1.2Gi       2.1Gi\nSwap:          2.0Gi          0B       2.0Gi":"               total        used        free\nMem:         3984000     1258000     2202000"); return ok(c);
     case "ping": { const h=files[0]; if(!h) return err("ping: usage error: Destination address required"); const n=+((args[args.indexOf("-c")+1])||4)||4; const ip=h==="localhost"||h==="127.0.0.1"?"127.0.0.1":"142.250.183.14";
       let s=`PING ${esc(h)} (${ip}) 56(84) bytes of data.\n`;for(let i=1;i<=Math.min(n,6);i++)s+=`64 bytes from ${ip}: icmp_seq=${i} ttl=117 time=${20+i}.4 ms\n`;s+=`--- ${esc(h)} ping statistics ---\n${Math.min(n,6)} packets transmitted, ${Math.min(n,6)} received, 0% packet loss`; if(!args.includes("-c")) s+="\n(Real Linux keeps pinging until you press Ctrl+C. Tip: use -c 4)"; out(s); return ok(c);}
+    case "nslookup": case "dig": { const h=files[0]; if(!h) return err("Usage: nslookup name"); out(`Server:\t\t127.0.0.53\nAddress:\t127.0.0.53#53\n\nNon-authoritative answer:\nName:\t${esc(h)}\nAddress: ${/ourschoolhouse/.test(h)?"(the site's IP address)":"142.250.183.14"}`); return ok(c);}
+    case "traceroute": { const h=files[0]; if(!h) return err("Usage: traceroute host"); out(`traceroute to ${esc(h)} (142.250.183.14), 30 hops max\n 1  _gateway (192.168.1.1)  1.9 ms\n 2  10.20.0.1  8.7 ms\n 3  72.14.194.18  13.6 ms\n 4  142.250.183.14  20.8 ms`); return ok(c);}
     case "ip": case "ifconfig": out("eth0: inet 192.168.1.20  netmask 255.255.255.0  broadcast 192.168.1.255\nlo:   inet 127.0.0.1  netmask 255.0.0.0"); return ok(c);
     case "apt": if(need())return; if(args[0]==="update") out("Hit:1 http://in.archive.ubuntu.com/ubuntu noble InRelease\nReading package lists... Done"); else if(args[0]==="install"&&args[1]) out(`Reading package lists... Done\nSetting up ${esc(args[1])} ... Done`); else return err("apt: try 'apt update' or 'apt install <package>'"); return ok("sudo "+c);
     case "adduser": { if(need())return; const u=files[0]; if(!u) return err("adduser: please give a user name"); if(/[A-Z]/.test(u)) return err("adduser: Please enter a username matching the regular expression ^[a-z][-a-z0-9_]*$ (use small letters)"); if(M.users[u]) return err(`adduser: The user '${u}' already exists.`); M.users[u]=[u]; node("/home").kids[u]={type:"d",owner:u,mode:"rwxr-x---",kids:{}}; out(`Adding user '${u}' ...\nCreating home directory '/home/${u}' ...\nNew password: ********\npasswd: password updated successfully\nIs the information correct? [Y/n] Y`); return ok("sudo "+c);}
@@ -210,7 +229,7 @@ function run(line){
     case "id": out("uid=1000(asha) gid=1000(asha) groups=1000(asha),27(sudo)"); return ok(c);
     case "passwd": out("Changing password for asha.\nCurrent password: ********\nNew password: ********\npasswd: password updated successfully"); return ok(c);
     case "history": out(M.hist.map((h,i)=>String(i+1).padStart(4)+"  "+esc(h)).join("\n")); return ok(c);
-    case "help": out("Practice commands: pwd ls cd mkdir rmdir touch rm cp mv cat echo chmod date free ping ip whoami id groups passwd history clear\nWith sudo: apt adduser deluser usermod\nTry: man ls"); return ok(c);
+    case "help": out("Practice commands: pwd ls cd mkdir rmdir touch rm cp mv cat echo chmod date free ping ip nslookup traceroute whoami id groups passwd history clear\nWith sudo: apt adduser deluser usermod\nTry: man ls"); return ok(c);
     case "man": { const pg={ls:"ls - list directory contents. -l long list with permissions.",chmod:"chmod - change file mode bits. Numbers: r=4 w=2 x=1, e.g. chmod 640 file.",cd:"cd - change the working directory. cd .. goes up.",rm:"rm - remove files. rm -r removes folders. No undo!",ping:"ping - send ICMP echo requests. -c N stops after N."}; out(esc(pg[files[0]]||`No manual entry for ${files[0]||"?"} (in this practice lab)`)+"\n(press q to quit in real Linux)"); return ok(c);}
     case "exit": out("(In a real terminal, exit closes the window.)"); return ok(c);
     case "nmap": case "wireshark": case "nessus": out("This tool comes in Unit 5 and 6. For now, finish Unit 1!"); return;
@@ -234,28 +253,45 @@ function runWin(c){
     case "type": { const n=node(abs(files[0])); if(!n||n.type!=="f") return err("The system cannot find the file specified."); out(esc(n.txt||"")); return ok(c);}
     case "cls": scr.querySelectorAll("div:not(.inrow)").forEach(d=>d.remove()); return ok(c);
     case "echo": out(esc(args.join(" "))); return ok(c);
-    case "ipconfig": out("Windows IP Configuration\n\nWireless LAN adapter Wi-Fi:\n\n   IPv6 Address. . . . . . . . . . . : fe80::1c2a:5b7f:9e10:4d21%12\n   IPv4 Address. . . . . . . . . . . : 192.168.1.7\n   Subnet Mask . . . . . . . . . . . : 255.255.255.0\n   Default Gateway . . . . . . . . . : 192.168.1.1"); return ok(c);
-    case "ping": { const h=files[0]; if(!h) return err("Usage: ping target_name"); const ip=/^(localhost|127\.0\.0\.1)$/i.test(h)?"127.0.0.1":"142.250.183.14"; out(`Pinging ${esc(h)} [${ip}] with 32 bytes of data:\n`+[21,20,23,22].map(t=>`Reply from ${ip}: bytes=32 time=${t}ms TTL=117`).join("\n")+`\n\nPing statistics for ${ip}:\n    Packets: Sent = 4, Received = 4, Lost = 0 (0% loss)`); return ok(c);}
+    case "ipconfig": if(/\/all/i.test(c)){out("Windows IP Configuration\n\n   Host Name . . . . . . . . . . . . : QUAD-LAB-PC\n\nWireless LAN adapter Wi-Fi:\n\n   Physical Address. . . . . . . . . : 3C-52-82-1A-7F-09\n   DHCP Enabled. . . . . . . . . . . : Yes\n   IPv4 Address. . . . . . . . . . . : 192.168.1.7(Preferred)\n   Subnet Mask . . . . . . . . . . . : 255.255.255.0\n   Default Gateway . . . . . . . . . : 192.168.1.1\n   DHCP Server . . . . . . . . . . . : 192.168.1.1\n   DNS Servers . . . . . . . . . . . : "+(M.scn==="dns"?"10.255.255.1  (not answering)":"192.168.1.1"));return ok(c)} if(/\/release/i.test(c)){out("Wireless LAN adapter Wi-Fi:\n   IPv4 Address. . . : (released)");return ok(c)} if(/\/renew/i.test(c)){out("Wireless LAN adapter Wi-Fi:\n   IPv4 Address. . . . . . . . . . . : 192.168.1.7\n   Default Gateway . . . . . . . . . : 192.168.1.1");return ok(c)} out("Windows IP Configuration\n\nWireless LAN adapter Wi-Fi:\n\n   IPv6 Address. . . . . . . . . . . : fe80::1c2a:5b7f:9e10:4d21%12\n   IPv4 Address. . . . . . . . . . . : 192.168.1.7\n   Subnet Mask . . . . . . . . . . . : 255.255.255.0\n   Default Gateway . . . . . . . . . : 192.168.1.1"); return ok(c);
+    case "ping": { const h=files[0]; if(!h) return err("Usage: ping target_name"); if(M.scn==="dns"&&!/^[\d.]+$/.test(h)&&!/localhost/i.test(h)){out(`Ping request could not find host ${esc(h)}. Please check the name and try again.`);return ok(c)} if(/^[\d.]+$/.test(h)){out(`Pinging ${esc(h)} with 32 bytes of data:\n`+[2,3,2,2].map(t=>`Reply from ${esc(h)}: bytes=32 time=${h==="192.168.1.1"?t:t+18}ms TTL=${h==="192.168.1.1"?64:117}`).join("\n")+`\n\nPing statistics for ${esc(h)}:\n    Packets: Sent = 4, Received = 4, Lost = 0 (0% loss)`);return ok(c)} const ip=/^(localhost|127\.0\.0\.1)$/i.test(h)?"127.0.0.1":"142.250.183.14"; out(`Pinging ${esc(h)} [${ip}] with 32 bytes of data:\n`+[21,20,23,22].map(t=>`Reply from ${ip}: bytes=32 time=${t}ms TTL=117`).join("\n")+`\n\nPing statistics for ${ip}:\n    Packets: Sent = 4, Received = 4, Lost = 0 (0% loss)`); return ok(c);}
+    case "tracert": { const h=files[0]; if(!h) return err("Usage: tracert target_name"); if(M.scn==="dns"&&!/^[\d.]+$/.test(h)) return err(`Unable to resolve target system name ${h}.`); out(`Tracing route to ${esc(h)} [142.250.183.14]\nover a maximum of 30 hops:\n\n  1     2 ms     2 ms     1 ms  192.168.1.1\n  2     9 ms     8 ms     9 ms  10.20.0.1\n  3    14 ms    13 ms    15 ms  72.14.194.18\n  4    21 ms    20 ms    21 ms  142.250.183.14\n\nTrace complete.`); return ok(c);}
+    case "getmac": out("Physical Address    Transport Name\n=================== ==========================================\n3C-52-82-1A-7F-09   \\Device\\Tcpip_{4D36E972}"); return ok(c);
+    case "arp": out("Interface: 192.168.1.7 --- 0xc\n  Internet Address      Physical Address      Type\n  192.168.1.1           a4-91-b1-22-0c-10     dynamic\n  192.168.1.12          5c-e9-1e-77-21-0a     dynamic\n  192.168.1.255         ff-ff-ff-ff-ff-ff     static"); return ok(c);
+    case "hostname": out("QUAD-LAB-PC"); return ok(c);
+    case "nslookup": { const h=files[0]; if(!h) return err("Usage: nslookup name"); out(M.scn==="dns"?`DNS request timed out.\n    timeout was 2 seconds.\n*** Request to UnKnown timed-out`:`Server:  router.local\nAddress:  192.168.1.1\n\nNon-authoritative answer:\nName:    ${esc(h)}\nAddress:  ${/ourschoolhouse/i.test(h)?"(the site's IP address)":"142.250.183.14"}`); return ok(c);}
+    case "netstat": out("Active Connections\n\n  Proto  Local Address          Foreign Address        State\n  TCP    0.0.0.0:135            0.0.0.0:0              LISTENING\n  TCP    0.0.0.0:445            0.0.0.0:0              LISTENING\n  TCP    0.0.0.0:3389           0.0.0.0:0              LISTENING\n  TCP    192.168.1.7:52114      142.250.183.14:443     ESTABLISHED\n  TCP    192.168.1.7:52120      157.240.16.52:443      ESTABLISHED\n  UDP    0.0.0.0:5353           *:*"); return ok(c);
     case "systeminfo": out("Host Name:                 QUAD-LAB-PC\nOS Name:                   Microsoft Windows 10 Home\nOS Version:                10.0.19045 N/A Build 19045\nSystem Manufacturer:       QUAD Practice\nTotal Physical Memory:     8,192 MB\nNetwork Card(s):           1 NIC(s) Installed. IP address: 192.168.1.7"); return ok(c);
     case "tree": { let s="Folder PATH listing\n"+esc(M.cwd)+"\n"; (function w(n,pre){const k=Object.keys(n.kids).filter(x=>n.kids[x].type==="d");k.forEach((x,i)=>{s+=pre+(i===k.length-1?"└───":"├───")+esc(x)+"\n";w(n.kids[x],pre+(i===k.length-1?"    ":"│   "))})})(node(M.cwd),""); out(s); return ok(c);}
     case "date": out("The current date is: Sat 05-12-2026"); return ok(c);
     case "time": out("The current time is: 10:15:02.31"); return ok(c);
     case "whoami": out("quad-lab-pc\\asha"); return ok(c);
     case "chkdsk": out("The type of the file system is NTFS.\nWindows has scanned the file system and found no problems."); return ok(c);
-    case "help": out("Practice commands: dir cd mkdir rmdir copy move ren del type cls echo ipconfig ping systeminfo tree date time whoami chkdsk"); return ok(c);
+    case "help": out("Practice commands: dir cd mkdir rmdir copy move ren del type cls echo ipconfig ping tracert getmac arp hostname nslookup netstat systeminfo tree date time whoami chkdsk"); return ok(c);
     case "exit": out("(In a real Command Prompt, exit closes the window.)"); return ok(c);
     default: err(`'${a[0]}' is not recognized as an internal or external command,\noperable program or batch file.`);
   }
 }
 
 /* ---------- UI ---------- */
+const ROUTER=[
+ {k:"pw",l:"Admin password",o:["admin (factory default)","Long, unique password"],ok:"Long, unique password"},
+ {k:"fw",l:"Firmware",o:["Version 1.0 (2019)","Update to the latest version"],ok:"Update to the latest version"},
+ {k:"sec",l:"Wi‑Fi security",o:["Open (no password)","WEP","WPA2/WPA3"],ok:"WPA2/WPA3"},
+ {k:"wpw",l:"Wi‑Fi password",o:["12345678","Sharma@Flat402","A long passphrase, 12+ characters"],ok:"A long passphrase, 12+ characters"},
+ {k:"wps",l:"WPS button pairing",o:["On","Off"],ok:"Off"},
+ {k:"rem",l:"Remote management",o:["On","Off"],ok:"Off"},
+ {k:"guest",l:"Guest network for visitors",o:["Off","On"],ok:"On"},
+ {k:"ssid",l:"Wi‑Fi name (SSID)",o:["Sharma_Flat402_TPLink","Starlight-Home"],ok:"Starlight-Home"}];
+function routerForm(){return `<div style="margin-top:10px;border:1px solid var(--line);border-radius:14px;overflow:hidden"><div style="background:#12152a;padding:8px 12px;font-size:13px;color:var(--mut)">🌐 http://192.168.1.1 · Router settings (pretend)</div>`+ROUTER.map(x=>`<label style="display:flex;gap:10px;align-items:center;justify-content:space-between;padding:8px 12px;border-top:1px solid var(--line);flex-wrap:wrap"><span>${x.l}</span><select id="rt_${x.k}">${x.o.map(o=>`<option>${o}</option>`).join("")}</select></label>`).join("")+`</div>`}
+
 let cur=null,hintN=0,ordState=null,quizSel=null;
 function stars(){document.getElementById("stars").textContent="⭐ "+Object.keys(done).length+" / "+TASKS.length}
 function side(){
   const s=document.getElementById("side");let h="",u=null;
   for(const t of TASKS){if(t.unit!==u){u=t.unit;h+=`<div class="unit">${UNITS[u]}</div>`}
-    const ic=done[t.id]?"✓":({linux:"🐧",win:"🪟",quiz:"❓",order:"🔢"}[t.mode]);
-    h+=`<div class="ti ${done[t.id]?"done":""} ${cur&&cur.id===t.id?"on":""}" data-id="${t.id}"><span class="ic">${ic}</span><div>${t.t}<small>L${t.lesson} · ${({linux:"Linux terminal",win:"Command Prompt",quiz:"Quiz",order:"Put in order"}[t.mode])}</small></div></div>`}
+    const ic=done[t.id]?"✓":({linux:"🐧",win:"🪟",quiz:"❓",order:"🔢",router:"📶"}[t.mode]);
+    h+=`<div class="ti ${done[t.id]?"done":""} ${cur&&cur.id===t.id?"on":""}" data-id="${t.id}"><span class="ic">${ic}</span><div>${t.t}<small>L${t.lesson} · ${({linux:"Linux terminal",win:"Command Prompt",quiz:"Quiz",order:"Put in order",router:"Router page"}[t.mode])}</small></div></div>`}
   s.innerHTML=h; s.querySelectorAll(".ti").forEach(e=>e.onclick=()=>{open(e.dataset.id);s.classList.remove("show")}); stars();
 }
 function msg(cls,html){const m=document.getElementById("msg");m.className="msg "+cls;m.innerHTML=html}
@@ -264,6 +300,7 @@ function open(id){
   const tc=document.getElementById("taskcard"),term=document.getElementById("term");
   let body=`<h2>${cur.t}<span class="tag">Lesson ${cur.lesson}</span></h2><p>${cur.d}</p>`;
   if(cur.mode==="quiz") body+=`<div class="opts">${cur.opts.map((o,i)=>`<button class="opt" data-i="${i}">${String.fromCharCode(65+i)}. ${o}</button>`).join("")}</div>`;
+  if(cur.mode==="router") body+=routerForm();
   if(cur.mode==="order"){ordState=cur.items.map((x,i)=>i).sort((a,b)=>((a*7+3)%cur.items.length)-((b*7+3)%cur.items.length)); body+=`<ul class="ord" id="ord"></ul>`}
   body+=`<div class="btns"><button class="btn check" id="chk">✔ Check</button>${cur.hint?`<button class="btn hint" id="hnt">💡 Hint</button>`:""}<button class="btn ghost" id="nxt">Next ›</button></div><div class="msg" id="msg"></div>`;
   tc.innerHTML=body;
@@ -272,17 +309,18 @@ function open(id){
   document.getElementById("chk").onclick=check;
   if(cur.hint) document.getElementById("hnt").onclick=()=>{hintN++;msg("info",hintN<3?"💡 "+cur.hint:"💡 "+cur.hint+"<br>Type it yourself, so your fingers learn it too!")};
   document.getElementById("nxt").onclick=()=>{const i=TASKS.indexOf(cur);open(TASKS[(i+1)%TASKS.length].id)};
-  if(cur.mode==="linux"||cur.mode==="win"){term.style.display="flex"; if(M.mode!==cur.mode) fresh(); else inp&&inp.focus()} else term.style.display="none";
+  if(cur.mode==="linux"||cur.mode==="win"){term.style.display="flex"; if(M.mode!==cur.mode||(M.scn||"")!==(cur.scn||"")) fresh(); else inp&&inp.focus()} else term.style.display="none";
   if(done[cur.id]) msg("ok","✅ Done already! You can practise again or press Next.");
   side();
 }
-function fresh(){boot(cur.mode);scr.innerHTML="";document.getElementById("tname").textContent=isWin()?"Command Prompt (practice)":"asha@quad-lab: ~ (practice terminal)";out(isWin()?"QUAD practice Command Prompt (Windows-style). Nothing here is real. Type help to see the commands.\n":"Welcome to the QUAD practice terminal (Ubuntu-style). Type help to see the commands.\n");drawInput()}
+function fresh(){boot(cur.mode,cur.scn);scr.innerHTML="";document.getElementById("tname").textContent=isWin()?"Command Prompt (practice)":"asha@quad-lab: ~ (practice terminal)";out(isWin()?"QUAD practice Command Prompt (Windows-style). Nothing here is real. Type help to see the commands.\n":"Welcome to the QUAD practice terminal (Ubuntu-style). Type help to see the commands.\n");drawInput()}
 function drawOrd(){const ul=document.getElementById("ord");ul.innerHTML=ordState.map((ix,p)=>`<li><b>${p+1}</b><span>${cur.items[ix]}</span><button data-p="${p}" data-d="-1" aria-label="Move up">▲</button><button data-p="${p}" data-d="1" aria-label="Move down">▼</button></li>`).join("");
   ul.querySelectorAll("button").forEach(b=>b.onclick=()=>{const p=+b.dataset.p,q=p+(+b.dataset.d);if(q<0||q>=ordState.length)return;[ordState[p],ordState[q]]=[ordState[q],ordState[p]];drawOrd()})}
 function pass(){done[cur.id]=1;store.set("done",done);msg("ok","✅ Well done! Green tick earned. Press <b>Next ›</b> for the next task.");side()}
 function check(){
   if(cur.mode==="quiz"){ if(quizSel===null) return msg("info","Pick an answer first."); const bs=document.querySelectorAll(".opt"); bs.forEach(b=>b.classList.remove("right","wrong"));
     if(quizSel===cur.ans){bs[quizSel].classList.add("right");pass();msg("ok","✅ Correct! "+cur.why)} else {bs[quizSel].classList.add("wrong");msg("bad","Not quite. Read it once more and try again!")} return;}
+  if(cur.mode==="router"){ const r=ROUTER.map(x=>document.getElementById("rt_"+x.k).value), wrong=ROUTER.filter((x,i)=>r[i]!==x.ok); if(!wrong.length) return pass(); return msg("bad","Not safe yet. Check again: <b>"+wrong.map(x=>x.l).join("</b>, <b>")+"</b>.");}
   if(cur.mode==="order"){ if(ordState.every((v,i)=>v===i)) pass(); else msg("bad","Not yet. Think: what must happen first, and what comes last? Use ▲ ▼ to move steps."); return;}
   if(cur.check(S)) pass(); else msg("bad","Not yet. Read the task again, or press 💡 Hint.");
 }
