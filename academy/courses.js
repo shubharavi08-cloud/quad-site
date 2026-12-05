@@ -50,7 +50,7 @@ window.QA_COURSES = [
   s10.forEach(function(x){ add("nios10-"+x[0], "NIOS Class 10", x[1], x[2], x[3], "#4a6fa5", "Planned NIOS Class 10 course: lessons, practice and answer keys."); });
   var s12 = ["Mathematics","Physics","Chemistry","Biology","English","Hindi","History","Geography","Political Science","Economics","Business Studies","Accountancy","Psychology","Computer Science","Sociology","Environmental Science","Data Entry Operations","Introduction to Law"];
   s12.forEach(function(t){ add("nios12-"+t.toLowerCase().replace(/[^a-z]+/g,"-"), "NIOS Class 12", "Senior Secondary", t, "🎓", "#7a4fa5", "Planned NIOS Class 12 course: lessons, practice and answer keys."); });
-  add("nios-ai-dsml","NIOS certificate","730 & 731","Certificate in AI, Data Analytics and Machine Learning","🧪","#6c45a8","Planned: the NIOS vocational certificate on AI, data analytics and machine learning.");
+  add("nios-cyber-assistant","New NIOS course","670","Cyber Security Assistant","🛡️","#6c45a8","Coming next: video lessons, practice labs and mock tests for the NIOS Cyber Security Assistant course (670, NSQF Level 3).");
   add("nios-ithelpdesk","New NIOS course","Vocational","IT Helpdesk Attendant","🖥️","#2c7a7b","Planned: NIOS's new IT Helpdesk Attendant certificate course.");
   add("nios-firemarshal","New NIOS course","Vocational","Fire Marshal","🧯","#c05621","Planned: NIOS's new Fire Marshal certificate course.");
 })();
