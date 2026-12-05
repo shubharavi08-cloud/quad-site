@@ -78,7 +78,7 @@ code,kbd{font-family:"DejaVu Sans Mono",Consolas,monospace;background:#ffffff14;
 <script>
 "use strict";
 /* ---------- task data ---------- */
-const UNITS={"0":"Unit 0 · Start here","1":"Unit 1 · Operating systems","2":"Unit 2 · Computer networks","3":"Unit 3 · Web and databases"};
+const UNITS={"0":"Unit 0 · Start here","1":"Unit 1 · Operating systems","2":"Unit 2 · Computer networks","3":"Unit 3 · Web and databases","4":"Unit 4 · Cyber security basics"};
 const TASKS=[
  {id:"u0a",unit:"0",lesson:"0.2",t:"Hello, terminal!",mode:"linux",d:"Type <code>whoami</code> and press Enter to see who is logged in.",hint:"Type the word whoami, all joined, then Enter.",check:(S)=>S.ran(/^whoami$/)},
  {id:"u0b",unit:"0",lesson:"0.2",t:"Where am I?",mode:"linux",d:"Show the folder you are in with <code>pwd</code>, then list what's inside it with <code>ls</code>.",hint:"Run pwd, then run ls.",check:(S)=>S.ran(/^pwd$/)&&S.ran(/^ls\b/)},
@@ -142,6 +142,35 @@ const TASKS=[
  {id:"q35b",unit:"3",lesson:"3.5",t:"Safe or unsafe? (2)",mode:"quiz",d:'<code>$q = $db-&gt;prepare("SELECT * FROM users WHERE name = ?"); $q-&gt;bind_param("s", $user);</code>',opts:["Safe: prepared statement","Unsafe"],ans:0,why:"The input is treated only as data. This is the fix."},
  {id:"q35c",unit:"3",lesson:"3.5",t:"Safe or unsafe? (3)",mode:"quiz",d:'<code>echo "Comment: " . $_POST["comment"];</code>',opts:["Safe","Unsafe: XSS risk"],ans:1,why:"User text is shown as code. Use htmlspecialchars($_POST[\"comment\"])."},
  {id:"q35d",unit:"3",lesson:"3.5",t:"OWASP",mode:"quiz",d:"What is the OWASP Top 10?",opts:["A list of the fastest websites","A list of the biggest web application security risks","A Linux command","A password manager"],ans:1,why:"OWASP publishes the Top 10 web risks; developers and testers use it."},
+ {id:"q41a",unit:"4",lesson:"4.1",t:"Which pillar? (1)",mode:"quiz",d:"A hacker changes a student’s marks from 45 to 95.",opts:["Confidentiality","Integrity","Availability"],ans:1,why:"Integrity: the data is no longer correct."},
+ {id:"q41b",unit:"4",lesson:"4.1",t:"Which pillar? (2)",mode:"quiz",d:"A college website is down for a whole day after an attack.",opts:["Confidentiality","Integrity","Availability"],ans:2,why:"Availability: people can’t use it when they need it."},
+ {id:"q41c",unit:"4",lesson:"4.1",t:"Which pillar? (3)",mode:"quiz",d:"Patients’ medical reports are leaked online.",opts:["Confidentiality","Integrity","Availability"],ans:0,why:"Confidentiality: the wrong people saw private data."},
+ {id:"q41d",unit:"4",lesson:"4.1",t:"Who or what?",mode:"quiz",d:"Only teachers may open the marks register after logging in. This rule is…",opts:["Authentication","Authorization","Encryption","Hashing"],ans:1,why:"Authorization decides WHAT a logged-in user may do."},
+ {id:"q41e",unit:"4",lesson:"4.1",t:"STRIDE",mode:"quiz",d:"An attacker sends emails pretending to be the principal. Which STRIDE threat?",opts:["Spoofing","Tampering","Denial of service","Repudiation"],ans:0,why:"Spoofing = pretending to be someone else."},
+ {id:"q42a",unit:"4",lesson:"4.2",t:"Name the malware (1)",mode:"quiz",d:"A ‘free movie’ app works, but secretly reads your SMSes and sends them away.",opts:["Worm","Trojan","Adware","Virus"],ans:1,why:"A Trojan looks useful but hides something harmful."},
+ {id:"q42b",unit:"4",lesson:"4.2",t:"Name the malware (2)",mode:"quiz",d:"All office files suddenly end in .locked and a note demands Bitcoin.",opts:["Spyware","Ransomware","Adware","Worm"],ans:1,why:"Ransomware locks files and demands money. Restore from an offline backup; report at cybercrime.gov.in / 1930."},
+ {id:"q42c",unit:"4",lesson:"4.2",t:"Name the malware (3)",mode:"quiz",d:"It spread to 200 computers on the network overnight, with nobody opening anything.",opts:["Virus","Worm","Trojan","Keylogger"],ans:1,why:"A worm spreads by itself. A virus needs a file to be opened."},
+ {id:"q42d",unit:"4",lesson:"4.2",t:"Name the malware (4)",mode:"quiz",d:"A program records every key you type, including passwords.",opts:["Keylogger","Adware","Worm","Ransomware"],ans:0,why:"A keylogger is a kind of spyware."},
+ {id:"pr1",unit:"4",lesson:"4.3",t:"Phish or Real? 1/10",mode:"quiz",d:"SMS: “Dear customer, your SBI KYC is pending. Your account will be BLOCKED today. Update now: sbi-kyc-update.xyz”",opts:["Phish / scam","Real"],ans:0,why:"Phish: urgency + odd link. Banks never send KYC links like this."},
+ {id:"pr2",unit:"4",lesson:"4.3",t:"Phish or Real? 2/10",mode:"quiz",d:"SMS from AX-HDFCBK: “Rs 499.00 debited from a/c XX1234 on 05-Dec at AMAZON. Not you? Call the number on your card.”",opts:["Phish / scam","Real"],ans:1,why:"Looks real: no link, no OTP request, and it tells you to use the number on your card."},
+ {id:"pr3",unit:"4",lesson:"4.3",t:"Phish or Real? 3/10",mode:"quiz",d:"WhatsApp: “Part-time job! Like YouTube videos, earn ₹3,000/day. First pay ₹500 joining fee.”",opts:["Phish / scam","Real"],ans:0,why:"Scam: ‘like and earn’ jobs that ask for a fee are always fake."},
+ {id:"pr4",unit:"4",lesson:"4.3",t:"Phish or Real? 4/10",mode:"quiz",d:"UPI app: “Collect request ₹5,000 from ‘Prize Dept’. Enter UPI PIN to RECEIVE.”",opts:["Phish / scam","Real"],ans:0,why:"Scam: you NEVER enter your PIN to receive money."},
+ {id:"pr5",unit:"4",lesson:"4.3",t:"Phish or Real? 5/10",mode:"quiz",d:"Video call: “CBI officer here. You are under digital arrest. Transfer ₹2 lakh for verification.”",opts:["Phish / scam","Real"],ans:0,why:"Scam: real police never ‘arrest’ anyone on a video call or ask for money. Hang up, call 1930."},
+ {id:"pr6",unit:"4",lesson:"4.3",t:"Phish or Real? 6/10",mode:"quiz",d:"Email from no-reply@accounts.google.com: “New sign-in on Windows. If this wasn’t you, check activity in your Google Account.”",opts:["Phish / scam","Real"],ans:1,why:"Likely real: correct Google domain, no attachment. Still, check by opening your account yourself, not via the email link."},
+ {id:"pr7",unit:"4",lesson:"4.3",t:"Phish or Real? 7/10",mode:"quiz",d:"Call: “I’m from your bank. Tell me the OTP I just sent, to stop the fraud.”",opts:["Phish / scam","Real"],ans:0,why:"Scam: no bank ever asks for your OTP."},
+ {id:"pr8",unit:"4",lesson:"4.3",t:"Phish or Real? 8/10",mode:"quiz",d:"SMS: “Your electricity will be cut tonight at 9:30 pm. Call officer 98xxxxxx immediately.”",opts:["Phish / scam","Real"],ans:0,why:"Scam: urgency + a personal mobile number. Check on your electricity board’s official app or number."},
+ {id:"pr9",unit:"4",lesson:"4.3",t:"Phish or Real? 9/10",mode:"quiz",d:"Email: “Your parcel is held at customs. Pay ₹29 fee here: india-post-track.co”",opts:["Phish / scam","Real"],ans:0,why:"Phish: a small fee + a fake look-alike website."},
+ {id:"pr10",unit:"4",lesson:"4.3",t:"Phish or Real? 10/10",mode:"quiz",d:"School app notice: “PTM on Saturday 10 am. Details in the circular.” No link, no payment.",opts:["Phish / scam","Real"],ans:1,why:"Real: no link, no money, no urgency, from the official app."},
+ {id:"pw1",unit:"4",lesson:"4.4",t:"Password checker",mode:"pw",d:"Type a <b>practice</b> password (never your real one!) and make it reach <b>Very strong</b>. Tip: try a passphrase of 4 random words + a number."},
+ {id:"q44a",unit:"4",lesson:"4.4",t:"Name the attack (1)",mode:"quiz",d:"A password leaked from a shopping site is tried on the same person’s email, bank and Instagram.",opts:["Brute force","Credential stuffing","Password spraying","Phishing"],ans:1,why:"Credential stuffing. That’s why every password must be unique."},
+ {id:"q44b",unit:"4",lesson:"4.4",t:"Name the attack (2)",mode:"quiz",d:"An attacker tries ‘Welcome@123’ on 5,000 different accounts.",opts:["Password spraying","Dictionary attack on one user","Keylogger","SIM swap"],ans:0,why:"Password spraying: one common password, many accounts."},
+ {id:"q44c",unit:"4",lesson:"4.4",t:"Best second factor",mode:"quiz",d:"Which second factor is safest against SIM-swap?",opts:["SMS OTP","An authenticator app or security key","Your date of birth","Your pet’s name"],ans:1,why:"Authenticator apps and security keys don’t depend on your SIM."},
+ {id:"c45a",unit:"4",lesson:"4.5",t:"Caesar cipher",mode:"answer",d:"Decrypt this Caesar cipher. Key = 3 (shift each letter <b>back</b> by 3): <code>VWDB VDIH RQOLQH</code>",ans:["STAY SAFE ONLINE"],hint:"V→S, W→T, D→A, B→Y …"},
+ {id:"l45a",unit:"4",lesson:"4.5",t:"Hash it",mode:"linux",d:"Make the SHA-256 fingerprint of <code>hello</code>: <code>echo -n \"hello\" | sha256sum</code>. Then do the same for <code>hellO</code> and compare.",hint:"echo -n \"hello\" | sha256sum   then   echo -n \"hellO\" | sha256sum",check:(S)=>S.ran(/sha256sum/)&&M.hashes&&M.hashes.size>=2},
+ {id:"q45a",unit:"4",lesson:"4.5",t:"Which key?",mode:"quiz",d:"In asymmetric encryption, which key must you keep secret?",opts:["The public key","The private key","Both","Neither"],ans:1,why:"The private key. The public key can be shared with anyone."},
+ {id:"q45b",unit:"4",lesson:"4.5",t:"Safe hash?",mode:"quiz",d:"Which hash should you NOT use for security today?",opts:["SHA-256","MD5"],ans:1,why:"MD5 is old and broken. Use SHA-256."},
+ {id:"l46a",unit:"4",lesson:"4.6",t:"ClamAV scan",mode:"linux",scn:"clam",d:"Install ClamAV, update its signatures, scan <code>~/Downloads</code>, then <b>delete</b> the infected test file it finds.",hint:"sudo apt install clamav · sudo freshclam · clamscan -r ~/Downloads · rm ~/Downloads/(the FOUND file)",check:(S)=>S.ran(/freshclam/)&&S.ran(/^clamscan/)&&!S.exists("/home/asha/Downloads/free_movie_HD.apk")},
+ {id:"q46a",unit:"4",lesson:"4.6",t:"Pen drive found!",mode:"quiz",d:"You find a pen drive in the school parking lot. What should you do?",opts:["Plug it in to find the owner","Hand it to IT / a teacher without plugging it in","Format it and keep it","Plug it into a friend’s laptop"],ans:1,why:"Never plug in unknown USB drives. It’s a classic attack."},
 ];
 
 /* ---------- storage (safe) ---------- */
@@ -163,6 +192,8 @@ function boot(mode,scn){
   M.mode=mode;M.scn=scn||"";M.hist=[];M.cmds=[];
   if(mode==="win"){M.fs=winFS();M.cwd="C:\\Users\\Asha"}else{M.fs=linuxFS();M.cwd="/home/asha"}
   M.users={asha:["asha","sudo"],oldstaff:["oldstaff"]};
+  M.clam=false;M.fresh=false;M.hashes=new Set();
+  if(M.scn==="clam"&&!isWin()){const d=node("/home/asha/Downloads");d.kids["notes.pdf"]={type:"f",mode:"rw-r--r--",txt:"%PDF notes"};d.kids["free_movie_HD.apk"]={type:"f",mode:"rw-r--r--",txt:"(harmless test sample)",bad:"Win.Test.EICAR_HDB-1"};d.kids["photo.jpg"]={type:"f",mode:"rw-r--r--",txt:"jpeg"}}
 }
 /* path helpers */
 const isWin=()=>M.mode==="win";
@@ -213,6 +244,8 @@ function run(line){
   let c=line.replace(/\s+/g," ").trim();
   if(isWin()) return runWin(c);
   let sudo=false; if(/^sudo /.test(c)){sudo=true;c=c.slice(5);if(!M.sudoOk){out("[sudo] password for asha: ********");M.sudoOk=true}}
+  const pm=c.match(/^echo\s+(-n\s+)?["']?(.*?)["']?\s*\|\s*sha256sum$/);
+  if(pm){const txt=pm[2]+(pm[1]?"":"\n");crypto.subtle.digest("SHA-256",new TextEncoder().encode(txt)).then(b=>{const h=[...new Uint8Array(b)].map(x=>x.toString(16).padStart(2,"0")).join("");(M.hashes=M.hashes||new Set()).add(h);out(h+"  -");autoCheck()});return ok(c)}
   const a=c.split(" "),cmd=a[0],args=a.slice(1),flags=args.filter(x=>/^-/.test(x)).join(""),files=args.filter(x=>!/^-/.test(x));
   const need=()=>{if(!sudo){err(`${cmd}: Permission denied. Try again with sudo in front.`);return true}return false};
   switch(cmd){
@@ -244,8 +277,14 @@ function run(line){
       let s=`PING ${esc(h)} (${ip}) 56(84) bytes of data.\n`;for(let i=1;i<=Math.min(n,6);i++)s+=`64 bytes from ${ip}: icmp_seq=${i} ttl=117 time=${20+i}.4 ms\n`;s+=`--- ${esc(h)} ping statistics ---\n${Math.min(n,6)} packets transmitted, ${Math.min(n,6)} received, 0% packet loss`; if(!args.includes("-c")) s+="\n(Real Linux keeps pinging until you press Ctrl+C. Tip: use -c 4)"; out(s); return ok(c);}
     case "nslookup": case "dig": { const h=files[0]; if(!h) return err("Usage: nslookup name"); out(`Server:\t\t127.0.0.53\nAddress:\t127.0.0.53#53\n\nNon-authoritative answer:\nName:\t${esc(h)}\nAddress: ${/ourschoolhouse/.test(h)?"(the site's IP address)":"142.250.183.14"}`); return ok(c);}
     case "traceroute": { const h=files[0]; if(!h) return err("Usage: traceroute host"); out(`traceroute to ${esc(h)} (142.250.183.14), 30 hops max\n 1  _gateway (192.168.1.1)  1.9 ms\n 2  10.20.0.1  8.7 ms\n 3  72.14.194.18  13.6 ms\n 4  142.250.183.14  20.8 ms`); return ok(c);}
+    case "freshclam": if(!M.clam) return err("freshclam: command not found (install it: sudo apt install clamav)"); if(need())return; out("ClamAV update process started\ndaily.cvd updated (signatures: 2,084,519)\nDatabase updated."); M.fresh=true; return ok("sudo "+c);
+    case "clamscan": { if(!M.clam) return err("clamscan: command not found (install it: sudo apt install clamav)"); if(!M.fresh) out("WARNING: Your ClamAV signatures are old. Run: sudo freshclam"); const p=abs(files[0]||"."),n=node(p); if(!n) return err(`${files[0]}: No such file or directory`);
+      let lines=[],count=0,inf=0; const walk=(d,pp)=>{for(const k in d.kids){const x=d.kids[k],fp=pp.replace(/\/$/,"")+"/"+k;if(x.type==="d"){if(/r/.test(flags))walk(x,fp)}else{count++;if(x.bad){inf++;lines.push(`${fp}: ${x.bad} FOUND`)}else lines.push(`${fp}: OK`)}}};
+      if(n.type==="d") walk(n,p); else {count=1; lines.push(n.bad?`${p}: ${n.bad} FOUND`:`${p}: OK`); if(n.bad) inf=1;}
+      out(lines.join("\n")+`\n\n----------- SCAN SUMMARY -----------\nScanned files: ${count}\nInfected files: ${inf}`); return ok(c);}
+    case "sha256sum": { const n=node(abs(files[0])); if(!n||n.type!=="f") return err(`sha256sum: ${files[0]||""}: No such file or directory`); crypto.subtle.digest("SHA-256",new TextEncoder().encode(n.txt||"")).then(b=>{out([...new Uint8Array(b)].map(x=>x.toString(16).padStart(2,"0")).join("")+"  "+esc(files[0]))}); return ok(c);}
     case "ip": case "ifconfig": out("eth0: inet 192.168.1.20  netmask 255.255.255.0  broadcast 192.168.1.255\nlo:   inet 127.0.0.1  netmask 255.0.0.0"); return ok(c);
-    case "apt": if(need())return; if(args[0]==="update") out("Hit:1 http://in.archive.ubuntu.com/ubuntu noble InRelease\nReading package lists... Done"); else if(args[0]==="install"&&args[1]) out(`Reading package lists... Done\nSetting up ${esc(args[1])} ... Done`); else return err("apt: try 'apt update' or 'apt install <package>'"); return ok("sudo "+c);
+    case "apt": if(need())return; if(args[0]==="update") out("Hit:1 http://in.archive.ubuntu.com/ubuntu noble InRelease\nReading package lists... Done"); else if(args[0]==="install"&&args[1]){ if(args.includes("clamav")) M.clam=true; out(`Reading package lists... Done\nSetting up ${esc(args.slice(1).join(" "))} ... Done`);} else return err("apt: try 'apt update' or 'apt install <package>'"); return ok("sudo "+c);
     case "adduser": { if(need())return; const u=files[0]; if(!u) return err("adduser: please give a user name"); if(/[A-Z]/.test(u)) return err("adduser: Please enter a username matching the regular expression ^[a-z][-a-z0-9_]*$ (use small letters)"); if(M.users[u]) return err(`adduser: The user '${u}' already exists.`); M.users[u]=[u]; node("/home").kids[u]={type:"d",owner:u,mode:"rwxr-x---",kids:{}}; out(`Adding user '${u}' ...\nCreating home directory '/home/${u}' ...\nNew password: ********\npasswd: password updated successfully\nIs the information correct? [Y/n] Y`); return ok("sudo "+c);}
     case "deluser": { if(need())return; const u=files[0]; if(!M.users[u]) return err(`deluser: The user '${u}' does not exist.`); delete M.users[u]; out(`Removing user '${esc(u)}' ...\nDone.`); return ok("sudo "+c);}
     case "usermod": { if(need())return; if(!/G/.test(flags)||files.length<2) return err("usage: usermod -aG <group> <user>"); const g=files[0],u=files[1]; if(!M.users[u]) return err(`usermod: user '${u}' does not exist`); if(!/a/.test(flags)) M.users[u]=[u]; if(!M.users[u].includes(g)) M.users[u].push(g); return ok("sudo "+c);}
@@ -253,7 +292,7 @@ function run(line){
     case "id": out("uid=1000(asha) gid=1000(asha) groups=1000(asha),27(sudo)"); return ok(c);
     case "passwd": out("Changing password for asha.\nCurrent password: ********\nNew password: ********\npasswd: password updated successfully"); return ok(c);
     case "history": out(M.hist.map((h,i)=>String(i+1).padStart(4)+"  "+esc(h)).join("\n")); return ok(c);
-    case "help": out("Practice commands: pwd ls cd mkdir rmdir touch rm cp mv cat echo chmod date free ping ip nslookup traceroute whoami id groups passwd history clear\nWith sudo: apt adduser deluser usermod\nTry: man ls"); return ok(c);
+    case "help": out("Practice commands: pwd ls cd mkdir rmdir touch rm cp mv cat echo chmod date free ping ip nslookup traceroute sha256sum whoami id groups passwd history clear\nWith sudo: apt adduser deluser usermod\nTry: man ls"); return ok(c);
     case "man": { const pg={ls:"ls - list directory contents. -l long list with permissions.",chmod:"chmod - change file mode bits. Numbers: r=4 w=2 x=1, e.g. chmod 640 file.",cd:"cd - change the working directory. cd .. goes up.",rm:"rm - remove files. rm -r removes folders. No undo!",ping:"ping - send ICMP echo requests. -c N stops after N."}; out(esc(pg[files[0]]||`No manual entry for ${files[0]||"?"} (in this practice lab)`)+"\n(press q to quit in real Linux)"); return ok(c);}
     case "exit": out("(In a real terminal, exit closes the window.)"); return ok(c);
     case "nmap": case "wireshark": case "nessus": out("This tool comes in Unit 5 and 6. For now, finish Unit 1!"); return;
@@ -319,6 +358,17 @@ document.getElementById("erun").onclick=runEd;
 code.addEventListener("keydown",e=>{if(e.key==="Enter"&&(e.ctrlKey||e.metaKey)){runEd();e.preventDefault()} if(e.key==="Tab"){e.preventDefault();const p=code.selectionStart;code.value=code.value.slice(0,p)+"  "+code.value.slice(code.selectionEnd);code.selectionStart=code.selectionEnd=p+2}});
 
 /* ---------- UI ---------- */
+const COMMON=["123456","password","123456789","qwerty","12345678","111111","1234567","admin","welcome","iloveyou","abc123","india","p@ssw0rd","sachin","krishna","sairam","123123","000000"];
+function pwScore(p){ if(!p) return {lvl:0,tip:"Start typing…"};
+  const low=p.toLowerCase().replace(/[@4]/g,"a").replace(/0/g,"o").replace(/[1!]/g,"i").replace(/3/g,"e").replace(/\$/g,"s");
+  if(COMMON.some(w=>low.includes(w.replace(/[@4]/g,"a").replace(/0/g,"o").replace(/[1!]/g,"i")))) return {lvl:0,tip:"This is in every attacker’s list of common passwords."};
+  let pool=0; if(/[a-z]/.test(p))pool+=26; if(/[A-Z]/.test(p))pool+=26; if(/\d/.test(p))pool+=10; if(/[^A-Za-z0-9]/.test(p))pool+=33;
+  let bits=p.length*Math.log2(pool||1); if(/^(.)\1+$/.test(p)) bits=4; if(/(19|20)\d\d/.test(p)) bits-=10;
+  const words=p.split(/[^A-Za-z]+/).filter(w=>w.length>=3).length;
+  const lvl=bits<28?0:bits<40?1:bits<55?2:bits<70?3:4;
+  const tip=lvl===4?"Excellent! Long and hard to guess. Use one like this, unique for each site.":p.length<12?"Make it longer: 12+ characters.":words<3?"Try a passphrase: 4 random words + a number.":"Add a number or symbol, or one more word.";
+  return {lvl,tip};}
+
 const ROUTER=[
  {k:"pw",l:"Admin password",o:["admin (factory default)","Long, unique password"],ok:"Long, unique password"},
  {k:"fw",l:"Firmware",o:["Version 1.0 (2019)","Update to the latest version"],ok:"Update to the latest version"},
@@ -335,8 +385,8 @@ function stars(){document.getElementById("stars").textContent="⭐ "+Object.keys
 function side(){
   const s=document.getElementById("side");let h="",u=null;
   for(const t of TASKS){if(t.unit!==u){u=t.unit;h+=`<div class="unit">${UNITS[u]}</div>`}
-    const ic=done[t.id]?"✓":({linux:"🐧",win:"🪟",quiz:"❓",order:"🔢",router:"📶",html:"🧱",sql:"🗄️"}[t.mode]);
-    h+=`<div class="ti ${done[t.id]?"done":""} ${cur&&cur.id===t.id?"on":""}" data-id="${t.id}"><span class="ic">${ic}</span><div>${t.t}<small>L${t.lesson} · ${({linux:"Linux terminal",win:"Command Prompt",quiz:"Quiz",order:"Put in order",router:"Router page",html:"HTML editor",sql:"SQL editor"}[t.mode])}</small></div></div>`}
+    const ic=done[t.id]?"✓":({linux:"🐧",win:"🪟",quiz:"❓",order:"🔢",router:"📶",html:"🧱",sql:"🗄️",pw:"🔑",answer:"✍️"}[t.mode]);
+    h+=`<div class="ti ${done[t.id]?"done":""} ${cur&&cur.id===t.id?"on":""}" data-id="${t.id}"><span class="ic">${ic}</span><div>${t.t}<small>L${t.lesson} · ${({linux:"Linux terminal",win:"Command Prompt",quiz:"Quiz",order:"Put in order",router:"Router page",html:"HTML editor",sql:"SQL editor",pw:"Password checker",answer:"Type the answer"}[t.mode])}</small></div></div>`}
   s.innerHTML=h; s.querySelectorAll(".ti").forEach(e=>e.onclick=()=>{open(e.dataset.id);s.classList.remove("show")}); stars();
 }
 function msg(cls,html){const m=document.getElementById("msg");m.className="msg "+cls;m.innerHTML=html}
@@ -346,11 +396,14 @@ function open(id){
   let body=`<h2>${cur.t}<span class="tag">Lesson ${cur.lesson}</span></h2><p>${cur.d}</p>`;
   if(cur.mode==="quiz") body+=`<div class="opts">${cur.opts.map((o,i)=>`<button class="opt" data-i="${i}">${String.fromCharCode(65+i)}. ${o}</button>`).join("")}</div>`;
   if(cur.mode==="router") body+=routerForm();
+  if(cur.mode==="pw") body+=`<input id="pwin" type="text" autocomplete="off" spellcheck="false" placeholder="Type a PRACTICE password" style="width:100%;margin-top:10px;font:16px 'DejaVu Sans Mono',monospace;padding:10px 12px;border-radius:12px;border:1px solid var(--line);background:#070912;color:#fff"><div style="height:12px;border-radius:8px;background:#ffffff14;margin-top:8px;overflow:hidden"><div id="pwbar" style="height:100%;width:0;transition:width .3s"></div></div><div id="pwtxt" style="margin-top:6px;color:var(--mut)">Start typing…</div>`;
+  if(cur.mode==="answer") body+=`<input id="ansin" type="text" autocomplete="off" spellcheck="false" placeholder="Type your answer" style="width:100%;margin-top:10px;font:16px 'DejaVu Sans Mono',monospace;padding:10px 12px;border-radius:12px;border:1px solid var(--line);background:#070912;color:#fff">`;
   if(cur.mode==="order"){ordState=cur.items.map((x,i)=>i).sort((a,b)=>((a*7+3)%cur.items.length)-((b*7+3)%cur.items.length)); body+=`<ul class="ord" id="ord"></ul>`}
   body+=`<div class="btns"><button class="btn check" id="chk">✔ Check</button>${cur.hint?`<button class="btn hint" id="hnt">💡 Hint</button>`:""}<button class="btn ghost" id="nxt">Next ›</button></div><div class="msg" id="msg"></div>`;
   tc.innerHTML=body;
   if(cur.mode==="quiz") tc.querySelectorAll(".opt").forEach(b=>b.onclick=()=>{tc.querySelectorAll(".opt").forEach(x=>x.classList.remove("sel"));b.classList.add("sel");quizSel=+b.dataset.i});
   if(cur.mode==="order") drawOrd();
+  if(cur.mode==="pw"){const i=document.getElementById("pwin");i.oninput=()=>{const r=pwScore(i.value),c=["#ff5d5d","#ff9f43","#ffd23f","#7bd88f","#31d07f"][r.lvl];const bar=document.getElementById("pwbar");bar.style.width=((r.lvl+1)*20)+"%";bar.style.background=c;document.getElementById("pwtxt").innerHTML=`<b style="color:${c}">${["Very weak","Weak","Okay","Strong","Very strong"][r.lvl]}</b> · ${r.tip}`;if(r.lvl===4&&!done[cur.id])pass()}}
   document.getElementById("chk").onclick=check;
   if(cur.hint) document.getElementById("hnt").onclick=()=>{hintN++;msg("info",hintN<3?"💡 "+cur.hint:"💡 "+cur.hint+"<br>Type it yourself, so your fingers learn it too!")};
   document.getElementById("nxt").onclick=()=>{const i=TASKS.indexOf(cur);open(TASKS[(i+1)%TASKS.length].id)};
@@ -367,6 +420,8 @@ function pass(){done[cur.id]=1;store.set("done",done);msg("ok","✅ Well done! G
 function check(){
   if(cur.mode==="quiz"){ if(quizSel===null) return msg("info","Pick an answer first."); const bs=document.querySelectorAll(".opt"); bs.forEach(b=>b.classList.remove("right","wrong"));
     if(quizSel===cur.ans){bs[quizSel].classList.add("right");pass();msg("ok","✅ Correct! "+cur.why)} else {bs[quizSel].classList.add("wrong");msg("bad","Not quite. Read it once more and try again!")} return;}
+  if(cur.mode==="pw"){ return pwScore(document.getElementById("pwin").value).lvl===4?pass():msg("bad","Not ‘Very strong’ yet. Make it longer: try 4 random words + a number."); }
+  if(cur.mode==="answer"){ const v=document.getElementById("ansin").value.trim().toUpperCase().replace(/\s+/g," "); return cur.ans.includes(v)?pass():msg("bad","Not yet. Shift each letter back by 3: D→A, E→B, F→C …"); }
   if(cur.mode==="html"){ runEd(); const D=new DOMParser().parseFromString(code.value,"text/html"); return cur.check(D)?pass():msg("bad","Not yet. Read the task again, or press 💡 Hint."); }
   if(cur.mode==="sql"){ if(!DB) return msg("info","Press ▶ Run first."); return cur.check(R)?pass():msg("bad","Not yet. Run your query, check the result, or press 💡 Hint."); }
   if(cur.mode==="router"){ const r=ROUTER.map(x=>document.getElementById("rt_"+x.k).value), wrong=ROUTER.filter((x,i)=>r[i]!==x.ok); if(!wrong.length) return pass(); return msg("bad","Not safe yet. Check again: <b>"+wrong.map(x=>x.l).join("</b>, <b>")+"</b>.");}
