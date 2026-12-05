@@ -78,7 +78,7 @@ code,kbd{font-family:"DejaVu Sans Mono",Consolas,monospace;background:#ffffff14;
 <script>
 "use strict";
 /* ---------- task data ---------- */
-const UNITS={"0":"Unit 0 · Start here","1":"Unit 1 · Operating systems","2":"Unit 2 · Computer networks","3":"Unit 3 · Web and databases","4":"Unit 4 · Cyber security basics","5":"Unit 5 · Network security"};
+const UNITS={"0":"Unit 0 · Start here","1":"Unit 1 · Operating systems","2":"Unit 2 · Computer networks","3":"Unit 3 · Web and databases","4":"Unit 4 · Cyber security basics","5":"Unit 5 · Network security","6":"Unit 6 · Testing and forensics"};
 const TASKS=[
  {id:"u0a",unit:"0",lesson:"0.2",t:"Hello, terminal!",mode:"linux",d:"Type <code>whoami</code> and press Enter to see who is logged in.",hint:"Type the word whoami, all joined, then Enter.",check:(S)=>S.ran(/^whoami$/)},
  {id:"u0b",unit:"0",lesson:"0.2",t:"Where am I?",mode:"linux",d:"Show the folder you are in with <code>pwd</code>, then list what's inside it with <code>ls</code>.",hint:"Run pwd, then run ls.",check:(S)=>S.ran(/^pwd$/)&&S.ran(/^ls\b/)},
@@ -185,6 +185,24 @@ const TASKS=[
  {id:"pk2",unit:"5",lesson:"5.4",t:"Packet detective: the DNS lookup",mode:"pcap",d:"Which website name did the computer 192.168.1.7 look up just before opening an HTTPS connection? Filter with <code>dns</code>.",ans:["OURSCHOOLHOUSE.IN","WWW.OURSCHOOLHOUSE.IN"],hint:"Filter dns, look at the Info column: “Standard query A …”"},
  {id:"pk3",unit:"5",lesson:"5.4",t:"Packet detective: the scanner",mode:"pcap",d:"One computer sent SYN packets to many different ports in under a second: a port scan. Type its IP address. Try the filter <code>tcp.flags.syn == 1</code>.",ans:["192.168.1.66"],hint:"Filter tcp.flags.syn == 1 and look for one Source sending to many ports."},
  {id:"q54a",unit:"5",lesson:"5.4",t:"Which filter?",mode:"quiz",d:"Which Wireshark display filter shows only encrypted HTTPS traffic?",opts:["dns","http","tls","arp"],ans:2,why:"tls shows the encrypted traffic. You will see only scrambled bytes."},
+ {id:"q61a",unit:"6",lesson:"6.1",t:"VA or PT?",mode:"quiz",d:"Testers try to actually break in to two chosen servers, by hand, to prove the attack works. This is…",opts:["Vulnerability assessment","Penetration testing","Antivirus scanning","Log analysis"],ans:1,why:"PT proves real attack paths; VA finds and ranks weaknesses, mostly with scanners."},
+ {id:"q61b",unit:"6",lesson:"6.1",t:"Permission",mode:"quiz",d:"A friend says: “Test my college website, it’s fine.” Can you start?",opts:["Yes, a friend said so","No, you need WRITTEN permission from the owner (the college) with a clear scope","Yes, if you use a VPN","Yes, at night"],ans:1,why:"Only the owner can give permission, in writing, with a clear scope."},
+ {id:"q61c",unit:"6",lesson:"6.1",t:"Recon type",mode:"quiz",d:"Reading the target’s public website and search results, without touching its servers, is…",opts:["Active reconnaissance","Passive reconnaissance","Exploitation","Remediation"],ans:1,why:"Passive recon makes no direct contact."},
+ {id:"q61d",unit:"6",lesson:"6.1",t:"Box colour",mode:"quiz",d:"The tester is given full details, even the source code. This is a…",opts:["Black-box test","White-box test","Grey-box test"],ans:1,why:"White box = full details shared."},
+ {id:"o61",unit:"6",lesson:"6.1",t:"The VAPT phases",mode:"order",d:"Put the VAPT phases in order.",items:["Planning (scope + permission)","Reconnaissance","Vulnerability scanning","Vulnerability analysis","Exploitation","Post-exploitation","Reporting","Remediation","Reassessment"]},
+ {id:"nm1",unit:"6",lesson:"6.2",t:"Scan the lab, close the door",mode:"linux",scn:"nmap",d:"Your lab test machine is <code>192.168.56.101</code> (you own it). 1) Scan it with <code>nmap -sV</code>. 2) A risky plain-text service is open: remove it with <code>sudo apt remove telnetd</code>. 3) Scan again to prove it’s closed.",hint:"nmap -sV 192.168.56.101 · sudo apt remove telnetd · nmap -sV 192.168.56.101",check:(S)=>!M.nmap.open.includes(23)&&M.nmap.scanAfterFix},
+ {id:"nm2",unit:"6",lesson:"6.2",t:"Save the evidence",mode:"linux",scn:"nmap",d:"Scan <code>192.168.56.101</code> with version detection and <b>save the output</b> to <code>scan.txt</code> for your report. Check it with <code>cat scan.txt</code>.",hint:"nmap -sV 192.168.56.101 -oN scan.txt   then   cat scan.txt",check:(S)=>S.exists("/home/asha/scan.txt")&&S.ran(/^cat\s+scan\.txt$/)},
+ {id:"q62a",unit:"6",lesson:"6.2",t:"Which option?",mode:"quiz",d:"Which Nmap option detects service VERSIONS?",opts:["-sn","-sV","-oN","-O"],ans:1,why:"-sV = version detection. -O = OS detection, -sn = ping scan, -oN = save output."},
+ {id:"o63",unit:"6",lesson:"6.3",t:"Fix order",mode:"order",d:"A scan report has 4 findings. Put them in the order you would fix them (first at the top).",items:["CRITICAL (CVSS 9.8) – internet-facing web server, outdated software","HIGH (CVSS 7.5) – internal file server, weak SMB setting","MEDIUM (CVSS 5.3) – printer web page without HTTPS","INFO – SSH version banner shown"]},
+ {id:"q63a",unit:"6",lesson:"6.3",t:"CVE or CVSS?",mode:"quiz",d:"CVE-2014-0160 is…",opts:["A severity score","A worldwide ID for one known weakness","A firewall rule","A Linux command"],ans:1,why:"CVE = the ID of a known weakness (this one is Heartbleed). CVSS = its score 0–10."},
+ {id:"lg1",unit:"6",lesson:"6.4",t:"Log detective: who is attacking?",mode:"linux",scn:"logs",d:"Search <code>/var/log/auth.log</code> for failed logins with <code>grep</code>. One IP address appears again and again. Type it as <code>echo &lt;IP&gt;</code>.",hint:"grep \"Failed password\" /var/log/auth.log   → read the “from” address → echo 203.0.113.45",check:(S)=>S.ran(/^grep\b/)&&S.ran(/^echo\s+203\.0\.113\.45$/)},
+ {id:"lg2",unit:"6",lesson:"6.4",t:"Log detective: how many tries?",mode:"linux",scn:"logs",d:"Count the failed login lines from <code>203.0.113.45</code> with <code>grep … | wc -l</code>, then type the number as <code>echo &lt;number&gt;</code>.",hint:"grep \"203.0.113.45\" /var/log/auth.log | wc -l   then   echo 37",check:(S)=>S.ran(/\|\s*wc\s+-l/)&&S.ran(/^echo\s+37$/)},
+ {id:"q64a",unit:"6",lesson:"6.4",t:"Event ID",mode:"quiz",d:"In the Windows Security log, which event ID means a FAILED login?",opts:["4624","4625","1102","7045"],ans:1,why:"4625 = failed logon. 4624 = successful logon."},
+ {id:"o65",unit:"6",lesson:"6.5",t:"Forensic steps",mode:"order",d:"Put the digital forensics steps in order.",items:["Identify and collect the device","Attach a write blocker","Make a forensic image (bit-for-bit copy)","Hash original and copy to prove they match","Examine and analyse the COPY","Write the report"]},
+ {id:"q65a",unit:"6",lesson:"6.5",t:"Spot the break",mode:"quiz",d:"Chain of custody form: <br>10:00 Officer Rao seized the laptop · 11:30 Officer Rao handed it to Lab Tech Meena · <b>(next day)</b> 09:00 Analyst Khan began imaging. What’s wrong?",opts:["Nothing","Nobody recorded where the laptop was, or who held it, overnight","The times are in the wrong format","Analysts may not image laptops"],ans:1,why:"Every handover and storage place must be written down. A gap can get the evidence rejected."},
+ {id:"q65b",unit:"6",lesson:"6.5",t:"Golden rule",mode:"quiz",d:"What is the golden rule of digital forensics?",opts:["Work fast on the original","Never change the original; work on a verified copy","Delete duplicates","Switch the device on to look around"],ans:1,why:"Preserve the original with a write blocker, image it, hash it, and work on the copy."},
+ {id:"av1",unit:"6",lesson:"6.6",t:"Quarantine, don’t delete",mode:"linux",scn:"clam",d:"Update ClamAV, then scan <code>~/Downloads</code> showing <b>only infected</b> files and <b>moving</b> them to <code>/home/asha/quarantine</code> (make the folder first).",hint:"sudo apt install clamav · sudo freshclam · mkdir ~/quarantine · clamscan -r -i --move=/home/asha/quarantine ~/Downloads",check:(S)=>S.exists("/home/asha/quarantine/free_movie_HD.apk")&&!S.exists("/home/asha/Downloads/free_movie_HD.apk")},
+ {id:"q66a",unit:"6",lesson:"6.6",t:"Which scan?",mode:"quiz",d:"You suspect malware is hiding while Windows runs. Which scan?",opts:["Quick scan","Custom scan","Microsoft Defender Offline scan","No scan"],ans:2,why:"Defender Offline scans before Windows starts, so hiding malware can’t interfere."},
 ];
 
 /* ---------- storage (safe) ---------- */
@@ -208,6 +226,14 @@ function boot(mode,scn){
   M.users={asha:["asha","sudo"],oldstaff:["oldstaff"]};
   M.clam=false;M.fresh=false;M.hashes=new Set();
   M.ufw={on:false,din:"deny",dout:"allow",rules:[]};
+  M.nmap={open:[22,23,80],scanAfterFix:false,fixed:false};
+  if(M.scn==="logs"&&!isWin()){let L=[];const t=(i)=>`Dec  5 03:${String(10+Math.floor(i/6)).padStart(2,"0")}:${String((i*7)%60).padStart(2,"0")}`;
+    L.push(`${t(0)} quad-lab sshd[901]: Accepted password for asha from 192.168.1.7 port 51022 ssh2`);
+    for(let i=0;i<37;i++) L.push(`${t(i+1)} quad-lab sshd[${1200+i}]: Failed password for root from 203.0.113.45 port ${52000+i} ssh2`);
+    L.splice(12,0,`${t(12)} quad-lab sshd[1300]: Failed password for asha from 192.168.1.12 port 50111 ssh2`);
+    L.splice(25,0,`${t(25)} quad-lab sudo:     asha : TTY=pts/0 ; PWD=/home/asha ; USER=root ; COMMAND=/usr/bin/apt update`);
+    L.push(`${t(45)} quad-lab sshd[1500]: Failed password for invalid user admin from 192.168.1.12 port 50190 ssh2`);
+    node("/").kids.var={type:"d",kids:{log:{type:"d",kids:{"auth.log":{type:"f",mode:"rw-r-----",owner:"syslog",group:"adm",txt:L.join("\n")},"syslog":{type:"f",mode:"rw-r-----",txt:"Dec  5 03:00:01 quad-lab systemd[1]: Started Daily apt download activities."}}}}};}
   if(M.scn==="clam"&&!isWin()){const d=node("/home/asha/Downloads");d.kids["notes.pdf"]={type:"f",mode:"rw-r--r--",txt:"%PDF notes"};d.kids["free_movie_HD.apk"]={type:"f",mode:"rw-r--r--",txt:"(harmless test sample)",bad:"Win.Test.EICAR_HDB-1"};d.kids["photo.jpg"]={type:"f",mode:"rw-r--r--",txt:"jpeg"}}
 }
 /* path helpers */
@@ -261,6 +287,16 @@ function run(line){
   let sudo=false; if(/^sudo /.test(c)){sudo=true;c=c.slice(5);if(!M.sudoOk){out("[sudo] password for asha: ********");M.sudoOk=true}}
   const pm=c.match(/^echo\s+(-n\s+)?["']?(.*?)["']?\s*\|\s*sha256sum$/);
   if(pm){const txt=pm[2]+(pm[1]?"":"\n");crypto.subtle.digest("SHA-256",new TextEncoder().encode(txt)).then(b=>{const h=[...new Uint8Array(b)].map(x=>x.toString(16).padStart(2,"0")).join("");(M.hashes=M.hashes||new Set()).add(h);out(h+"  -");autoCheck()});return ok(c)}
+  if(/\|/.test(c)&&!/sha256sum$/.test(c)){ // simple pipes: grep / cat / tail / head / wc -l
+    const parts=c.split("|").map(x=>x.trim()); let lines=null;
+    for(const part of parts){ const w=part.match(/^(\S+)\s*(.*)$/); const pc=w[1],pa=w[2];
+      if(pc==="cat"){const n=node(abs(pa));if(!n||n.type!=="f")return err(`cat: ${pa}: No such file or directory`);lines=(n.txt||"").split("\n")}
+      else if(pc==="grep"){const gm=pa.match(/^(-i\s+)?(?:"([^"]*)"|'([^']*)'|(\S+))\s*(\S+)?$/);if(!gm)return err("Usage: grep \"text\" file");const pat=gm[2]??gm[3]??gm[4],f=gm[5];if(f){const n=node(abs(f));if(!n||n.type!=="f")return err(`grep: ${f}: No such file or directory`);lines=(n.txt||"").split("\n")}if(!lines)return err("grep: no input");lines=lines.filter(l=>gm[1]?l.toLowerCase().includes(pat.toLowerCase()):l.includes(pat))}
+      else if(pc==="wc"){if(!lines)return err("wc: no input");lines=[String(lines.length)]}
+      else if(pc==="tail"||pc==="head"){const k=+((pa.match(/-n\s*(\d+)/)||pa.match(/-(\d+)/)||[])[1]||10);if(!lines)return err(pc+": no input");lines=pc==="tail"?lines.slice(-k):lines.slice(0,k)}
+      else if(pc==="sort"){lines=(lines||[]).slice().sort()} else if(pc==="uniq"){lines=(lines||[]).filter((l,i,A)=>l!==A[i-1])}
+      else return err(`${pc}: this practice terminal supports grep, cat, tail, head, wc -l, sort and uniq in pipes`);}
+    out(esc(lines.join("\n"))); return ok(c);}
   const a=c.split(" "),cmd=a[0],args=a.slice(1),flags=args.filter(x=>/^-/.test(x)).join(""),files=args.filter(x=>!/^-/.test(x));
   const need=()=>{if(!sudo){err(`${cmd}: Permission denied. Try again with sudo in front.`);return true}return false};
   switch(cmd){
@@ -300,14 +336,30 @@ function run(line){
       if(sub==="enable"){ F.on=true; out("Firewall is active and enabled on system startup"); return ok("sudo "+c);}
       if(sub==="disable"){ F.on=false; out("Firewall stopped and disabled on system startup"); return ok("sudo "+c);}
       return err("Usage: ufw status | default | allow | deny | delete | enable | disable");}
+    case "grep": { const gm=args.join(" ").match(/^(-i\s+)?(?:"([^"]*)"|'([^']*)'|(\S+))\s+(\S+)$/); if(!gm) return err("Usage: grep \"text\" file"); const pat=gm[2]??gm[3]??gm[4],n=node(abs(gm[5])); if(!n||n.type!=="f") return err(`grep: ${gm[5]}: No such file or directory`); out(esc((n.txt||"").split("\n").filter(l=>gm[1]?l.toLowerCase().includes(pat.toLowerCase()):l.includes(pat)).join("\n"))); return ok(c);}
+    case "tail": case "head": { const f=files[files.length-1],n=node(abs(f)); if(!n||n.type!=="f") return err(`${cmd}: cannot open '${f||""}' for reading: No such file or directory`); const k=+((args.join(" ").match(/-n\s*(\d+)/)||[])[1]||10),L=(n.txt||"").split("\n"); out(esc((cmd==="tail"?L.slice(-k):L.slice(0,k)).join("\n"))+(/-f/.test(flags)?"\n(following… in real Linux, press Ctrl+C to stop)":"")); return ok(c);}
+    case "df": out("Filesystem      Size  Used Avail Use% Mounted on\n/dev/sda1        25G  9.1G   15G  38% /\ntmpfs           1.9G     0  1.9G   0% /dev/shm"); return ok(c);
+    case "du": out(`${files[0]&&/log/.test(files[0])?"1.2G":"48M"}\t${esc(files[0]||".")}`); return ok(c);
+    case "nmap": { if(!files.length) return err("Usage: nmap [options] target"); const tgt=files.find(f=>/^\d+\.\d+\.\d+\.\d+(\/\d+)?$/.test(f)); if(!tgt) return err("Failed to resolve target. Use an IP from YOUR lab, e.g. 192.168.56.101");
+      if(!/^192\.168\.56\./.test(tgt)) return err("Practice lab: scan only your own lab network 192.168.56.x. Scanning others without permission is illegal.");
+      const on=args.indexOf("-oN"); let s;
+      if(/-sn|-sP/.test(flags)) s=`Starting Nmap 7.94 ( https://nmap.org )\nNmap scan report for 192.168.56.1\nHost is up (0.00021s latency).\nNmap scan report for 192.168.56.101\nHost is up (0.00045s latency).\nNmap done: 256 IP addresses (2 hosts up) scanned in 2.41 seconds`;
+      else { if(tgt!=="192.168.56.101") return err(`Nmap scan report for ${tgt}\nHost seems down.`); const V=/-sV|-A/.test(flags),svc={22:["ssh","OpenSSH 9.6p1 Ubuntu"],23:["telnet","Linux telnetd"],80:["http","Apache httpd 2.4.58 ((Ubuntu))"]};
+        s=`Starting Nmap 7.94 ( https://nmap.org )\nNmap scan report for 192.168.56.101\nHost is up (0.00045s latency).\nNot shown: ${1000-M.nmap.open.length} closed tcp ports (reset)\nPORT     STATE SERVICE${V?"  VERSION":""}\n`+M.nmap.open.map(p=>`${(p+"/tcp").padEnd(8)} open  ${svc[p][0].padEnd(7)}${V?"  "+svc[p][1]:""}`).join("\n")+(/-O|-A/.test(flags)?"\nOS details: Linux 5.x - 6.x":"")+`\nNmap done: 1 IP address (1 host up) scanned in 1.2 seconds`;
+        if(M.nmap.fixed) M.nmap.scanAfterFix=true; }
+      if(on>=0&&args[on+1]){const {dir,name}=parentOf(abs(args[on+1]));if(dir)dir.kids[name]={type:"f",mode:"rw-r--r--",txt:s}}
+      out(s); return ok(c);}
     case "freshclam": if(!M.clam) return err("freshclam: command not found (install it: sudo apt install clamav)"); if(need())return; out("ClamAV update process started\ndaily.cvd updated (signatures: 2,084,519)\nDatabase updated."); M.fresh=true; return ok("sudo "+c);
     case "clamscan": { if(!M.clam) return err("clamscan: command not found (install it: sudo apt install clamav)"); if(!M.fresh) out("WARNING: Your ClamAV signatures are old. Run: sudo freshclam"); const p=abs(files[0]||"."),n=node(p); if(!n) return err(`${files[0]}: No such file or directory`);
       let lines=[],count=0,inf=0; const walk=(d,pp)=>{for(const k in d.kids){const x=d.kids[k],fp=pp.replace(/\/$/,"")+"/"+k;if(x.type==="d"){if(/r/.test(flags))walk(x,fp)}else{count++;if(x.bad){inf++;lines.push(`${fp}: ${x.bad} FOUND`)}else lines.push(`${fp}: OK`)}}};
+      const mv=(args.find(x=>/^--move=/.test(x))||"").slice(7), onlyInf=/i/.test(flags.replace(/--[a-z]+(=\S*)?/g,""));
       if(n.type==="d") walk(n,p); else {count=1; lines.push(n.bad?`${p}: ${n.bad} FOUND`:`${p}: OK`); if(n.bad) inf=1;}
+      if(mv){const q=node(abs(mv)); if(!q||q.type!=="d") return err(`ERROR: --move: Can't access ${mv}: create it first with mkdir`); (function mvw(d,pp){for(const k in d.kids){const x=d.kids[k];if(x.type==="d"){if(/r/.test(flags)&&abs(pp+"/"+k)!==abs(mv))mvw(x,pp+"/"+k)}else if(x.bad){q.kids[k]=x;delete d.kids[k];lines=lines.map(l=>l.endsWith(k+": "+x.bad+" FOUND")?l+`\n${pp}/${k}: moved to '${mv}/${k}'`:l)}}})(n,p);}
+      if(onlyInf) lines=lines.filter(l=>!/: OK$/.test(l));
       out(lines.join("\n")+`\n\n----------- SCAN SUMMARY -----------\nScanned files: ${count}\nInfected files: ${inf}`); return ok(c);}
     case "sha256sum": { const n=node(abs(files[0])); if(!n||n.type!=="f") return err(`sha256sum: ${files[0]||""}: No such file or directory`); crypto.subtle.digest("SHA-256",new TextEncoder().encode(n.txt||"")).then(b=>{out([...new Uint8Array(b)].map(x=>x.toString(16).padStart(2,"0")).join("")+"  "+esc(files[0]))}); return ok(c);}
     case "ip": case "ifconfig": out("eth0: inet 192.168.1.20  netmask 255.255.255.0  broadcast 192.168.1.255\nlo:   inet 127.0.0.1  netmask 255.0.0.0"); return ok(c);
-    case "apt": if(need())return; if(args[0]==="update") out("Hit:1 http://in.archive.ubuntu.com/ubuntu noble InRelease\nReading package lists... Done"); else if(args[0]==="install"&&args[1]){ if(args.includes("clamav")) M.clam=true; out(`Reading package lists... Done\nSetting up ${esc(args.slice(1).join(" "))} ... Done`);} else return err("apt: try 'apt update' or 'apt install <package>'"); return ok("sudo "+c);
+    case "apt": if(need())return; if(args[0]==="update") out("Hit:1 http://in.archive.ubuntu.com/ubuntu noble InRelease\nReading package lists... Done"); else if(args[0]==="remove"&&args[1]){ if(args.includes("telnetd")){M.nmap.open=M.nmap.open.filter(p=>p!==23);M.nmap.fixed=true} out(`Reading package lists... Done\nRemoving ${esc(args.slice(1).join(" "))} ... Done`);} else if(args[0]==="install"&&args[1]){ if(args.includes("clamav")) M.clam=true; out(`Reading package lists... Done\nSetting up ${esc(args.slice(1).join(" "))} ... Done`);} else return err("apt: try 'apt update' or 'apt install <package>'"); return ok("sudo "+c);
     case "adduser": { if(need())return; const u=files[0]; if(!u) return err("adduser: please give a user name"); if(/[A-Z]/.test(u)) return err("adduser: Please enter a username matching the regular expression ^[a-z][-a-z0-9_]*$ (use small letters)"); if(M.users[u]) return err(`adduser: The user '${u}' already exists.`); M.users[u]=[u]; node("/home").kids[u]={type:"d",owner:u,mode:"rwxr-x---",kids:{}}; out(`Adding user '${u}' ...\nCreating home directory '/home/${u}' ...\nNew password: ********\npasswd: password updated successfully\nIs the information correct? [Y/n] Y`); return ok("sudo "+c);}
     case "deluser": { if(need())return; const u=files[0]; if(!M.users[u]) return err(`deluser: The user '${u}' does not exist.`); delete M.users[u]; out(`Removing user '${esc(u)}' ...\nDone.`); return ok("sudo "+c);}
     case "usermod": { if(need())return; if(!/G/.test(flags)||files.length<2) return err("usage: usermod -aG <group> <user>"); const g=files[0],u=files[1]; if(!M.users[u]) return err(`usermod: user '${u}' does not exist`); if(!/a/.test(flags)) M.users[u]=[u]; if(!M.users[u].includes(g)) M.users[u].push(g); return ok("sudo "+c);}
@@ -315,10 +367,10 @@ function run(line){
     case "id": out("uid=1000(asha) gid=1000(asha) groups=1000(asha),27(sudo)"); return ok(c);
     case "passwd": out("Changing password for asha.\nCurrent password: ********\nNew password: ********\npasswd: password updated successfully"); return ok(c);
     case "history": out(M.hist.map((h,i)=>String(i+1).padStart(4)+"  "+esc(h)).join("\n")); return ok(c);
-    case "help": out("Practice commands: pwd ls cd mkdir rmdir touch rm cp mv cat echo chmod date free ping ip nslookup traceroute sha256sum whoami id groups ufw passwd history clear\nWith sudo: apt adduser deluser usermod ufw freshclam\nTry: man ls"); return ok(c);
+    case "help": out("Practice commands (pipes with | work for grep, tail, head, wc -l): pwd ls cd mkdir rmdir touch rm cp mv cat echo chmod date free ping ip nslookup traceroute sha256sum grep tail head df du nmap whoami id groups ufw passwd history clear\nWith sudo: apt adduser deluser usermod ufw freshclam\nTry: man ls"); return ok(c);
     case "man": { const pg={ls:"ls - list directory contents. -l long list with permissions.",chmod:"chmod - change file mode bits. Numbers: r=4 w=2 x=1, e.g. chmod 640 file.",cd:"cd - change the working directory. cd .. goes up.",rm:"rm - remove files. rm -r removes folders. No undo!",ping:"ping - send ICMP echo requests. -c N stops after N."}; out(esc(pg[files[0]]||`No manual entry for ${files[0]||"?"} (in this practice lab)`)+"\n(press q to quit in real Linux)"); return ok(c);}
     case "exit": out("(In a real terminal, exit closes the window.)"); return ok(c);
-    case "nmap": case "wireshark": case "nessus": out("This tool comes in Unit 5 and 6. For now, finish Unit 1!"); return;
+    case "wireshark": case "nessus": out("This is a desktop app. Use it in your own lab VM; here, try the Packet Detective tasks in Unit 5."); return;
     default: err(`${cmd}: command not found${/^[A-Z]/.test(cmd)?" (Linux is case-sensitive: try small letters)":""}`);
   }
 }
