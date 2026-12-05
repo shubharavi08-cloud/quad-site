@@ -2,7 +2,7 @@
 // status: "open" (can enrol), "soon" (waitlist), "planned"
 window.QA_COURSES = [
   { id:"nios10-maths", level:"NIOS Class 10", code:"211", title:"Mathematics", emoji:"📐",
-    color:"#139fb3", price:999, status:"soon",
+    color:"#139fb3", price:999, status:"soon", page:"maths-211-app/",
     blurb:"Every chapter explained step by step, with exam-style practice and full answer keys.",
     langs:["English","Hindi"] },
   { id:"nios10-science", level:"NIOS Class 10", code:"212", title:"Science and Technology", emoji:"🔬",

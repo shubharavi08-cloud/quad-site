@@ -46,7 +46,7 @@ input{width:100%;font:18px Rubik;padding:11px 12px;border:1.5px solid var(--line
   <a class="btn ghost" href="../">All courses</a>
 </header>
 <div class="wrap" id="app">
-  <div class="hero"><h1>NIOS Maths <span>211</span></h1><p>26 lessons, worksheets and auto-marked practice. Lesson 1 is free.</p></div>
+  <div class="hero"><h1>NIOS Maths 211</h1><p>26 lessons and auto-marked practice. Lesson 1 is free.</p></div>
   <div class="card" id="box"><p class="msg">Loading…</p></div>
 </div>
 <script src="../courses.js"></script>
@@ -55,7 +55,7 @@ import { initializeApp } from "https://www.gstatic.com/firebasejs/10.12.2/fireba
 import { getAuth, GoogleAuthProvider, signInWithPopup, onAuthStateChanged, signOut, isSignInWithEmailLink, sendSignInLinkToEmail, signInWithEmailLink } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-auth.js";
 import { firebaseConfig } from "../firebase-config.js";
 import { myCourses, lessonHtml, buy } from "../paid.js";
-const COURSE = "nios-maths-211", FREE = [1];
+const COURSE = "nios-maths-211", FREE = [1], PRICE = 999;
 const app = initializeApp(firebaseConfig), auth = getAuth(app);
 const box = document.getElementById("box"), show = h => { box.innerHTML = h; };
 const esc = s => String(s).replace(/[<>&"]/g, c => ({ "<": "&lt;", ">": "&gt;", "&": "&amp;", '"': "&quot;" }[c]));
@@ -76,7 +76,7 @@ function signInCard(note) {
 }
 
 function menu(user) {
-  let mod = "", h = active ? "" : `<p class="msg">Lesson 1 is free. Pay once to open all 26 lessons for 12 months.</p><button class="btn teal" id="pay">Unlock all lessons · ₹999</button> `;
+  let mod = "", h = active ? "" : `<p class="msg">Lesson 1 is free. Pay once to open all 26 lessons for 12 months.</p><button class="btn teal" id="pay">Unlock all lessons · ₹${PRICE}</button> `;
   h += `<button class="btn ghost" id="out">Sign out</button><div class="ls">`;
   for (const n of Object.keys(LES).map(Number).sort((a, b) => a - b)) {
     const l = LES[n]; if (l.module !== mod) { mod = l.module; h += `</div><div class="mod">${esc(mod)}</div><div class="ls">`; }
