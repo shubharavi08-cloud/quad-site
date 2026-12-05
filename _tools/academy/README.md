@@ -66,3 +66,7 @@ Firebase project: quad-academy-by-osh (Google account quadacademy4@gmail.com), F
 
 ## Worker change on branch maths-211-gate (5 Dec): lesson-open count for the refund rule
 `noteOpened` logs each distinct paid lesson a learner opens (KV key `opened:<uid>:<course>`, one write per NEW lesson only, so KV free-plan writes stay low). 6/6 worker tests pass. It takes effect only after the Worker is redeployed (`wrangler deploy` in _tools/paid/worker). Refund policy draft: playbook section 13 (awaiting Shubha's yes).
+
+## Status check (5 Dec 2026)
+- Science 212 and English 202: no lesson pages exist in the repo (main or branch). Generate gated pages with `_tools/paid/make_course_app.py` once the subject chat delivers them.
+- AI course: VIDEOS map is read from Worker KV lesson 2 (JSON of lesson key to 11-character YouTube id). Needs the 46 videos hosted Unlisted first.
