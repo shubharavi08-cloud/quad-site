@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>QUAD Cyber Lab · NIOS 670 Cyber Security Assistant practice</title>
+<link rel="canonical" href="https://quadacademy.org/academy/cyber-lab/">
+<meta name="description" content="Free practice lab for the NIOS Cyber Security Assistant course (670): a safe practice Linux terminal and Windows Command Prompt in your browser, with auto-checked tasks.">
+<style>
+:root{--bg:#0d0b1f;--panel:#16132f;--panel2:#1d1940;--line:#2e2860;--ink:#eef0ff;--mut:#a9a6d6;--cy:#18d6f0;--pu:#8b5cf6;--pk:#ff4fa3;--gold:#ffd23f;--ok:#31d07f;--bad:#ff5d5d;--term:#070912}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;font-family:"Poppins","Segoe UI",system-ui,sans-serif;background:radial-gradient(1200px 600px at 10% -10%,#2b1660 0,transparent 60%),radial-gradient(900px 500px at 110% 10%,#0b4f5c 0,transparent 55%),var(--bg);color:var(--ink);font-size:16px;display:flex;flex-direction:column}
+.top{display:flex;align-items:center;gap:12px;padding:10px 14px;border-bottom:1px solid var(--line);background:rgba(13,11,31,.85);flex-wrap:wrap}
+.logo{width:40px;height:40px;border-radius:12px;background:linear-gradient(135deg,var(--pu),var(--cy));display:grid;place-items:center;font-size:22px;box-shadow:0 0 18px #18d6f055}
+.brand{font-weight:800;font-size:18px;line-height:1.15}.brand small{display:block;color:var(--cy);font-weight:600;font-size:12px;letter-spacing:.3px}
+.sp{flex:1}
+select{font:inherit;font-size:15px;padding:8px 10px;border:1px solid var(--line);border-radius:10px;background:var(--panel2);color:var(--ink);max-width:100%}
+.stars{font-weight:700;color:var(--gold);white-space:nowrap}
+.main{flex:1;display:grid;grid-template-columns:minmax(260px,330px) 1fr;gap:12px;padding:12px;min-height:0}
+.side{background:var(--panel);border:1px solid var(--line);border-radius:16px;overflow:auto;padding:8px}
+.unit{font-size:12px;font-weight:700;color:var(--mut);text-transform:uppercase;letter-spacing:1px;margin:12px 8px 6px}
+.ti{display:flex;align-items:center;gap:8px;padding:8px 10px;border-radius:10px;cursor:pointer;font-size:15px;line-height:1.3}
+.ti:hover{background:var(--panel2)}.ti.on{background:linear-gradient(90deg,#8b5cf633,#18d6f022);outline:1px solid #8b5cf688}
+.ti .ic{width:26px;height:26px;border-radius:8px;display:grid;place-items:center;font-size:14px;flex:none;background:#ffffff10}
+.ti.done .ic{background:var(--ok);color:#06210f}
+.ti small{display:block;color:var(--mut);font-size:12px}
+.work{display:flex;flex-direction:column;gap:12px;min-height:0}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:12px 16px}
+.card h2{margin:0 0 4px;font-size:20px}.card h2 .tag{font-size:12px;vertical-align:middle;background:#8b5cf633;color:#cbb8ff;border-radius:20px;padding:2px 10px;margin-left:6px}
+.card p{margin:4px 0;line-height:1.55}
+code,kbd{font-family:"DejaVu Sans Mono",Consolas,monospace;background:#ffffff14;border-radius:5px;padding:0 5px;color:#bff6ff}
+.btns{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}
+.btn{border:none;border-radius:22px;padding:9px 16px;font-weight:700;cursor:pointer;font-size:15px;font-family:inherit;white-space:nowrap}
+.check{background:linear-gradient(135deg,var(--pk),var(--pu));color:#fff}.hint{background:var(--gold);color:#221a00}.ghost{background:#ffffff14;color:var(--ink)}
+.msg{margin-top:8px;border-radius:12px;padding:8px 12px;display:none;line-height:1.5}
+.msg.ok{display:block;background:#31d07f22;border:1px solid var(--ok)}.msg.bad{display:block;background:#ff5d5d1c;border:1px solid var(--bad)}.msg.info{display:block;background:#ffd23f1c;border:1px solid var(--gold)}
+.term{flex:1;min-height:300px;background:var(--term);border:1px solid #18d6f055;border-radius:16px;box-shadow:0 0 0 1px #000,0 10px 40px #18d6f018 inset;display:flex;flex-direction:column;overflow:hidden}
+.tbar{display:flex;align-items:center;gap:6px;padding:7px 12px;background:#12152a;border-bottom:1px solid #222a4a;font-size:13px;color:var(--mut)}
+.dot{width:11px;height:11px;border-radius:50%}
+.screen{flex:1;overflow:auto;padding:10px 12px;font-family:"DejaVu Sans Mono",Consolas,monospace;font-size:15px;line-height:1.45;white-space:pre-wrap;word-break:break-word;cursor:text}
+.screen .p{color:var(--ok)}.screen .pw{color:#e9e9e9}.screen .e{color:#ff8b8b}.screen .d{color:#6aa7ff;font-weight:700}.screen .x{color:#7dff9b;font-weight:700}
+.inrow{display:flex;gap:6px;align-items:center}
+.inrow input{flex:1;background:transparent;border:0;outline:none;color:#fff;font:inherit;caret-color:var(--cy)}
+.opts{display:grid;gap:8px;margin-top:8px}
+.opt{text-align:left;background:var(--panel2);border:1px solid var(--line);color:var(--ink);border-radius:12px;padding:10px 12px;font:inherit;cursor:pointer}
+.opt.sel{outline:2px solid var(--cy)}.opt.right{border-color:var(--ok);background:#31d07f22}.opt.wrong{border-color:var(--bad);background:#ff5d5d1c}
+.ord{list-style:none;padding:0;margin:8px 0 0;display:grid;gap:6px}
+.ord li{display:flex;align-items:center;gap:8px;background:var(--panel2);border:1px solid var(--line);border-radius:12px;padding:8px 10px}
+.ord li b{color:var(--cy);width:22px}.ord li span{flex:1}
+.ord button{background:#ffffff14;color:var(--ink);border:0;border-radius:8px;width:34px;height:30px;font-size:16px;cursor:pointer}
+.foot{font-size:12px;color:var(--mut);padding:0 14px 10px;text-align:center}
+.menu{display:none}
+@media (max-width:820px){.main{grid-template-columns:1fr}.side{display:none;max-height:55vh}.side.show{display:block}.menu{display:inline-block}.term{min-height:330px}}
+</style></head><body>
+<div class="top">
+  <div class="logo">🛡️</div>
+  <div class="brand">QUAD Cyber Lab<small>NIOS 670 · Cyber Security Assistant · safe practice</small></div>
+  <div class="sp"></div>
+  <button class="btn ghost menu" id="menu">☰ Tasks</button>
+  <span class="stars" id="stars">⭐ 0</span>
+</div>
+<div class="main">
+  <nav class="side" id="side"></nav>
+  <section class="work">
+    <div class="card" id="taskcard"></div>
+    <div class="term" id="term">
+      <div class="tbar"><span class="dot" style="background:#ff5f57"></span><span class="dot" style="background:#febc2e"></span><span class="dot" style="background:#28c840"></span><span id="tname" style="margin-left:6px">practice terminal</span><span class="sp"></span><button class="btn ghost" id="reset" style="padding:4px 10px;font-size:12px">↺ Reset</button></div>
+      <div class="screen" id="screen"></div>
+    </div>
+  </section>
+</div>
+<div class="foot">A safe, pretend computer: nothing you type here touches a real system or network. Practise on your own lab only. © QUAD Academy by OurSchoolHouse</div>
+
+<script>
+"use strict";
+/* ---------- task data ---------- */
+const UNITS={"0":"Unit 0 · Start here","1":"Unit 1 · Operating systems"};
+const TASKS=[
+ {id:"u0a",unit:"0",lesson:"0.2",t:"Hello, terminal!",mode:"linux",d:"Type <code>whoami</code> and press Enter to see who is logged in.",hint:"Type the word whoami, all joined, then Enter.",check:(S)=>S.ran(/^whoami$/)},
+ {id:"u0b",unit:"0",lesson:"0.2",t:"Where am I?",mode:"linux",d:"Show the folder you are in with <code>pwd</code>, then list what's inside it with <code>ls</code>.",hint:"Run pwd, then run ls.",check:(S)=>S.ran(/^pwd$/)&&S.ran(/^ls\b/)},
+ {id:"q11a",unit:"1",lesson:"1.1",t:"OS or not?",mode:"quiz",d:"Which of these is <b>not</b> an operating system?",opts:["Linux","Windows","Java","macOS"],ans:2,why:"Java is a programming language. Linux, Windows and macOS are operating systems."},
+ {id:"q11b",unit:"1",lesson:"1.1",t:"First to start",mode:"quiz",d:"Which program loads first when a computer is switched on?",opts:["The web browser","The operating system","The antivirus","Microsoft Word"],ans:1,why:"The OS starts first at boot, then runs everything else."},
+ {id:"q11c",unit:"1",lesson:"1.1",t:"Tiny kernel",mode:"quiz",d:"Which OS structure keeps only basic services (memory, scheduling, messages) inside the kernel?",opts:["Monolithic","Simple","Microkernel","Layered"],ans:2,why:"A microkernel keeps the kernel tiny; drivers and file systems run outside it. Smaller attack surface!"},
+ {id:"q11d",unit:"1",lesson:"1.1",t:"What is a process?",mode:"quiz",d:"You open the same browser twice. How many processes is that?",opts:["0 — a browser is not a process","1","2","It depends on the internet speed"],ans:2,why:"A process is a running program. Two running copies = two processes."},
+ {id:"w1",unit:"1",lesson:"1.2",t:"List the files",mode:"win",d:"In the Command Prompt, list the files and folders here with <code>dir</code>.",hint:"Type dir and press Enter.",check:(S)=>S.ran(/^dir\b/i)},
+ {id:"w2",unit:"1",lesson:"1.2",t:"Make a folder and go in",mode:"win",d:"Make a folder called <code>cyberlab</code>, then move into it with <code>cd</code>.",hint:"mkdir cyberlab, then cd cyberlab",check:(S)=>S.exists("C:\\Users\\Asha\\cyberlab")&&/cyberlab$/i.test(S.cwd)},
+ {id:"w3",unit:"1",lesson:"1.2",t:"Copy and rename",mode:"win",d:"In <code>C:\\Users\\Asha</code> there is <code>notes.txt</code>. Copy it to <code>backup.txt</code>, then rename <code>backup.txt</code> to <code>old.txt</code>.",hint:"cd .. if you are inside cyberlab. Then: copy notes.txt backup.txt   and   ren backup.txt old.txt",check:(S)=>S.exists("C:\\Users\\Asha\\old.txt")&&!S.exists("C:\\Users\\Asha\\backup.txt")&&S.exists("C:\\Users\\Asha\\notes.txt")},
+ {id:"w4",unit:"1",lesson:"1.2",t:"Find your IP address",mode:"win",d:"Run <code>ipconfig</code>. Then answer: type the IPv4 address you see, as <code>echo 192.168…</code>",hint:"Run ipconfig, read the IPv4 Address line, then type echo followed by that address.",check:(S)=>S.ran(/^ipconfig/i)&&S.ran(/^echo\s+192\.168\.1\.7$/i)},
+ {id:"w5",unit:"1",lesson:"1.2",t:"Can we reach it?",mode:"win",d:"Check the connection to <code>google.com</code> with <code>ping</code>.",hint:"ping google.com",check:(S)=>S.ran(/^ping\s+google\.com$/i)},
+ {id:"w6",unit:"1",lesson:"1.2",t:"Know the system",mode:"win",d:"Show details of this computer and its OS with <code>systeminfo</code>.",hint:"Type systeminfo, all one word.",check:(S)=>S.ran(/^systeminfo$/i)},
+ {id:"l1",unit:"1",lesson:"1.3",t:"Make a folder and go in",mode:"linux",d:"Make a folder <code>cyberlab</code> and move into it.",hint:"mkdir cyberlab, then cd cyberlab",check:(S)=>S.exists("/home/asha/cyberlab")&&S.cwd==="/home/asha/cyberlab"},
+ {id:"l2",unit:"1",lesson:"1.3",t:"Create a file",mode:"linux",d:"Inside <code>cyberlab</code>, create an empty file <code>notes.txt</code> with <code>touch</code>.",hint:"cd cyberlab (if needed), then touch notes.txt",check:(S)=>S.exists("/home/asha/cyberlab/notes.txt")},
+ {id:"l3",unit:"1",lesson:"1.3",t:"Copy, then rename",mode:"linux",d:"Copy <code>notes.txt</code> to <code>copy.txt</code>, then rename <code>copy.txt</code> to <code>old.txt</code> with <code>mv</code>. (Make notes.txt first if you haven't.)",hint:"cp notes.txt copy.txt   then   mv copy.txt old.txt",check:(S)=>S.existsAny("old.txt")&&!S.existsAny("copy.txt")},
+ {id:"l4",unit:"1",lesson:"1.3",t:"Delete carefully",mode:"linux",d:"Delete <code>junk.txt</code> in your home folder. Nothing else!",hint:"cd ~ to go home, then rm junk.txt",check:(S)=>!S.exists("/home/asha/junk.txt")&&S.exists("/home/asha/salary.xlsx")},
+ {id:"l5",unit:"1",lesson:"1.3",t:"Memory check",mode:"linux",d:"Show how much memory is used and free, in easy units.",hint:"free -h",check:(S)=>S.ran(/^free\b/)},
+ {id:"l6",unit:"1",lesson:"1.3",t:"chmod challenge",mode:"linux",d:"Lock <code>diary.txt</code> (in your home folder) so <b>only you</b> can read and write it. Check with <code>ls -l</code>.",hint:"chmod 600 diary.txt   then   ls -l diary.txt",check:(S)=>S.mode("/home/asha/diary.txt")==="rw-------"},
+ {id:"q14a",unit:"1",lesson:"1.4",t:"Read the permissions",mode:"quiz",d:"<code>-rw-r-----</code> — what can <b>others</b> do with this file?",opts:["Read it","Read and write it","Nothing","Run it"],ans:2,why:"The last three characters are ---, so others can do nothing."},
+ {id:"p1",unit:"1",lesson:"1.4",t:"Fix the salary file",mode:"linux",d:"<code>salary.xlsx</code> is open to everyone (rw-rw-rw-). Set it so: owner read+write, group read only, others nothing.",hint:"Owner 6, group 4, others 0 → chmod 640 salary.xlsx",check:(S)=>S.mode("/home/asha/salary.xlsx")==="rw-r-----"},
+ {id:"p2",unit:"1",lesson:"1.4",t:"Make a program runnable",mode:"linux",d:"Give <code>script.sh</code> the normal program setting: owner rwx, group and others r-x.",hint:"7 = rwx, 5 = r-x → chmod 755 script.sh",check:(S)=>S.mode("/home/asha/script.sh")==="rwxr-xr-x"},
+ {id:"p3",unit:"1",lesson:"1.4",t:"Add a team member",mode:"linux",d:"Add a user <code>riya</code> and put her in the <code>sudo</code> group. Check with <code>groups riya</code>.",hint:"sudo adduser riya   then   sudo usermod -aG sudo riya",check:(S)=>S.inGroup("riya","sudo")},
+ {id:"p4",unit:"1",lesson:"1.4",t:"Remove an old account",mode:"linux",d:"The account <code>oldstaff</code> is no longer used. Remove it.",hint:"sudo deluser oldstaff",check:(S)=>!S.userExists("oldstaff")},
+ {id:"q14b",unit:"1",lesson:"1.4",t:"Numbers quiz",mode:"quiz",d:"What does <code>chmod 777</code> do?",opts:["Locks the file","Lets everyone read, change and run it","Only the owner can use it","Deletes the file"],ans:1,why:"7 = rwx for owner, group AND others. Never use 777 on a real system."},
+ {id:"o15",unit:"1",lesson:"1.5",t:"Install order",mode:"order",d:"Put the Windows install steps in the right order.",items:["Back up files and make a bootable USB","Open BIOS/UEFI and put USB first in boot order","Boot from USB, choose language → Install now","Choose Custom: Install Windows only","Pick the drive and wait while files copy","Set region, network and a user with a strong password","Install drivers and run Windows Update"]},
+ {id:"q15a",unit:"1",lesson:"1.5",t:"BIOS key",mode:"quiz",d:"Which keys usually open the BIOS / UEFI settings while the computer starts?",opts:["Ctrl + Alt + T","F2, F12 or DEL","Windows + R","Esc + Enter"],ans:1,why:"It depends on the brand, but F2, F12 or DEL are the usual keys."},
+ {id:"q15b",unit:"1",lesson:"1.5",t:"Bootable USB tool",mode:"quiz",d:"Which free tool can make a bootable USB drive?",opts:["Rufus","Excel","Notepad","Paint"],ans:0,why:"Rufus (also Ventoy, UNetbootin, Universal USB Installer)."},
+];
+
+/* ---------- storage (safe) ---------- */
+const store={get(k,d){try{const v=localStorage.getItem("qcl_"+k);return v?JSON.parse(v):d}catch(e){return d}},set(k,v){try{localStorage.setItem("qcl_"+k,JSON.stringify(v))}catch(e){}}};
+let done=store.get("done",{});
+
+/* ---------- pretend computers ---------- */
+function linuxFS(){return {type:"d",kids:{
+  home:{type:"d",kids:{asha:{type:"d",owner:"asha",mode:"rwxr-xr-x",kids:{
+    Desktop:{type:"d",mode:"rwxr-xr-x",kids:{}},Documents:{type:"d",mode:"rwxr-xr-x",kids:{}},Downloads:{type:"d",mode:"rwxr-xr-x",kids:{}},
+    "salary.xlsx":{type:"f",mode:"rw-rw-rw-",group:"staff",txt:"(spreadsheet)"},"diary.txt":{type:"f",mode:"rw-r--r--",txt:"Dear diary, today I learnt Linux!"},
+    "script.sh":{type:"f",mode:"rw-r--r--",txt:"#!/bin/bash\necho Hello from QUAD"},"junk.txt":{type:"f",mode:"rw-r--r--",txt:"delete me"}}}}},
+  etc:{type:"d",kids:{hostname:{type:"f",mode:"rw-r--r--",owner:"root",txt:"quad-lab"}}},tmp:{type:"d",kids:{}}}}}
+function winFS(){return {type:"d",kids:{C:{type:"d",kids:{Users:{type:"d",kids:{Asha:{type:"d",kids:{
+  Desktop:{type:"d",kids:{}},Documents:{type:"d",kids:{}},Downloads:{type:"d",kids:{}},"notes.txt":{type:"f",txt:"Cyber notes: use strong passwords."}}}}},Windows:{type:"d",kids:{}}}}}}}
+
+const M={};          // machine state
+function boot(mode){
+  M.mode=mode;M.hist=[];M.cmds=[];
+  if(mode==="win"){M.fs=winFS();M.cwd="C:\\Users\\Asha"}else{M.fs=linuxFS();M.cwd="/home/asha"}
+  M.users={asha:["asha","sudo"],oldstaff:["oldstaff"]};
+}
+/* path helpers */
+const isWin=()=>M.mode==="win";
+function split(p){return isWin()?p.replace(/^C:/i,"C").split("\\").filter(Boolean):p.split("/").filter(Boolean)}
+function join(parts){return isWin()?(parts.length<=1?"C:\\":"C:\\"+parts.slice(1).join("\\")):"/"+parts.join("/")}
+function abs(p){
+  if(!p) return M.cwd;
+  if(!isWin()&&p.startsWith("~")) p="/home/asha"+p.slice(1);
+  let base;
+  if(isWin()){ if(/^[a-z]:/i.test(p)) base=[]; else base=split(M.cwd); if(/^[a-z]:/i.test(p)) p=p.replace(/^[a-z]:\\?/i,"C\\"); }
+  else base=p.startsWith("/")?[]:split(M.cwd);
+  const parts=base.slice(); for(const s of (isWin()?p.split("\\"):p.split("/"))){ if(!s||s===".") continue; if(s==="..") {if(parts.length>(isWin()?1:0)) parts.pop();} else parts.push(s);}
+  return join(parts);
+}
+function key(n,name){ if(!isWin()) return name in n.kids?name:null; const k=Object.keys(n.kids).find(x=>x.toLowerCase()===name.toLowerCase()); return k||null }
+function node(path){let n=M.fs;for(const s of split(path)){if(!n||n.type!=="d")return null;const k=key(n,s);if(!k)return null;n=n.kids[k]}return n}
+function parentOf(path){const ps=split(path);const name=ps.pop();return {dir:node(join(ps)),name}}
+function nameOf(path){return split(path).pop()}
+
+/* ---------- checker API ---------- */
+const S={
+  ran:(re)=>M.cmds.some(c=>re.test(c)),
+  exists:(p)=>{const b=M.mode;return !!node(p)},
+  existsAny:(name)=>{let f=false;(function w(n){for(const k in n.kids){if(k===name)f=true;if(n.kids[k].type==="d")w(n.kids[k])}})(M.fs);return f},
+  mode:(p)=>{const n=node(p);return n?(n.mode||"rw-r--r--"):null},
+  inGroup:(u,g)=>!!(M.users[u]&&M.users[u].includes(g)),
+  userExists:(u)=>!!M.users[u],
+  get cwd(){return M.cwd}
+};
+
+/* ---------- terminal ---------- */
+const scr=document.getElementById("screen");
+function esc(s){return String(s).replace(/[&<>]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;"}[c]))}
+function out(html){const d=document.createElement("div");d.innerHTML=html;if(inrow&&inrow.parentNode===scr) scr.insertBefore(d,inrow); else scr.appendChild(d);scr.scrollTop=scr.scrollHeight}
+function prompt(){return isWin()?`<span class="pw">${esc(M.cwd)}&gt;</span>`:`<span class="p">asha@quad-lab</span>:<span class="d">${esc(M.cwd.replace(/^\/home\/asha/,"~"))}</span>$`}
+let inrow,inp,hi=-1;
+function drawInput(){inrow=document.createElement("div");inrow.className="inrow";inrow.innerHTML=`<span class="pr">${prompt()}</span><input id="cmd" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Type a command">`;scr.appendChild(inrow);inp=inrow.querySelector("input");inp.addEventListener("keydown",onKey);inp.focus()}
+scr.addEventListener("click",()=>inp&&inp.focus());
+function onKey(e){
+  if(e.key==="Enter"){const c=inp.value.trim();out(`${prompt()} ${esc(inp.value)}`);inp.value="";hi=-1;if(c){M.hist.push(c);run(c)}inrow.querySelector(".pr").innerHTML=prompt();autoCheck()}
+  else if(e.key==="ArrowUp"){if(M.hist.length){hi=hi<0?M.hist.length-1:Math.max(0,hi-1);inp.value=M.hist[hi]}e.preventDefault()}
+  else if(e.key==="ArrowDown"){if(hi>=0){hi=Math.min(M.hist.length,hi+1);inp.value=M.hist[hi]||""}e.preventDefault()}
+}
+function err(t){out(`<span class="e">${esc(t)}</span>`)}
+function ok(c){M.cmds.push(c)}
+
+function run(line){
+  let c=line.replace(/\s+/g," ").trim();
+  if(isWin()) return runWin(c);
+  let sudo=false; if(/^sudo /.test(c)){sudo=true;c=c.slice(5);if(!M.sudoOk){out("[sudo] password for asha: ********");M.sudoOk=true}}
+  const a=c.split(" "),cmd=a[0],args=a.slice(1),flags=args.filter(x=>/^-/.test(x)).join(""),files=args.filter(x=>!/^-/.test(x));
+  const need=()=>{if(!sudo){err(`${cmd}: Permission denied. Try again with sudo in front.`);return true}return false};
+  switch(cmd){
+    case "whoami": out("asha"); return ok(c);
+    case "pwd": out(esc(M.cwd)); return ok(c);
+    case "clear": scr.querySelectorAll("div:not(.inrow)").forEach(d=>d.remove()); return ok(c);
+    case "ls": { const p=abs(files[0]);const n=node(p); if(!n) return err(`ls: cannot access '${files[0]}': No such file or directory`);
+      const list=n.type==="d"?Object.keys(n.kids).sort():[nameOf(p)], get=k=>n.type==="d"?n.kids[k]:n;
+      if(/l/.test(flags)) out(list.map(k=>{const x=get(k);return `${x.type==="d"?"d":"-"}${x.mode||(x.type==="d"?"rwxr-xr-x":"rw-r--r--")} 1 ${x.owner||"asha"} ${x.group||"asha"} ${String(x.type==="d"?4096:(x.txt||"").length).padStart(5)} Dec  5 10:15 ${x.type==="d"?`<span class="d">${esc(k)}</span>`:(/x/.test((x.mode||"").slice(0,3))?`<span class="x">${esc(k)}</span>`:esc(k))}`}).join("\n")||"total 0");
+      else out(list.map(k=>get(k).type==="d"?`<span class="d">${esc(k)}</span>`:esc(k)).join("  "));
+      return ok(c);}
+    case "cd": { const p=abs(files[0]||"~");const n=node(p); if(!n) return err(`bash: cd: ${files[0]}: No such file or directory`); if(n.type!=="d") return err(`bash: cd: ${files[0]}: Not a directory`); M.cwd=p; return ok(c);}
+    case "mkdir": { if(!files.length) return err("mkdir: missing operand"); for(const f of files){const p=abs(f),{dir,name}=parentOf(p); if(!dir) return err(`mkdir: cannot create directory '${f}': No such file or directory`); if(dir.kids[name]) return err(`mkdir: cannot create directory '${f}': File exists`); dir.kids[name]={type:"d",mode:"rwxr-xr-x",kids:{}}} return ok(c);}
+    case "rmdir": { const p=abs(files[0]),n=node(p); if(!n) return err(`rmdir: failed to remove '${files[0]}': No such file or directory`); if(n.type!=="d") return err(`rmdir: failed to remove '${files[0]}': Not a directory`); if(Object.keys(n.kids).length) return err(`rmdir: failed to remove '${files[0]}': Directory not empty`); delete parentOf(p).dir.kids[nameOf(p)]; return ok(c);}
+    case "touch": { if(!files.length) return err("touch: missing file operand"); for(const f of files){const p=abs(f),{dir,name}=parentOf(p); if(!dir) return err(`touch: cannot touch '${f}': No such file or directory`); if(!dir.kids[name]) dir.kids[name]={type:"f",mode:"rw-r--r--",txt:""}} return ok(c);}
+    case "rm": { if(!files.length) return err("rm: missing operand"); for(const f of files){const p=abs(f),n=node(p); if(!n) return err(`rm: cannot remove '${f}': No such file or directory`); if(n.type==="d"&&!/r/i.test(flags)) return err(`rm: cannot remove '${f}': Is a directory`); delete parentOf(p).dir.kids[nameOf(p)]} return ok(c);}
+    case "cp": case "mv": { if(files.length<2) return err(`${cmd}: missing file operand`); const s=abs(files[0]),n=node(s); if(!n) return err(`${cmd}: cannot stat '${files[0]}': No such file or directory`); if(n.type==="d"&&cmd==="cp"&&!/r/i.test(flags)) return err(`cp: -r not specified; omitting directory '${files[0]}'`);
+      let d=abs(files[1]),dn=node(d); if(dn&&dn.type==="d") d=d.replace(/\/$/,"")+"/"+nameOf(s); const {dir,name}=parentOf(d); if(!dir) return err(`${cmd}: cannot create '${files[1]}': No such file or directory`);
+      dir.kids[name]=JSON.parse(JSON.stringify(n)); if(cmd==="mv") delete parentOf(s).dir.kids[nameOf(s)]; return ok(c);}
+    case "cat": { const n=node(abs(files[0])); if(!n) return err(`cat: ${files[0]||""}: No such file or directory`); if(n.type==="d") return err(`cat: ${files[0]}: Is a directory`); out(esc(n.txt||"")); return ok(c);}
+    case "echo": out(esc(args.join(" ").replace(/^["']|["']$/g,""))); return ok(c);
+    case "chmod": { if(files.length<2) return err("chmod: missing operand"); const m=files[0],n=node(abs(files[1])); if(!n) return err(`chmod: cannot access '${files[1]}': No such file or directory`);
+      if(/^[0-7]{3}$/.test(m)){n.mode=[...m].map(d=>{d=+d;return (d&4?"r":"-")+(d&2?"w":"-")+(d&1?"x":"-")}).join("")}
+      else if(/^[ugoa]*[+-][rwx]+$/.test(m)){let mo=(n.mode||"rw-r--r--").split("");const who=(m.match(/^[ugoa]*/)[0]||"a").replace("a","ugo"),op=m.includes("+"),bits=m.split(/[+-]/)[1];for(const w of who){const o={u:0,g:3,o:6}[w];for(const b of bits){const i=o+"rwx".indexOf(b);mo[i]=op?b:"-"}}n.mode=mo.join("")}
+      else return err(`chmod: invalid mode: '${m}'`); return ok(c);}
+    case "date": out("Sat Dec  5 10:15:02 IST 2026"); return ok(c);
+    case "free": out(/h/.test(flags)?"               total        used        free\nMem:           3.8Gi       1.2Gi       2.1Gi\nSwap:          2.0Gi          0B       2.0Gi":"               total        used        free\nMem:         3984000     1258000     2202000"); return ok(c);
+    case "ping": { const h=files[0]; if(!h) return err("ping: usage error: Destination address required"); const n=+((args[args.indexOf("-c")+1])||4)||4; const ip=h==="localhost"||h==="127.0.0.1"?"127.0.0.1":"142.250.183.14";
+      let s=`PING ${esc(h)} (${ip}) 56(84) bytes of data.\n`;for(let i=1;i<=Math.min(n,6);i++)s+=`64 bytes from ${ip}: icmp_seq=${i} ttl=117 time=${20+i}.4 ms\n`;s+=`--- ${esc(h)} ping statistics ---\n${Math.min(n,6)} packets transmitted, ${Math.min(n,6)} received, 0% packet loss`; if(!args.includes("-c")) s+="\n(Real Linux keeps pinging until you press Ctrl+C. Tip: use -c 4)"; out(s); return ok(c);}
+    case "ip": case "ifconfig": out("eth0: inet 192.168.1.20  netmask 255.255.255.0  broadcast 192.168.1.255\nlo:   inet 127.0.0.1  netmask 255.0.0.0"); return ok(c);
+    case "apt": if(need())return; if(args[0]==="update") out("Hit:1 http://in.archive.ubuntu.com/ubuntu noble InRelease\nReading package lists... Done"); else if(args[0]==="install"&&args[1]) out(`Reading package lists... Done\nSetting up ${esc(args[1])} ... Done`); else return err("apt: try 'apt update' or 'apt install <package>'"); return ok("sudo "+c);
+    case "adduser": { if(need())return; const u=files[0]; if(!u) return err("adduser: please give a user name"); if(/[A-Z]/.test(u)) return err("adduser: Please enter a username matching the regular expression ^[a-z][-a-z0-9_]*$ (use small letters)"); if(M.users[u]) return err(`adduser: The user '${u}' already exists.`); M.users[u]=[u]; node("/home").kids[u]={type:"d",owner:u,mode:"rwxr-x---",kids:{}}; out(`Adding user '${u}' ...\nCreating home directory '/home/${u}' ...\nNew password: ********\npasswd: password updated successfully\nIs the information correct? [Y/n] Y`); return ok("sudo "+c);}
+    case "deluser": { if(need())return; const u=files[0]; if(!M.users[u]) return err(`deluser: The user '${u}' does not exist.`); delete M.users[u]; out(`Removing user '${esc(u)}' ...\nDone.`); return ok("sudo "+c);}
+    case "usermod": { if(need())return; if(!/G/.test(flags)||files.length<2) return err("usage: usermod -aG <group> <user>"); const g=files[0],u=files[1]; if(!M.users[u]) return err(`usermod: user '${u}' does not exist`); if(!/a/.test(flags)) M.users[u]=[u]; if(!M.users[u].includes(g)) M.users[u].push(g); return ok("sudo "+c);}
+    case "groups": { const u=files[0]||"asha"; if(!M.users[u]) return err(`groups: '${u}': no such user`); out(`${esc(u)} : ${M.users[u].join(" ")}`); return ok(c);}
+    case "id": out("uid=1000(asha) gid=1000(asha) groups=1000(asha),27(sudo)"); return ok(c);
+    case "passwd": out("Changing password for asha.\nCurrent password: ********\nNew password: ********\npasswd: password updated successfully"); return ok(c);
+    case "history": out(M.hist.map((h,i)=>String(i+1).padStart(4)+"  "+esc(h)).join("\n")); return ok(c);
+    case "help": out("Practice commands: pwd ls cd mkdir rmdir touch rm cp mv cat echo chmod date free ping ip whoami id groups passwd history clear\nWith sudo: apt adduser deluser usermod\nTry: man ls"); return ok(c);
+    case "man": { const pg={ls:"ls - list directory contents. -l long list with permissions.",chmod:"chmod - change file mode bits. Numbers: r=4 w=2 x=1, e.g. chmod 640 file.",cd:"cd - change the working directory. cd .. goes up.",rm:"rm - remove files. rm -r removes folders. No undo!",ping:"ping - send ICMP echo requests. -c N stops after N."}; out(esc(pg[files[0]]||`No manual entry for ${files[0]||"?"} (in this practice lab)`)+"\n(press q to quit in real Linux)"); return ok(c);}
+    case "exit": out("(In a real terminal, exit closes the window.)"); return ok(c);
+    case "nmap": case "wireshark": case "nessus": out("This tool comes in Unit 5 and 6. For now, finish Unit 1!"); return;
+    default: err(`${cmd}: command not found${/^[A-Z]/.test(cmd)?" (Linux is case-sensitive: try small letters)":""}`);
+  }
+}
+function runWin(c){
+  c=c.replace(/^(cd|chdir)(\.\.|\\)/i,"$1 $2");
+  const a=c.split(" "),cmd=a[0].toLowerCase(),args=a.slice(1),files=args.filter(x=>!/^\//.test(x));
+  switch(cmd){
+    case "dir": { const n=node(abs(files[0])); if(!n||n.type!=="d") return err("File Not Found"); const k=Object.keys(n.kids);
+      out(` Directory of ${esc(abs(files[0]))}\n\n`+k.map(x=>`05-12-2026  10:15    ${n.kids[x].type==="d"?"&lt;DIR&gt;         ":String((n.kids[x].txt||"").length).padStart(14)+" "} ${esc(x)}`).join("\n")+`\n               ${k.length} item(s)`); return ok(c);}
+    case "cd": case "chdir": { if(!files.length){out(esc(M.cwd));return ok(c)} const p=abs(files.join(" ")),n=node(p); if(!n||n.type!=="d") return err("The system cannot find the path specified."); M.cwd=p; return ok(c);}
+    case "mkdir": case "md": { const f=files[0]; if(!f) return err("The syntax of the command is incorrect."); const p=abs(f),{dir,name}=parentOf(p); if(!dir) return err("The system cannot find the path specified."); if(key(dir,name)) return err(`A subdirectory or file ${f} already exists.`); dir.kids[name]={type:"d",kids:{}}; return ok(c);}
+    case "rmdir": case "rd": { const p=abs(files[0]),n=node(p); if(!n||n.type!=="d") return err("The system cannot find the file specified."); if(Object.keys(n.kids).length&&!/\/s/i.test(c)) return err("The directory is not empty."); const {dir}=parentOf(p); delete dir.kids[key(dir,nameOf(p))]; return ok(c);}
+    case "del": case "erase": { const p=abs(files[0]),n=node(p); if(!n||n.type!=="f") return err("Could Not Find "+esc(p)); const {dir}=parentOf(p); delete dir.kids[key(dir,nameOf(p))]; return ok(c);}
+    case "copy": case "move": { if(files.length<2) return err("The syntax of the command is incorrect."); const s=abs(files[0]),n=node(s); if(!n) return err("The system cannot find the file specified.");
+      let d=abs(files[1]),dn=node(d); if(dn&&dn.type==="d") d=d+"\\"+nameOf(s); const {dir,name}=parentOf(d); if(!dir) return err("The system cannot find the path specified."); dir.kids[name]=JSON.parse(JSON.stringify(n));
+      if(cmd==="move"){const P=parentOf(s);delete P.dir.kids[key(P.dir,P.name)];out("        1 file(s) moved.")} else out("        1 file(s) copied."); return ok(c);}
+    case "ren": case "rename": { if(files.length<2) return err("The syntax of the command is incorrect."); const s=abs(files[0]),n=node(s); if(!n) return err("The system cannot find the file specified."); const P=parentOf(s); if(key(P.dir,files[1])) return err("A duplicate file name exists, or the file cannot be found."); delete P.dir.kids[key(P.dir,P.name)]; P.dir.kids[files[1]]=n; return ok(c);}
+    case "type": { const n=node(abs(files[0])); if(!n||n.type!=="f") return err("The system cannot find the file specified."); out(esc(n.txt||"")); return ok(c);}
+    case "cls": scr.querySelectorAll("div:not(.inrow)").forEach(d=>d.remove()); return ok(c);
+    case "echo": out(esc(args.join(" "))); return ok(c);
+    case "ipconfig": out("Windows IP Configuration\n\nWireless LAN adapter Wi-Fi:\n\n   IPv6 Address. . . . . . . . . . . : fe80::1c2a:5b7f:9e10:4d21%12\n   IPv4 Address. . . . . . . . . . . : 192.168.1.7\n   Subnet Mask . . . . . . . . . . . : 255.255.255.0\n   Default Gateway . . . . . . . . . : 192.168.1.1"); return ok(c);
+    case "ping": { const h=files[0]; if(!h) return err("Usage: ping target_name"); const ip=/^(localhost|127\.0\.0\.1)$/i.test(h)?"127.0.0.1":"142.250.183.14"; out(`Pinging ${esc(h)} [${ip}] with 32 bytes of data:\n`+[21,20,23,22].map(t=>`Reply from ${ip}: bytes=32 time=${t}ms TTL=117`).join("\n")+`\n\nPing statistics for ${ip}:\n    Packets: Sent = 4, Received = 4, Lost = 0 (0% loss)`); return ok(c);}
+    case "systeminfo": out("Host Name:                 QUAD-LAB-PC\nOS Name:                   Microsoft Windows 10 Home\nOS Version:                10.0.19045 N/A Build 19045\nSystem Manufacturer:       QUAD Practice\nTotal Physical Memory:     8,192 MB\nNetwork Card(s):           1 NIC(s) Installed. IP address: 192.168.1.7"); return ok(c);
+    case "tree": { let s="Folder PATH listing\n"+esc(M.cwd)+"\n"; (function w(n,pre){const k=Object.keys(n.kids).filter(x=>n.kids[x].type==="d");k.forEach((x,i)=>{s+=pre+(i===k.length-1?"└───":"├───")+esc(x)+"\n";w(n.kids[x],pre+(i===k.length-1?"    ":"│   "))})})(node(M.cwd),""); out(s); return ok(c);}
+    case "date": out("The current date is: Sat 05-12-2026"); return ok(c);
+    case "time": out("The current time is: 10:15:02.31"); return ok(c);
+    case "whoami": out("quad-lab-pc\\asha"); return ok(c);
+    case "chkdsk": out("The type of the file system is NTFS.\nWindows has scanned the file system and found no problems."); return ok(c);
+    case "help": out("Practice commands: dir cd mkdir rmdir copy move ren del type cls echo ipconfig ping systeminfo tree date time whoami chkdsk"); return ok(c);
+    case "exit": out("(In a real Command Prompt, exit closes the window.)"); return ok(c);
+    default: err(`'${a[0]}' is not recognized as an internal or external command,\noperable program or batch file.`);
+  }
+}
+
+/* ---------- UI ---------- */
+let cur=null,hintN=0,ordState=null,quizSel=null;
+function stars(){document.getElementById("stars").textContent="⭐ "+Object.keys(done).length+" / "+TASKS.length}
+function side(){
+  const s=document.getElementById("side");let h="",u=null;
+  for(const t of TASKS){if(t.unit!==u){u=t.unit;h+=`<div class="unit">${UNITS[u]}</div>`}
+    const ic=done[t.id]?"✓":({linux:"🐧",win:"🪟",quiz:"❓",order:"🔢"}[t.mode]);
+    h+=`<div class="ti ${done[t.id]?"done":""} ${cur&&cur.id===t.id?"on":""}" data-id="${t.id}"><span class="ic">${ic}</span><div>${t.t}<small>L${t.lesson} · ${({linux:"Linux terminal",win:"Command Prompt",quiz:"Quiz",order:"Put in order"}[t.mode])}</small></div></div>`}
+  s.innerHTML=h; s.querySelectorAll(".ti").forEach(e=>e.onclick=()=>{open(e.dataset.id);s.classList.remove("show")}); stars();
+}
+function msg(cls,html){const m=document.getElementById("msg");m.className="msg "+cls;m.innerHTML=html}
+function open(id){
+  cur=TASKS.find(t=>t.id===id)||TASKS[0]; hintN=0; quizSel=null; store.set("last",cur.id);
+  const tc=document.getElementById("taskcard"),term=document.getElementById("term");
+  let body=`<h2>${cur.t}<span class="tag">Lesson ${cur.lesson}</span></h2><p>${cur.d}</p>`;
+  if(cur.mode==="quiz") body+=`<div class="opts">${cur.opts.map((o,i)=>`<button class="opt" data-i="${i}">${String.fromCharCode(65+i)}. ${o}</button>`).join("")}</div>`;
+  if(cur.mode==="order"){ordState=cur.items.map((x,i)=>i).sort((a,b)=>((a*7+3)%cur.items.length)-((b*7+3)%cur.items.length)); body+=`<ul class="ord" id="ord"></ul>`}
+  body+=`<div class="btns"><button class="btn check" id="chk">✔ Check</button>${cur.hint?`<button class="btn hint" id="hnt">💡 Hint</button>`:""}<button class="btn ghost" id="nxt">Next ›</button></div><div class="msg" id="msg"></div>`;
+  tc.innerHTML=body;
+  if(cur.mode==="quiz") tc.querySelectorAll(".opt").forEach(b=>b.onclick=()=>{tc.querySelectorAll(".opt").forEach(x=>x.classList.remove("sel"));b.classList.add("sel");quizSel=+b.dataset.i});
+  if(cur.mode==="order") drawOrd();
+  document.getElementById("chk").onclick=check;
+  if(cur.hint) document.getElementById("hnt").onclick=()=>{hintN++;msg("info",hintN<3?"💡 "+cur.hint:"💡 "+cur.hint+"<br>Type it yourself, so your fingers learn it too!")};
+  document.getElementById("nxt").onclick=()=>{const i=TASKS.indexOf(cur);open(TASKS[(i+1)%TASKS.length].id)};
+  if(cur.mode==="linux"||cur.mode==="win"){term.style.display="flex"; if(M.mode!==cur.mode) fresh(); else inp&&inp.focus()} else term.style.display="none";
+  if(done[cur.id]) msg("ok","✅ Done already! You can practise again or press Next.");
+  side();
+}
+function fresh(){boot(cur.mode);scr.innerHTML="";document.getElementById("tname").textContent=isWin()?"Command Prompt (practice)":"asha@quad-lab: ~ (practice terminal)";out(isWin()?"QUAD practice Command Prompt (Windows-style). Nothing here is real. Type help to see the commands.\n":"Welcome to the QUAD practice terminal (Ubuntu-style). Type help to see the commands.\n");drawInput()}
+function drawOrd(){const ul=document.getElementById("ord");ul.innerHTML=ordState.map((ix,p)=>`<li><b>${p+1}</b><span>${cur.items[ix]}</span><button data-p="${p}" data-d="-1" aria-label="Move up">▲</button><button data-p="${p}" data-d="1" aria-label="Move down">▼</button></li>`).join("");
+  ul.querySelectorAll("button").forEach(b=>b.onclick=()=>{const p=+b.dataset.p,q=p+(+b.dataset.d);if(q<0||q>=ordState.length)return;[ordState[p],ordState[q]]=[ordState[q],ordState[p]];drawOrd()})}
+function pass(){done[cur.id]=1;store.set("done",done);msg("ok","✅ Well done! Green tick earned. Press <b>Next ›</b> for the next task.");side()}
+function check(){
+  if(cur.mode==="quiz"){ if(quizSel===null) return msg("info","Pick an answer first."); const bs=document.querySelectorAll(".opt"); bs.forEach(b=>b.classList.remove("right","wrong"));
+    if(quizSel===cur.ans){bs[quizSel].classList.add("right");pass();msg("ok","✅ Correct! "+cur.why)} else {bs[quizSel].classList.add("wrong");msg("bad","Not quite. Read it once more and try again!")} return;}
+  if(cur.mode==="order"){ if(ordState.every((v,i)=>v===i)) pass(); else msg("bad","Not yet. Think: what must happen first, and what comes last? Use ▲ ▼ to move steps."); return;}
+  if(cur.check(S)) pass(); else msg("bad","Not yet. Read the task again, or press 💡 Hint.");
+}
+function autoCheck(){ if(cur&&(cur.mode==="linux"||cur.mode==="win")&&!done[cur.id]&&cur.check(S)) pass(); }
+document.getElementById("reset").onclick=()=>{fresh();msg&&document.getElementById("msg")&&(document.getElementById("msg").className="msg")};
+document.getElementById("menu").onclick=()=>document.getElementById("side").classList.toggle("show");
+const h=(location.hash.match(/^#(\w+)$/)||[])[1];
+open(TASKS.find(t=>t.id===h)?h:store.get("last",TASKS[0].id));
+</script>
+</body></html>
