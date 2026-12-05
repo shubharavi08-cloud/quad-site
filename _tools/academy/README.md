@@ -55,3 +55,10 @@ Firebase project: quad-academy-by-osh (Google account quadacademy4@gmail.com), F
 - Lesson videos (YouTube OSH channel) added to L1, L2, L5, L22 — 4 Dec.
 - Practice tab: answers hidden until Submit; auto-mark (exact/numeric, in order; ≈ ±0.06) else self-mark; score saved per lesson. 417 questions, 26 lessons. TESTED 11 cases, 0 false marks — 4 Dec.
 - Maths typesetting (KaTeX: stacked fractions, full-bar roots, powers) SAMPLE on L1 + L23, 0 render errors — 4 Dec. Roll out to all after sample check.
+
+## Paid lock for Maths 211 (5 Dec 2026, built on branch maths-211-gate, NOT live, NOT merged)
+- `_tools/paid/make_kv_bulk.py academy/maths-211 nios-maths-211 OUT.json` packs 26 lessons + 26 worksheets (keys lesson:nios-maths-211:1..26 and 101..126, images and practice.js inlined; tested: no broken local images, no JS errors). OUT.json is paid content: never commit it.
+- `academy/maths-211-app/index.html` is the gated page (sign in, lesson list, lesson 1 free, pay ₹999 inside, other lessons via Worker /api/lesson, device limit and watermark come from the Worker). Same pattern as ai-assistant/course.
+- To go live (needs the Worker deployed with KV): `wrangler kv bulk put OUT.json --binding KV`, test with one paid and one unpaid test account, then replace the public academy/maths-211 pages and point the catalogue tile `page` to maths-211-app/. Do these only after the test-mode payment passes (Gate 3).
+- ID MISMATCH to settle: courses.js uses id `nios10-maths`, the Worker PRICES and the new page use `nios-maths-211`. The tile's Enrol button must send the Worker id.
+- The public academy/maths-211 pages are still open to anyone until the switch above.
