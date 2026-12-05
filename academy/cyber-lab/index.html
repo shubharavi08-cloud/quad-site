@@ -46,6 +46,8 @@ code,kbd{font-family:"DejaVu Sans Mono",Consolas,monospace;background:#ffffff14;
 .ord li{display:flex;align-items:center;gap:8px;background:var(--panel2);border:1px solid var(--line);border-radius:12px;padding:8px 10px}
 .ord li b{color:var(--cy);width:22px}.ord li span{flex:1}
 .ord button{background:#ffffff14;color:var(--ink);border:0;border-radius:8px;width:34px;height:30px;font-size:16px;cursor:pointer}
+.edgrid{flex:1;display:grid;grid-template-columns:1fr 1fr;min-height:0}.edgrid textarea{background:#070912;color:#e9fbff;border:0;border-right:1px solid #222a4a;padding:12px;font:15px/1.5 "DejaVu Sans Mono",Consolas,monospace;resize:none;outline:none;min-height:260px}.res{background:#fff;color:#111;overflow:auto;min-height:260px}.res iframe{width:100%;height:100%;border:0;min-height:260px}.res table{border-collapse:collapse;margin:10px;font:14px "DejaVu Sans Mono",monospace}.res td,.res th{border:1px solid #ccd;padding:4px 10px}.res th{background:#efe8fb}.res .note{padding:10px;font:14px/1.5 "DejaVu Sans Mono",monospace;white-space:pre-wrap}
+@media (max-width:820px){.edgrid{grid-template-columns:1fr}}
 .foot{font-size:12px;color:var(--mut);padding:0 14px 10px;text-align:center}
 .menu{display:none}
 @media (max-width:820px){.main{grid-template-columns:1fr}.side{display:none;max-height:55vh}.side.show{display:block}.menu{display:inline-block}.term{min-height:330px}}
@@ -65,6 +67,10 @@ code,kbd{font-family:"DejaVu Sans Mono",Consolas,monospace;background:#ffffff14;
       <div class="tbar"><span class="dot" style="background:#ff5f57"></span><span class="dot" style="background:#febc2e"></span><span class="dot" style="background:#28c840"></span><span id="tname" style="margin-left:6px">practice terminal</span><span class="sp"></span><button class="btn ghost" id="reset" style="padding:4px 10px;font-size:12px">↺ Reset</button></div>
       <div class="screen" id="screen"></div>
     </div>
+    <div class="term" id="ed" style="display:none">
+      <div class="tbar"><span class="dot" style="background:#ff5f57"></span><span class="dot" style="background:#febc2e"></span><span class="dot" style="background:#28c840"></span><span id="ename" style="margin-left:6px">editor</span><span class="sp"></span><button class="btn check" id="erun" style="padding:4px 12px;font-size:13px">▶ Run</button></div>
+      <div class="edgrid"><textarea id="code" spellcheck="false" aria-label="Code editor"></textarea><div class="res" id="res"></div></div>
+    </div>
   </section>
 </div>
 <div class="foot">A safe, pretend computer: nothing you type here touches a real system or network. Practise on your own lab only. © QUAD Academy by OurSchoolHouse</div>
@@ -72,7 +78,7 @@ code,kbd{font-family:"DejaVu Sans Mono",Consolas,monospace;background:#ffffff14;
 <script>
 "use strict";
 /* ---------- task data ---------- */
-const UNITS={"0":"Unit 0 · Start here","1":"Unit 1 · Operating systems","2":"Unit 2 · Computer networks"};
+const UNITS={"0":"Unit 0 · Start here","1":"Unit 1 · Operating systems","2":"Unit 2 · Computer networks","3":"Unit 3 · Web and databases"};
 const TASKS=[
  {id:"u0a",unit:"0",lesson:"0.2",t:"Hello, terminal!",mode:"linux",d:"Type <code>whoami</code> and press Enter to see who is logged in.",hint:"Type the word whoami, all joined, then Enter.",check:(S)=>S.ran(/^whoami$/)},
  {id:"u0b",unit:"0",lesson:"0.2",t:"Where am I?",mode:"linux",d:"Show the folder you are in with <code>pwd</code>, then list what's inside it with <code>ls</code>.",hint:"Run pwd, then run ls.",check:(S)=>S.ran(/^pwd$/)&&S.ran(/^ls\b/)},
@@ -118,6 +124,24 @@ const TASKS=[
  {id:"n24c",unit:"2",lesson:"2.4",t:"Fix the internet!",mode:"win",scn:"dns",d:"A customer says: “Websites won't open!” Run the 2-minute check: <code>ipconfig</code>, <code>ping 192.168.1.1</code>, <code>ping 8.8.8.8</code>, <code>nslookup google.com</code>. What's broken? Type <code>echo wifi</code>, <code>echo isp</code> or <code>echo dns</code>.",hint:"If the router and 8.8.8.8 reply, but names don't work, the problem is DNS → echo dns",check:(S)=>S.ran(/^ping\s+8\.8\.8\.8$/i)&&S.ran(/^nslookup\b/i)&&S.ran(/^echo\s+dns$/i)},
  {id:"r25",unit:"2",lesson:"2.5",t:"Secure the router",mode:"router",d:"This is a <b>pretend</b> router settings page. Choose the safest setting for every row, then press Check."},
  {id:"q25a",unit:"2",lesson:"2.5",t:"Wi‑Fi security",mode:"quiz",d:"Which Wi‑Fi security setting should you choose?",opts:["Open (no password)","WEP","WPA3 (or WPA2)","WPS button only"],ans:2,why:"WPA3, or WPA2 for older devices. Open and WEP are unsafe."},
+ {id:"q31a",unit:"3",lesson:"3.1",t:"HTTP or HTTPS?",mode:"quiz",d:"Which is TRUE about HTTPS?",opts:["It uses port 80 and no encryption","It encrypts data with SSL/TLS and uses port 443","It proves the website is honest","It is the same as Telnet"],ans:1,why:"HTTPS = TLS encryption + port 443 + a certificate. The padlock does not prove a site is honest!"},
+ {id:"q31b",unit:"3",lesson:"3.1",t:"Plain-text protocol",mode:"quiz",d:"Which remote-control protocol sends everything as plain text?",opts:["SSH","HTTPS","Telnet","IMAP"],ans:2,why:"Telnet is not encrypted. Use SSH instead."},
+ {id:"q31c",unit:"3",lesson:"3.1",t:"Keeping you logged in",mode:"quiz",d:"How does a website usually remember that you are logged in?",opts:["It writes your password on the page","A session ID stored in a cookie","It asks your router","It saves a screenshot"],ans:1,why:"A session ID kept in a cookie. That's why stolen cookies are dangerous and why you log out on shared computers."},
+ {id:"h1",unit:"3",lesson:"3.2",t:"Your first heading",mode:"html",d:"Write an <code>&lt;h1&gt;</code> heading that says <b>Cyber Safety Tips</b>.",start:"<!-- type below -->\n",hint:"<h1>Cyber Safety Tips</h1>",check:(D)=>[...D.querySelectorAll("h1")].some(h=>/cyber safety tips/i.test(h.textContent))},
+ {id:"h2",unit:"3",lesson:"3.2",t:"A numbered list",mode:"html",d:"Make a <b>numbered</b> list with 3 tips (use <code>&lt;ol&gt;</code> and <code>&lt;li&gt;</code>).",start:"<h1>Cyber Safety Tips</h1>\n",hint:"<ol>\n  <li>Use strong passwords</li>\n  <li>Turn on 2FA</li>\n  <li>Never share OTPs</li>\n</ol>",check:(D)=>[...D.querySelectorAll("ol")].some(o=>o.querySelectorAll("li").length>=3)},
+ {id:"h3",unit:"3",lesson:"3.2",t:"Link to help",mode:"html",d:"Add a link to <code>https://cybercrime.gov.in</code> with the text <b>Report cyber crime</b>.",start:"",hint:'<a href="https://cybercrime.gov.in">Report cyber crime</a>',check:(D)=>[...D.querySelectorAll("a")].some(a=>/^https:\/\/(www\.)?cybercrime\.gov\.in\/?$/i.test(a.getAttribute("href")||"")&&/report/i.test(a.textContent))},
+ {id:"h4",unit:"3",lesson:"3.2",t:"A login form",mode:"html",d:"Make a <code>&lt;form method=\"post\"&gt;</code> with a user-name box, a <b>password</b> box (<code>type=\"password\"</code>) and a button.",start:"",hint:'<form method="post">\n  <input name="user">\n  <input name="pass" type="password">\n  <button>Log in</button>\n</form>',check:(D)=>{const f=D.querySelector("form");return !!f&&/post/i.test(f.getAttribute("method")||"")&&!!f.querySelector("input[type=password]")&&!!f.querySelector("button,input[type=submit]")}},
+ {id:"s1",unit:"3",lesson:"3.3",t:"Show everything",mode:"sql",d:"Show <b>all</b> rows and columns of the <code>students</code> table.",hint:"SELECT * FROM students;",check:(R)=>R.last&&R.last.cols.length===3&&R.last.rows.length===R.count("students")},
+ {id:"s2",unit:"3",lesson:"3.3",t:"Toppers only",mode:"sql",d:"Show only the <b>names</b> of students with marks <b>more than 80</b>.",hint:"SELECT name FROM students WHERE marks > 80;",check:(R)=>R.last&&R.last.cols.length===1&&JSON.stringify(R.last.rows.map(r=>r[0]).sort())==='["Asha","Meena"]'},
+ {id:"s3",unit:"3",lesson:"3.3",t:"Add a student",mode:"sql",d:"Add a new student: id <b>4</b>, name <b>Arjun</b>, marks <b>77</b>.",hint:"INSERT INTO students VALUES (4, 'Arjun', 77);",check:(R)=>R.q("SELECT name,marks FROM students WHERE id=4")==='[["Arjun",77]]'},
+ {id:"s4",unit:"3",lesson:"3.3",t:"Correct a mark",mode:"sql",d:"Ravi (id 2) was re-checked. Change his marks to <b>70</b>, and nobody else's!",hint:"UPDATE students SET marks = 70 WHERE id = 2;",check:(R)=>R.q("SELECT marks FROM students WHERE id=2")==='[[70]]'&&R.q("SELECT marks FROM students WHERE id=1")==='[[82]]'},
+ {id:"s5",unit:"3",lesson:"3.3",t:"Build a table",mode:"sql",d:"Create a table <code>books</code> with columns <code>title</code> (text) and <code>price</code> (number). Add 3 books, then SELECT the ones costing <b>more than 200</b>.",hint:"CREATE TABLE books (title VARCHAR(50), price INT);\nINSERT INTO books VALUES ('Linux Basics', 250);\n…then: SELECT * FROM books WHERE price > 200;",check:(R)=>R.count("books")>=3&&R.last&&/price\s*>\s*200/i.test(R.lastSql)&&R.last.rows.length===+R.q("SELECT COUNT(*) FROM books WHERE price>200").replace(/\D/g,"")},
+ {id:"q34a",unit:"3",lesson:"3.4",t:"Where to check?",mode:"quiz",d:"Where must the password check happen?",opts:["In the browser, with JavaScript","On the server","In the HTML title","In the cookie"],ans:1,why:"On the server. Users can change anything in their own browser."},
+ {id:"q34b",unit:"3",lesson:"3.4",t:"Storing passwords",mode:"quiz",d:"How should a website store users' passwords?",opts:["As plain text","In a cookie","Hashed, with password_hash()","In the page source"],ans:2,why:"Hash them (password_hash / password_verify). Then a stolen table doesn't reveal real passwords."},
+ {id:"q35a",unit:"3",lesson:"3.5",t:"Safe or unsafe? (1)",mode:"quiz",d:'<code>$sql = "SELECT * FROM users WHERE name = \'" . $user . "\'";</code>',opts:["Safe","Unsafe: SQL injection risk"],ans:1,why:"It glues user input into SQL. Use a prepared statement with ? instead."},
+ {id:"q35b",unit:"3",lesson:"3.5",t:"Safe or unsafe? (2)",mode:"quiz",d:'<code>$q = $db-&gt;prepare("SELECT * FROM users WHERE name = ?"); $q-&gt;bind_param("s", $user);</code>',opts:["Safe: prepared statement","Unsafe"],ans:0,why:"The input is treated only as data. This is the fix."},
+ {id:"q35c",unit:"3",lesson:"3.5",t:"Safe or unsafe? (3)",mode:"quiz",d:'<code>echo "Comment: " . $_POST["comment"];</code>',opts:["Safe","Unsafe: XSS risk"],ans:1,why:"User text is shown as code. Use htmlspecialchars($_POST[\"comment\"])."},
+ {id:"q35d",unit:"3",lesson:"3.5",t:"OWASP",mode:"quiz",d:"What is the OWASP Top 10?",opts:["A list of the fastest websites","A list of the biggest web application security risks","A Linux command","A password manager"],ans:1,why:"OWASP publishes the Top 10 web risks; developers and testers use it."},
 ];
 
 /* ---------- storage (safe) ---------- */
@@ -273,6 +297,27 @@ function runWin(c){
   }
 }
 
+
+/* ---------- HTML + SQL editor ---------- */
+let SQL=null,DB=null,lastRes=null,lastSql="";
+function loadSQL(){return SQL?Promise.resolve(SQL):new Promise((res,rej)=>{const sc=document.createElement("script");sc.src="https://cdnjs.cloudflare.com/ajax/libs/sql.js/1.10.3/sql-wasm.js";sc.onload=()=>initSqlJs({locateFile:f=>"https://cdnjs.cloudflare.com/ajax/libs/sql.js/1.10.3/"+f}).then(S=>{SQL=S;res(S)}).catch(rej);sc.onerror=rej;document.head.appendChild(sc)})}
+function freshDB(){DB=new SQL.Database();DB.run("CREATE TABLE students (id INT PRIMARY KEY, name VARCHAR(50), marks INT);INSERT INTO students VALUES (1,'Asha',82),(2,'Ravi',64),(3,'Meena',91);");lastRes=null;lastSql=""}
+const R={get last(){return lastRes},get lastSql(){return lastSql},q:(x)=>{try{const r=DB.exec(x);return JSON.stringify(r.length?r[0].values:[])}catch(e){return "ERR"}},count:(t)=>{try{return DB.exec("SELECT COUNT(*) FROM "+t)[0].values[0][0]}catch(e){return -1}}};
+const res=document.getElementById("res"),code=document.getElementById("code");
+function runEd(){
+  if(cur.mode==="html"){const f=document.createElement("iframe");f.setAttribute("sandbox","");f.srcdoc=code.value;res.innerHTML="";res.appendChild(f);return}
+  if(!DB){res.innerHTML='<div class="note">Loading the practice database…</div>';return loadSQL().then(()=>{freshDB();runEd()}).catch(()=>res.innerHTML='<div class="note">Could not load the practice database. Check your internet and press Run again.</div>')}
+  const txt=code.value.trim(); if(!txt) return; let html="";
+  try{const r=DB.exec(txt);lastSql=txt;
+    if(r.length){const t=r[r.length-1];lastRes={cols:t.columns,rows:t.values};html=`<table><tr>${t.columns.map(c=>`<th>${esc(c)}</th>`).join("")}</tr>${t.values.map(v=>`<tr>${v.map(x=>`<td>${esc(x)}</td>`).join("")}</tr>`).join("")}</table><div class="note">${t.values.length} row(s)</div>`}
+    else {lastRes=null;html=`<div class="note">Query OK. (${DB.getRowsModified()} row(s) changed)\nNow try SELECT to see the table.</div>`}
+  }catch(e){html=`<div class="note" style="color:#b00">Error: ${esc(e.message)}\nTip: check spelling, commas, quotes and the ; at the end.</div>`}
+  res.innerHTML=html;
+  if(!done[cur.id]&&cur.check(R)) pass();
+}
+document.getElementById("erun").onclick=runEd;
+code.addEventListener("keydown",e=>{if(e.key==="Enter"&&(e.ctrlKey||e.metaKey)){runEd();e.preventDefault()} if(e.key==="Tab"){e.preventDefault();const p=code.selectionStart;code.value=code.value.slice(0,p)+"  "+code.value.slice(code.selectionEnd);code.selectionStart=code.selectionEnd=p+2}});
+
 /* ---------- UI ---------- */
 const ROUTER=[
  {k:"pw",l:"Admin password",o:["admin (factory default)","Long, unique password"],ok:"Long, unique password"},
@@ -290,8 +335,8 @@ function stars(){document.getElementById("stars").textContent="⭐ "+Object.keys
 function side(){
   const s=document.getElementById("side");let h="",u=null;
   for(const t of TASKS){if(t.unit!==u){u=t.unit;h+=`<div class="unit">${UNITS[u]}</div>`}
-    const ic=done[t.id]?"✓":({linux:"🐧",win:"🪟",quiz:"❓",order:"🔢",router:"📶"}[t.mode]);
-    h+=`<div class="ti ${done[t.id]?"done":""} ${cur&&cur.id===t.id?"on":""}" data-id="${t.id}"><span class="ic">${ic}</span><div>${t.t}<small>L${t.lesson} · ${({linux:"Linux terminal",win:"Command Prompt",quiz:"Quiz",order:"Put in order",router:"Router page"}[t.mode])}</small></div></div>`}
+    const ic=done[t.id]?"✓":({linux:"🐧",win:"🪟",quiz:"❓",order:"🔢",router:"📶",html:"🧱",sql:"🗄️"}[t.mode]);
+    h+=`<div class="ti ${done[t.id]?"done":""} ${cur&&cur.id===t.id?"on":""}" data-id="${t.id}"><span class="ic">${ic}</span><div>${t.t}<small>L${t.lesson} · ${({linux:"Linux terminal",win:"Command Prompt",quiz:"Quiz",order:"Put in order",router:"Router page",html:"HTML editor",sql:"SQL editor"}[t.mode])}</small></div></div>`}
   s.innerHTML=h; s.querySelectorAll(".ti").forEach(e=>e.onclick=()=>{open(e.dataset.id);s.classList.remove("show")}); stars();
 }
 function msg(cls,html){const m=document.getElementById("msg");m.className="msg "+cls;m.innerHTML=html}
@@ -309,6 +354,8 @@ function open(id){
   document.getElementById("chk").onclick=check;
   if(cur.hint) document.getElementById("hnt").onclick=()=>{hintN++;msg("info",hintN<3?"💡 "+cur.hint:"💡 "+cur.hint+"<br>Type it yourself, so your fingers learn it too!")};
   document.getElementById("nxt").onclick=()=>{const i=TASKS.indexOf(cur);open(TASKS[(i+1)%TASKS.length].id)};
+  const ed=document.getElementById("ed");
+  if(cur.mode==="html"||cur.mode==="sql"){ed.style.display="flex";document.getElementById("ename").textContent=cur.mode==="html"?"HTML editor → live page":"SQL editor → practice database (students table ready)";code.value=cur.mode==="html"?(cur.start||""):"SELECT * FROM students;";res.innerHTML='<div class="note">Press ▶ Run (or Ctrl + Enter) to see the result.</div>';if(cur.mode==="sql"){if(SQL)freshDB();else DB=null}} else ed.style.display="none";
   if(cur.mode==="linux"||cur.mode==="win"){term.style.display="flex"; if(M.mode!==cur.mode||(M.scn||"")!==(cur.scn||"")) fresh(); else inp&&inp.focus()} else term.style.display="none";
   if(done[cur.id]) msg("ok","✅ Done already! You can practise again or press Next.");
   side();
@@ -320,6 +367,8 @@ function pass(){done[cur.id]=1;store.set("done",done);msg("ok","✅ Well done! G
 function check(){
   if(cur.mode==="quiz"){ if(quizSel===null) return msg("info","Pick an answer first."); const bs=document.querySelectorAll(".opt"); bs.forEach(b=>b.classList.remove("right","wrong"));
     if(quizSel===cur.ans){bs[quizSel].classList.add("right");pass();msg("ok","✅ Correct! "+cur.why)} else {bs[quizSel].classList.add("wrong");msg("bad","Not quite. Read it once more and try again!")} return;}
+  if(cur.mode==="html"){ runEd(); const D=new DOMParser().parseFromString(code.value,"text/html"); return cur.check(D)?pass():msg("bad","Not yet. Read the task again, or press 💡 Hint."); }
+  if(cur.mode==="sql"){ if(!DB) return msg("info","Press ▶ Run first."); return cur.check(R)?pass():msg("bad","Not yet. Run your query, check the result, or press 💡 Hint."); }
   if(cur.mode==="router"){ const r=ROUTER.map(x=>document.getElementById("rt_"+x.k).value), wrong=ROUTER.filter((x,i)=>r[i]!==x.ok); if(!wrong.length) return pass(); return msg("bad","Not safe yet. Check again: <b>"+wrong.map(x=>x.l).join("</b>, <b>")+"</b>.");}
   if(cur.mode==="order"){ if(ordState.every((v,i)=>v===i)) pass(); else msg("bad","Not yet. Think: what must happen first, and what comes last? Use ▲ ▼ to move steps."); return;}
   if(cur.check(S)) pass(); else msg("bad","Not yet. Read the task again, or press 💡 Hint.");
