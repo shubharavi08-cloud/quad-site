@@ -39,6 +39,11 @@ export async function registerDevice(kv, uid, deviceId, now = Date.now()) {
   l.push({ id: deviceId, at: now }); l.sort((a, b) => a.at - b.at); while (l.length > MAX_DEVICES) l.shift(); // newest wins, oldest signed out
   await kv.put("dev:" + uid, JSON.stringify(l)); return l;
 }
+export async function noteOpened(kv, uid, course, n) {
+  const k = `opened:${uid}:${course}`, l = JSON.parse(await kv.get(k) || "[]");
+  if (!l.includes(n)) { l.push(n); await kv.put(k, JSON.stringify(l)); }
+  return l.length;
+}
 export async function deviceOk(kv, uid, deviceId) { return JSON.parse(await kv.get("dev:" + uid) || "[]").some(d => d.id === deviceId); }
 const mark = (html, email) => html.replace("</body>", `<div style="position:fixed;inset:0;pointer-events:none;z-index:99;display:flex;align-items:center;justify-content:center;opacity:.06;font:700 28px sans-serif;transform:rotate(-24deg);color:#000">${email.replace(/[<>&]/g, "")}</div></body>`);
 
@@ -81,6 +86,7 @@ export default {
           if (!await deviceOk(env.KV, me.uid, req.headers.get("x-device-id") || "")) return json({ error: "signed out on this device" }, 401, env);
         }
         const html = await env.KV.get(`lesson:${course}:${n}`); if (!html) return json({ error: "not found" }, 404, env);
+        if (!free) await noteOpened(env.KV, me.uid, course, +n); // refund rule: count distinct paid lessons opened (one KV write per new lesson only)
         return new Response(mark(html, me.email), { headers: { "content-type": "text/html; charset=utf-8", "cache-control": "private, no-store", ...cors(env) } });
       }
       return json({ error: "not found" }, 404, env);

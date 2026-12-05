@@ -1,5 +1,5 @@
 import test from "node:test"; import assert from "node:assert/strict";
-import w, { hmacHex, verifySignature, newEnrolment, isActive, registerDevice, deviceOk, DAYS } from "../src/index.js";
+import w, { hmacHex, verifySignature, newEnrolment, isActive, registerDevice, deviceOk, noteOpened, DAYS } from "../src/index.js";
 const kv = () => { const m = new Map(); return { get: async k => m.get(k) ?? null, put: async (k, v) => void m.set(k, v), m }; };
 test("signature accepts good, rejects bad/missing", async () => {
   const s = await hmacHex("sec", "body"); assert.ok(await verifySignature("sec", "body", s));
@@ -24,3 +24,6 @@ test("webhook: valid payment creates enrolment once; bad signature rejected; sho
   const bad = new Request("https://x/api/webhook", { method: "POST", body: "{}", headers: { "x-razorpay-signature": "nope" } }); assert.equal((await w.fetch(bad, env)).status, 400);
 });
 test("lesson without token is refused", async () => { assert.equal((await w.fetch(new Request("https://x/api/lesson/nios-maths-211/5"), { KV: kv(), FIREBASE_PROJECT: "p" })).status, 401); });
+test("opened lessons are counted once each", async () => {
+  const k = kv(); assert.equal(await noteOpened(k, "u", "c", 4), 1); assert.equal(await noteOpened(k, "u", "c", 4), 1); assert.equal(await noteOpened(k, "u", "c", 5), 2);
+});

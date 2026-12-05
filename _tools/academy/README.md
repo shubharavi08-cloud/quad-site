@@ -63,3 +63,6 @@ Firebase project: quad-academy-by-osh (Google account quadacademy4@gmail.com), F
 - ID MISMATCH settled: the tile keeps id `nios10-maths` but now has `page:"maths-211-app/"` (like the AI tile), so buying always happens inside the gated page with the Worker id `nios-maths-211`.
 - Reusable for Science 212 / English 202: `_tools/paid/make_course_app.py nios-science-212 "NIOS Science 212" science-212-lessons.json 32 999 academy/science-212-app` then `make_kv_bulk.py` on the built lesson pages. Worker PRICES already has nios-science-212 and nios-english-202.
 - The public academy/maths-211 pages are still open to anyone until the switch above.
+
+## Worker change on branch maths-211-gate (5 Dec): lesson-open count for the refund rule
+`noteOpened` logs each distinct paid lesson a learner opens (KV key `opened:<uid>:<course>`, one write per NEW lesson only, so KV free-plan writes stay low). 6/6 worker tests pass. It takes effect only after the Worker is redeployed (`wrangler deploy` in _tools/paid/worker). Refund policy draft: playbook section 13 (awaiting Shubha's yes).
