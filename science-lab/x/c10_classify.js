@@ -1,5 +1,5 @@
 (function(){
-const SRC=(document.currentScript&&document.currentScript.src)||location.href;const A3=new URL('a3/',SRC).href;
+const SRC=(typeof document!=='undefined'&&document.currentScript&&document.currentScript.src)||(typeof location!=='undefined'?location.href:'');let A3='';try{A3=new URL('a3/',SRC).href}catch(e){}
 const CATS=[["mam","Mammal"],["bird","Bird"],["rep","Reptile"],["amp","Amphibian"],["fish","Fish"]],CI={mam:0,bird:1,rep:2,amp:3,fish:4};
 const A=[["Dog","mam","Hair, warm-blooded, feeds milk to its young.","dog"],["Parrot","bird","Feathers, wings, lays hard-shelled eggs.","parrot"],["Snake","rep","Dry scaly skin. Most snakes lay leathery eggs on land.","snake"],["Frog","amp","Moist skin, starts life in water and later lives on land too.","frog"],["Rohu","fish","Gills and fins, lives only in water.","rohu"],["Whale","mam","Lives in water, but breathes air with lungs and feeds milk.","whale"],["Bat","mam","It flies, but it has hair and feeds its young milk.","bat"],["Penguin","bird","It cannot fly, but it has feathers and lays eggs.","penguin"]];
 const B=[["Dolphin","mam","Breathes air, feeds milk.","dolphin"],["Lizard","rep","Scaly dry skin.","lizard"],["Toad","amp","Moist skin, lays eggs in water.","toad"],["Eagle","bird","Feathers and a beak.","eagle"],["Shark","fish","Gills and fins. It is a fish, not a mammal.","shark"]];
