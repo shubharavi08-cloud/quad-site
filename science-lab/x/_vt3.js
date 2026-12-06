@@ -168,6 +168,7 @@ Q.vt3=function(T,w,sc,cfg){
   cols.forEach((c,i)=>add(new T.BoxGeometry(sw*.96,.5,.12),new T.MeshBasicMaterial({color:c}),(i-6.5)*sw,y,-3.1));
   [0,3,6,9,13].forEach(i=>{const d=document.createElement('div');d.className='d3lab';d.textContent=i+1;w.lay.appendChild(d);w.loops.push(()=>{const p=w.toScreen(w.local(V((i-6.5)*sw,y-.55,-3.1)));d.style.left=p.x+'px';d.style.top=p.y+'px'})});
   const t=document.createElement('div');t.className='d3lab';t.textContent=Pp?'acid ◀ pH ▶ base':'Universal indicator colours: acid ◀ pH ▶ base';w.lay.appendChild(t);w.loops.push(()=>{const p=w.toScreen(w.local(V(0,y+.6,-3.1)));t.style.left=p.x+'px';t.style.top=p.y+'px'})};
+ out.w=w;out.loop=fn=>w.loops.push(fn);
  out.group=()=>{const g=new T.Group();pivot.add(g);return g};out.M=M;out.add=add;out.glassM=glassM;
  out.followLabel=(getPos)=>{const d=document.createElement('div');d.className='d3lab';w.lay.appendChild(d);w.loops.push(()=>{const p=w.toScreen(w.local(getPos()));d.style.left=p.x+'px';d.style.top=p.y+'px'});return d};
  out.title=txt=>{const d=document.createElement('div');d.style.cssText='position:absolute;left:50%;transform:translateX(-50%);top:'+(P?'62px':'58px')+';background:rgba(255,255,255,.95);border:3px solid #cfc7ff;border-radius:999px;padding:4px 14px;font:800 '+(P?12:15)+'px "OSH Fredoka",ui-rounded,system-ui,sans-serif;color:#2b2350;pointer-events:none;z-index:6;white-space:nowrap;max-width:94%;overflow:hidden;text-overflow:ellipsis';d.textContent=txt;w.wrap.appendChild(d);return d};
