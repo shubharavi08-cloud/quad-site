@@ -1,0 +1,58 @@
+/* OSH Study theme: calm, focused look for school students.
+   One brand colour (indigo), one accent (teal = correct / progress), one highlight (amber = points).
+   Subject tints: Chemistry indigo, Biology teal, Physics blue, Maths amber. Loaded last. */
+:root{--ink:#1c2240;--ink2:#5b6485;--deep:#141a33;--osh:#4b3fd1;--osh2:#3a30b0;--tint:#eeecfd;--teal:#0f9d8a;--teal-t:#e2f5f1;--amber:#f2a93b;--amber-t:#fdf3e0;--blue-t:#e6f0fc;--line:#dbe0ee;--wall:#f4f6fb;--card:#fff;--yellow:#f2a93b;--cyan:#3d7fd6;--coral:#d9534f;--green:#0f9d8a}
+body,body.homebody{font-family:Inter,Rubik,"Segoe UI",system-ui,sans-serif!important;font-weight:500;color:var(--ink);background:var(--wall)!important}
+h1,h2,h3{font-family:inherit;font-weight:800;letter-spacing:-.01em}
+h1{background:none!important;-webkit-background-clip:border-box!important;background-clip:border-box!important;color:var(--ink)!important}
+html,body,main,body *{cursor:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='28' height='28' viewBox='0 0 28 28'%3E%3Cpath d='M5 3 L5 23 L10.2 18.2 L13.6 25.5 L17 24 L13.7 16.9 L21 16.5 Z' fill='%231c2240' stroke='white' stroke-width='1.8' stroke-linejoin='round'/%3E%3C/svg%3E") 5 3,default!important}
+a,button,summary,select,label,[role=button],input[type=checkbox],input[type=radio],input[type=range],.tile,.pz,.pz *,.d3btn,.opts button,.pri,.home,.chunk,.snb,.snb2,.big2,.fi,.room,.act,.watchbtn,.popx,.popx *{cursor:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='28' height='28' viewBox='0 0 28 28'%3E%3Cpath d='M5 3 L5 23 L10.2 18.2 L13.6 25.5 L17 24 L13.7 16.9 L21 16.5 Z' fill='%234b3fd1' stroke='white' stroke-width='1.8' stroke-linejoin='round'/%3E%3C/svg%3E") 5 3,pointer!important}
+input[type=text],input[type=password],input[type=search],textarea{cursor:text!important}
+.qtrail{display:none!important}
+.top a.home,.qnav .home,.qnav a.home{background:#fff!important;color:var(--osh)!important;border:2px solid var(--osh)!important;box-shadow:none!important;border-radius:10px!important;font-weight:700!important}
+.pts{background:var(--amber-t)!important;border:2px solid var(--amber)!important;color:#7a4a00!important;box-shadow:none!important;border-radius:10px!important}
+button{border-radius:10px!important;border:2px solid var(--line)!important;background:#fff;color:var(--ink);box-shadow:none!important;font-weight:700;transition:background .12s,border-color .12s}
+button:hover{border-color:var(--osh)!important;background:var(--tint);transform:none!important}
+button:active{transform:none!important;background:#e3dffb}
+button.pri,a.pri,.chunk{background:var(--osh)!important;color:#fff!important;border:2px solid var(--osh)!important;box-shadow:none!important}
+button.pri:hover,a.pri:hover{background:var(--osh2)!important;border-color:var(--osh2)!important}
+button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #7aa7ff;outline-offset:2px}
+.card,.stage{border:1px solid var(--line)!important;border-radius:14px!important;box-shadow:0 1px 3px rgba(28,34,64,.08)!important;background:#fff;animation:none!important}
+.ctrl{background:var(--tint)!important;border:1px solid #d6d1f7!important;border-radius:12px!important;box-shadow:none!important}
+.hook .em,.tile .em,.coach .ic{animation:none!important}
+.steps button{border:2px solid var(--line)!important;color:var(--ink2);background:#fff;border-radius:999px!important}
+.steps button.done{background:var(--teal-t)!important;border-color:#9fd8cd!important;color:#0b6b5d!important}
+.steps button.on{background:var(--osh)!important;border-color:var(--osh)!important;color:#fff!important;animation:none!important}
+.coach{border-radius:12px!important;border-width:1px!important;animation:none!important}
+.coach.ok{background:var(--teal-t)!important;border-color:var(--teal)!important}
+.coach.warn{background:var(--amber-t)!important;border-color:var(--amber)!important}
+.coach.info{background:var(--tint)!important;border-color:#b9b2f5!important}
+.opts button.right{background:var(--teal-t)!important;border-color:var(--teal)!important;box-shadow:none!important;animation:none!important}
+.opts button.try{background:var(--amber-t)!important;border-color:var(--amber)!important;box-shadow:none!important}
+.chips button.on{background:var(--osh)!important;border-color:var(--osh)!important;color:#fff!important;box-shadow:none!important}
+.word{background:linear-gradient(180deg,transparent 60%,#fbe3b0 60%)}
+.tile{border:1px solid var(--line)!important;border-radius:14px!important;box-shadow:0 1px 3px rgba(28,34,64,.08)!important;background:#fff!important;transform:none!important}
+.tile:hover{border-color:var(--osh)!important;box-shadow:0 4px 12px rgba(75,63,209,.18)!important}
+.tile.sub-Chemistry{background:var(--tint)!important;border-color:#c9c3f7!important}
+.tile.sub-Biology{background:var(--teal-t)!important;border-color:#a9dcd2!important}
+.tile.sub-Physics{background:var(--blue-t)!important;border-color:#b3cff0!important}
+.tile.sub-Maths,.tile.sub-Mathematics{background:var(--amber-t)!important;border-color:#f0d29b!important}
+.pzt.sub-Chemistry{--c:#eeecfd;--d:#b9b2f5}.pzt.sub-Biology{--c:#e2f5f1;--d:#9fd8cd}.pzt.sub-Physics{--c:#e6f0fc;--d:#a9c8f0}.pzt.sub-Maths,.pzt.sub-Mathematics{--c:#fdf3e0;--d:#efca8a}
+.pz .pf{border-width:2px!important;border-radius:14px!important}
+.homebanner{background:var(--osh)!important;color:#fff!important;box-shadow:none!important;border:0!important;border-radius:14px!important}
+.homebanner *{color:#fff}
+.toast{background:var(--ink)!important;border:0!important}
+.badge{border:1px solid var(--line)!important;background:#fff!important;border-radius:12px!important}
+.badge.on{background:var(--amber-t)!important;border-color:var(--amber)!important}
+.badge .bar i{background:var(--osh)!important}
+.inp,input[type=text],input[type=search]{border:2px solid var(--line)!important;border-radius:10px!important;background:#fff}
+.lgl{background:var(--tint)!important}
+.popx{background:rgba(20,26,51,.45)!important}
+.popc{border-color:var(--osh)!important}
+.d3btn{background:#fff!important;color:var(--osh)!important;border:2px solid var(--line)!important;box-shadow:none!important;border-radius:10px!important}
+body.homebody .snb,body.homebody .snb2{background:var(--tint)!important;box-shadow:none!important}
+.watchbtn{background:var(--osh)!important;color:#fff!important;border:0!important;box-shadow:none!important;border-radius:10px!important}
+.labsay{border:1px solid #d6d1f7!important;box-shadow:0 1px 3px rgba(28,34,64,.1)!important;border-radius:10px!important;animation:none!important}
+.labsay.ok{border-color:var(--teal)!important;background:var(--teal-t)!important;box-shadow:none!important}
+.labsay.bad,.labsay.warn{border-color:var(--amber)!important;background:var(--amber-t)!important;box-shadow:none!important}
+.cvd{background:var(--tint)!important;border:1px solid #d6d1f7!important;border-radius:10px!important;color:var(--ink2)!important}
