@@ -56,3 +56,18 @@ body.homebody .snb,body.homebody .snb2{background:var(--tint)!important;box-shad
 .labsay.ok{border-color:var(--teal)!important;background:var(--teal-t)!important;box-shadow:none!important}
 .labsay.bad,.labsay.warn{border-color:var(--amber)!important;background:var(--amber-t)!important;box-shadow:none!important}
 .cvd{background:var(--tint)!important;border:1px solid #d6d1f7!important;border-radius:10px!important;color:var(--ink2)!important}
+/* clean cards instead of puzzle pieces */
+.pzg,.pzcat{display:grid!important;grid-template-columns:repeat(auto-fill,minmax(230px,1fr))!important;gap:12px!important;max-width:none!important;padding:8px 0 14px!important;margin:0!important}
+.pz .pk{display:none!important}
+.pz,.pzcat .pz{height:auto!important;min-height:108px;display:block;width:100%;text-align:left;border:0!important;background:none!important;box-shadow:none!important;border-radius:12px!important}
+.pz:hover{background:none!important}
+.pz .pf{position:relative!important;inset:auto!important;min-height:108px;height:100%;-webkit-mask-image:none!important;mask-image:none!important;align-items:flex-start!important;justify-content:flex-start!important;text-align:left!important;gap:4px!important;border:1px solid var(--line)!important;border-left:5px solid var(--d)!important;border-radius:12px!important;background:var(--c)!important;padding:12px 14px!important;box-shadow:0 1px 3px rgba(28,34,64,.08);transition:box-shadow .15s,transform .15s}
+.pz:hover .pf{box-shadow:0 6px 14px rgba(75,63,209,.18);transform:translateY(-2px)}
+.pz:active .pf{transform:none}
+.pz b{font-size:.98rem!important;line-height:1.25!important;display:block;color:var(--ink)}
+.pzt b{-webkit-line-clamp:2!important}
+.pz .pe{font-size:30px!important}.pz .pe img.em{width:32px!important;height:32px!important}
+.pb{font-style:normal;font-size:.72rem;font-weight:800;color:var(--ink2);background:#fff;border:1px solid var(--line);border-radius:999px;padding:1px 8px}
+.pb.on{color:#0b6b5d;background:var(--teal-t);border-color:#9fd8cd}
+.pzs{background:rgba(20,26,51,.45)!important}.pzc{border-radius:16px 16px 0 0!important}
+.pzx{background:var(--tint)!important;color:var(--osh)!important;border-radius:10px!important}
