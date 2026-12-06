@@ -3,7 +3,7 @@ const build2=function(api){
  const L=QLab.lab,E=L.E,chal=!!api.challenge,stage=api.stage;
  const sc=L.scene(stage,{alt:'A convex lens with a draggable object arrow, three rays and the image formed'});
  const W=sc.W,H=sc.H,P=sc.portrait;
- const lx=W/2,ay=P?300:235,f=P?50:80,oh=P?34:46,umin=Math.round(f*.35/5)*5,umax=P?190:340;
+ const lx=W/2,ay=P?300:235,f=P?50:80,oh=P?34:46,umin=Math.round(f*.35/5)*5,umax=P?150:340;
  let u=chal?2*f:umax-20;const seen=new Set();let won=false;
  const T=(p,x,y,t,o)=>{const e=E('text',Object.assign({x,y,'text-anchor':'middle','font-family':'Fredoka,system-ui',class:'lkhint'},o||{}),p);e.textContent=t;return e};
  const g=E('g',{},sc.gMain);const X=x=>lx+x,Y=y=>ay-y;
@@ -50,7 +50,7 @@ const build3=function(api){
  const P=sc.portrait;
  const origSleep=sc.sleep;let ready,real=null;const rp=new Promise(r=>ready=r);let chain=Promise.resolve();
  const q=f=>(...a)=>{chain=chain.then(async()=>{await rp;if(real&&real[f])await real[f](...a)}).catch(()=>{});return chain};
- const f=P?50:80,K=P?.02:.016,umin=Math.round(f*.35/5)*5,umax=P?190:340;
+ const f=P?50:80,K=P?.02:.016,umin=Math.round(f*.35/5)*5,umax=P?150:340;
  sc.f=f;sc.obj=q('obj');sc.check=q('check');
  api.ctrl.innerHTML=chal?'<p style="margin:0 0 6px;font-size:14px"><b>Make a magnifying glass:</b> an upright, bigger, virtual image.</p><div class="row"><button id="mn">◀ Nearer lens</button><button id="mf">Farther ▶</button><button class="pri" id="ck">Check</button></div>'
   :'<p style="margin:0 0 4px;font-size:14px"><b>Drag the candle</b> (or use buttons). Find all four cases.</p><div class="row"><button id="mn">◀ Nearer lens</button><button id="mf">Farther ▶</button></div><div id="fl"></div>';
@@ -62,7 +62,7 @@ const build3=function(api){
   const w=QLab.d3.world(T,stage,sc,{origSleep,bg:'radial-gradient(120% 90% at 50% 25%,#ffffff 0%,#f3f1ea 55%,#ddd8c8 100%)'});
   const pivot=w.pivot,V=(x,y,z)=>new T.Vector3(x,y,z),G=()=>new T.Group();
   const MAT=(c,r)=>new T.MeshStandardMaterial({color:c,roughness:r||.6});
-  const oh=P?34:46,HL=P?2.0:1.9,XE=P?4.1:5.9;let u=uCur;const seen=new Set();
+  const oh=P?34:46,HL=P?2.0:1.9,XE=P?3.4:5.9;let u=uCur;const seen=new Set();
   const cm=px=>(px/10).toFixed(px%10?1:0);
   // bench
   const rail=new T.Mesh(new T.BoxGeometry(XE*2+.8,.18,.7),MAT(0x8a6a44,.7));rail.position.set(0,-.55,0);pivot.add(rail);
@@ -84,7 +84,7 @@ const build3=function(api){
   const pill=document.createElement('div');pill.style.cssText='position:absolute;left:50%;transform:translateX(-50%);top:'+(P?'58px':'54px')+';background:rgba(255,255,255,.95);border:3px solid #cfc7ff;border-radius:14px;padding:4px 14px;font:700 '+(P?11:14)+'px "OSH Fredoka",ui-rounded,system-ui,sans-serif;color:#1b2a4a;pointer-events:none;z-index:6;text-align:center;white-space:nowrap';w.wrap.appendChild(pill);
   const marks=[[-2*f,'2F'],[-f,'F'],[f,'F'],[2*f,'2F']].map(([x,t])=>{const d=document.createElement('div');d.style.cssText=css;d.textContent=t;w.wrap.appendChild(d);return {x,d}});
   const rb=document.createElement('button');rb.className='d3btn';rb.textContent='Reset view';if(P){rb.style.bottom='auto';rb.style.left='auto';rb.style.right='8px';rb.style.top='110px'}else rb.style.left='10px';w.wrap.appendChild(rb);
-  const FD=P?15.5:17,FY=P?-.2:-.1,FULL=()=>w.focus(V(0,FY,0),FD);rb.onclick=FULL;w.resetView=FULL;w.focus(V(0,FY,0),FD,true);
+  const FD=P?19:17,FY=P?-.2:-.1,FULL=()=>w.focus(V(0,FY,0),FD);rb.onclick=FULL;w.resetView=FULL;w.focus(V(0,FY,0),FD,true);
   w.loops.push(()=>{marks.forEach(m=>{const s=w.toScreen(w.local(pivot.localToWorld(V(m.x*K,-.85,0))));m.d.style.left=s.x+'px';m.d.style.top=s.y+'px'})});
   function draw(){while(rays.children.length)rays.remove(rays.children[0]);
    const inf=Math.abs(u-f)<4,v=inf?1e9:1/(1/f-1/u),virt=v<0,hi=-oh*v/u,Ou=u*K,H0=oh*K;
