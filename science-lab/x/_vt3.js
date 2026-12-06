@@ -85,15 +85,17 @@ Q.vt3=function(T,w,sc,cfg){
   bulb(g,on){const b=add(sphereG,new T.MeshStandardMaterial({color:on?'#fff3a0':'#f1f4fa',emissive:on?'#ffd24a':'#000',emissiveIntensity:on?1:0,transparent:true,opacity:.85,roughness:.15}),0,.2,0,g);b.scale.setScalar(.34);add(new T.CylinderGeometry(.12,.14,.3,12),M('#9aa8c4',.4,.5),0,-.15,0,g)},
   splint(g){add(new T.CylinderGeometry(.04,.04,1.2,8),M('#caa06b',.8),0,0,0,g);add(sphereG,M('#ff7a33',.6),0,.62,0,g).scale.setScalar(.09);add(new T.ConeGeometry(.08,.26,10),new T.MeshBasicMaterial({color:'#ffb02e'}),0,.8,0,g)},
   thermo(g){add(new T.CylinderGeometry(.07,.07,1.3,12),w.glass('#fff',.55,{side:2}),0,.1,0,g);add(sphereG,M('#e24a4a',.4),0,-.6,0,g).scale.setScalar(.13);add(new T.CylinderGeometry(.03,.03,.9,8),M('#e24a4a',.4),0,-.15,0,g)},
+  burner(g){add(new T.CylinderGeometry(.34,.38,.1,16),M('#8a94a6',.5,.4),0,-.5,0,g);add(new T.CylinderGeometry(.08,.08,.8,10),M('#b8c2d6',.4,.5),0,-.1,0,g);add(new T.ConeGeometry(.12,.36,10),new T.MeshBasicMaterial({color:'#ff9f1c'}),0,.45,0,g);add(new T.ConeGeometry(.06,.2,8),new T.MeshBasicMaterial({color:'#ffe27a'}),0,.4,0,g)},
   puck(g,c){add(new T.CylinderGeometry(.42,.42,.22,24),M(c||'#8a5cf0',.5),0,0,0,g)},
   wire(g,c){add(new T.TorusGeometry(.28,.04,8,20),M(c||'#b87333',.35,.6),0,0,0,g)},
   slab(g,c){add(new T.BoxGeometry(.7,.14,.3),M(c||'#a9b4c0',.3,.6),0,0,0,g)}
  };
  out.MODELS=MODELS;
  /* ---------- tool ---------- */
+ let tFirst=null;
  out.tool=function(o){
   const g=new T.Group(),inner=new T.Group();g.add(inner);pivot.add(g);
-  const home=V(X(o.x),.6*(o.lift||1),(Math.max(0,...vessels.map(v=>v.g.position.z))+(P?2.6:2.5)));g.position.copy(home);
+  const home=V(X(o.x),.6*(o.lift||1),Math.max(Math.max(0,...vessels.map(v=>v.g.position.z))+1.8,Math.max(0,...vessels.map(v=>v.g.position.z))+2.5+(o.y-(tFirst==null?(tFirst=o.y):tFirst))*K*1.2));g.position.copy(home);
   let spec=null,html='';const fakeG={set innerHTML(s){html=String(s)},get innerHTML(){return html}};const D=new Proxy({},{get:(t,k)=>(gg,...a)=>{spec=[k,...a]}});
   try{o.draw&&o.draw(fakeG,D)}catch(e){}
   const build=(s)=>{while(inner.children.length){const c=inner.children.pop();c.geometry&&c.geometry.dispose()}
@@ -154,6 +156,8 @@ Q.vt3=function(T,w,sc,cfg){
   else if(kind==='flame'){const big=o.big!==false;g.position.set(0,v.hh+.15,0);const c1=add(new T.ConeGeometry(big?.34:.2,big?1.3:.5,14),new T.MeshBasicMaterial({color:o.c||'#4aa8ff',transparent:true,opacity:.85}),0,big?.65:.25,0,g);add(new T.ConeGeometry(big?.18:.11,big?.8:.3,12),new T.MeshBasicMaterial({color:'#fff4b0'}),0,big?.4:.15,0,g);w.loops.push((function f(dt,t){if(!g.parent){const j=w.loops.indexOf(f);if(j>=0)w.loops.splice(j,1);return}g.scale.y=1+Math.sin(t*24)*.07})); }
   else if(kind==='metal'){g.position.set(0,v.hh*.34,0);g.rotation.z=.12;add(new T.BoxGeometry(.3,.75,.07),M(o.c||'#a9b4c0',.3,.6),0,0,0,g);w.tween(k=>{g.position.y=v.hh*.9-k*v.hh*.56},500)}
   else if(kind==='chip'){g.position.set(v.hw*K*1+.45,v.hh*.95-((o.k||1)-1)*.5,0);add(sphereG,M(o.c||'#fff',.4),0,0,0,g).scale.setScalar(.17)}
+  else if(kind==='lather'){g.position.y=v.surfaceY();for(let i=0;i<14;i++){const a=i*2.4,r=Math.sqrt(i/14)*v.hw*K*.8,b=add(sphereG,new T.MeshStandardMaterial({color:'#ffffff',roughness:.3,transparent:true,opacity:.95}),Math.cos(a)*r,.08+(i%3)*.06,Math.sin(a)*r,g);b.scale.setScalar(.2+(i%4)*.04)}}
+  else if(kind==='scum'){g.position.y=v.surfaceY();add(new T.CylinderGeometry(v.hw*K*.9,v.hw*K*.9,.08,24),M(o.c||'#b9b2a0',.9),0,.03,0,g)}
   else if(kind==='powder'){g.position.set(0,v.hh+1.4,0);for(let i=0;i<9;i++){const b=add(sphereG,M(o.c||'#ffffff',.9),(Math.random()-.5)*.3,Math.random()*.2,(Math.random()-.5)*.3,g);b.scale.setScalar(.07)}w.tween(k=>{g.position.y=v.hh+1.4-k*(v.hh+1.4-v.surfaceY()-.2)},600)}
   else if(kind==='emoji'){g.dom=null;const d=document.createElement('div');d.textContent=o.t||'';d.style.cssText='position:absolute;transform:translate(-50%,-50%);font-size:40px;pointer-events:none;z-index:7';w.lay.appendChild(d);const m={dom:d};marks.push(m);marks.pop();marks.push(m);g.userData.dom=d;
    const f=()=>{if(!d.isConnected){const j=w.loops.indexOf(f);if(j>=0)w.loops.splice(j,1);return}const p=w.toScreen(w.local(v.g.position.clone().add(V(0,v.hh+.9,0))));d.style.left=p.x+'px';d.style.top=p.y+'px'};w.loops.push(f)}
