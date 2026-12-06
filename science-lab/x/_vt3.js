@@ -37,7 +37,8 @@ Q.vt3=function(T,w,sc,cfg){
   if(type==='bottle'){add(new T.CylinderGeometry(hw+.01,hw+.01,hh*.3,24,1,true),M(0xffffff,.8),0,hh*.34,0,g)}
   const Ytop=type==='bottle'?hh*.62:hh*.95;
   let level=o.level==null?.6:o.level,cur=level;
-  const baseC=new T.Color(o.color||'#bfe3ff'),cloudC=new T.Color('#fff');let cloudA=0;
+  const tint=c=>{const h={};c.getHSL(h);if(h.l>.86){c.setHSL(h.h||.57,Math.max(h.s,.55),.74)}return c};
+  const baseC=tint(new T.Color(o.color||'#bfe3ff')),cloudC=new T.Color('#fff');let cloudA=0;
   const lm=new T.MeshPhysicalMaterial({color:baseC,transparent:true,opacity:.7,roughness:.12,clearcoat:.5,depthWrite:false});
   const liq=add(new T.BufferGeometry(),lm,0,0,0,g);
   const paint=()=>{lm.color.copy(baseC).lerp(cloudC,cloudA*.85);lm.opacity=.7+.28*cloudA};
@@ -47,13 +48,13 @@ Q.vt3=function(T,w,sc,cfg){
   const glow=add(new T.CylinderGeometry(hw*1.4,hw*1.4,.04,28),new T.MeshBasicMaterial({color:'#ff7a33',transparent:true,opacity:0,depthWrite:false}),0,.03,0,g);
   const hit=add(new T.CylinderGeometry(hw*1.3,hw*1.3,hh*1.2,14),hitM(),0,hh*.55,0,g);
   /* label */
-  let lab=null;if(o.label){lab=document.createElement('div');lab.className='d3lab';lab.style.whiteSpace='pre';lab.textContent=String(o.label).replace(/\\n/g,'\n');w.lay.appendChild(lab)}
+  let lab=null;if(o.label){lab=document.createElement('div');lab.className='d3lab';lab.style.whiteSpace='pre';if(P)lab.style.fontSize='10px';lab.textContent=String(o.label).replace(/\\n/g,'\n');w.lay.appendChild(lab)}
   const bubs=[];let bubUntil=0,bubNext=0,bubGap=40,bubC='#fff';
   const surf=()=>Ytop*cur;
   const Vo={g,type,x:o.x,y:o.y,w:pw,h:ph,hw:pw/2,hh,id:o.id,data:o.data||{},color:o.color||'#bfe3ff',hit,
    get level(){return level},
    setLevel(l,ms){const a=cur;level=Math.max(0,Math.min(1,l));const b=level;return w.tween(k=>{cur=a+(b-a)*k;rebuild(cur)},ms||900)},
-   setColor(c,ms){Vo.color=c;const a=baseC.clone(),b=new T.Color(c);return w.tween(k=>{baseC.copy(a).lerp(b,k);paint()},ms||1200)},
+   setColor(c,ms){Vo.color=c;const a=baseC.clone(),b=tint(new T.Color(c));return w.tween(k=>{baseC.copy(a).lerp(b,k);paint()},ms||1200)},
    cloud(c,op){cloudC.set(c||'#fff');const a=cloudA,b=op==null?.7:op;return w.tween(k=>{cloudA=a+(b-a)*k;paint()},1400)},
    sediment(c,a){sed.material.color.set(c||'#d9c9a8');const f=a==null?1:a,s0=sed.scale.y;return w.tween(k=>{sed.scale.y=Math.max(.001,(s0+(hh*.1*f-s0)*k));sed.position.y=sed.scale.y/2},1600)},
    bubbles(ms,n,c){if(w.RM)return;bubUntil=performance.now()+(ms||1800);bubGap=Math.max(25,(ms||1800)/(n||40));bubC=c||'#fff';bubNext=0},
@@ -92,7 +93,7 @@ Q.vt3=function(T,w,sc,cfg){
  /* ---------- tool ---------- */
  out.tool=function(o){
   const g=new T.Group(),inner=new T.Group();g.add(inner);pivot.add(g);
-  const home=V(X(o.x),.6*(o.lift||1),(o.y>ROW?Math.min(4.2,Math.max(Z(o.y)+1.6,3.4)):3.4));g.position.copy(home);
+  const home=V(X(o.x),.6*(o.lift||1),(Math.max(0,...vessels.map(v=>v.g.position.z))+(P?2.6:2.5)));g.position.copy(home);
   let spec=null,html='';const fakeG={set innerHTML(s){html=String(s)},get innerHTML(){return html}};const D=new Proxy({},{get:(t,k)=>(gg,...a)=>{spec=[k,...a]}});
   try{o.draw&&o.draw(fakeG,D)}catch(e){}
   const build=(s)=>{while(inner.children.length){const c=inner.children.pop();c.geometry&&c.geometry.dispose()}
@@ -102,7 +103,7 @@ Q.vt3=function(T,w,sc,cfg){
    const m=html.match(/fill="(#[0-9a-fA-F]{3,6})"/);MODELS.puck(inner,m?m[1]:'#8a5cf0')};
   build(spec);
   const sh=add(new T.CylinderGeometry(.35,.35,.01,20),new T.MeshBasicMaterial({color:'#000',transparent:true,opacity:.14}),home.x,.02,home.z);
-  let lab=null;if(o.label){lab=document.createElement('div');lab.className='d3lab';lab.textContent=o.label;w.lay.appendChild(lab)}
+  let lab=null;if(o.label){lab=document.createElement('div');lab.className='d3lab';lab.textContent=o.label;if(P)lab.style.fontSize='10px';w.lay.appendChild(lab)}
   const hit=add(new T.SphereGeometry(.85*(o.size||1),10,8),hitM(),0,0,0,g);
   const Tl={g,inner,id:o.id,x:o.x,y:o.y,data:o.data||{},home3:home,hit,lab,use:v=>o.use&&o.use(v,Tl),
    redraw(f){html='';spec=null;try{f(fakeG,D)}catch(e){}build(spec)},home(){return[o.x,o.y]},place(){},
@@ -151,10 +152,16 @@ Q.vt3=function(T,w,sc,cfg){
  out.mark=(v,kind,o)=>{o=o||{};const g=new T.Group();v.g.add(g);marks.push(g);
   if(kind==='paper'){g.position.set(0,v.hh*.62,0);g.rotation.z=.08;add(new T.BoxGeometry(.22,1.5,.03),M('#fff',.7),0,0,0,g);add(new T.BoxGeometry(.22,.7,.035),M(o.c||'#e5534b',.7),0,-.4,0,g);w.tween(k=>{g.position.y=v.hh*1.6-k*v.hh*.95},500)}
   else if(kind==='flame'){const big=o.big!==false;g.position.set(0,v.hh+.15,0);const c1=add(new T.ConeGeometry(big?.34:.2,big?1.3:.5,14),new T.MeshBasicMaterial({color:o.c||'#4aa8ff',transparent:true,opacity:.85}),0,big?.65:.25,0,g);add(new T.ConeGeometry(big?.18:.11,big?.8:.3,12),new T.MeshBasicMaterial({color:'#fff4b0'}),0,big?.4:.15,0,g);w.loops.push((function f(dt,t){if(!g.parent){const j=w.loops.indexOf(f);if(j>=0)w.loops.splice(j,1);return}g.scale.y=1+Math.sin(t*24)*.07})); }
+  else if(kind==='metal'){g.position.set(0,v.hh*.34,0);g.rotation.z=.12;add(new T.BoxGeometry(.3,.75,.07),M(o.c||'#a9b4c0',.3,.6),0,0,0,g);w.tween(k=>{g.position.y=v.hh*.9-k*v.hh*.56},500)}
+  else if(kind==='chip'){g.position.set(v.hw*K*1+.45,v.hh*.95-((o.k||1)-1)*.5,0);add(sphereG,M(o.c||'#fff',.4),0,0,0,g).scale.setScalar(.17)}
   else if(kind==='powder'){g.position.set(0,v.hh+1.4,0);for(let i=0;i<9;i++){const b=add(sphereG,M(o.c||'#ffffff',.9),(Math.random()-.5)*.3,Math.random()*.2,(Math.random()-.5)*.3,g);b.scale.setScalar(.07)}w.tween(k=>{g.position.y=v.hh+1.4-k*(v.hh+1.4-v.surfaceY()-.2)},600)}
   else if(kind==='emoji'){g.dom=null;const d=document.createElement('div');d.textContent=o.t||'';d.style.cssText='position:absolute;transform:translate(-50%,-50%);font-size:40px;pointer-events:none;z-index:7';w.lay.appendChild(d);const m={dom:d};marks.push(m);marks.pop();marks.push(m);g.userData.dom=d;
    const f=()=>{if(!d.isConnected){const j=w.loops.indexOf(f);if(j>=0)w.loops.splice(j,1);return}const p=w.toScreen(w.local(v.g.position.clone().add(V(0,v.hh+.9,0))));d.style.left=p.x+'px';d.style.top=p.y+'px'};w.loops.push(f)}
   return g};
+ out.phBar=(Pp)=>{const cols=['#d62828','#e5534b','#f27c3c','#f5a623','#f2d84a','#9ad04f','#3fa34d','#2f9e8f','#2a7fd1','#3b5bdb','#4c3fd1','#5a2fb8','#6a1fa0','#5b1486'],sw=Pp?.74:.92,y=Pp?6.4:4.9;
+  cols.forEach((c,i)=>add(new T.BoxGeometry(sw*.96,.5,.12),new T.MeshBasicMaterial({color:c}),(i-6.5)*sw,y,-3.1));
+  [0,3,6,9,13].forEach(i=>{const d=document.createElement('div');d.className='d3lab';d.textContent=i+1;w.lay.appendChild(d);w.loops.push(()=>{const p=w.toScreen(w.local(V((i-6.5)*sw,y-.55,-3.1)));d.style.left=p.x+'px';d.style.top=p.y+'px'})});
+  const t=document.createElement('div');t.className='d3lab';t.textContent=Pp?'acid ◀ pH ▶ base':'Universal indicator colours: acid ◀ pH ▶ base';w.lay.appendChild(t);w.loops.push(()=>{const p=w.toScreen(w.local(V(0,y+.6,-3.1)));t.style.left=p.x+'px';t.style.top=p.y+'px'})};
  out.title=txt=>{const d=document.createElement('div');d.style.cssText='position:absolute;left:50%;transform:translateX(-50%);top:'+(P?'62px':'58px')+';background:rgba(255,255,255,.95);border:3px solid #cfc7ff;border-radius:999px;padding:4px 14px;font:800 '+(P?12:15)+'px "OSH Fredoka",ui-rounded,system-ui,sans-serif;color:#2b2350;pointer-events:none;z-index:6;white-space:nowrap;max-width:94%;overflow:hidden;text-overflow:ellipsis';d.textContent=txt;w.wrap.appendChild(d);return d};
  /* camera + reset button */
  out.frame=(fd,yc)=>{const FD=fd||(P?27:22),Y=yc==null?1.6:yc;pivot.rotation.x=cfg.tilt==null?.22:cfg.tilt;const zc=cfg.zc==null?1.2:cfg.zc,FULL=()=>w.focus(V(0,Y,zc),FD);w.resetView=FULL;FULL();w.focus(V(0,Y,zc),FD,true);
