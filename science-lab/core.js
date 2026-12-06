@@ -7,7 +7,7 @@ const PK='qlab2_pts',P=(()=>{try{return JSON.parse(localStorage.getItem(PK)||'{}
 function award(k){if(P[k])return;P[k]=1;try{if(QLab.onAward)QLab.onAward(k)}catch(e){}try{if(QLab.popAward)QLab.popAward(k)}catch(e){}try{localStorage.setItem(PK,JSON.stringify(P))}catch(e){}pts()}
 const W=k=>{if(k.slice(0,2)==='h_')return /:did$/.test(k)?6:1;if(k.indexOf('game:')===0)return +k.split(':')[2]||10;const s=k.split(':')[1]||'';return s==='watch'||s==='did'||s==='challenge'?10:s==='done'?5:s==='guess'?2:/^q\d/.test(s)?4:1};
 const total=()=>Object.keys(P).reduce((a,k)=>a+W(k),0);
-const LEVELS=[[0,'Curious Kid'],[30,'Young Explorer'],[100,'Science Student'],[250,'Science Stream Star'],[500,'College Scientist'],[800,'Masters Scholar'],[1200,'Research Scholar'],[1700,'Scientist'],[2300,'Professor'],[3000,'Nobel Laureate']];
+const LEVELS=[[0,'Curious Mind'],[30,'Young Explorer'],[100,'Science Student'],[250,'Science Stream Star'],[500,'College Scientist'],[800,'Masters Scholar'],[1200,'Research Scholar'],[1700,'Scientist'],[2300,'Professor'],[3000,'Nobel Laureate']];
 const level=()=>{const t=total();let l=LEVELS[0];LEVELS.forEach(x=>{if(t>=x[0])l=x});return l[1]};
 function pts(){const e=$('#pts');if(e)e.innerHTML='⭐ '+total()+' points · '+level()}
 const CHEER=['Good try!','So close!','Mistakes are how scientists learn.','You are getting there!','Nice thinking!'];let ci=0;
