@@ -14,7 +14,7 @@ const build2=function(api){
  const mercM=VT.add(new TH.CylinderGeometry(.04,.04,1,8),VT.M(0xe5484d,.3),0,.1,0,thW);
  const tv=VT.followLabel(()=>new TH.Vector3(thW.position.x,Ht+.6,thW.position.z));tv.style.cssText+=';font-weight:900;color:#2b2350';
  const stl=VT.followLabel(()=>new TH.Vector3(jar.g.position.x,-.9,jar.g.position.z+hwW+.5));stl.style.cssText+=';font-weight:800;color:#2b2350';
- const GW=P?330:360,GH=P?170:180,gdiv=document.createElement('div');gdiv.style.cssText='position:absolute;pointer-events:none;'+(P?'right:50%;margin-right:-'+(GW/2)+'px;bottom:6px':'right:8px;top:98px')+';width:'+GW+'px;height:'+GH+'px';
+ const GW=P?300:360,GH=P?125:180,gdiv=document.createElement('div');gdiv.style.cssText='position:absolute;pointer-events:none;'+(P?'right:50%;margin-right:-'+(GW/2)+'px;bottom:6px':'right:8px;top:98px')+';width:'+GW+'px;height:'+GH+'px';
  gdiv.innerHTML='<svg xmlns="http://www.w3.org/2000/svg" width="'+GW+'" height="'+GH+'"></svg>';stage.querySelector('.d3wrap').appendChild(gdiv);const gG=E('g',{},gdiv.firstChild);
  const gx0=44,gx1=GW-18,gy0=34,gy1=GH-36;
  const gX=m=>gx0+m/20*(gx1-gx0),gY=Tc=>gy1-(Tc+20)/150*(gy1-gy0);
@@ -37,7 +37,7 @@ const build2=function(api){
    if(t===3)sc.say('The line went flat. The heat is melting the ice, not raising the temperature.','ok');if(t===12)sc.say('Flat again. Now the heat is turning water into steam. Still 100 °C.','ok')}
   fl.remove();if(!chal&&t>=18){api.award('did');api.ready()}busy=false};
  sc.answer=v=>{if(t<12){const m='Keep heating until the water boils and the graph goes flat the second time.';sc.say(m,'warn');return api.nope(m)}if(v===100){L.snd.ok&&L.snd.ok();sc.say('100 °C: the second flat part. You read the graph like a scientist.','ok');api.solved()}else{L.snd.no&&L.snd.no();const m='Look at the second flat part of the graph. Read the number on the side.';sc.say(m,'warn');api.nope(m)}};
- sc.tool({x:P?50:300,y:P?520:372,label:'Burner +2 min',ly:34,scale:1,m3:['burner'],use:()=>sc.heat(2)});
+ sc.tool({x:P?270:300,y:P?520:372,label:'Burner +2 min',ly:34,scale:1,m3:['burner'],use:()=>sc.heat(2)});
  if(chal)[90,100,110,120].forEach((v,i)=>sc.tool({x:P?140+i*70:420+i*80,y:P?520:372,label:v+' °C',ly:34,scale:.9,m3:['puck','#9d86f5'],use:()=>sc.answer(v)}));
  scene();
  api.ctrl.innerHTML=`<p style="margin:0 0 6px;font-size:14px">${chal?'<b>Heat past the boil, then drag the boiling point onto the beaker.</b>':'<b>Drag the burner onto the beaker</b> and watch the graph grow.'}</p><div class="row" style="flex-wrap:wrap"><button class="pri" id="h2">🔥 Heat +2 min</button><button id="h5">⏩ +5 min</button>${chal?[90,100,110,120].map(v=>`<button data-b="${v}">${v} °C</button>`).join(''):''}</div>${chal?'':'<p class="lockhint" style="margin:6px 0 0;text-align:left">Heat for about 18 minutes to unlock the next step.</p>'}`;
@@ -53,7 +53,7 @@ const build3=function(api){
  sc0.say('Loading the 3D lab…');
  QLab.d3.load().then(T=>{
   const w=QLab.d3.world(T,stage,sc0,{origSleep:sc0.sleep,bg:'radial-gradient(120% 90% at 50% 25%,#ffffff 0%,#eef1fa 55%,#d3dbee 100%)'});
-  const vt=QLab.vt3(T,w,sc0,{row:sc0.portrait?250:340,tilt:.22});QLab.vt3.cur=vt;vt.frame(sc0.portrait?25:19,1.6);
+  const vt=QLab.vt3(T,w,sc0,{row:sc0.portrait?250:340,tilt:.22});QLab.vt3.cur=vt;vt.frame(sc0.portrait?25:19,(sc0.portrait?-.6:1.6));
   const ov={vessel:vt.vessel,tool:vt.tool,burner:vt.burner,puff:vt.puff,flash:vt.flash,deselect:vt.deselect,select:vt.select};
   const s3=new Proxy(sc0,{get:(t,k)=>k in ov?ov[k]:t[k],set:(t,k,v)=>{t[k]=v;return true}});
   const orig=L.scene;L.scene=()=>s3;
