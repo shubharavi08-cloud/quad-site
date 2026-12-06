@@ -2,6 +2,7 @@
 (function(){
 const Q=QLab;
 Q.vt3=function(T,w,sc,cfg){
+ Q.vt3.T=T;
  cfg=cfg||{};
  const K=cfg.K||.024,W2=sc.W,P=sc.portrait,pivot=w.pivot,snd=sc.snd||{};
  const V=(x,y,z)=>new T.Vector3(x,y,z);
@@ -86,6 +87,7 @@ Q.vt3=function(T,w,sc,cfg){
   splint(g){add(new T.CylinderGeometry(.04,.04,1.2,8),M('#caa06b',.8),0,0,0,g);add(sphereG,M('#ff7a33',.6),0,.62,0,g).scale.setScalar(.09);add(new T.ConeGeometry(.08,.26,10),new T.MeshBasicMaterial({color:'#ffb02e'}),0,.8,0,g)},
   thermo(g){add(new T.CylinderGeometry(.07,.07,1.3,12),w.glass('#fff',.55,{side:2}),0,.1,0,g);add(sphereG,M('#e24a4a',.4),0,-.6,0,g).scale.setScalar(.13);add(new T.CylinderGeometry(.03,.03,.9,8),M('#e24a4a',.4),0,-.15,0,g)},
   burner(g){add(new T.CylinderGeometry(.34,.38,.1,16),M('#8a94a6',.5,.4),0,-.5,0,g);add(new T.CylinderGeometry(.08,.08,.8,10),M('#b8c2d6',.4,.5),0,-.1,0,g);add(new T.ConeGeometry(.12,.36,10),new T.MeshBasicMaterial({color:'#ff9f1c'}),0,.45,0,g);add(new T.ConeGeometry(.06,.2,8),new T.MeshBasicMaterial({color:'#ffe27a'}),0,.4,0,g)},
+  cell(g){add(new T.CylinderGeometry(.26,.26,.7,16),M('#ffb347',.4),0,0,0,g);add(new T.CylinderGeometry(.1,.1,.1,10),M('#1b2a4a',.4,.5),0,.4,0,g)},
   puck(g,c){add(new T.CylinderGeometry(.42,.42,.22,24),M(c||'#8a5cf0',.5),0,0,0,g)},
   wire(g,c){add(new T.TorusGeometry(.28,.04,8,20),M(c||'#b87333',.35,.6),0,0,0,g)},
   slab(g,c){add(new T.BoxGeometry(.7,.14,.3),M(c||'#a9b4c0',.3,.6),0,0,0,g)}
@@ -166,6 +168,8 @@ Q.vt3=function(T,w,sc,cfg){
   cols.forEach((c,i)=>add(new T.BoxGeometry(sw*.96,.5,.12),new T.MeshBasicMaterial({color:c}),(i-6.5)*sw,y,-3.1));
   [0,3,6,9,13].forEach(i=>{const d=document.createElement('div');d.className='d3lab';d.textContent=i+1;w.lay.appendChild(d);w.loops.push(()=>{const p=w.toScreen(w.local(V((i-6.5)*sw,y-.55,-3.1)));d.style.left=p.x+'px';d.style.top=p.y+'px'})});
   const t=document.createElement('div');t.className='d3lab';t.textContent=Pp?'acid ◀ pH ▶ base':'Universal indicator colours: acid ◀ pH ▶ base';w.lay.appendChild(t);w.loops.push(()=>{const p=w.toScreen(w.local(V(0,y+.6,-3.1)));t.style.left=p.x+'px';t.style.top=p.y+'px'})};
+ out.group=()=>{const g=new T.Group();pivot.add(g);return g};out.M=M;out.add=add;out.glassM=glassM;
+ out.followLabel=(getPos)=>{const d=document.createElement('div');d.className='d3lab';w.lay.appendChild(d);w.loops.push(()=>{const p=w.toScreen(w.local(getPos()));d.style.left=p.x+'px';d.style.top=p.y+'px'});return d};
  out.title=txt=>{const d=document.createElement('div');d.style.cssText='position:absolute;left:50%;transform:translateX(-50%);top:'+(P?'62px':'58px')+';background:rgba(255,255,255,.95);border:3px solid #cfc7ff;border-radius:999px;padding:4px 14px;font:800 '+(P?12:15)+'px "OSH Fredoka",ui-rounded,system-ui,sans-serif;color:#2b2350;pointer-events:none;z-index:6;white-space:nowrap;max-width:94%;overflow:hidden;text-overflow:ellipsis';d.textContent=txt;w.wrap.appendChild(d);return d};
  /* camera + reset button */
  out.frame=(fd,yc)=>{const FD=fd||(P?27:22),Y=yc==null?1.6:yc;pivot.rotation.x=cfg.tilt==null?.22:cfg.tilt;const zc=cfg.zc==null?1.2:cfg.zc,FULL=()=>w.focus(V(0,Y,zc),FD);w.resetView=FULL;FULL();w.focus(V(0,Y,zc),FD,true);
