@@ -1,9 +1,5 @@
-QLab.register({
-id:'c10_energy',code:'10-P4',title:"Energy: the swinging pendulum",grade:10,subject:'Physics',emoji:'⚖️',
-hook:{title:"A swing is fastest at the bottom and stops at the top. Where does the energy go?",text:"Lift the bob higher to give it more potential energy. It changes into kinetic energy as it swings down."},
-prior:"You know that moving things have energy and that lifted things can fall.",
-guess:{q:"At the lowest point of a swing, the bob has the most…",options:["potential energy", "kinetic energy", "mass", "weight"],answer:1,hint:"It is moving fastest there.",after:"Release it from different heights."},
-build(api){
+(function(){
+const build2=function(api){
  const L=QLab.lab,E=L.E,chal=!!api.challenge;
  const sc=L.scene(api.stage,{alt:"Interactive experiment: Energy: the swinging pendulum"});
  const W=sc.W,H=sc.H,P=sc.portrait;
@@ -48,7 +44,69 @@ T(g,W/2,H*.95,'Speed at the bottom: '+out.toFixed(2)+' m/s',{'font-size':P?14:16
  api.ctrl.innerHTML='<p style="margin:0 0 4px;font-size:14px">'+(chal?'<b>Challenge:</b> get <b>'+TARGET+' '+UNIT+'</b>. ':'<b>Change the sliders and press Run.</b> Try at least three different runs. ')+'</p>'+PR.map((q,i)=>'<label style="display:block;font-size:14px;margin:2px 0">'+q.label+': <b id="l'+i+'">'+q.v+' '+q.unit+'</b><br><input type="range" id="s'+i+'" min="'+q.min+'" max="'+q.max+'" step="'+q.step+'" value="'+q.v+'" style="width:100%"></label>').join('')+'<div class="row"><button class="pri" id="go">Run ▶</button></div><div id="tb" style="font-size:12px;margin-top:4px"></div>';
  PR.forEach((q,i)=>api.ctrl.querySelector('#s'+i).oninput=e=>sc.set(i,+e.target.value));
  api.ctrl.querySelector('#go').onclick=()=>sc.run();
- draw();sc.say(chal?'Find the right values, then press Run.':'Pick values and press Run.')},
+ draw();sc.say(chal?'Find the right values, then press Run.':'Pick values and press Run.');
+};
+const build3=function(api){
+ const L=QLab.lab,chal=!!api.challenge,stage=api.stage;
+ const sc=L.scene(stage,{alt:'3D ramp: a ball released from a height reaches a speed at the bottom.'});
+ const P=sc.portrait;
+ const PR=[{k:"h",label:"Release height",min:0.1,max:1,step:0.05,v:0.5,unit:"m"},{k:"m",label:"Mass",min:1,max:5,step:1,v:2,unit:"kg"}],TARGET=3,TOL=0.12,DEC=2,UNIT="m/s",OL="Speed at the bottom";
+ const f=p=>(Math.sqrt(2*9.8*p.h));
+ const p={};PR.forEach(q=>p[q.k]=q.v);
+ let tt=1,busy=false,runs=[],seen=new Set(),shown=0;
+ const origSleep=sc.sleep;let ready,real=null;const rp=new Promise(r=>ready=r);let chain=Promise.resolve();
+ const q=fn=>(...a)=>{chain=chain.then(async()=>{await rp;if(real&&real[fn])await real[fn](...a)}).catch(()=>{});return chain};
+ sc.set=q('set');sc.run=q('run');
+ const qq=x=>api.ctrl.querySelector(x);
+ function tbl(){const t=qq('#tb');if(t)t.innerHTML=runs.slice(-4).map(r=>'<div>'+r+'</div>').join('')}
+ api.ctrl.innerHTML='<p style="margin:0 0 4px;font-size:14px">'+(chal?'<b>Challenge:</b> get <b>'+TARGET+' '+UNIT+'</b>. ':'<b>Change the sliders and press Run.</b> Try at least three different runs. ')+'</p>'+PR.map((q,i)=>'<label style="display:block;font-size:14px;margin:2px 0">'+q.label+': <b id="l'+i+'">'+q.v+' '+q.unit+'</b><br><input type="range" id="s'+i+'" min="'+q.min+'" max="'+q.max+'" step="'+q.step+'" value="'+q.v+'" style="width:100%"></label>').join('')+'<div class="row"><button class="pri" id="go">Run ▶</button></div><div id="tb" style="font-size:12px;margin-top:4px"></div>';
+ PR.forEach((q,i)=>qq('#s'+i).oninput=e=>sc.set(i,+e.target.value));
+ qq('#go').onclick=()=>sc.run();
+ sc.say('Loading the 3D scene…');
+ QLab.d3.load().then(T=>start(T)).catch(e=>{try{console.warn('3D unavailable',e)}catch(x){}ready();build2(api)});
+ async function start(T){
+  const w=QLab.d3.world(T,stage,sc,{origSleep,bg:'radial-gradient(120% 90% at 50% 25%,#fff 0%,#eef1fa 55%,#d3dbee 100%)'});
+  const pivot=w.pivot,V=(x,y,z)=>new T.Vector3(x,y,z);
+  const M=(c,r,m)=>new T.MeshStandardMaterial({color:c,roughness:r===undefined?.6:r,metalness:m||0});
+  const TR=(c,o)=>new T.MeshStandardMaterial({color:c,transparent:true,opacity:o,roughness:.1,depthWrite:false});
+  const add=(geo,mat,x,y,z,par)=>{const o=new T.Mesh(geo,mat);o.position.set(x,y,z);(par||pivot).add(o);return o};
+  const BOX=(a,b,c,col,x,y,z,par)=>add(new T.BoxGeometry(a,b,c),typeof col==='object'?col:M(col),x,y,z,par);
+  const CY=(r,h,col,x,y,z,par,seg)=>add(new T.CylinderGeometry(r,r,h,seg||24),typeof col==='object'?col:M(col),x,y,z,par);
+  const SP=(r,col,x,y,z,par)=>add(new T.SphereGeometry(r,24,18),typeof col==='object'?col:M(col,.5),x,y,z,par);
+  const CO=(r,h,col,x,y,z,par)=>add(new T.ConeGeometry(r,h,16),typeof col==='object'?col:M(col),x,y,z,par);
+  const pill=document.createElement('div');pill.style.cssText='position:absolute;left:50%;transform:translateX(-50%);top:'+(P?'62px':'58px')+';background:rgba(255,255,255,.95);border:3px solid #cfc7ff;border-radius:999px;padding:4px 14px;font:700 '+(P?12:15)+'px "OSH Fredoka",ui-rounded,system-ui,sans-serif;color:#2b2350;pointer-events:none;z-index:6;white-space:nowrap;max-width:92%;overflow:hidden;text-overflow:ellipsis';w.wrap.appendChild(pill);
+  const rb=document.createElement('button');rb.className='d3btn';rb.textContent='Reset view';if(P){rb.style.bottom='auto';rb.style.left='auto';rb.style.right='8px';rb.style.top='96px'}else rb.style.left='10px';w.wrap.appendChild(rb);
+  let upd=()=>{},pillTxt=()=>'',FDd=17,FDp=20,FC=V(0,0,0);
+  
+  const HS=P?3.2:3.8,TH=Math.PI/6;pivot.rotation.y=-.3;pivot.rotation.x=.15;
+  BOX(14,.3,3,0xcfd6e6,0,-.15,0);
+  const ramp=BOX(1,.16,1.6,0xb07a40,0,0,0);const post=BOX(.2,1,.2,0x8a5a2a,0,0,0);const stop=BOX(.3,.5,1.6,0x777e8a,4.2,.25,0);
+  const ball=SP(1,M(0xd9534f,.45),0,0,0);const trail=[];
+  FDd=12.5;FDp=25;FC=V(.3,1.3,0);
+  upd=()=>{const h=p.h*HS,l=h/Math.sin(TH),xb=3.6,xt=xb-l*Math.cos(TH);ramp.scale.x=l;ramp.position.set((xb+xt)/2,h/2,0);ramp.rotation.z=-TH;
+   post.scale.y=h;post.position.set(xt-.1,h/2,0);const r=.16+.045*p.m;ball.scale.setScalar(r);
+   const s=Math.min(1,shown*shown*1.0),d=l*s;const px=xt+d*Math.cos(TH),py=h-d*Math.sin(TH);ball.position.set(px-Math.sin(TH)*(r+.08)*-0.0+Math.sin(TH)*(r+.08)*1,py+Math.cos(TH)*(r+.08),0);ball.rotation.z=-d/r};
+  pillTxt=()=>shown>=1?('From '+p.h.toFixed(2)+' m the speed at the bottom is '+f(p).toFixed(2)+' m/s'):('Release height '+p.h.toFixed(2)+' m, mass '+p.m+' kg');
+
+  const FD=P?FDp:FDd,FULL=()=>w.focus(FC,FD);rb.onclick=FULL;w.resetView=FULL;w.focus(FC,FD,true);
+  let clock=0;
+  w.loops.push((dt)=>{clock+=dt;upd(clock,dt);pill.textContent=pillTxt()});
+  function apply(i,v){p[PR[i].k]=v;const s=qq('#s'+i);if(s)s.value=v;const l=qq('#l'+i);if(l)l.textContent=v+' '+PR[i].unit}
+  w.draggables=[];w.ballScreen=()=>({x:0,y:0});w.anchor=()=>({x:0,y:0});w.pick=()=>({bi:0,bd:0});w.dbg=()=>({p:Object.assign({},p),runs:runs.length,shown,busy});
+  real={set:async(i,v)=>{apply(i,v);if(!busy)shown=0},
+   run:async()=>{if(busy)return;busy=true;const out=f(p);for(let i=0;i<=24;i++){shown=i/24;tt=shown;await origSleep(60)}shown=1;tt=1;busy=false;
+    const o=+out.toFixed(DEC);runs.push(PR.map(q=>q.label+' '+p[q.k]+' '+q.unit).join(', ')+' → '+OL+' '+o+' '+UNIT);tbl();
+    if(chal){if(Math.abs(out-TARGET)<=TOL)api.solved();else api.nope('You got '+o+' '+UNIT+'. '+(out<TARGET?'Too low':'Too high')+', aim for '+TARGET+' '+UNIT+'.')}
+    else{seen.add(o);sc.say('From '+p.h.toFixed(2)+' m the speed at the bottom is '+out.toFixed(2)+' m/s. Potential energy turned into kinetic energy.','ok');L.snd.pop&&L.snd.pop();if(seen.size>=3){api.award('did');api.ready()}}}};
+  stage._w3=w;sc.say(chal?'Find the right values, then press Run.':'Pick values and press Run.');ready()}
+};
+
+QLab.register({
+id:'c10_energy',code:'10-P4',title:"Energy: the swinging pendulum",grade:10,subject:'Physics',emoji:'⚖️',
+hook:{title:"A swing is fastest at the bottom and stops at the top. Where does the energy go?",text:"Lift the bob higher to give it more potential energy. It changes into kinetic energy as it swings down."},
+prior:"You know that moving things have energy and that lifted things can fall.",
+guess:{q:"At the lowest point of a swing, the bob has the most…",options:["potential energy", "kinetic energy", "mass", "weight"],answer:1,hint:"It is moving fastest there.",after:"Release it from different heights."},
+build(api){return (QLab.d3&&QLab.d3.ok())?build3(api):build2(api)},
 demo:[[S=>S.run(),"Run with the starting values.",1600],[S=>{S.set(0,0.55);S.run()},'Change a value and run again.',1800]],
 why:["<span class=\"word\">Potential energy</span> (PE) = m × g × h. A higher bob stores more.", "<span class=\"word\">Kinetic energy</span> (KE) = ½ m v². At the bottom all PE has become KE.", "Energy is never lost: it changes form. This is the <b>law of conservation of energy</b>.", "Mass does not change the speed at the bottom (v = √(2gh)), but it changes the energy."],
 check:[{q:"At the top of the swing the bob has mostly…",options:["kinetic energy", "potential energy", "sound", "none"],answer:1,why:"Highest and slowest.",hint:"Stored."},
@@ -58,3 +116,4 @@ challenge:{text:"Release the bob so that it passes the bottom at <b>3 m/s</b>. H
 real:["Roller coasters convert height into speed.", "Hydro dams turn the potential energy of water into electricity.", "A swing needs a push each time because some energy becomes heat."],
 words:{"Potential energy": "Energy stored because of position or height.", "Kinetic energy": "Energy of motion.", "Joule": "The unit of energy (J).", "Conservation of energy": "Energy cannot be created or destroyed."}
 });
+})();

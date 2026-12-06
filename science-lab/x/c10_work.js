@@ -1,9 +1,5 @@
-QLab.register({
-id:'c10_work',code:'10-P5',title:"Work: force times distance",grade:10,subject:'Physics',emoji:'📦',
-hook:{title:"Pushing a wall with all your might does no work. Why?",text:"In science, work is done only when a force moves something. Push a crate with different forces over different distances."},
-prior:"You know that pushing or lifting heavy things is tiring.",
-guess:{q:"You push a heavy wall hard but it does not move. The work you do is…",options:["large", "zero", "negative", "infinite"],answer:1,hint:"Work needs movement.",after:"Push the crate."},
-build(api){
+(function(){
+const build2=function(api){
  const L=QLab.lab,E=L.E,chal=!!api.challenge;
  const sc=L.scene(api.stage,{alt:"Interactive experiment: Work: force times distance"});
  const W=sc.W,H=sc.H,P=sc.portrait;
@@ -47,7 +43,69 @@ T(g,W/2,H*.9,'Work = '+p.F+' N × '+p.d+' m = '+out+' J',{'font-size':P?15:17,'f
  api.ctrl.innerHTML='<p style="margin:0 0 4px;font-size:14px">'+(chal?'<b>Challenge:</b> get <b>'+TARGET+' '+UNIT+'</b>. ':'<b>Change the sliders and press Run.</b> Try at least three different runs. ')+'</p>'+PR.map((q,i)=>'<label style="display:block;font-size:14px;margin:2px 0">'+q.label+': <b id="l'+i+'">'+q.v+' '+q.unit+'</b><br><input type="range" id="s'+i+'" min="'+q.min+'" max="'+q.max+'" step="'+q.step+'" value="'+q.v+'" style="width:100%"></label>').join('')+'<div class="row"><button class="pri" id="go">Run ▶</button></div><div id="tb" style="font-size:12px;margin-top:4px"></div>';
  PR.forEach((q,i)=>api.ctrl.querySelector('#s'+i).oninput=e=>sc.set(i,+e.target.value));
  api.ctrl.querySelector('#go').onclick=()=>sc.run();
- draw();sc.say(chal?'Find the right values, then press Run.':'Pick values and press Run.')},
+ draw();sc.say(chal?'Find the right values, then press Run.':'Pick values and press Run.');
+};
+const build3=function(api){
+ const L=QLab.lab,chal=!!api.challenge,stage=api.stage;
+ const sc=L.scene(stage,{alt:'3D crate pushed along the floor: work = force x distance.'});
+ const P=sc.portrait;
+ const PR=[{k:"F",label:"Force",min:10,max:200,step:10,v:50,unit:"N"},{k:"d",label:"Distance",min:1,max:10,step:1,v:4,unit:"m"}],TARGET=500,TOL=1,DEC=0,UNIT="J",OL="Work done";
+ const f=p=>(p.F*p.d);
+ const p={};PR.forEach(q=>p[q.k]=q.v);
+ let tt=1,busy=false,runs=[],seen=new Set(),shown=0;
+ const origSleep=sc.sleep;let ready,real=null;const rp=new Promise(r=>ready=r);let chain=Promise.resolve();
+ const q=fn=>(...a)=>{chain=chain.then(async()=>{await rp;if(real&&real[fn])await real[fn](...a)}).catch(()=>{});return chain};
+ sc.set=q('set');sc.run=q('run');
+ const qq=x=>api.ctrl.querySelector(x);
+ function tbl(){const t=qq('#tb');if(t)t.innerHTML=runs.slice(-4).map(r=>'<div>'+r+'</div>').join('')}
+ api.ctrl.innerHTML='<p style="margin:0 0 4px;font-size:14px">'+(chal?'<b>Challenge:</b> get <b>'+TARGET+' '+UNIT+'</b>. ':'<b>Change the sliders and press Run.</b> Try at least three different runs. ')+'</p>'+PR.map((q,i)=>'<label style="display:block;font-size:14px;margin:2px 0">'+q.label+': <b id="l'+i+'">'+q.v+' '+q.unit+'</b><br><input type="range" id="s'+i+'" min="'+q.min+'" max="'+q.max+'" step="'+q.step+'" value="'+q.v+'" style="width:100%"></label>').join('')+'<div class="row"><button class="pri" id="go">Run ▶</button></div><div id="tb" style="font-size:12px;margin-top:4px"></div>';
+ PR.forEach((q,i)=>qq('#s'+i).oninput=e=>sc.set(i,+e.target.value));
+ qq('#go').onclick=()=>sc.run();
+ sc.say('Loading the 3D scene…');
+ QLab.d3.load().then(T=>start(T)).catch(e=>{try{console.warn('3D unavailable',e)}catch(x){}ready();build2(api)});
+ async function start(T){
+  const w=QLab.d3.world(T,stage,sc,{origSleep,bg:'radial-gradient(120% 90% at 50% 25%,#fff 0%,#eef1fa 55%,#d3dbee 100%)'});
+  const pivot=w.pivot,V=(x,y,z)=>new T.Vector3(x,y,z);
+  const M=(c,r,m)=>new T.MeshStandardMaterial({color:c,roughness:r===undefined?.6:r,metalness:m||0});
+  const TR=(c,o)=>new T.MeshStandardMaterial({color:c,transparent:true,opacity:o,roughness:.1,depthWrite:false});
+  const add=(geo,mat,x,y,z,par)=>{const o=new T.Mesh(geo,mat);o.position.set(x,y,z);(par||pivot).add(o);return o};
+  const BOX=(a,b,c,col,x,y,z,par)=>add(new T.BoxGeometry(a,b,c),typeof col==='object'?col:M(col),x,y,z,par);
+  const CY=(r,h,col,x,y,z,par,seg)=>add(new T.CylinderGeometry(r,r,h,seg||24),typeof col==='object'?col:M(col),x,y,z,par);
+  const SP=(r,col,x,y,z,par)=>add(new T.SphereGeometry(r,24,18),typeof col==='object'?col:M(col,.5),x,y,z,par);
+  const CO=(r,h,col,x,y,z,par)=>add(new T.ConeGeometry(r,h,16),typeof col==='object'?col:M(col),x,y,z,par);
+  const pill=document.createElement('div');pill.style.cssText='position:absolute;left:50%;transform:translateX(-50%);top:'+(P?'62px':'58px')+';background:rgba(255,255,255,.95);border:3px solid #cfc7ff;border-radius:999px;padding:4px 14px;font:700 '+(P?12:15)+'px "OSH Fredoka",ui-rounded,system-ui,sans-serif;color:#2b2350;pointer-events:none;z-index:6;white-space:nowrap;max-width:92%;overflow:hidden;text-overflow:ellipsis';w.wrap.appendChild(pill);
+  const rb=document.createElement('button');rb.className='d3btn';rb.textContent='Reset view';if(P){rb.style.bottom='auto';rb.style.left='auto';rb.style.right='8px';rb.style.top='96px'}else rb.style.left='10px';w.wrap.appendChild(rb);
+  let upd=()=>{},pillTxt=()=>'',FDd=17,FDp=20,FC=V(0,0,0);
+  
+  const SX=P?.5:1;pivot.rotation.y=-.3;pivot.rotation.x=.2;
+  BOX(14*SX,.3,3.2,0xcdb590,0,-.15,0);
+  for(let k=0;k<=10;k++)BOX(.05,.04,.5,0x6b5a3a,(-5.5+k*1.0)*SX,.02,1.2);
+  const cr=new T.Group();pivot.add(cr);BOX(1.2,1.0,1.2,0xb7824a,0,.5,0,cr);BOX(1.24,.08,1.24,0x8a5a2a,0,.1,0,cr);BOX(1.24,.08,1.24,0x8a5a2a,0,.9,0,cr);BOX(.08,1.0,1.24,0x8a5a2a,.0,.5,0,cr);
+  const arr=new T.Group();pivot.add(arr);const sh=CY(.1,1,0xe5534b,0,0,0,arr);sh.rotation.z=Math.PI/2;const hd=CO(.24,.5,0xe5534b,0,0,0,arr);hd.rotation.z=-Math.PI/2;
+  const flag=BOX(.06,.9,.06,0x333,0,.45,1.4);BOX(.5,.28,.04,0x2e9d5b,.0,.8,1.4,flag);
+  FDd=15;FDp=27;FC=V(0,.4,0);
+  upd=()=>{const dm=.9*SX,x0=-5*SX,x=x0+p.d*dm*shown;cr.position.set(x,0,0);const len=.3+p.F/200*2.6;sh.scale.y=len;sh.position.set(x-.62-len/2-.05,.5,0);hd.position.set(x-.62-.02,.5,0);flag.position.set(x0+p.d*dm+.8*SX,.45,1.4)};
+  pillTxt=()=>shown>=1?(p.F+' N × '+p.d+' m = '+(p.F*p.d)+' J of work'):('Force '+p.F+' N, distance '+p.d+' m  (green flag = finish)');
+
+  const FD=P?FDp:FDd,FULL=()=>w.focus(FC,FD);rb.onclick=FULL;w.resetView=FULL;w.focus(FC,FD,true);
+  let clock=0;
+  w.loops.push((dt)=>{clock+=dt;upd(clock,dt);pill.textContent=pillTxt()});
+  function apply(i,v){p[PR[i].k]=v;const s=qq('#s'+i);if(s)s.value=v;const l=qq('#l'+i);if(l)l.textContent=v+' '+PR[i].unit}
+  w.draggables=[];w.ballScreen=()=>({x:0,y:0});w.anchor=()=>({x:0,y:0});w.pick=()=>({bi:0,bd:0});w.dbg=()=>({p:Object.assign({},p),runs:runs.length,shown,busy});
+  real={set:async(i,v)=>{apply(i,v);if(!busy)shown=0},
+   run:async()=>{if(busy)return;busy=true;const out=f(p);for(let i=0;i<=24;i++){shown=i/24;tt=shown;await origSleep(60)}shown=1;tt=1;busy=false;
+    const o=+out.toFixed(DEC);runs.push(PR.map(q=>q.label+' '+p[q.k]+' '+q.unit).join(', ')+' → '+OL+' '+o+' '+UNIT);tbl();
+    if(chal){if(Math.abs(out-TARGET)<=TOL)api.solved();else api.nope('You got '+o+' '+UNIT+'. '+(out<TARGET?'Too low':'Too high')+', aim for '+TARGET+' '+UNIT+'.')}
+    else{seen.add(o);sc.say(p.F+' N × '+p.d+' m = '+out+' J of work.','ok');L.snd.pop&&L.snd.pop();if(seen.size>=3){api.award('did');api.ready()}}}};
+  stage._w3=w;sc.say(chal?'Find the right values, then press Run.':'Pick values and press Run.');ready()}
+};
+
+QLab.register({
+id:'c10_work',code:'10-P5',title:"Work: force times distance",grade:10,subject:'Physics',emoji:'📦',
+hook:{title:"Pushing a wall with all your might does no work. Why?",text:"In science, work is done only when a force moves something. Push a crate with different forces over different distances."},
+prior:"You know that pushing or lifting heavy things is tiring.",
+guess:{q:"You push a heavy wall hard but it does not move. The work you do is…",options:["large", "zero", "negative", "infinite"],answer:1,hint:"Work needs movement.",after:"Push the crate."},
+build(api){return (QLab.d3&&QLab.d3.ok())?build3(api):build2(api)},
 demo:[[S=>S.run(),"Run with the starting values.",1600],[S=>{S.set(0,105);S.run()},'Change a value and run again.',1800]],
 why:["<span class=\"word\">Work</span> = force × distance moved in the direction of the force: W = F × d.", "Work is measured in joules. 1 J is the work done by 1 N moving something 1 m.", "No movement means no work, however hard you push.", "<span class=\"word\">Power</span> is the rate of doing work: P = W ÷ t, in watts."],
 check:[{q:"Pushing 20 N over 3 m does…",options:["23 J", "60 J", "6.7 J", "17 J"],answer:1,why:"20 × 3.",hint:"Multiply."},
@@ -57,3 +115,4 @@ challenge:{text:"Do exactly <b>500 J</b> of work. Choose the force and the dista
 real:["A crane does work against gravity lifting loads.", "A lift motor is rated in watts (power).", "A food label gives energy in kilojoules."],
 words:{"Work": "Force × distance moved: the energy transferred.", "Joule": "Unit of work and energy.", "Power": "Work done per second.", "Watt": "The unit of power: 1 J per second."}
 });
+})();

@@ -1,9 +1,5 @@
-QLab.register({
-id:'c10_heat',code:'10-P6',title:"Heat: how much does water warm up?",grade:10,subject:'Physics',emoji:'🌡️',
-hook:{title:"A pan of water takes ages to heat, yet a spoon of oil heats fast. Why?",text:"The temperature rise depends on how much is heated and for how long. Heat water with a 500 W heater and watch the thermometer."},
-prior:"You know that heating makes things hotter and that more water takes longer to heat.",
-guess:{q:"Heating twice as much water with the same heater for the same time gives a temperature rise that is…",options:["double", "half", "the same", "zero"],answer:1,hint:"The same heat is shared by more water.",after:"Try different amounts and times."},
-build(api){
+(function(){
+const build2=function(api){
  const L=QLab.lab,E=L.E,chal=!!api.challenge;
  const sc=L.scene(api.stage,{alt:"Interactive experiment: Heat: how much does water warm up?"});
  const W=sc.W,H=sc.H,P=sc.portrait;
@@ -53,7 +49,74 @@ T(g,W/2,H*.93,'500 W heater: temperature rises '+th.toFixed(1)+' °C',{'font-siz
  api.ctrl.innerHTML='<p style="margin:0 0 4px;font-size:14px">'+(chal?'<b>Challenge:</b> get <b>'+TARGET+' '+UNIT+'</b>. ':'<b>Change the sliders and press Run.</b> Try at least three different runs. ')+'</p>'+PR.map((q,i)=>'<label style="display:block;font-size:14px;margin:2px 0">'+q.label+': <b id="l'+i+'">'+q.v+' '+q.unit+'</b><br><input type="range" id="s'+i+'" min="'+q.min+'" max="'+q.max+'" step="'+q.step+'" value="'+q.v+'" style="width:100%"></label>').join('')+'<div class="row"><button class="pri" id="go">Run ▶</button></div><div id="tb" style="font-size:12px;margin-top:4px"></div>';
  PR.forEach((q,i)=>api.ctrl.querySelector('#s'+i).oninput=e=>sc.set(i,+e.target.value));
  api.ctrl.querySelector('#go').onclick=()=>sc.run();
- draw();sc.say(chal?'Find the right values, then press Run.':'Pick values and press Run.')},
+ draw();sc.say(chal?'Find the right values, then press Run.':'Pick values and press Run.');
+};
+const build3=function(api){
+ const L=QLab.lab,chal=!!api.challenge,stage=api.stage;
+ const sc=L.scene(stage,{alt:'3D beaker of water with an immersion heater and a thermometer.'});
+ const P=sc.portrait;
+ const PR=[{k:"m",label:"Water",min:0.1,max:1,step:0.1,v:0.5,unit:"kg"},{k:"t",label:"Heating time",min:10,max:120,step:10,v:60,unit:"s"}],TARGET=20,TOL=1.5,DEC=1,UNIT="°C",OL="Temperature rise";
+ const f=p=>(500*p.t/(p.m*4200));
+ const p={};PR.forEach(q=>p[q.k]=q.v);
+ let tt=1,busy=false,runs=[],seen=new Set(),shown=0;
+ const origSleep=sc.sleep;let ready,real=null;const rp=new Promise(r=>ready=r);let chain=Promise.resolve();
+ const q=fn=>(...a)=>{chain=chain.then(async()=>{await rp;if(real&&real[fn])await real[fn](...a)}).catch(()=>{});return chain};
+ sc.set=q('set');sc.run=q('run');
+ const qq=x=>api.ctrl.querySelector(x);
+ function tbl(){const t=qq('#tb');if(t)t.innerHTML=runs.slice(-4).map(r=>'<div>'+r+'</div>').join('')}
+ api.ctrl.innerHTML='<p style="margin:0 0 4px;font-size:14px">'+(chal?'<b>Challenge:</b> get <b>'+TARGET+' '+UNIT+'</b>. ':'<b>Change the sliders and press Run.</b> Try at least three different runs. ')+'</p>'+PR.map((q,i)=>'<label style="display:block;font-size:14px;margin:2px 0">'+q.label+': <b id="l'+i+'">'+q.v+' '+q.unit+'</b><br><input type="range" id="s'+i+'" min="'+q.min+'" max="'+q.max+'" step="'+q.step+'" value="'+q.v+'" style="width:100%"></label>').join('')+'<div class="row"><button class="pri" id="go">Run ▶</button></div><div id="tb" style="font-size:12px;margin-top:4px"></div>';
+ PR.forEach((q,i)=>qq('#s'+i).oninput=e=>sc.set(i,+e.target.value));
+ qq('#go').onclick=()=>sc.run();
+ sc.say('Loading the 3D scene…');
+ QLab.d3.load().then(T=>start(T)).catch(e=>{try{console.warn('3D unavailable',e)}catch(x){}ready();build2(api)});
+ async function start(T){
+  const w=QLab.d3.world(T,stage,sc,{origSleep,bg:'radial-gradient(120% 90% at 50% 25%,#fff 0%,#f3efe7 55%,#e2d9c8 100%)'});
+  const pivot=w.pivot,V=(x,y,z)=>new T.Vector3(x,y,z);
+  const M=(c,r,m)=>new T.MeshStandardMaterial({color:c,roughness:r===undefined?.6:r,metalness:m||0});
+  const TR=(c,o)=>new T.MeshStandardMaterial({color:c,transparent:true,opacity:o,roughness:.1,depthWrite:false});
+  const add=(geo,mat,x,y,z,par)=>{const o=new T.Mesh(geo,mat);o.position.set(x,y,z);(par||pivot).add(o);return o};
+  const BOX=(a,b,c,col,x,y,z,par)=>add(new T.BoxGeometry(a,b,c),typeof col==='object'?col:M(col),x,y,z,par);
+  const CY=(r,h,col,x,y,z,par,seg)=>add(new T.CylinderGeometry(r,r,h,seg||24),typeof col==='object'?col:M(col),x,y,z,par);
+  const SP=(r,col,x,y,z,par)=>add(new T.SphereGeometry(r,24,18),typeof col==='object'?col:M(col,.5),x,y,z,par);
+  const CO=(r,h,col,x,y,z,par)=>add(new T.ConeGeometry(r,h,16),typeof col==='object'?col:M(col),x,y,z,par);
+  const pill=document.createElement('div');pill.style.cssText='position:absolute;left:50%;transform:translateX(-50%);top:'+(P?'62px':'58px')+';background:rgba(255,255,255,.95);border:3px solid #cfc7ff;border-radius:999px;padding:4px 14px;font:700 '+(P?12:15)+'px "OSH Fredoka",ui-rounded,system-ui,sans-serif;color:#2b2350;pointer-events:none;z-index:6;white-space:nowrap;max-width:92%;overflow:hidden;text-overflow:ellipsis';w.wrap.appendChild(pill);
+  const rb=document.createElement('button');rb.className='d3btn';rb.textContent='Reset view';if(P){rb.style.bottom='auto';rb.style.left='auto';rb.style.right='8px';rb.style.top='96px'}else rb.style.left='10px';w.wrap.appendChild(rb);
+  let upd=()=>{},pillTxt=()=>'',FDd=17,FDp=20,FC=V(0,0,0);
+  
+  pivot.rotation.y=-.4;pivot.rotation.x=.14;
+  BOX(9,.3,5,0xcfd6e6,0,-1.05,0);BOX(2.2,.3,2.2,0x555a63,0,-.8,0);
+  const glass=CY(1.0,2.2,TR(0xe6f1f6,.22),0,.45,0);const water=CY(.94,1,TR(0x4aa3d8,.7),0,0,0);
+  const heater=new T.Group();pivot.add(heater);CY(.05,2.4,0x777e8a,.3,.55,.1,heater);const coil=CY(.11,.9,M(0x555,.4,.4),.3,-.3,.1,heater);
+  const th=new T.Group();th.position.set(3.2,0,0);pivot.add(th);CY(.13,3.4,TR(0xeef6fa,.5),0,.8,0,th);const bulb=SP(.22,M(0xe5342f,.3),0,-.9,0,th);const merc=CY(.055,1,M(0xe5342f,.3),0,0,0,th);
+  for(let k=0;k<=8;k++)BOX(k%2?.14:.22,.025,.02,0x333,.15,-.4+k*.4,.05,th);
+  const steam=[];for(let i=0;i<7;i++)steam.push(SP(.16,TR(0xffffff,.0),0,0,0));
+  FDd=12;FDp=21;FC=V(1.3,.4,0);
+  upd=(t)=>{const m=p.m,lvl=.28+m*1.45,rise=f(p)*shown,T0=20,Tn=T0+rise;water.scale.y=lvl;water.position.y=-.65+lvl/2;
+   const k=Math.max(0,Math.min(1,(Tn-20)/80));water.material.color.setRGB(.29+.6*k,.64-.25*k,.85-.55*k);
+   coil.material.color.setHex(busy?0xff6a1a:0x555555);coil.material.emissive=new T.Color(busy?0xff3a00:0x000000);
+   const lv=Math.min(2.9,(Math.max(20,Math.min(125,Tn))-20)/105*2.9);merc.scale.y=.1+lv;merc.position.y=-.9+(.1+lv)/2;
+   steam.forEach((s,i)=>{const on=Tn>=95;const ph=((t*.6)+i/7)%1;s.material.opacity=on?(1-ph)*.55:0;s.position.set(Math.sin(i*2)*.4,lvl-.6+ph*1.6,Math.cos(i*3)*.4)})};
+  pillTxt=()=>{const r=f(p);return shown>=1?('Rise '+r.toFixed(1)+' °C: 20 → '+(20+r).toFixed(1)+' °C'+(20+r>100?' (water would boil!)':'')):('Water '+p.m.toFixed(1)+' kg, heater 500 W for '+p.t+' s')};
+
+  const FD=P?FDp:FDd,FULL=()=>w.focus(FC,FD);rb.onclick=FULL;w.resetView=FULL;w.focus(FC,FD,true);
+  let clock=0;
+  w.loops.push((dt)=>{clock+=dt;upd(clock,dt);pill.textContent=pillTxt()});
+  function apply(i,v){p[PR[i].k]=v;const s=qq('#s'+i);if(s)s.value=v;const l=qq('#l'+i);if(l)l.textContent=v+' '+PR[i].unit}
+  w.draggables=[];w.ballScreen=()=>({x:0,y:0});w.anchor=()=>({x:0,y:0});w.pick=()=>({bi:0,bd:0});w.dbg=()=>({p:Object.assign({},p),runs:runs.length,shown,busy});
+  real={set:async(i,v)=>{apply(i,v);if(!busy)shown=0},
+   run:async()=>{if(busy)return;busy=true;const out=f(p);for(let i=0;i<=24;i++){shown=i/24;tt=shown;await origSleep(60)}shown=1;tt=1;busy=false;
+    const o=+out.toFixed(DEC);runs.push(PR.map(q=>q.label+' '+p[q.k]+' '+q.unit).join(', ')+' → '+OL+' '+o+' '+UNIT);tbl();
+    if(chal){if(Math.abs(out-TARGET)<=TOL)api.solved();else api.nope('You got '+o+' '+UNIT+'. '+(out<TARGET?'Too low':'Too high')+', aim for '+TARGET+' '+UNIT+'.')}
+    else{seen.add(o);sc.say('Heater 500 W for '+p.t+' s warms '+p.m.toFixed(1)+' kg by '+out.toFixed(1)+' °C. More water means a smaller rise.','ok');L.snd.pop&&L.snd.pop();if(seen.size>=3){api.award('did');api.ready()}}}};
+  stage._w3=w;sc.say(chal?'Find the right values, then press Run.':'Pick values and press Run.');ready()}
+};
+
+QLab.register({
+id:'c10_heat',code:'10-P6',title:"Heat: how much does water warm up?",grade:10,subject:'Physics',emoji:'🌡️',
+hook:{title:"A pan of water takes ages to heat, yet a spoon of oil heats fast. Why?",text:"The temperature rise depends on how much is heated and for how long. Heat water with a 500 W heater and watch the thermometer."},
+prior:"You know that heating makes things hotter and that more water takes longer to heat.",
+guess:{q:"Heating twice as much water with the same heater for the same time gives a temperature rise that is…",options:["double", "half", "the same", "zero"],answer:1,hint:"The same heat is shared by more water.",after:"Try different amounts and times."},
+build(api){return (QLab.d3&&QLab.d3.ok())?build3(api):build2(api)},
 demo:[[S=>S.run(),"Run with the starting values.",1600],[S=>{S.set(0,0.55);S.run()},'Change a value and run again.',1800]],
 why:["Heat energy Q = <b>m × c × ΔT</b>, where c is the specific heat. For water c = 4200 J/kg°C.", "More mass needs more heat for the same rise. Longer heating gives more heat.", "Water has a high specific heat, so it heats and cools slowly. This keeps coastal places mild.", "Heat flows from hot to cold by conduction, convection and radiation."],
 check:[{q:"Water has a high specific heat, so it…",options:["Heats quickly", "Heats slowly and holds heat", "Cannot be heated", "Is always cold"],answer:1,why:"It takes a lot of heat for each degree.",hint:"Slow."},
@@ -63,3 +126,4 @@ challenge:{text:"Warm the water by <b>20 °C</b>. Choose how much water and how 
 real:["Sea breezes happen because land heats faster than water.", "Hot water bottles keep warm because water holds heat.", "A heater coil heats water in a geyser."],
 words:{"Heat": "Energy that flows from hot to cold.", "Temperature": "How hot or cold something is.", "Specific heat": "Heat needed to warm 1 kg by 1 °C.", "Conduction": "Heat travelling through a solid."}
 });
+})();

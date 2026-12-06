@@ -1,9 +1,5 @@
-QLab.register({
-id:'c10_fall',code:'10-P3',title:"Gravitation: free fall",grade:10,subject:'Physics',emoji:'🍎',
-hook:{title:"Does a heavy ball fall faster than a light one?",text:"Galileo said that without air, all things fall together. Drop balls from different heights and with different masses."},
-prior:"You know that things fall to the ground when dropped.",
-guess:{q:"Ignoring air, a 10 kg ball and a 1 kg ball dropped together hit the ground…",options:["10 kg first", "1 kg first", "at the same time", "neither falls"],answer:2,hint:"Gravity gives every object the same acceleration, 9.8 m/s².",after:"Drop from several heights."},
-build(api){
+(function(){
+const build2=function(api){
  const L=QLab.lab,E=L.E,chal=!!api.challenge;
  const sc=L.scene(api.stage,{alt:"Interactive experiment: Gravitation: free fall"});
  const W=sc.W,H=sc.H,P=sc.portrait;
@@ -51,7 +47,73 @@ T(g,W/2,H*.92,'Falls '+p.h+' m in '+out.toFixed(2)+' s. Apple and feather land t
  api.ctrl.innerHTML='<p style="margin:0 0 4px;font-size:14px">'+(chal?'<b>Challenge:</b> get <b>'+TARGET+' '+UNIT+'</b>. ':'<b>Change the sliders and press Run.</b> Try at least three different runs. ')+'</p>'+PR.map((q,i)=>'<label style="display:block;font-size:14px;margin:2px 0">'+q.label+': <b id="l'+i+'">'+q.v+' '+q.unit+'</b><br><input type="range" id="s'+i+'" min="'+q.min+'" max="'+q.max+'" step="'+q.step+'" value="'+q.v+'" style="width:100%"></label>').join('')+'<div class="row"><button class="pri" id="go">Run ▶</button></div><div id="tb" style="font-size:12px;margin-top:4px"></div>';
  PR.forEach((q,i)=>api.ctrl.querySelector('#s'+i).oninput=e=>sc.set(i,+e.target.value));
  api.ctrl.querySelector('#go').onclick=()=>sc.run();
- draw();sc.say(chal?'Find the right values, then press Run.':'Pick values and press Run.')},
+ draw();sc.say(chal?'Find the right values, then press Run.':'Pick values and press Run.');
+};
+const build3=function(api){
+ const L=QLab.lab,chal=!!api.challenge,stage=api.stage;
+ const sc=L.scene(stage,{alt:'3D tower: drop a ball from a chosen height and time the fall.'});
+ const P=sc.portrait;
+ const PR=[{k:"h",label:"Height",min:5,max:80,step:5,v:20,unit:"m"},{k:"m",label:"Mass",min:1,max:10,step:1,v:5,unit:"kg"}],TARGET=3,TOL=0.1,DEC=2,UNIT="s",OL="Fall time";
+ const f=p=>(Math.sqrt(2*p.h/9.8));
+ const p={};PR.forEach(q=>p[q.k]=q.v);
+ let tt=1,busy=false,runs=[],seen=new Set(),shown=0;
+ const origSleep=sc.sleep;let ready,real=null;const rp=new Promise(r=>ready=r);let chain=Promise.resolve();
+ const q=fn=>(...a)=>{chain=chain.then(async()=>{await rp;if(real&&real[fn])await real[fn](...a)}).catch(()=>{});return chain};
+ sc.set=q('set');sc.run=q('run');
+ const qq=x=>api.ctrl.querySelector(x);
+ function tbl(){const t=qq('#tb');if(t)t.innerHTML=runs.slice(-4).map(r=>'<div>'+r+'</div>').join('')}
+ api.ctrl.innerHTML='<p style="margin:0 0 4px;font-size:14px">'+(chal?'<b>Challenge:</b> get <b>'+TARGET+' '+UNIT+'</b>. ':'<b>Change the sliders and press Run.</b> Try at least three different runs. ')+'</p>'+PR.map((q,i)=>'<label style="display:block;font-size:14px;margin:2px 0">'+q.label+': <b id="l'+i+'">'+q.v+' '+q.unit+'</b><br><input type="range" id="s'+i+'" min="'+q.min+'" max="'+q.max+'" step="'+q.step+'" value="'+q.v+'" style="width:100%"></label>').join('')+'<div class="row"><button class="pri" id="go">Run ▶</button></div><div id="tb" style="font-size:12px;margin-top:4px"></div>';
+ PR.forEach((q,i)=>qq('#s'+i).oninput=e=>sc.set(i,+e.target.value));
+ qq('#go').onclick=()=>sc.run();
+ sc.say('Loading the 3D scene…');
+ QLab.d3.load().then(T=>start(T)).catch(e=>{try{console.warn('3D unavailable',e)}catch(x){}ready();build2(api)});
+ async function start(T){
+  const w=QLab.d3.world(T,stage,sc,{origSleep,bg:'radial-gradient(120% 90% at 50% 25%,#e7f3ff 0%,#cfe6f8 60%,#a9cde8 100%)'});
+  const pivot=w.pivot,V=(x,y,z)=>new T.Vector3(x,y,z);
+  const M=(c,r,m)=>new T.MeshStandardMaterial({color:c,roughness:r===undefined?.6:r,metalness:m||0});
+  const TR=(c,o)=>new T.MeshStandardMaterial({color:c,transparent:true,opacity:o,roughness:.1,depthWrite:false});
+  const add=(geo,mat,x,y,z,par)=>{const o=new T.Mesh(geo,mat);o.position.set(x,y,z);(par||pivot).add(o);return o};
+  const BOX=(a,b,c,col,x,y,z,par)=>add(new T.BoxGeometry(a,b,c),typeof col==='object'?col:M(col),x,y,z,par);
+  const CY=(r,h,col,x,y,z,par,seg)=>add(new T.CylinderGeometry(r,r,h,seg||24),typeof col==='object'?col:M(col),x,y,z,par);
+  const SP=(r,col,x,y,z,par)=>add(new T.SphereGeometry(r,24,18),typeof col==='object'?col:M(col,.5),x,y,z,par);
+  const CO=(r,h,col,x,y,z,par)=>add(new T.ConeGeometry(r,h,16),typeof col==='object'?col:M(col),x,y,z,par);
+  const pill=document.createElement('div');pill.style.cssText='position:absolute;left:50%;transform:translateX(-50%);top:'+(P?'62px':'58px')+';background:rgba(255,255,255,.95);border:3px solid #cfc7ff;border-radius:999px;padding:4px 14px;font:700 '+(P?12:15)+'px "OSH Fredoka",ui-rounded,system-ui,sans-serif;color:#2b2350;pointer-events:none;z-index:6;white-space:nowrap;max-width:92%;overflow:hidden;text-overflow:ellipsis';w.wrap.appendChild(pill);
+  const rb=document.createElement('button');rb.className='d3btn';rb.textContent='Reset view';if(P){rb.style.bottom='auto';rb.style.left='auto';rb.style.right='8px';rb.style.top='96px'}else rb.style.left='10px';w.wrap.appendChild(rb);
+  let upd=()=>{},pillTxt=()=>'',FDd=17,FDp=20,FC=V(0,0,0);
+  
+  const HS=.085;pivot.rotation.y=-.35;pivot.rotation.x=.1;
+  CY(8,.2,0x8bb36a,0,-.1,0,null,48);
+  const tower=BOX(1.6,1,1.6,0xa86a4a,-1.2,0,0);const top=BOX(2.0,.18,2.0,0x6b4a3a,-1.2,0,0);
+  const mk=()=>{const g=new T.Group();pivot.add(g);return g};
+  const ga=mk(),gb=mk();const bm=M(0xd9534f,.5),rf=M(0x8a8f96,.4,.3);
+  const bA=SP(1,bm,0,0,0,ga),bB=SP(1,rf,0,0,0,gb);
+  for(let k=0;k<=8;k++){BOX(k%2?.3:.5,.04,.1,0x333333,.35,k*10*HS,1.0)}
+  BOX(.05,80*HS,.08,0x333333,.35,40*HS,1.0);
+  const lab=document.createElement('div');lab.style.cssText='position:absolute;pointer-events:none;z-index:5;font:800 12px "OSH Fredoka",system-ui,sans-serif;color:#2b2350';w.wrap.appendChild(lab);
+  FDd=14.5;FDp=21;FC=V(0,3.0,0);
+  upd=()=>{const h=p.h,y0=h*HS,rA=.12+.028*p.m,rB=.15;tower.scale.y=y0;tower.position.y=y0/2;top.position.y=y0+.09;
+   const s=shown,yy=Math.max(0,1-s*s)*y0;bA.scale.setScalar(rA);bB.scale.setScalar(rB);ga.position.set(.9,yy+rA+.05,.5);gb.position.set(1.7,yy+rB+.05,.5)};
+  pillTxt=()=>shown>=1?('h = '+p.h+' m: falls in '+f(p).toFixed(2)+' s, whatever the mass'):('Height '+p.h+' m, mass '+p.m+' kg (grey ball = 1 kg)');
+
+  const FD=P?FDp:FDd,FULL=()=>w.focus(FC,FD);rb.onclick=FULL;w.resetView=FULL;w.focus(FC,FD,true);
+  let clock=0;
+  w.loops.push((dt)=>{clock+=dt;upd(clock,dt);pill.textContent=pillTxt()});
+  function apply(i,v){p[PR[i].k]=v;const s=qq('#s'+i);if(s)s.value=v;const l=qq('#l'+i);if(l)l.textContent=v+' '+PR[i].unit}
+  w.draggables=[];w.ballScreen=()=>({x:0,y:0});w.anchor=()=>({x:0,y:0});w.pick=()=>({bi:0,bd:0});w.dbg=()=>({p:Object.assign({},p),runs:runs.length,shown,busy});
+  real={set:async(i,v)=>{apply(i,v);if(!busy)shown=0},
+   run:async()=>{if(busy)return;busy=true;const out=f(p);for(let i=0;i<=24;i++){shown=i/24;tt=shown;await origSleep(60)}shown=1;tt=1;busy=false;
+    const o=+out.toFixed(DEC);runs.push(PR.map(q=>q.label+' '+p[q.k]+' '+q.unit).join(', ')+' → '+OL+' '+o+' '+UNIT);tbl();
+    if(chal){if(Math.abs(out-TARGET)<=TOL)api.solved();else api.nope('You got '+o+' '+UNIT+'. '+(out<TARGET?'Too low':'Too high')+', aim for '+TARGET+' '+UNIT+'.')}
+    else{seen.add(o);sc.say('Fall time '+out.toFixed(2)+' s from '+p.h+' m. Change the mass: the time does not change!','ok');L.snd.pop&&L.snd.pop();if(seen.size>=3){api.award('did');api.ready()}}}};
+  stage._w3=w;sc.say(chal?'Find the right values, then press Run.':'Pick values and press Run.');ready()}
+};
+
+QLab.register({
+id:'c10_fall',code:'10-P3',title:"Gravitation: free fall",grade:10,subject:'Physics',emoji:'🍎',
+hook:{title:"Does a heavy ball fall faster than a light one?",text:"Galileo said that without air, all things fall together. Drop balls from different heights and with different masses."},
+prior:"You know that things fall to the ground when dropped.",
+guess:{q:"Ignoring air, a 10 kg ball and a 1 kg ball dropped together hit the ground…",options:["10 kg first", "1 kg first", "at the same time", "neither falls"],answer:2,hint:"Gravity gives every object the same acceleration, 9.8 m/s².",after:"Drop from several heights."},
+build(api){return (QLab.d3&&QLab.d3.ok())?build3(api):build2(api)},
 demo:[[S=>S.run(),"Run with the starting values.",1600],[S=>{S.set(0,42);S.run()},'Change a value and run again.',1800]],
 why:["Every falling object gains speed by about <b>9.8 m/s every second</b>. This is the acceleration due to gravity, g.", "Without air, a feather and a hammer fall together. Mass does not change the fall time.", "Fall time from rest: t = √(2h ÷ g). Four times the height takes only twice the time.", "Gravity is a pull between all masses. The Earth pulls objects towards its centre."],
 check:[{q:"Does a heavier ball fall faster (no air)?",options:["Yes", "No, they fall together", "Only on the Moon", "Only in water"],answer:1,why:"g is the same for all.",hint:"Galileo."},
@@ -61,3 +123,4 @@ challenge:{text:"Make the ball take <b>3 seconds</b> to fall. Choose the height.
 real:["Astronauts on the Moon dropped a hammer and a feather and both landed together.", "Parachutes work by using air to slow the fall.", "Rain falls faster from taller clouds."],
 words:{"Gravity": "The force of attraction between masses.", "Free fall": "Falling under gravity alone.", "g": "Acceleration due to gravity, about 9.8 m/s².", "Weight": "The pull of gravity on a mass."}
 });
+})();

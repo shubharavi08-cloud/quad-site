@@ -1,9 +1,5 @@
-QLab.register({
-id:'c10_motion',code:'10-P1',title:"Motion: speed, distance and time",grade:10,subject:'Physics',emoji:'🚗',
-hook:{title:"A car goes 60 km in one hour. How far in half an hour?",text:"Speed tells how fast something moves. Change the speed and the time and watch how far the car goes."},
-prior:"You know that faster things cover more distance.",
-guess:{q:"A car moves at 10 m/s for 4 s. How far does it go?",options:["14 m", "40 m", "2.5 m", "4 m"],answer:1,hint:"distance = speed × time.",after:"Try your own speeds and times."},
-build(api){
+(function(){
+const build2=function(api){
  const L=QLab.lab,E=L.E,chal=!!api.challenge;
  const sc=L.scene(api.stage,{alt:"Interactive experiment: Motion: speed, distance and time"});
  const W=sc.W,H=sc.H,P=sc.portrait;
@@ -52,7 +48,68 @@ T(g,W/2,H*.975,'Speed '+p.v+' m/s × '+p.t+' s = '+out+' m',{'font-size':P?15:17
  api.ctrl.innerHTML='<p style="margin:0 0 4px;font-size:14px">'+(chal?'<b>Challenge:</b> get <b>'+TARGET+' '+UNIT+'</b>. ':'<b>Change the sliders and press Run.</b> Try at least three different runs. ')+'</p>'+PR.map((q,i)=>'<label style="display:block;font-size:14px;margin:2px 0">'+q.label+': <b id="l'+i+'">'+q.v+' '+q.unit+'</b><br><input type="range" id="s'+i+'" min="'+q.min+'" max="'+q.max+'" step="'+q.step+'" value="'+q.v+'" style="width:100%"></label>').join('')+'<div class="row"><button class="pri" id="go">Run ▶</button></div><div id="tb" style="font-size:12px;margin-top:4px"></div>';
  PR.forEach((q,i)=>api.ctrl.querySelector('#s'+i).oninput=e=>sc.set(i,+e.target.value));
  api.ctrl.querySelector('#go').onclick=()=>sc.run();
- draw();sc.say(chal?'Find the right values, then press Run.':'Pick values and press Run.')},
+ draw();sc.say(chal?'Find the right values, then press Run.':'Pick values and press Run.');
+};
+const build3=function(api){
+ const L=QLab.lab,chal=!!api.challenge,stage=api.stage;
+ const sc=L.scene(stage,{alt:'3D road: a car moves at a constant speed; distance = speed x time.'});
+ const P=sc.portrait;
+ const PR=[{k:"v",label:"Speed",min:2,max:20,step:1,v:8,unit:"m/s"},{k:"t",label:"Time",min:1,max:10,step:1,v:4,unit:"s"}],TARGET=60,TOL=1,DEC=0,UNIT="m",OL="Distance";
+ const f=p=>(p.v*p.t);
+ const p={};PR.forEach(q=>p[q.k]=q.v);
+ let tt=1,busy=false,runs=[],seen=new Set(),shown=0;
+ const origSleep=sc.sleep;let ready,real=null;const rp=new Promise(r=>ready=r);let chain=Promise.resolve();
+ const q=fn=>(...a)=>{chain=chain.then(async()=>{await rp;if(real&&real[fn])await real[fn](...a)}).catch(()=>{});return chain};
+ sc.set=q('set');sc.run=q('run');
+ const qq=x=>api.ctrl.querySelector(x);
+ function tbl(){const t=qq('#tb');if(t)t.innerHTML=runs.slice(-4).map(r=>'<div>'+r+'</div>').join('')}
+ api.ctrl.innerHTML='<p style="margin:0 0 4px;font-size:14px">'+(chal?'<b>Challenge:</b> get <b>'+TARGET+' '+UNIT+'</b>. ':'<b>Change the sliders and press Run.</b> Try at least three different runs. ')+'</p>'+PR.map((q,i)=>'<label style="display:block;font-size:14px;margin:2px 0">'+q.label+': <b id="l'+i+'">'+q.v+' '+q.unit+'</b><br><input type="range" id="s'+i+'" min="'+q.min+'" max="'+q.max+'" step="'+q.step+'" value="'+q.v+'" style="width:100%"></label>').join('')+'<div class="row"><button class="pri" id="go">Run ▶</button></div><div id="tb" style="font-size:12px;margin-top:4px"></div>';
+ PR.forEach((q,i)=>qq('#s'+i).oninput=e=>sc.set(i,+e.target.value));
+ qq('#go').onclick=()=>sc.run();
+ sc.say('Loading the 3D scene…');
+ QLab.d3.load().then(T=>start(T)).catch(e=>{try{console.warn('3D unavailable',e)}catch(x){}ready();build2(api)});
+ async function start(T){
+  const w=QLab.d3.world(T,stage,sc,{origSleep,bg:'radial-gradient(120% 90% at 50% 25%,#e7f3ff 0%,#cfe6f8 60%,#bcd8ee 100%)'});
+  const pivot=w.pivot,V=(x,y,z)=>new T.Vector3(x,y,z);
+  const M=(c,r,m)=>new T.MeshStandardMaterial({color:c,roughness:r===undefined?.6:r,metalness:m||0});
+  const TR=(c,o)=>new T.MeshStandardMaterial({color:c,transparent:true,opacity:o,roughness:.1,depthWrite:false});
+  const add=(geo,mat,x,y,z,par)=>{const o=new T.Mesh(geo,mat);o.position.set(x,y,z);(par||pivot).add(o);return o};
+  const BOX=(a,b,c,col,x,y,z,par)=>add(new T.BoxGeometry(a,b,c),typeof col==='object'?col:M(col),x,y,z,par);
+  const CY=(r,h,col,x,y,z,par,seg)=>add(new T.CylinderGeometry(r,r,h,seg||24),typeof col==='object'?col:M(col),x,y,z,par);
+  const SP=(r,col,x,y,z,par)=>add(new T.SphereGeometry(r,24,18),typeof col==='object'?col:M(col,.5),x,y,z,par);
+  const CO=(r,h,col,x,y,z,par)=>add(new T.ConeGeometry(r,h,16),typeof col==='object'?col:M(col),x,y,z,par);
+  const pill=document.createElement('div');pill.style.cssText='position:absolute;left:50%;transform:translateX(-50%);top:'+(P?'62px':'58px')+';background:rgba(255,255,255,.95);border:3px solid #cfc7ff;border-radius:999px;padding:4px 14px;font:700 '+(P?12:15)+'px "OSH Fredoka",ui-rounded,system-ui,sans-serif;color:#2b2350;pointer-events:none;z-index:6;white-space:nowrap;max-width:92%;overflow:hidden;text-overflow:ellipsis';w.wrap.appendChild(pill);
+  const rb=document.createElement('button');rb.className='d3btn';rb.textContent='Reset view';if(P){rb.style.bottom='auto';rb.style.left='auto';rb.style.right='8px';rb.style.top='96px'}else rb.style.left='10px';w.wrap.appendChild(rb);
+  let upd=()=>{},pillTxt=()=>'',FDd=17,FDp=20,FC=V(0,0,0);
+  
+  const SX=P?.5:1;pivot.rotation.y=-.3;pivot.rotation.x=.2;
+  BOX(16*SX,.2,3.2,0x4a4f57,0,-.1,0);BOX(16*SX,.22,.5,0x7bb35a,0,-.12,-2.0);BOX(16*SX,.22,.5,0x7bb35a,0,-.12,2.0);
+  for(let k=0;k<12;k++)BOX(.5*SX,.03,.12,0xf2f2f2,(-7.4+k*1.35)*SX,.02,0);
+  for(let k=0;k<=10;k++){BOX(.05,.7,.05,0x333,(-7.5+k*1.5)*SX,.35,1.9);BOX(.28,.16,.03,0xe5534b,(-7.5+k*1.5)*SX,.7,1.9)}
+  const car=new T.Group();pivot.add(car);BOX(1.5,.35,.8,0x2f7fd6,0,.45,0,car);BOX(.8,.3,.7,0x9bc4ea,-.1,.78,0,car);const wh=[];[-.5,.5].forEach(x=>[-.4,.4].forEach(z=>{const c=CY(.2,.14,0x222,x,.25,z,car);c.rotation.x=Math.PI/2;wh.push(c)}));
+  FDd=15;FDp=27;FC=V(0,.4,0);
+  upd=()=>{const d=p.v*p.t*shown,x=-7*SX+d*(14*SX)/200;car.position.set(x,0,0);wh.forEach(c=>c.rotation.y=-x/.2)};
+  pillTxt=()=>'Speed '+p.v+' m/s × time '+(p.t*shown).toFixed(1)+' s = '+Math.round(p.v*p.t*shown)+' m';
+
+  const FD=P?FDp:FDd,FULL=()=>w.focus(FC,FD);rb.onclick=FULL;w.resetView=FULL;w.focus(FC,FD,true);
+  let clock=0;
+  w.loops.push((dt)=>{clock+=dt;upd(clock,dt);pill.textContent=pillTxt()});
+  function apply(i,v){p[PR[i].k]=v;const s=qq('#s'+i);if(s)s.value=v;const l=qq('#l'+i);if(l)l.textContent=v+' '+PR[i].unit}
+  w.draggables=[];w.ballScreen=()=>({x:0,y:0});w.anchor=()=>({x:0,y:0});w.pick=()=>({bi:0,bd:0});w.dbg=()=>({p:Object.assign({},p),runs:runs.length,shown,busy});
+  real={set:async(i,v)=>{apply(i,v);if(!busy)shown=0},
+   run:async()=>{if(busy)return;busy=true;const out=f(p);for(let i=0;i<=24;i++){shown=i/24;tt=shown;await origSleep(60)}shown=1;tt=1;busy=false;
+    const o=+out.toFixed(DEC);runs.push(PR.map(q=>q.label+' '+p[q.k]+' '+q.unit).join(', ')+' → '+OL+' '+o+' '+UNIT);tbl();
+    if(chal){if(Math.abs(out-TARGET)<=TOL)api.solved();else api.nope('You got '+o+' '+UNIT+'. '+(out<TARGET?'Too low':'Too high')+', aim for '+TARGET+' '+UNIT+'.')}
+    else{seen.add(o);sc.say('Speed '+p.v+' m/s × '+p.t+' s = '+out+' m. Distance = speed × time.','ok');L.snd.pop&&L.snd.pop();if(seen.size>=3){api.award('did');api.ready()}}}};
+  stage._w3=w;sc.say(chal?'Find the right values, then press Run.':'Pick values and press Run.');ready()}
+};
+
+QLab.register({
+id:'c10_motion',code:'10-P1',title:"Motion: speed, distance and time",grade:10,subject:'Physics',emoji:'🚗',
+hook:{title:"A car goes 60 km in one hour. How far in half an hour?",text:"Speed tells how fast something moves. Change the speed and the time and watch how far the car goes."},
+prior:"You know that faster things cover more distance.",
+guess:{q:"A car moves at 10 m/s for 4 s. How far does it go?",options:["14 m", "40 m", "2.5 m", "4 m"],answer:1,hint:"distance = speed × time.",after:"Try your own speeds and times."},
+build(api){return (QLab.d3&&QLab.d3.ok())?build3(api):build2(api)},
 demo:[[S=>S.run(),"Run with the starting values.",1600],[S=>{S.set(0,11);S.run()},'Change a value and run again.',1800]],
 why:["<span class=\"word\">Speed</span> = distance ÷ time. So <b>distance = speed × time</b>.", "Speed in SI is measured in metres per second (m/s). 36 km/h is the same as 10 m/s.", "Doubling the time doubles the distance if the speed is the same.", "A distance-time graph of steady speed is a straight line sloping up."],
 check:[{q:"A bus goes 90 km in 3 h. Its speed is…",options:["20 km/h", "30 km/h", "270 km/h", "93 km/h"],answer:1,why:"90 ÷ 3 = 30.",hint:"Divide."},
@@ -62,3 +119,4 @@ challenge:{text:"Make the car travel <b>exactly 60 m</b>. Choose a speed and a t
 real:["Road signs show speed in km/h.", "Athletes are timed over a fixed distance to find speed.", "Trains and flights are planned using distance ÷ speed."],
 words:{"Speed": "How fast something moves: distance ÷ time.", "Distance": "How far something has moved.", "Velocity": "Speed in a given direction.", "Uniform motion": "Moving at a steady speed in a straight line."}
 });
+})();
