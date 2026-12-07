@@ -44,7 +44,7 @@ const build3=function(api){
  const origSleep=sc.sleep;let ready,real=null;const rp=new Promise(r=>ready=r);let chain=Promise.resolve();
  sc.add=(...a)=>{chain=chain.then(async()=>{await rp;if(real)real.add(...a)}).catch(()=>{});return chain};
  const q=s=>api.ctrl.querySelector(s);
- api.ctrl.innerHTML=`<p style="margin:0 0 4px;font-size:14px">Equation <b id="n"></b> of ${LST.length}. <b>Tap + or −</b> to add molecules (coefficients) until the scale balances.</p><div id="cf"></div>${chal?'':'<p class="lockhint" style="margin:6px 0 0;text-align:left">Balance all 3 to unlock the next step.</p>'}`;
+ api.ctrl.innerHTML=`<p style="margin:0 0 4px;font-size:14px">Equation <b id="n"></b> of ${LST.length}. <b>Drag a molecule onto its pan</b> (or use + and −) until the scale balances. Drag to the bin to take one away.</p><div id="cf"></div>${chal?'':'<p class="lockhint" style="margin:6px 0 0;text-align:left">Balance all 3 to unlock the next step.</p>'}`;
  sc.say('Loading the 3D balance…');
  QLab.d3.load().then(T=>start(T)).catch(e=>{try{console.warn('3D unavailable',e)}catch(x){}ready();build2(api)});
  function counts(side,off){const t={};side.forEach((s,i)=>{const cc=c[off+i];for(const a in s[1])t[a]=(t[a]||0)+cc*s[1][a]});return t}
@@ -77,17 +77,38 @@ const build3=function(api){
    fill(PL,lt);fill(PR,rt);
    top.textContent=`${ft(e.r,0)}  →  ${ft(e.p,e.r.length)}`;
    bot.textContent=(bal?'BALANCED ✅  ':'')+els.map(a=>`${a}: ${lt[a]||0} ${(lt[a]||0)===(rt[a]||0)?'=':'≠'} ${rt[a]||0}`).join('   ');bot.style.color=bal?'#2f9e5b':'#2b2350';
-   q('#n').textContent=k+1;
+   q('#n').textContent=k+1;tokDraw();
    q('#cf').innerHTML=[...e.r,...e.p].map((s,i)=>`<div class="row" style="align-items:center;margin:3px 0"><b style="min-width:70px">${s[0]}</b><button data-i="${i}" data-d="-1">−</button><b style="min-width:24px;text-align:center">${c[i]}</b><button data-i="${i}" data-d="1">+</button></div>`).join('');
    q('#cf').querySelectorAll('button').forEach(b=>b.onclick=()=>sc.add(+b.dataset.i,+b.dataset.d));
    if(bal&&!lock){lock=true;L.snd.ok&&L.snd.ok();sc.say('✅ Balanced! Same atoms on both sides.','ok');k++;setTimeout(()=>{lock=false;if(k>=LST.length){k=LST.length-1;chal?api.solved():(api.award('did'),api.ready())}else load()},1100)}}
-  function load(){const e=LST[k];c=[...e.r,...e.p].map(()=>1);draw();sc.say('Add molecules until the scale levels out.')}
+  function load(){const e=LST[k];c=[...e.r,...e.p].map(()=>1);buildToks();draw();sc.say('Add molecules until the scale levels out.')}
   w.loops.push((dt)=>{tilt+=(tgt-tilt)*Math.min(1,dt*5);const a=tilt*Math.PI/180;beam.rotation.z=-a;
    // right pan is lower when tilt>0 (more atoms on the right)
    const lx=-ARM*Math.cos(a),ly=BY+ARM*Math.sin(a),rx=ARM*Math.cos(a),ry=BY-ARM*Math.sin(a);
    PL.g.position.set(lx,ly-HANG,0);PR.g.position.set(rx,ry-HANG,0);});
-  w.draggables=[];w.onGrab=()=>false;w.onMove=()=>{};w.onDrop=()=>{};
-  w.anchor=()=>w.toScreen(w.local(V(0,BY,0)));w.ballScreen=w.anchor;w.pick=()=>({bi:0,bd:0});w.dbg=()=>({k,c:[...c],bal,lock,tilt:+tilt.toFixed(1)});
+  // ---- drag molecules onto the pans
+  const tokG=new T.Group();pivot.add(tokG);let toks=[],labs=[],grab=null,pp=null,moved=false;
+  const SPN=P?1.25:1.9,OFF=P?1.6:2.6,TY=.75,TZ=2.4;
+  add(new T.CylinderGeometry(.75,.6,.8,20,1,true),M(0x9aa8c4,.5,.2),0,.45,TZ,pivot);
+  const binLab=mkDiv('position:absolute;transform:translate(-50%,0);font:800 12px system-ui;color:#55688a;pointer-events:none;z-index:6;white-space:nowrap');binLab.textContent='🗑 take one away';
+  function mkTok(s,i,isR,j,n){const g=new T.Group(),els=[];for(const a in s[1])for(let q=0;q<s[1][a];q++)els.push(a);
+   els.forEach((a,q)=>{const r=els.length>1?.34:0,an=q/els.length*Math.PI*2;add(new T.SphereGeometry(.27,16,12),M(COL[a]||0x999999,.35),Math.cos(an)*r,Math.sin(an)*r*.0+0,Math.sin(an)*r,g)});
+   const hit=add(new T.SphereGeometry(.85,8,6),new T.MeshBasicMaterial({transparent:true,opacity:0,depthWrite:false}),0,0,0,g);hit.userData.tok=i;
+   const hx=isR?-(OFF+SPN*(n-1-j)):(OFF+SPN*j);g.position.set(hx,TY,TZ);tokG.add(g);return{g,hit,home:V(hx,TY,TZ),isR,i}}
+  function buildToks(){toks.forEach(t=>tokG.remove(t.g));labs.forEach(l=>l.remove());toks=[];labs=[];const e=LST[k],all=[...e.r,...e.p];
+   all.forEach((s,i)=>{const isR=i<e.r.length,j=isR?i:i-e.r.length,n=isR?e.r.length:e.p.length;toks.push(mkTok(s,i,isR,j,n));const l=mkDiv('position:absolute;transform:translate(-50%,0);font:800 '+(P?12:14)+'px system-ui;color:#2b2350;background:#fffd;border-radius:8px;padding:0 6px;pointer-events:none;z-index:6;white-space:nowrap');labs.push(l)});
+   w.draggables=toks.map(t=>t.hit)}
+  function tokDraw(){labs.forEach((l,i)=>{const e=LST[k],s=[...e.r,...e.p][i];l.textContent=s[0]+'  ×'+c[i]})}
+  const tokPos=t=>w.toScreen(w.local(t.g.position));
+  w.loops.push(()=>{toks.forEach((t,i)=>{const p=w.toScreen(w.local(V(t.g.position.x,t.g.position.y-.6,t.g.position.z)));labs[i].style.left=p.x+'px';labs[i].style.top=p.y+'px'});const bp=w.toScreen(w.local(V(0,-.1,TZ)));binLab.style.left=bp.x+'px';binLab.style.top=bp.y+'px'});
+  w.onGrab=(hit)=>{const i=hit.object.userData&&hit.object.userData.tok;if(i==null||lock)return false;grab=toks[i];moved=false;pp=pivot.localToWorld(grab.g.position.clone());grab.g.scale.setScalar(1.15);return true};
+  w.onMove=(ray)=>{if(!grab)return;const pt=w.planeHit(ray,pp);if(pt){grab.g.position.copy(pivot.worldToLocal(pt.clone()));moved=true}};
+  w.onDrop=()=>{const t=grab;grab=null;if(!t)return;t.g.scale.setScalar(1);const p=t.g.position;let used=false;
+   const near=pn=>Math.abs(p.x-pn.g.position.x)<2.3&&p.y>pn.g.position.y-.8&&p.y<pn.g.position.y+3.2;
+   if(moved){if(Math.abs(p.x)<1.2&&p.y<1.6&&p.z>1){if(c[t.i]>1){real.add(t.i,-1);used=true}else sc.say('Keep at least one of each molecule.')}
+    else if(near(PL)||near(PR)){const left=near(PL)&&(!near(PR)||Math.abs(p.x-PL.g.position.x)<Math.abs(p.x-PR.g.position.x));if(left===t.isR){real.add(t.i,1);used=true}else sc.say(t.isR?'Reactants (starting substances) go in the left pan.':'Products (new substances) go in the right pan.')}}
+   const h=t.home,a=p.clone();let u=0;(function f(){u+=.12;t.g.position.lerpVectors(a,h,Math.min(1,u));if(u<1)requestAnimationFrame(f)})()};
+  w.anchor=()=>w.toScreen(w.local(V(0,BY,0)));w.ballScreen=w.anchor;w.pick=()=>({bi:0,bd:0});w.dbg=()=>({k,c:[...c],bal,lock,tilt:+tilt.toFixed(1)});w.tokScreen=i=>tokPos(toks[i]);w.panScreen=r=>w.toScreen(w.local((r?PR:PL).g.position.clone().add(V(0,.6,0))));
   real={add:(i,d)=>{if(lock)return;c[i]=Math.max(1,Math.min(9,c[i]+d));L.snd.pop&&L.snd.pop();draw()}};
   stage._w3=w;load();ready()}
 };
