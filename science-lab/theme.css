@@ -47,7 +47,7 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #7aa7
 .badge .bar i{background:var(--osh)!important}
 .inp,input[type=text],input[type=search]{border:2px solid var(--line)!important;border-radius:10px!important;background:#fff}
 .lgl{background:var(--tint)!important}
-.popx{background:rgba(20,26,51,.45)!important}
+.popx{background:rgba(20,26,51,.16)!important;pointer-events:none}.popx .popc{pointer-events:auto}
 .popc{border-color:var(--osh)!important}
 .d3btn{background:#fff!important;color:var(--osh)!important;border:2px solid var(--line)!important;box-shadow:none!important;border-radius:10px!important}
 body.homebody .snb,body.homebody .snb2{background:var(--tint)!important;box-shadow:none!important}
