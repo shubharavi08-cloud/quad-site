@@ -65,6 +65,15 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 nav{display:flex;flex-wrap:wrap;gap:4px;margin-left:auto}
 nav a{font:700 .85rem/1 var(--display);text-transform:uppercase;letter-spacing:.04em;text-decoration:none;color:var(--ink);padding:.6rem .7rem;border-radius:10px}
 nav a:hover{background:var(--yellow)}
+nav details.ndd{position:relative;background:none;border:0;padding:0;margin:0;box-shadow:none;border-radius:0}
+nav details.ndd summary{list-style:none;cursor:pointer;font:700 .85rem/1 var(--display);text-transform:uppercase;letter-spacing:.04em;color:var(--ink);padding:.6rem .7rem;border-radius:10px}
+nav details.ndd summary::-webkit-details-marker{display:none}
+nav details.ndd summary::after{content:" ▾"}
+nav details.ndd summary:hover,nav details.ndd[open] summary{background:var(--yellow)}
+nav .ddm{position:absolute;top:100%;left:0;min-width:190px;background:#fff;border:2px solid var(--ink);border-radius:12px;padding:6px;box-shadow:0 8px 20px rgba(0,0,0,.15);z-index:60;display:flex;flex-direction:column;gap:2px}
+nav .ddm a{white-space:nowrap}
+@media(max-width:700px){nav details.ndd{position:static}nav details.ndd[open]{flex-basis:100%}nav .ddm{position:static;box-shadow:none;margin-top:4px}}
+
 .pill.dv{background:#fff1d6;border-color:#e8a33d;color:#8a4b00}
 nav a.boostlink{background:var(--osh);color:#fff} nav a.boostlink:hover{background:var(--deep)}
 nav a[aria-current="page"]{background:var(--yellow);color:var(--deep)}
@@ -247,7 +256,11 @@ footer a{color:#fff}
   <div class="wrap">
     <a class="brand" href="#home"><img src="quad_logo.jpg" alt="QUAD Academy logo"><span><b>QUAD Academy</b><small>Your Student Navigator · by OSH</small></span></a>
     <nav aria-label="Sections">
-      <a href="quest.html" class="qlink">Quest · new</a><a href="/science-lab/">Virtual Lab</a><a href="/osh/coding-lab/">Coding Lab</a><a href="#videos">Videos</a><a href="#chapters">Chapters</a><a href="free/">Free PDFs</a><a href="countdown/">Board Countdown</a><a href="#papers">Board papers</a><a href="blog/">Blog</a><a href="masterclass/">₹49 Masterclass</a><a href="#contact">Contact</a><a class="boostlink" href="board-boost/">Board Boost · live batches</a>
+      <a href="quest.html" class="qlink">Quest · new</a>
+      <details class="ndd"><summary>Learn</summary><div class="ddm"><a href="#videos">Videos</a><a href="#chapters">Chapters</a><a href="#papers">Board papers</a><a href="free/">Free PDFs</a><a href="masterclass/">₹49 Masterclass</a></div></details>
+      <details class="ndd"><summary>Labs</summary><div class="ddm"><a href="/lab/">Maths Lab</a><a href="/science-lab/">Virtual Science Lab</a><a href="/osh/coding-lab/">Coding Lab</a></div></details>
+      <details class="ndd"><summary>More</summary><div class="ddm"><a href="countdown/">Board Countdown</a><a href="blog/">Blog</a><a href="#contact">Contact</a></div></details>
+      <a class="boostlink" href="board-boost/">Board Boost · live batches</a>
     </nav>
   </div>
 </header>
@@ -609,4 +622,5 @@ document.getElementById("c-bp").textContent=PAPERS.reduce((a,p)=>a+p.p.length,0)
 </script>
 
 <script src="/hits.js" defer></script>
+<script>document.addEventListener("click",function(e){document.querySelectorAll("nav details.ndd[open]").forEach(function(d){if(!d.contains(e.target))d.removeAttribute("open")})});</script>
 </body></html>
