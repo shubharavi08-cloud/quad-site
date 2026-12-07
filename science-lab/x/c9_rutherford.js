@@ -58,11 +58,17 @@ const build2=function(api){
  lab(lbZ,()=>new TH.Vector3(X(zx),.5,R2*K_+.9),'electrons (tiny) and mostly empty space',dk+'color:#b9c4ff');
  const x0=zx-R2-30,xe=zx+R2+30;
  const aimLn=VT.add(new TH.BoxGeometry((xe-x0)*K_,.03,.03),new TH.MeshBasicMaterial({color:0x2aa5d8}),0,.25,aim*K_,gZ);
- const hand=VT.add(new TH.SphereGeometry(.3,16,12),Mt(0x2aa5d8,.3),(x0-zx)*K_,.3,aim*K_,gZ);
+ const hand=VT.add(new TH.SphereGeometry(.4,16,12),Mt(0x2aa5d8,.3),(x0-zx)*K_,.3,aim*K_,gZ);
  lab(lbZ,()=>{const v=new TH.Vector3();hand.getWorldPosition(v);v.y+=.5;return v},'α','font-size:15px;color:#fff;'+dk);
  const par=VT.add(new TH.SphereGeometry(.13,12,10),Mt(0xffd23f,.3),0,.3,0,gZ);par.visible=false;
  lbZ.forEach(l=>l.style.display='none');
  function setAim(v){aim=Math.max(-R2*.95,Math.min(R2*.95,v));hand.position.z=aim*K_;aimLn.position.z=aim*K_;const s=api.ctrl.querySelector('#am');if(s)s.value=Math.round(aim)}
+ {const w=VT.w;let base=w.draggables||[];Object.defineProperty(w,'draggables',{get:()=>gZ.visible?[...base,hand]:base,set:v=>{base=v},configurable:true});
+  const og=w.onGrab,om=w.onMove,od=w.onDrop;let dh=false,mv=false;
+  w.onGrab=(hit,e)=>{if(gZ.visible&&hit.object===hand){if(zbusy)return false;dh=true;mv=false;return true}return og?og(hit,e):false};
+  w.onMove=(ray,e)=>{if(!dh){om&&om(ray,e);return}gZ.updateMatrixWorld(true);const n=new TH.Vector3(0,1,0).transformDirection(gZ.matrixWorld),p0=gZ.localToWorld(new TH.Vector3(0,.3,0)),R_=ray.ray,dn=R_.direction.dot(n);if(Math.abs(dn)<1e-4)return;const tq=p0.clone().sub(R_.origin).dot(n)/dn,pt=R_.origin.clone().add(R_.direction.clone().multiplyScalar(tq)),lp=gZ.worldToLocal(pt);mv=true;setAim(lp.z/K_)};
+  w.dbgHand=()=>w.toScreen(w.local(hand.position.clone().add(gZ.position)));
+  w.onDrop=()=>{if(dh){dh=false;if(mv)sc.zoomFire()}else od&&od()}}
  function track(b){const K=375,v0=5;let x=-R2-30,y=b,vx=v0,vy=0,pts=[[zx+x,zy+y]],st=0;
   while(st++<6000){const r2=x*x+y*y+9,r3=r2*Math.sqrt(r2),ax=K*x/r3,ay=K*y/r3;vx+=ax*.5;vy+=ay*.5;x+=vx*.5;y+=vy*.5;if(st%3===0)pts.push([zx+x,zy+y]);if(st>40&&(x*x+y*y>(R2+60)**2))break}
   const ang=Math.abs(Math.atan2(vy,vx))*180/Math.PI;pts.push([zx+x,zy+y]);return{pts,ang}}
@@ -78,7 +84,7 @@ const build2=function(api){
  function stat(){const q=s=>api.ctrl.querySelector(s);if(!q('#a'))return;q('#a').textContent=n;q('#b').textContent=pass;q('#c').textContent=small;q('#d').textContent=back}
  function ctrl(){
   if(mode==='main')api.ctrl.innerHTML=`<div class="row" style="flex-wrap:wrap"><button class="pri" id="f10">☢️ Fire 10</button><button class="pri" id="f100">☢️ Fire 100</button><button id="zm">🔍 Look inside the atom</button></div><p>Fired: <b id="a"></b> · Straight through: <b id="b"></b> · Bent a little: <b id="c"></b> · Bounced back: <b id="d"></b></p><p style="font-size:12px;color:#55688a">Simplified so you can see the rare events. In the real experiment only about 1 in 8000 bounced back.</p>${chal?'<p><b>The few particles that bounced back show the atom has…</b></p><div class="row" id="ch" style="flex-wrap:wrap"><button data-a="a">A tiny, dense, positive nucleus</button><button data-a="b">A smooth positive jelly</button><button data-a="c">No electrons</button></div>':''}`;
-  else api.ctrl.innerHTML=`<p style="margin:0">Slide to aim the blue α up or down, then fire. Try aiming right at the nucleus.</p><input type="range" id="am" min="${-Math.round(R2*.95)}" max="${Math.round(R2*.95)}" value="${Math.round(aim)}" style="width:100%"><div class="row" style="flex-wrap:wrap"><button class="pri" id="zf">☢️ Fire this particle</button><button id="zb">↩ Back to the machine</button></div>`;
+  else api.ctrl.innerHTML=`<p style="margin:0">Drag the blue α up or down and let go to fire (or use the slider). Try aiming right at the nucleus.</p><input type="range" id="am" min="${-Math.round(R2*.95)}" max="${Math.round(R2*.95)}" value="${Math.round(aim)}" style="width:100%"><div class="row" style="flex-wrap:wrap"><button class="pri" id="zf">☢️ Fire this particle</button><button id="zb">↩ Back to the machine</button></div>`;
   const q=s=>api.ctrl.querySelector(s);
   if(mode==='main'){q('#f10').onclick=()=>sc.fire(10);q('#f100').onclick=()=>sc.fire(100);q('#zm').onclick=()=>view('zoom');stat();
    if(chal)q('#ch').querySelectorAll('button').forEach(b=>b.onclick=()=>b.dataset.a==='a'?api.solved():api.nope(b.dataset.a==='b'?'Jelly could not make a fast particle bounce back. Something small and heavy must be in the middle.':'The bounce is about a positive particle meeting something positive and dense. Electrons are very light.'))}

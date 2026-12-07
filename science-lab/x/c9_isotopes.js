@@ -57,6 +57,9 @@ const build2=function(api){
   done[el]=(done[el]||0)+1;if(done[el]>=2)seen.add(el);
   if(!chal&&seen.size>=3){api.award('did');api.ready()}
   busy=false};
+ const spoon=g=>{VT.add(new TH.CylinderGeometry(.06,.06,1.5,8),Mt(0xb08a4a,.5),0,.75,0,g);VT.add(new TH.SphereGeometry(.34,14,10,0,6.3,0,1.6),Mt(0xc9ccd6,.3,.7),0,1.55,0,g).rotation.x=Math.PI};
+ sc.tool({x:P?90:225,y:P?505:500,label:'Scoop',ly:30,scale:1,m3:[spoon],use:()=>sc.scoop(10)});
+ sc.tool({x:P?200:410,y:P?505:500,label:'Sorter',ly:30,scale:1,m3:[g=>{VT.add(new TH.BoxGeometry(1.5,.12,.7),Mt(0x6b7bd6,.4),0,.3,0,g);for(let i=0;i<4;i++)VT.add(new TH.BoxGeometry(.1,.5,.7),Mt(0x6b7bd6,.4),-.55+i*.37,.55,0,g)}],use:()=>sc.sort()});
  sc.pick=async n=>{if(busy)return;el=n;setup();ctrl();sc.say(`${n}: every atom has ${D[n].z} protons. Scoop some and weigh them.`)};
  function ctrl(){api.ctrl.innerHTML=`${chal?'':'<div class="row" id="el" style="flex-wrap:wrap">'+Object.keys(D).map(k=>`<button data-e="${k}" class="${k===el?'pri':''}">${k}</button>`).join('')+'</div>'}<div class="row" style="flex-wrap:wrap"><button class="pri" id="sc">🥄 Scoop 10 atoms</button><button id="so">🧲 Sort by mass</button><button id="mx">🔀 Mix again</button></div><p style="font-size:13px;margin:4px 0">Scoop a few times. The running average settles on one number.</p>${chal?'<p><b>Average atomic mass of chlorine (75% Cl-35, 25% Cl-37) =</b></p><div class="row" id="av">'+['35','35.5','36','37'].map(x=>`<button data-v="${x}">${x}</button>`).join('')+'</div>':'<p class="lockhint" style="margin:0;text-align:left">Weigh 2 scoops of 3 different elements to unlock the next step.</p>'}`;
   const q=s=>api.ctrl.querySelector(s);q('#sc').onclick=()=>sc.scoop(10);q('#so').onclick=()=>sc.sort();q('#mx').onclick=()=>sc.mix();
