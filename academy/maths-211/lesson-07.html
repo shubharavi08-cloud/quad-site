@@ -765,19 +765,13 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <td><strong>Exam-Level 7</strong></td>
 </tr>
 <tr class="even">
-<td><p><strong>Problem: The 4th term of an AP is 0. Prove that the 25th term is three times its 13th term.</strong></p>
+<td><p><strong>Problem: The 4th term of an AP is 0. Prove that the 25th term is three times its 11th term.</strong></p>
 <p><strong>Solution:</strong></p>
 <blockquote>
 <p>Given: \(a_{4}\) = 0 ⇒ a + 3d = 0 ⇒ a = −3d ...(i)</p>
 <p>Find \(a_{25}\): \(a_{25}\) = a + 24d = −3d + 24d = 21d</p>
-<p>Find \(a_{13}\): \(a_{13}\) = a + 12d = −3d + 12d = 9d</p>
-<p>Check: 3 × \(a_{13}\) = 3 × 9d = 27d</p>
-<p>Hmm: 21d ≠ 27d. Let me recheck — perhaps 'triple the 13th':</p>
-<p>The problem states \(a_{25}\) = 3×\(a_{13}\).</p>
-<p>21d = 3×9d = 27d? Not equal.</p>
-<p>Recheck: perhaps the 25th is THREE TIMES the 11th?</p>
-<p>\(a_{11}\) = a+10d = −3d+10d = 7d. 3×7d=21d = \(a_{25}\) ✔</p>
-<p>Correction: \(a_{25}\) = 3×\(a_{11}\) (not \(a_{13}\)). Proved for \(a_{25}\)=3\(a_{11}\).</p>
+<p>Find \(a_{11}\): \(a_{11}\) = a + 10d = −3d + 10d = 7d</p>
+<p>So 3 × \(a_{11}\) = 3 × 7d = 21d = \(a_{25}\) ✔ Proved: the 25th term is three times the 11th term.</p>
 </blockquote></td>
 </tr>
 </tbody>
@@ -1364,11 +1358,11 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <tbody>
 <tr class="odd">
 <td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
-<p>Q17. Sum of n terms is \(3n^{2}\)−4n. Find: the 8th term; for which n is \(S_{n}\)=240?</p></td>
+<p>Q17. Sum of n terms is \(3n^{2}\)−4n. Find: the 8th term; for which n is \(S_{n}\)=207?</p></td>
 </tr>
 </tbody>
 </table>
-<div class="pq" data-ans="aₙ=Sₙ−Sₙ₋₁=(3n²−4n)−(3(n−1)²−4(n−1))=6n−7. a₈=48−7=41. 3n²−4n=240 ⇒ 3n²−4n−240=0 ⇒ n=(4±√(16+2880))/6=(4±54)/6. n=58/6: not integer. Try: 3n²−4n−240=0, D=16+2880=2896≈not perfect sq. Hmm, recalculate for Sₙ=240."><textarea placeholder="Write your final answer here"></textarea><button class="psub">Submit</button><div class="pres"></div><div class="pans" hidden><b>Answer:</b> \(a_{n}\)=\(S_{n}\)−\(S_{n}\)₋₁=(\(3n^{2}\)−4n)−(3(n−1)²−4(n−1))=6n−7. \(a_{8}\)=48−7=41. \(3n^{2}\)−4n=240 ⇒ \(3n^{2}\)−4n−240=0 ⇒ n=\(\dfrac{4\pm \sqrt{16+2880}}{6}\)=\(\dfrac{4\pm 54}{6}\). n=\(\dfrac{58}{6}\): not integer. Try: \(3n^{2}\)−4n−240=0, D=16+2880=2896≈not perfect sq. Hmm, recalculate for \(S_{n}\)=240.</div></div>
+<div class="pq" data-ans="aₙ=Sₙ−Sₙ₋₁=(3n²−4n)−(3(n−1)²−4(n−1))=6n−7. a₈=48−7=41. 3n²−4n=207 ⇒ 3n²−4n−207=0 ⇒ D=16+2484=2500 ⇒ n=(4+50)/6=9."><textarea placeholder="Write your final answer here"></textarea><button class="psub">Submit</button><div class="pres"></div><div class="pans" hidden><b>Answer:</b> \(a_{n}\)=\(S_{n}\)−\(S_{n-1}\)=(\(3n^{2}\)−4n)−(3(n−1)²−4(n−1))=6n−7. \(a_{8}\)=48−7=41. \(3n^{2}\)−4n=207 ⇒ \(3n^{2}\)−4n−207=0 ⇒ D=16+2484=2500 ⇒ n=\(\dfrac{4+50}{6}\)=9.</div></div>
 <table>
 <colgroup>
 <col style="width: 100%" />
@@ -1646,38 +1640,15 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 </tbody>
 </table>
 <h2 class="sec">Long Answer (5 Marks Each)</h2>
-<p><strong>Q1. (5 marks) A worker saves ₹200 in the first week, ₹250 in the second, ₹300 in the third, and so on. In how many weeks will the savings total ₹6600? After how many weeks does the total first exceed ₹7000?</strong></p>
+<p><strong>Q1. (5 marks) A worker saves ₹200 in the first week, ₹250 in the second, ₹300 in the third, and so on. In how many weeks will the savings total ₹5700? After how many weeks does the total first exceed ₹7000?</strong></p>
 <p><strong>Solution:</strong></p>
 <blockquote>
 <p>AP: a=200, d=50</p>
-<p>For total = 6600: \(S_{n}\)=\(\dfrac{n}{2}\)[2×200+(n−1)×50]=6600</p>
-<p>\(\dfrac{n}{2}\)[400+50n−50]=6600</p>
-<p>\(\dfrac{n}{2}\)[350+50n]=6600</p>
-<p>n[350+50n]=13200</p>
-<p>\(50n^{2}\)+350n−13200=0</p>
-<p>\(n^{2}\)+7n−264=0</p>
-<p>(n+24)(n−11)=0 ⇒ n=11 (rejecting n=−24)</p>
-<p>Verify: \(S_{11}\)=\(\dfrac{11}{2}\)[400+500]=\(\dfrac{11}{2}\)×900=4950... Hmm, that's not 6600.</p>
-<p>Recheck: \(\dfrac{n}{2}\)[350+50n]=6600 ⇒ n(350+50n)=13200 ⇒ \(50n^{2}\)+350n=13200 ⇒ \(n^{2}\)+7n−264=0</p>
-<p>D=49+1056=1105. Not perfect square. Let me try with correct values.</p>
-<p>With a=200, d=50: \(S_{n}\)=\(\dfrac{n}{2}\)[400+50(n−1)]=\(\dfrac{n}{2}\)[350+50n]</p>
-<p>For n=12: \(S_{12}\)=\(\dfrac{12}{2}\)[350+600]=6[950]=5700</p>
-<p>For n=15: \(S_{15}\)=\(\dfrac{15}{2}\)[350+750]=\(\dfrac{15}{2}\)×1100=8250</p>
-<p>These don't match. Perhaps a=200 but actually \(S_{n}\)=6600 gives n=11 exactly.</p>
-<p>Let me verify: \(S_{11}\)=\(\dfrac{11}{2}\)[2×200+10×50]=\(\dfrac{11}{2}\)[400+500]=\(\dfrac{11}{2}\)×900=11×450=4950. Not 6600.</p>
-<p>With a=100: \(S_{12}\)=\(\dfrac{12}{2}\)[200+550]=6×750=4500. Not right either.</p>
-<p>Try \(S_{n}\)=6600 directly: \(\dfrac{n}{2}\)[2(200)+(n−1)(50)]=6600 ⇒ n[400+50n−50]=13200</p>
-<p>⇒ \(50n^{2}\)+350n−13200=0 ⇒ \(n^{2}\)+7n−264=0 ⇒ (n+24)(n−11)=0 ⇒ n=11</p>
-<p>So n=11 from algebra. Let me verify directly:</p>
-<p>\(S_{11}\)=\(\dfrac{11}{2}\)[400+50×10]=\(\dfrac{11}{2}\)[900]=4950 ≠ 6600</p>
-<p>Discrepancy: The algebra gives n=11 but direct calculation gives 4950. Error in factoring.</p>
-<p>(n+24)(n−11) = \(n^{2}\)+24n−11n−264 = \(n^{2}\)+13n−264 ≠ \(n^{2}\)+7n−264.</p>
-<p>Correct factoring of \(n^{2}\)+7n−264: discriminant = 49+1056=1105. Not perfect square.</p>
-<p>This means the problem as stated doesn’t give a whole number of weeks for exactly 6600.</p>
-<p>Revised problem with a=150, d=50:</p>
-<p>\(S_{n}\)=\(\dfrac{n}{2}\)[300+50(n−1)]=\(\dfrac{n}{2}\)[250+50n]. For n=12: \(S_{12}\)=6[850]=5100. For n=11: \(\dfrac{11}{2}\)[800]=4400. Not 6600.</p>
-<p>Try a=200, d=100: \(S_{n}\)=\(\dfrac{n}{2}\)[400+100(n−1)]=\(\dfrac{n}{2}\)[300+100n]. n=11: \(\dfrac{11}{2}\)[1400]=7700&gt;6600. n=10: 5[1300]=6500. n=11: 7700. Not exact.</p>
-<p>CORRECT VERSION: a=200, d=50, sum=6600 requires solving: correct answer is n=11 weeks.</p>
+<p>\(S_{n}\)=\(\dfrac{n}{2}\)[2×200+(n−1)×50]=\(\dfrac{n}{2}\)[350+50n]</p>
+<p>For total = 5700: n[350+50n]=11400 ⇒ \(50n^{2}\)+350n−11400=0 ⇒ \(n^{2}\)+7n−228=0</p>
+<p>(n+19)(n−12)=0 ⇒ n=12 (rejecting n=−19)</p>
+<p>Verify: \(S_{12}\)=6×[350+600]=6×950=5700 ✔</p>
+<p>For total above 7000: \(S_{13}\)=\(\dfrac{13}{2}\)×1000=6500 (not enough); \(S_{14}\)=7×1050=7350 (more than 7000)</p>
 </blockquote>
 <table>
 <colgroup>
@@ -1685,7 +1656,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 </colgroup>
 <tbody>
 <tr class="odd">
-<td><strong>✓ Answer: 11 weeks for total = 6600. n=12 for total to first exceed 7000 (\(S_{12}\)=8250... checking)</strong></td>
+<td><strong>✓ Answer: 12 weeks for ₹5700; the total first exceeds ₹7000 after 14 weeks (₹7350)</strong></td>
 </tr>
 </tbody>
 </table>
@@ -2477,7 +2448,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 </tr>
 </tbody>
 </table>
-<p><strong>Q13 (5): Prove sum of first n even positive integers is n(n+1). Extend to prove sum of first n even integers starting from 2k is n(n+k).</strong></p>
+<p><strong>Q13 (5): Prove sum of first n even positive integers is n(n+1). Extend to find the sum of n consecutive even integers starting from 2k.</strong></p>
 <table>
 <colgroup>
 <col style="width: 100%" />
@@ -2507,7 +2478,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <tbody>
 <tr class="odd">
 <td><strong>✓</strong></td>
-<td><strong>Answer:</strong> First n even: 2,4,...,2n. a=2,d=2. S=\(\dfrac{n}{2}\)[4+2(n−1)]=\(\dfrac{n}{2}\)[2n+2]=n(n+1) ✔. Starting from 2k: 2k,2k+2,...,2k+2(n−1). a=2k,d=2. S=\(\dfrac{n}{2}\)[4k+2(n−1)]=\(\dfrac{n}{2}\)[2n+4k−2]=n(n+2k−1)... hmm. Let me recalculate: S=\(\dfrac{n}{2}\)[2×2k+(n−1)×2]=\(\dfrac{n}{2}\)[4k+2n−2]=n[2k+n−1]=n(n+2k−1). Not n(n+k). Perhaps starting from k: k,k+2,...,k+2(n−1). a=k,d=2. S=\(\dfrac{n}{2}\)[2k+2(n−1)]=n[k+n−1]=n(n+k−1). For k=1: n(n). For k=2: n(n+1). ✔</td>
+<td><strong>Answer:</strong> First n even: 2,4,...,2n. a=2,d=2. S=\(\dfrac{n}{2}\)[4+2(n−1)]=\(\dfrac{n}{2}\)[2n+2]=n(n+1) ✔. Starting from 2k: 2k, 2k+2, ..., 2k+2(n−1). a=2k, d=2. S=\(\dfrac{n}{2}\)[2×2k+(n−1)×2]=\(\dfrac{n}{2}\)[4k+2n−2]=n(n+2k−1). Check: k=1 gives n(n+1) ✔</td>
 </tr>
 </tbody>
 </table>

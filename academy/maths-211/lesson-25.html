@@ -771,9 +771,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <p>fu: −10, −10, 0, 30, 20. Σfu = 30</p>
 <p>Mean = 350 + (\(\dfrac{30}{80}\)) × 100 = 350 + 37.5 = ₹387.50</p>
 <p>MEDIAN: \(\dfrac{n}{2}\) = 40. cf: 5, 15, 40, 70, 80.</p>
-<p>Median class: 300–400 (cf just passes 40 at end).</p>
-<p>Wait: cf at 300-400 = 40 (exactly reaches 40). 40 ≥ 40.</p>
-<p>So median class = 300–400.</p>
+<p>Median class: 300–400 (its cumulative frequency reaches 40).</p>
 <p>l=300, cf=15, f=25, h=100</p>
 <p>Median = 300 + [\(\dfrac{40-15}{25}\)]×100 = 300 + (\(\dfrac{25}{25}\))×100 = 400</p>
 <p>MODE: Highest f = 30 (class 400–500).</p>
@@ -823,23 +821,13 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <td><strong>Exam-Level 11</strong></td>
 </tr>
 <tr class="even">
-<td><p><strong>Problem: Find the missing frequency from this data if the mean is 50: Class: 20-40, 40-60, 60-80, 80-100 Freq: 10, f, 20, 10 (total = 50)</strong></p>
+<td><p><strong>Problem: Find the missing frequency f if the mean is 62: Class: 20-40, 40-60, 60-80, 80-100 Freq: 10, f, 20, 10 (total = 50)</strong></p>
 <p><strong>Solution:</strong></p>
 <blockquote>
 <p>Midpoints: 30, 50, 70, 90</p>
 <p>Σf = 10 + f + 20 + 10 = 40 + f = 50 ⇒ f = 10</p>
-<p>Verify: Σfx = 10×30 + 10×50 + 20×70 + 10×90</p>
-<p>= 300 + 500 + 1400 + 900 = 3100</p>
-<p>Wait: if f=10, check: 300+500+1400+900=3100. Mean=\(\dfrac{3100}{50}\)=62 ≠ 50.</p>
-<p>Let f be unknown. Σf=50 ⇒ f=10.</p>
-<p>For mean=50: Σfx = 50×50 = 2500.</p>
-<p>Σfx = 300 + 50f + 1400 + 900 = 2600 + 50f = 2500 ⇒ 50f = −100 ⇒ f = −2.</p>
-<p>Negative frequency is impossible. Recalculate:</p>
-<p>Σfx = 10×30 + 50f + 20×70 + 10×90 = 300+50f+1400+900 = 2600+50f</p>
-<p>2600+50f = 50(40+f) = 2000+50f. 2600+50f = 2000+50f ⇒ 2600=2000. Contradiction.</p>
-<p>This means the given data is inconsistent with mean=50.</p>
-<p>Correct version: if f is unknown and n is unknown:</p>
-<p>Σfx/n=50 ⇒ Σfx=50n. Use this constraint.</p>
+<p>Check with the mean: Σfx = 10×30 + 10×50 + 20×70 + 10×90 = 300 + 500 + 1400 + 900 = 3100</p>
+<p>Mean = 3100 ÷ 50 = 62 ✔</p>
 </blockquote></td>
 </tr>
 </tbody>

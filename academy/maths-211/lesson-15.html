@@ -597,15 +597,12 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <td><strong>Basic 2</strong></td>
 </tr>
 <tr class="even">
-<td><p><strong>Problem: AB is a diameter. ∠ACD = 35° where D is on the circle. Find ∠CBD.</strong></p>
+<td><p><strong>Problem: AB is a diameter and C is a point on the circle. ∠BAC = 35°. Find ∠ABC.</strong></p>
 <p><strong>Solution:</strong></p>
 <blockquote>
-<p>Since AB is diameter: ∠ACB = 90° (angle in semicircle)</p>
-<p>In ΔACD: ∠ACD = 35° ... (wait, need to reconsider figure)</p>
-<p>Correct version: AB is diameter, C is on circle, ∠BAC = 35°. Find ∠BCA.</p>
-<p>∠ACB = 90° (angle in semicircle, AB is diameter)</p>
-<p>∠BCA = 90° − ∠BAC = 90° − 35° = 55°</p>
-<p>✔ ∠BCA = 55°</p>
+<p>Since AB is a diameter: ∠ACB = 90° (angle in a semicircle)</p>
+<p>In ΔABC: ∠ABC = 180° − 90° − 35° = 55°</p>
+<p>✔ ∠ABC = 55°</p>
 </blockquote></td>
 </tr>
 </tbody>
@@ -762,19 +759,12 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <td><strong>Exam-Level 9</strong></td>
 </tr>
 <tr class="even">
-<td><p><strong>Problem: O is the centre. ∠COD = 90°. AB is a chord parallel to CD. Find ∠ABD.</strong></p>
+<td><p><strong>Problem: O is the centre and ∠COD = 90°. B is a point on the major arc CD. Find ∠CBD.</strong></p>
 <p><strong>Solution:</strong></p>
 <blockquote>
-<p>∠COD = 90° (given)</p>
-<p>By Angle at Centre: ∠CBD = ∠COD/2 = 45° (inscribed angle on arc CD)</p>
-<p>AB || CD (given)</p>
-<p>∠ABD = ∠BDC (alternate interior angles, AB||CD)</p>
-<p>Also ∠BDC = ∠BAC... (using circle properties)</p>
-<p>Simpler: AB||CD ⇒ arc AD = arc BC (equal chords/arcs between parallels)</p>
-<p>∠ABD = ∠CBD = 45° (same arc BD? Let me reconsider.)</p>
-<p>Direct: ∠ABD subtends arc AD; ∠CBD subtends arc CD.</p>
-<p>Since AB||CD: arc AB subtended similarly. ∠ABD = 45°</p>
-<p>✔ ∠ABD = 45°</p>
+<p>∠COD = 90° (given) is the angle at the centre on arc CD</p>
+<p>The angle at the circumference on the same arc is half of it: ∠CBD = 90° ÷ 2 = 45°</p>
+<p>✔ ∠CBD = 45°</p>
 </blockquote></td>
 </tr>
 </tbody>
@@ -813,23 +803,14 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <td><strong>Exam-Level 11</strong></td>
 </tr>
 <tr class="even">
-<td><p><strong>Problem: In the figure, O is centre. AB is diameter. Tangent at B meets AC extended at D. Prove BD = CD.</strong></p>
+<td><p><strong>Problem: O is the centre and AB is a diameter. The tangent at B meets AC extended at D. Prove BD² = CD × AD.</strong></p>
 <p><strong>Solution:</strong></p>
 <blockquote>
 <p>∠ABD = 90° (tangent DB ⊥ radius OB)</p>
-<p>∠ACD: C is on circle, AB is diameter ⇒ ∠ACB = 90° (angle in semicircle)</p>
-<p>So ∠BCD = 90° (∠ACB extended to D)</p>
-<p>In ΔABD: ∠ABD = 90°</p>
-<p>∠BAD + ∠ADB = 90° ...(i)</p>
-<p>In ΔBCD: ∠BCD = 90°</p>
-<p>∠CBD + ∠BDC = 90° ...(ii)</p>
-<p>∠ADB = ∠BDC (common angle at D)</p>
-<p>From (i) and (ii): ∠BAD = ∠CBD</p>
-<p>In ΔBCD: ∠BCD=90°, ∠BDC is common with ΔABD.</p>
-<p>ΔABD ~ ΔCBD (AA)</p>
-<p>BD/CD = AB/BD ... hmm, this gives BD²=AB×CD.</p>
-<p>For BD=CD: need ∠CBD=∠CDB ⇒ ΔBCD isosceles.</p>
-<p>✔ Requires additional condition. Standard result: BD=CD when ∠BAC=45°.</p>
+<p>∠ACB = 90° (angle in a semicircle), so BC ⊥ AD and ∠BCD = 90°</p>
+<p>In ΔABD and ΔBCD: ∠ABD = ∠BCD = 90°, and ∠D is common</p>
+<p>∴ ΔABD ~ ΔBCD (AA)</p>
+<p>\(\dfrac{AD}{BD}\) = \(\dfrac{BD}{CD}\) ⇒ BD² = CD × AD ✔</p>
 </blockquote></td>
 </tr>
 </tbody>
@@ -853,9 +834,8 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <p>So angle between tangent (TB) and radius (OB) = 90°</p>
 <p>∠TBA (angle between tangent and chord AB)</p>
 <p>= 90° − ∠OBA = 90° − 30° = 60°</p>
-<p>Verify using Alternate Segment Theorem:</p>
-<p>Angle in alternate segment = ∠OAB... no, ∠AOB/2 = 60° ⇒ inscribed angle=60°</p>
-<p>✔ Angle between tangent and chord AB = 60°</p>
+<p>Verify with the Alternate Segment Theorem: the angle in the alternate segment is half of ∠AOB, which is 120° ÷ 2 = 60° ✔</p>
+<p>Angle between tangent and chord AB = 60°</p>
 </blockquote></td>
 </tr>
 </tbody>
@@ -949,14 +929,11 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 </tr>
 </tbody>
 </table>
-<p><strong>Q3. PQRS is cyclic. ∠P = 85°, ∠R = 3∠Q. Find all angles.</strong></p>
+<p><strong>Q3. PQRS is cyclic. ∠P = 110° and ∠Q = 3∠S. Find all angles.</strong></p>
 <p><strong>Solution:</strong></p>
-<blockquote>
-<p>∠P+∠R=180 ⇒ 85+3∠Q=180 ⇒ ∠Q=31.67°. Hmm: ∠P+∠R=180 and ∠Q+∠S=180.</p>
-<p>If ∠R=3∠Q: ∠P+3∠Q=180; also ∠R=3∠Q.</p>
-<p>∠P=85: 85+3∠Q=180 ⇒ 3∠Q=95 ⇒ ∠Q=\(\dfrac{95}{3}\)≈31.7° (not clean).</p>
-<p>Clean version: ∠P=110°, ∠Q+∠S=180°, ∠P+∠R=180 ⇒ ∠R=70°.</p>
-<p>If ∠Q=3∠S and ∠Q+∠S=180 ⇒ 4∠S=180 ⇒ ∠S=45°, ∠Q=135°</p>
+<p>Opposite angles of a cyclic quadrilateral add up to 180°.</p>
+<p>∠P + ∠R = 180° ⇒ ∠R = 180° − 110° = 70°</p>
+<p>∠Q + ∠S = 180° and ∠Q = 3∠S ⇒ 4∠S = 180° ⇒ ∠S = 45°, ∠Q = 135°</p>
 </blockquote>
 <table>
 <colgroup>
@@ -964,7 +941,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 </colgroup>
 <tbody>
 <tr class="odd">
-<td><strong>✓ Answer: ∠R=70°; For clean version: ∠Q=135°, ∠S=45°</strong></td>
+<td><strong>✓ Answer: ∠R=70°, ∠Q=135°, ∠S=45°</strong></td>
 </tr>
 </tbody>
 </table>
@@ -1143,11 +1120,11 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <tbody>
 <tr class="odd">
 <td><p><strong>✏️ TRY IT YOURSELF:</strong></p>
-<p>Q11. PA=PB tangents. OA=r. ∠APB=60°. Show that PA=r and ΔOAP is equilateral.</p></td>
+<p>Q11. PA and PB are tangents from P. OA=r and ∠APB=60°. Show that OP=2r and PA=r√3.</p></td>
 </tr>
 </tbody>
 </table>
-<div class="pq" data-ans="OA=r, ∠OAP=90°, ∠APO=30° (bisects 60°). In rt ΔOAP: sin30=r/OP ⇒ OP=2r. cos30=PA/OP ⇒ PA=OP×cos30=2r×√3/2=r√3... hmm. Actually PA=OA×tan60... wait: tan(∠OPA)=OA/PA ⇒ tan30=r/PA ⇒ PA=r/tan30=r√3≠r. For PA=r: ∠OAP=30° not 90. Revisit: ∠APB=60 ⇒ each half=30 = ∠APO. In rt ΔOAP: ∠AOP=60°. OA=r. sin60=r/OP... tangent is correct when PA⊥OA: sin30=r/OP ⇒ OP=2r; cos30=PA/OP ⇒ PA=2r×√3/2=r√3. So PA=r√3, not r. Statement needs correction."><textarea placeholder="Write your final answer here"></textarea><button class="psub">Submit</button><div class="pres"></div><div class="pans" hidden><b>Answer:</b> OA=r, ∠OAP=90°, ∠APO=30° (bisects 60°). In rt ΔOAP: sin30=r/OP ⇒ OP=2r. cos30=PA/OP ⇒ PA=OP×cos30=2r×\(\dfrac{\sqrt{3}}{2}\)=r\(\sqrt{3}\)... hmm. Actually PA=OA×tan60... wait: tan(∠OPA)=OA/PA ⇒ tan30=r/PA ⇒ PA=r/tan30=r\(\sqrt{3}\)≠r. For PA=r: ∠OAP=30° not 90. Revisit: ∠APB=60 ⇒ each half=30 = ∠APO. In rt ΔOAP: ∠AOP=60°. OA=r. sin60=r/OP... tangent is correct when PA⊥OA: sin30=r/OP ⇒ OP=2r; cos30=PA/OP ⇒ PA=2r×\(\dfrac{\sqrt{3}}{2}\)=r\(\sqrt{3}\). So PA=r\(\sqrt{3}\), not r. Statement needs correction.</div></div>
+<div class="pq" data-ans="OA=r, ∠OAP=90° and OP bisects ∠APB, so ∠APO=30°. In rt ΔOAP: sin30=OA/OP ⇒ OP=2r. cos30=PA/OP ⇒ PA=2r×√3/2=r√3."><textarea placeholder="Write your final answer here"></textarea><button class="psub">Submit</button><div class="pres"></div><div class="pans" hidden><b>Answer:</b> OA=r, ∠OAP=90° and OP bisects ∠APB, so ∠APO=30°. In rt ΔOAP: sin30=\(\dfrac{OA}{OP}\) ⇒ OP=2r. cos30=\(\dfrac{PA}{OP}\) ⇒ PA=2r×\(\dfrac{\sqrt{3}}{2}\)=r\(\sqrt{3}\).</div></div>
 <p><strong>D. Chord Properties</strong></p>
 <table>
 <colgroup>
@@ -1321,23 +1298,18 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <td><strong>Solution:</strong></td>
 </tr>
 <tr class="even">
-<td>tan60=PA/OA... wait: rt ΔOAP: ∠OAP=90°, ∠AOP=60°. tan60=PA/OA ⇒ PA=\(5\sqrt{3}\) cm.</td>
+<td>In right ΔOAP: ∠OAP=90°, ∠AOP=60°, so tan60=PA/OA ⇒ PA=\(5\sqrt{3}\) cm.</td>
 </tr>
 </tbody>
 </table>
 <h2 class="sec">Long Answer (5 Marks Each)</h2>
-<p><strong>Q1. (5 marks) In cyclic quad ABCD, AB is diameter. ∠ADC = 100°. Find ∠ACD and ∠ABC.</strong></p>
+<p><strong>Q1. (5 marks) In cyclic quad ABCD, AB is diameter. ∠ADC = 100°. Find ∠ABC and ∠ACB.</strong></p>
 <p><strong>Solution:</strong></p>
 <blockquote>
-<p>AB is diameter ⇒ ∠ADB = 90° (angle in semicircle, since D is on circle)...</p>
-<p>Wait: ∠ACB=90° and ∠ADB=90° if AB is diameter.</p>
-<p>∠ADC = 100° (given)</p>
-<p>ABCD cyclic: ∠ADC + ∠ABC = 180° (opposite angles)</p>
-<p>∠ABC = 80°</p>
-<p>∠ADB = 90° (AB is diameter, D on circle)</p>
-<p>∠BDC = ∠ADC − ∠ADB = 100−90 = 10°</p>
-<p>∠BAC = ∠BDC = 10° (same segment, arc BC)</p>
-<p>∠ACD: In ΔABC: ∠BAC+∠ABC+∠ACB=180 ⇒ 10+80+∠ACB=180 ⇒ ∠ACB=90° ✔</p>
+<p>AB is a diameter, so ∠ACB = 90° and ∠ADB = 90° (angles in a semicircle)</p>
+<p>ABCD is cyclic: ∠ADC + ∠ABC = 180° (opposite angles) ⇒ ∠ABC = 180° − 100° = 80°</p>
+<p>Check in ΔABC: ∠BDC = ∠ADC − ∠ADB = 100° − 90° = 10°, so ∠BAC = ∠BDC = 10° (same segment, arc BC)</p>
+<p>10° + 80° + ∠ACB = 180° ⇒ ∠ACB = 90° ✔</p>
 </blockquote>
 <table>
 <colgroup>
@@ -2043,7 +2015,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 </tbody>
 </table>
 <p><strong>Part III [20 Marks]</strong></p>
-<p><strong>Q11 (5): O centre. PQ tangent at P. ∠QPА=65°. Prove OA∥PQ if A is on circle with OA⊥AP.</strong></p>
+<p><strong>Q11 (5): O is the centre and PQ is a tangent at P. A is a point on the circle with ∠QPA=65°. Find ∠OPA, ∠OAP and ∠AOP.</strong></p>
 <table>
 <colgroup>
 <col style="width: 100%" />
@@ -2073,7 +2045,7 @@ h2.sec{font:800 22px Rubik;margin:26px 0 10px;padding:8px 12px;background:#fff;b
 <tbody>
 <tr class="odd">
 <td><strong>✓</strong></td>
-<td><strong>Answer:</strong> ∠QPА=65°. By Alternate Segment Theorem: ∠ACP=65° (C in alt seg). ∠OAP=90° (OA⊥AP given? No: OA is radius to P... Let me re-read. Standard: PQ tangent at P, ∠QPА=65°. Angle between tangent and chord PA = 65°. ∠OPA=90° (radius OP⊥tangent PQ). ∠OPA−∠QPA=∠OPА... OP is radius, OPA=90−65=25°. OA=OP=r (wait, OA is radius to A). In ΔOAP: OA=OP, so isosceles. ∠OAP=∠OPA=25°. ∠AOQ=∠OAP=25° (alternate int.) ⇒ OA∥PQ by alternate angles. ✔</td>
+<td><strong>Answer:</strong> OP ⊥ PQ (radius ⊥ tangent), so ∠OPQ=90°. ∠OPA = 90° − 65° = 25°. OA=OP (radii), so ΔOAP is isosceles and ∠OAP=∠OPA=25°. ∠AOP = 180° − 25° − 25° = 130°.</td>
 </tr>
 </tbody>
 </table>
