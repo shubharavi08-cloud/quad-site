@@ -108,6 +108,17 @@ const build3=function(api){
   bl.forEach((e,i)=>{e.style.pointerEvents='auto';e.style.cursor='pointer';e.addEventListener('click',()=>{if(sel>=0&&!busy)sc.put(sel,i)})});
   sl.forEach((e,i)=>{e.style.pointerEvents='auto';e.style.cursor='pointer';e.addEventListener('click',()=>{if(busy)return;if(sel>=0&&sel!==i)strips[sel].g.position.copy(strips[sel].rest);sel=sel===i?-1:i;if(sel<0)strips[i].g.position.copy(strips[i].rest);else sc.say('Tap a beaker to dip '+RK[i]+' in it.')})});
   w.ballScreen=si=>w.toScreen(strips[si].g.position);w.anchor=i=>bScreen(i);w.dbg=()=>({busy,seen:seen.size,last,cur:beakers.map(b=>b.cur)});w.pick=near;
+  if(api.challenge){const pairs=[[1,1,'y'],[3,2,'n'],[0,0,'y'],[4,1,'n']];let pi=0;
+   api.ctrl.innerHTML='<div class="row" style="display:none"><button id="rs"></button></div><div id="cq" style="font-weight:800;margin-bottom:6px"></div><p style="font-size:13px;margin:6px 0 0">Reactivity: Mg > Zn > Fe > Cu > Ag. Think first, then drag the strip to your prediction.</p>';
+   const pad=(t,col,x)=>{const d=document.createElement('div');d.textContent=t;d.style.cssText='position:absolute;bottom:10px;'+x+':8px;width:'+(P?'42%':'38%')+';height:'+(P?54:64)+'px;border:3px dashed '+col+';border-radius:14px;background:#fffd;display:grid;place-items:center;font:800 '+(P?13:16)+'px system-ui;color:#2b2350;z-index:5;pointer-events:none';w.wrap.appendChild(d);return d};
+   const padY=pad('✅ Reaction','#2fae6e','left'),padN=pad('🚫 No reaction','#d9534f','right');
+   const qs=()=>{const [si,bi]=pairs[pi];api.ctrl.querySelector('#cq').innerHTML='Pair '+(pi+1)+' of 4: <b>'+RK[si]+'</b> strip in <b>'+SOL[bi][0]+'</b>. Will it react?';sel=si;bl.forEach((e,i)=>e.style.outline=i===bi?'4px solid #ff4d9d':'');sc.say('Predict: will '+RK[si]+' react with '+SOL[bi][0]+'? Drag the '+RK[si]+' strip to a pad.')};
+   const og=w.onGrab;w.onGrab=(hit)=>{if(busy||pi>=4)return false;const si=hit.object.userData.si;if(si!==pairs[pi][0]){sc.say('Use the '+RK[pairs[pi][0]]+' strip for this pair.');return false}return og(hit)};
+   w.onDrop=async()=>{if(!drag)return;const s=drag;drag=null;hov=-1;const sp=w.toScreen(s.g.position),r=w.wrap.getBoundingClientRect(),inR=d=>{const q=d.getBoundingClientRect();return sp.x+r.left>=q.left&&sp.x+r.left<=q.right&&sp.y+r.top>=q.top&&sp.y+r.top<=q.bottom};
+    const ans=inR(padY)?'y':inR(padN)?'n':null;if(!ans){await back(s);return}
+    const [ps,pb,pa]=pairs[pi];if(ans!==pa){L.snd.no&&L.snd.no();api.nope&&api.nope('Not quite. Is '+RK[ps]+' above the metal in '+SOL[pb][0]+' in the series?');sc.say('❌ Think again: is '+RK[ps]+' above the metal in '+SOL[pb][0]+'?');await back(s);return}
+    await real(ps,pb);pi++;if(pi>=4){bl.forEach(e=>e.style.outline='');sc.say('✅ All four predictions correct!','ok');api.solved&&api.solved()}else qs()};
+   w.dbgC=()=>({pi,pads:[padY.getBoundingClientRect().toJSON(),padN.getBoundingClientRect().toJSON()]});qs()}
   stage._w3=w;sc.say('Drag a metal strip into a beaker. A more reactive metal pushes the other one out.');ready()}
 };
 QLab.register({
@@ -115,7 +126,7 @@ id:'c10_displace',code:'10-C3',title:'Metal showdown: displacement reactions',gr
 hook:{title:'Put an iron nail in blue copper sulphate. It turns red-brown. Where did the copper come from?',text:'A more reactive metal can push a less reactive one out of its salt solution. Test the pairs.'},
 prior:'You know that some metals are more reactive than others.',
 guess:{q:'An iron nail is dipped in blue copper sulphate solution. After a while…',options:['Nothing happens','The nail gets a red-brown copper coating','The solution turns red','The nail dissolves completely'],answer:1,hint:'Iron is more reactive than copper.',after:'Try other pairs.'},
-build(api){return (!api.challenge&&QLab.d3&&QLab.d3.ok())?build3(api):build2(api)},
+build(api){return (QLab.d3&&QLab.d3.ok())?build3(api):build2(api)},
 demo:[[2,0,'Iron goes into blue copper sulphate. Copper coats the iron.'],[4,2,'Silver in zinc sulphate: nothing. Silver is less reactive.'],[0,1,'Magnesium pushes iron out of iron sulphate.']],
 why:['A more reactive metal <b>displaces</b> a less reactive metal from its salt solution: Fe + CuSO₄ → FeSO₄ + Cu.','If the metal strip is less reactive than the metal in the solution, <b>nothing happens</b>.','From your tests: Mg > Zn > Fe > Cu > Ag. This is part of the <span class="word">reactivity series</span>.','Displacement reactions are used to extract and recover metals.'],
 check:[{q:'Will copper displace iron from FeSO₄?',options:['Yes','No, copper is less reactive','Only when hot','Only in acid'],answer:1,why:'Copper is below iron.',hint:'Series: Mg, Zn, Fe, Cu, Ag.'},
