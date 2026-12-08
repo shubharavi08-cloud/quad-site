@@ -108,6 +108,7 @@ const build3=function(api){
     const lb=document.createElement('div');lb.style.cssText='position:absolute;transform:translate(-50%,0);font:800 '+(P?11:12)+'px system-ui;color:#2b2350;background:#fff;border:2px solid #ffc233;border-radius:10px;padding:0 7px;pointer-events:none;z-index:6;white-space:nowrap';lb.textContent=text;w.wrap.appendChild(lb);
     hs.push({g,hit,i,posFn,valFn,lb,s})}
    handle(0,()=>V(1.25,-.65+.28+p.m*1.45+.5,0),lp=>(lp.y-.5+.65-.28)/1.45,'drag: water');
+   handle(1,()=>V(-2.4+p.t/120*2.6,-.35,1.9),lp=>(lp.x+2.4)/2.6*120,'drag: time');
    w.loops.push(()=>{hs.forEach(h=>{const p0=h.posFn();h.g.position.copy(p0);h.s.scale.setScalar(1+.1*Math.sin(clock*4));const sp=w.toScreen(w.local(V(p0.x,p0.y+.6,p0.z)));h.lb.style.left=sp.x+'px';h.lb.style.top=(sp.y-20)+'px'})});
    let gr=null,pp=null,mv=false;w.draggables=hs.map(h=>h.hit);
    w.onGrab=(hit)=>{const k=hit.object.userData&&hit.object.userData.hnd;if(k==null||busy)return false;gr=hs[k];pp=pivot.localToWorld(gr.g.position.clone());L.snd.pop&&L.snd.pop();return true};

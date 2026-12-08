@@ -6,7 +6,7 @@ const build2=function(api){
  const R=[10,20,50];let n=1,r=10,pts=[],bad=0;
  const V=()=>n*1.5,I=()=>V()/r;
  const ox=P?44:50,oy=P?130:96,cw=P?332:370,ch=P?130:190;
- const gx0=P?80:510,gx1=P?392:730,gy0=P?425:300,gy1=P?310:130;
+ const gx0=P?80:510,gx1=P?392:730,gy0=P?452:300,gy1=P?358:130;
  const gX=v=>gx0+v/12*(gx1-gx0),gY=a=>gy0-a/1.25*(gy0-gy1);
  const T=(p,x,y,t,o)=>{const e=E('text',Object.assign({x,y,'text-anchor':'middle','font-family':'Fredoka,system-ui',class:'lkhint'},o||{}),p);e.textContent=t;return e};
   const slot=sc.vessel({x:ox+cw/2,y:oy+ch/2+40,type:'beaker',w:cw*.7,h:ch*1.4,level:0,color:'#fff',label:''});slot.g.children.forEach(c=>{if(c!==slot.hit)c.visible=false});
