@@ -1,6 +1,12 @@
 {
  "posts": [
   {
+   "title": "nth Term of an AP Class 10: Which Term Is It, Is It a Term at All, and Terms from the End (CBSE Maths Chapter 5)",
+   "url": "https://quadacademy.org/blog/ap-nth-term-which-term-terms-from-end/",
+   "date": "2026-12-09",
+   "description": "CBSE Class 10 Maths Chapter 5 made simple: find d, use aₙ = a + (n − 1)d, decide whether a number is a term, count three-digit multiples of 7 and find terms from the end, with 8 solved questions."
+  },
+  {
    "title": "Quadratic Equations Word Problems Class 10: One 4-Step Recipe for Age, Area, Speed and Boat Questions (CBSE Maths Chapter 4)",
    "url": "https://quadacademy.org/blog/quadratic-equations-word-problems/",
    "date": "2026-12-07",
@@ -215,6 +221,12 @@
      "blogPost": [
       {
        "@type": "BlogPosting",
+       "headline": "nth Term of an AP Class 10: Which Term Is It, Is It a Term at All, and Terms from the End (CBSE Maths Chapter 5)",
+       "url": "https://quadacademy.org/blog/ap-nth-term-which-term-terms-from-end/",
+       "datePublished": "2026-12-09"
+      },
+      {
+       "@type": "BlogPosting",
        "headline": "Quadratic Equations Word Problems Class 10: One 4-Step Recipe for Age, Area, Speed and Boat Questions (CBSE Maths Chapter 4)",
        "url": "https://quadacademy.org/blog/quadratic-equations-word-problems/",
        "datePublished": "2026-12-07"
@@ -412,6 +424,47 @@
        "datePublished": "2026-11-06"
       }
      ]
+    }
+   ]
+  },
+  {
+   "path": "blog/ap-nth-term-which-term-terms-from-end/index.html",
+   "priority": 0.6,
+   "jsonld": [
+    {
+     "@type": "BlogPosting",
+     "headline": "nth Term of an AP Class 10: Which Term Is It, Is It a Term at All, and Terms from the End (CBSE Maths Chapter 5)",
+     "description": "CBSE Class 10 Maths Chapter 5 made simple: find d, use aₙ = a + (n − 1)d, decide whether a number is a term, count three-digit multiples of 7 and find terms from the end, with 8 solved questions.",
+     "url": "https://quadacademy.org/blog/ap-nth-term-which-term-terms-from-end/",
+     "mainEntityOfPage": "https://quadacademy.org/blog/ap-nth-term-which-term-terms-from-end/",
+     "datePublished": "2026-12-09",
+     "dateModified": "2026-12-09",
+     "inLanguage": "en-IN",
+     "wordCount": 1265,
+     "author": {
+      "@type": "Organization",
+      "name": "Team QUAD",
+      "@id": "https://quadacademy.org/#org"
+     },
+     "publisher": {
+      "@id": "https://quadacademy.org/#org"
+     },
+     "educationalLevel": "Class 10",
+     "keywords": "Maths, Chapter 5, Arithmetic Progressions, AP, nth term, which term, terms from the end, common difference, NCERT Exercise 5.2, CBSE board questions",
+     "image": "https://i.ytimg.com/vi/Vfh907hPakw/hqdefault.jpg",
+     "isPartOf": {
+      "@type": "Blog",
+      "url": "https://quadacademy.org/blog/"
+     },
+     "video": {
+      "@type": "VideoObject",
+      "name": "Arithmetic Progression Class 10 | nth Term, Which Term Is, Terms from the End",
+      "description": "CBSE Class 10 Maths Chapter 5 made simple: find d, use aₙ = a + (n − 1)d, decide whether a number is a term, count three-digit multiples of 7 and find terms from the end, with 8 solved questions.",
+      "thumbnailUrl": "https://i.ytimg.com/vi/Vfh907hPakw/hqdefault.jpg",
+      "uploadDate": "2026-12-09",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/Vfh907hPakw",
+      "contentUrl": "https://www.youtube.com/watch?v=Vfh907hPakw"
+     }
     }
    ]
   },
