@@ -24,7 +24,8 @@ const CSS=`.kg{font-family:Fredoka,"Baloo 2",system-ui,sans-serif;border-radius:
 .kg-end{position:absolute;inset:0;background:#2b2350d8;display:grid;place-items:center;z-index:20;text-align:center;color:#fff;padding:14px}
 .kg-end .box{background:linear-gradient(#fff,#fff1fa);color:#2b2350;border-radius:26px;padding:16px 22px;box-shadow:0 8px 0 #ff9ccf;max-width:340px}
 .kg-end h3{margin:0 0 4px;font-size:28px}.kg-end .st{font-size:44px;letter-spacing:4px}.kg-end p{margin:4px 0;font-size:19px;font-weight:700}.kg-end button{font:800 20px Fredoka,system-ui;border:0;border-radius:99px;padding:10px 24px;color:#fff;background:linear-gradient(#ff7ab8,#e2468f);box-shadow:0 4px 0 #b02a6c;cursor:pointer;margin-top:8px}
-.kg-conf{position:absolute;top:-30px;font-size:26px;pointer-events:none;animation:kgfall 1.6s ease-in forwards;z-index:30}
+.kg-pop{position:absolute;left:50%;top:38%;font:900 40px Fredoka,system-ui;color:#ff8a00;text-shadow:0 3px 0 #fff,0 0 12px #ffd27a;pointer-events:none;animation:kgpop 1.1s ease-out forwards;z-index:25}@keyframes kgpop{0%{transform:translate(-50%,10px) scale(.4);opacity:0}25%{transform:translate(-50%,-10px) scale(1.25);opacity:1}100%{transform:translate(-50%,-70px) scale(1);opacity:0}}
+.kg-msg span{animation:kgjump .5s}.kg-conf{position:absolute;top:-30px;font-size:26px;pointer-events:none;animation:kgfall 1.6s ease-in forwards;z-index:30}
 @keyframes kgshake{0%,100%{transform:translateX(0)}25%{transform:translateX(-8px)}75%{transform:translateX(8px)}}
 @keyframes kgjump{0%{transform:scale(1)}40%{transform:scale(1.12) translateY(-6px)}100%{transform:scale(1)}}
 @keyframes kgpulse{0%,100%{box-shadow:0 0 0 0 #ff4d9d}50%{box-shadow:0 0 0 9px #ff4d9d66}}
@@ -53,7 +54,7 @@ function shell(api,o){
   confetti(){const em=['🎉','⭐','✨','🎈','🌟'];for(let i=0;i<14;i++){const c=document.createElement('span');c.className='kg-conf';c.textContent=em[i%em.length];c.style.left=(Math.random()*92)+'%';c.style.animationDelay=(Math.random()*.4)+'s';root.appendChild(c);setTimeout(()=>c.remove(),2200)}},
   right(idx,first,msg){const pts=first?10:5,bonus=S.streak>=2?5:0;S.streak++;S.score+=pts+bonus;S.hud();snd('ok');
    try{QLab.award&&!chal&&QLab.award('game:'+o.id+':'+pts+':'+idx)}catch(e){}
-   S.say('✅ '+(msg||'Yes!')+(bonus?'  🔥 +5 streak bonus!':''),'ok');S.dot(idx,first)},
+   {const pp=document.createElement('div');pp.className='kg-pop';pp.textContent='+'+(pts+bonus)+' ⭐';root.appendChild(pp);setTimeout(()=>pp.remove(),1200)}const pr=['Great!','Super!','Wow!','Yes!','Brilliant!','Awesome!','Well done!'];S.say('✅ '+pr[(S.score+idx)%pr.length]+' '+(msg||'')+(bonus?'  🔥 +5 streak bonus!':''),'ok');S.dot(idx,first)},
   wrong(msg){S.streak=0;S.mist++;S.hud();snd('no');S.say('🙂 '+msg,'no');api.nope&&chal&&api.nope(msg)},
   end(){const N=S.total,acc=1-Math.min(1,S.mist/Math.max(1,N)),stars=acc>=.88?3:acc>=.6?2:1;const ok=!chal||S.mist<=2;
    const prev=BEST(o.id);if(S.score>prev)SETBEST(o.id,S.score);S.confetti();
@@ -115,5 +116,5 @@ function placeGame(api,o){
  api.stage._kg={S,place:(j,s)=>attempt(j,s,S.play.querySelector('[data-j="'+j+'"]')),items:()=>items,slots:()=>slots,order};
  return S}
 
-QLab.kg={run(api,o){return o.type==='sort'?sort(api,o):placeGame(api,o)}};
+QLab.kg={shell,shuf,run(api,o){if(QLab.km&&QLab.km.has(o.type))return QLab.km.run(api,o);return o.type==='sort'?sort(api,o):placeGame(api,o)}};
 })();
