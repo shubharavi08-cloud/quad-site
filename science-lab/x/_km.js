@@ -17,7 +17,7 @@ function dis(a,min,max,n){const s=new Set([a]);let t=0;while(s.size<(n||4)&&t++<
 const FR=['🍎','🍌','🍇','🍓','🍊','🥭'],TOY=['🧸','🚗','⚽','🪁','🎈','🎲'],ANI=['🐶','🐱','🐰','🐥','🐟','🐢'];
 const GEN={
 count(p){const e=P(p.em||FR),n=R(p.min||1,p.max||10);return{q:'<div class="objs">'+rep(e,n)+'</div>How many?',a:n,ch:dis(n,0,(p.max||10)+3),w:'There are '+n+'.'}},
-add(p){const m=p.max||10,a=R(p.min||0,m),b=R(p.min||0,m-a),e=P(p.em||FR),c=p.cur||'';const o=p.obj?'<div class="objs">'+rep(e,a)+' ➕ '+rep(e,b)+'</div>':'';return{q:o+c+a+' + '+c+b+' = ?',a:c+(a+b),ch:dis(a+b,0,m+4).map(x=>c+x),w:a+' + '+b+' = '+(a+b)}},
+add(p){const m=p.max||10,a=R(p.min||0,m),b=R(p.min||0,Math.max(p.min||0,m-a)),e=P(p.em||FR),c=p.cur||'';const o=p.obj?'<div class="objs">'+rep(e,a)+' ➕ '+rep(e,b)+'</div>':'';return{q:o+c+a+' + '+c+b+' = ?',a:c+(a+b),ch:dis(a+b,0,m+4).map(x=>c+x),w:a+' + '+b+' = '+(a+b)}},
 sub(p){const m=p.max||10,a=R(Math.min(2,m),m),b=R(0,a),e=P(p.em||FR);const o=p.obj?'<div class="objs">'+rep(e,a)+'</div><small>Take away '+b+'</small>':'';return{q:o+a+' − '+b+' = ?',a:a-b,ch:dis(a-b,0,m+2),w:a+' − '+b+' = '+(a-b)}},
 bond(p){const t=p.total||10,a=R(0,t);return{q:'<div class="objs">'+rep('🟡',a)+rep('⚪',t-a)+'</div>'+a+' + ? = '+t,a:t-a,ch:dis(t-a,0,t),w:a+' + '+(t-a)+' = '+t}},
 bigger(p){const m=p.max||20,a=R(0,m);let b=R(0,m);if(b===a)b=(a+1)%(m+1);const big=p.dir==='small'?Math.min(a,b):Math.max(a,b);return{q:'Which number is '+(p.dir==='small'?'smaller':'bigger')+'?<div class="objs">'+a+'  or  '+b+'</div>',a:big,ch:sh([a,b]),w:big+' is '+(p.dir==='small'?'smaller':'bigger')+'.'}},
