@@ -97,6 +97,52 @@ function clock(api,o){
  function judge(ok){if(ok){S.locked=true;S.right(i,tries===0,cur.w);i++;setTimeout(()=>{if(i>=list.length)S.end();else show()},1150)}else{tries++;S.dot(i,false);if(tries>=2)S.wrong('The short hand tells the hour. The long hand tells the minutes.');else S.wrong('Not yet. Move the hand and try again!')}}
  o._restart=start;start();
  api.stage._kg={S,solve:()=>cur._set(cur.mode==='hour'?cur.h%12:cur.m%60),get i(){return i}};return S}
-const E={pick,fill,numline,clock};
+/* FAMILY: parent + young shown together with an arrow, then spot the differences; a table and an album keep everything on screen */
+const FCSS=`.kf-frame{border:4px dashed rgba(0,0,0,.28);border-radius:22px;background:#ffffffc8;padding:6px;position:relative;transition:all .3s}.kf-frame.hot{background:#fff;border-style:solid;border-color:#ff4d9d}.kf-frame.done{border:4px solid #2fae6e;background:#fff}
+.kf-frame svg.art{border-radius:16px}.kf-ask{background:#fff;border-radius:16px;padding:8px 10px;text-align:center;font-weight:800;font-size:21px;box-shadow:0 3px 0 rgba(0,0,0,.1)}
+.kf-btns{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:6px}.kf-btn{font:800 20px Fredoka,system-ui;border:4px solid #fff;border-radius:18px;background:linear-gradient(#fff,#f2ecff);box-shadow:0 5px 0 rgba(0,0,0,.16);padding:4px 4px 6px;cursor:pointer;color:#2b2350;text-align:center}.kf-btn .ic{display:block;height:64px}.kf-btn .ic svg{height:100%!important;width:auto!important;margin:0 auto}.kf-btn.bad{animation:kgshake .4s;background:#ffe3d6}.kf-btn.good{background:#dcfbe6;border-color:#2fae6e}.kf-btn.hint{animation:kgpulse .7s 3}
+.kf-tab{width:100%;border-collapse:separate;border-spacing:0 4px;font-size:17px;font-weight:700}.kf-tab th{font-size:16px;font-weight:900;padding:4px 6px;color:#fff;border-radius:10px}.kf-tab td{background:#fff;padding:5px 7px;border-radius:10px;vertical-align:middle;line-height:1.2}.kf-tab td:first-child{font-weight:900;background:#efe9ff;width:23%}.kf-tab tr.new td{animation:kgjump .6s}
+.kf-album{display:grid;gap:8px}.kf-card{background:#fff;border-radius:18px;padding:6px 8px;box-shadow:0 4px 0 rgba(0,0,0,.12)}.kf-card h4{margin:2px 0 4px;font-size:19px;text-align:center}.kf-fin{font:800 22px Fredoka,system-ui;border:0;border-radius:99px;padding:10px 26px;color:#fff;background:linear-gradient(#ff7ab8,#e2468f);box-shadow:0 4px 0 #b02a6c;cursor:pointer;margin:6px auto;display:block}`;
+function famscene(pr,both,hl){
+ const W=420,H=206,a=QLab.art,p=pr.parent,y=pr.young,px=pr.px||130,yx=pr.yx||305,L=[{n:p.n,x:px,y:H-36,s:p.s||1}];
+ if(both)L.push({n:y.n,x:yx,y:H-36,s:y.s||1,f:pr.yf});
+ let sv=a.scene([{n:'grass',x:W/2,y:H-28,w:W}].concat(L),W,H);
+ const tag=(x,t,c)=>'<g><rect x="'+(x-46)+'" y="'+(H-27)+'" width="92" height="22" rx="11" fill="'+c+'" stroke="#fff" stroke-width="2"/><text x="'+x+'" y="'+(H-11)+'" text-anchor="middle" font-family="Fredoka,system-ui" font-weight="800" font-size="15" fill="#fff">'+t+'</text></g>';
+ let ex=tag(px,p.name,'#7d6bd6');
+ if(both){ex+=tag(yx,y.name,'#e2468f');const mx=(px+yx)/2,lw=Math.max(110,(pr.rel||'has a baby').length*8.6+26);
+  ex+='<g><path d="M'+(px+30)+',46 Q'+mx+',8 '+(yx-30)+',46" fill="none" stroke="#e2468f" stroke-width="6" stroke-linecap="round"/><path d="M'+(yx-30)+',46 l-14,-3 l6,-12z" fill="#e2468f" stroke="#e2468f" stroke-width="4" stroke-linejoin="round"/><rect x="'+(mx-lw/2)+'" y="14" width="'+lw+'" height="26" rx="13" fill="#fff" stroke="#e2468f" stroke-width="3"/><text x="'+mx+'" y="33" text-anchor="middle" font-family="Fredoka,system-ui" font-weight="800" font-size="15" fill="#e2468f">'+(pr.rel||'has a baby')+'</text></g>'}
+ else ex+='<g><circle cx="'+yx+'" cy="'+(H-92)+'" r="34" fill="#ffffff90" stroke="#7d6bd6" stroke-width="4" stroke-dasharray="8 7"/><text x="'+yx+'" y="'+(H-80)+'" text-anchor="middle" font-family="Fredoka,system-ui" font-weight="900" font-size="40" fill="#7d6bd6">?</text></g>';
+ return sv.replace('</svg>',ex+'</svg>')}
+function family(api,o){
+ const K=QLab.kg,S=K.shell(api,o),chal=S.chal;if(!document.getElementById('kfcss')){const s=document.createElement('style');s.id='kfcss';s.textContent=FCSS;document.head.appendChild(s)}
+ let pairs,pi,qi,idx,tries,rows,stage;
+ const ART=(n,s)=>QLab.art.svg(n,{bg:false,w:200,h:150,s:s||1.3});
+ function start(){pairs=o.pairs;pi=0;idx=0;S.score=0;S.streak=0;S.mist=0;S.total=pairs.reduce((a,p)=>a+1+p.diffs.length,0);S.hud();S.dots(S.total);S.play.innerHTML='<div class="kf-album" data-k="alb"></div><div data-k="cur"></div>';next()}
+ function next(){if(pi>=pairs.length)return finish();const p=pairs[pi];qi=0;tries=0;rows=[];stage='drop';
+  const cur=S.play.querySelector('[data-k="cur"]');
+  cur.innerHTML='<div class="kf-frame" data-drop="fam" data-k="fr">'+famscene(p,false)+'</div><div class="kg-tray"><div class="kg-item kg-big" data-k="yc"><span class="e" style="height:84px;display:block">'+ART(p.young.n,p.young.s?p.young.s*1.1:1.3)+'</span><span class="t">'+p.young.name+'</span></div></div>';
+  const yc=cur.querySelector('[data-k="yc"]'),fr=cur.querySelector('[data-k="fr"]');
+  const go=()=>{if(S.locked||stage!=='drop')return;join()};S.drag(yc,t=>{if(t)go()},()=>go());fr.onclick=go;
+  S.say(p.intro||'Drag the '+p.young.name.toLowerCase()+' next to the '+p.parent.name.toLowerCase()+'!')}
+ function join(){const p=pairs[pi],cur=S.play.querySelector('[data-k="cur"]'),fr=cur.querySelector('[data-k="fr"]');stage='ask';S.right(idx++,true,'The '+p.young.name+' and the '+p.parent.name+' are together now. Look at the arrow!');
+  fr.innerHTML=famscene(p,true);fr.classList.add('done');cur.querySelector('.kg-tray').remove();
+  const q=document.createElement('div');q.innerHTML='<div class="kf-ask" data-k="ask"></div><div class="kf-btns" data-k="btns"></div><table class="kf-tab" data-k="tab"><tr><th style="background:#8d8db0">Look at</th><th style="background:#7d6bd6">'+p.parent.name+'</th><th style="background:#e2468f">'+p.young.name+'</th></tr></table>';
+  cur.appendChild(q);setTimeout(ask,900)}
+ function ask(){const p=pairs[pi],d=p.diffs[qi],cur=S.play.querySelector('[data-k="cur"]');tries=0;S.locked=false;
+  cur.querySelector('[data-k="ask"]').textContent=d.q;
+  const bt=cur.querySelector('[data-k="btns"]');bt.innerHTML='';[p.parent,p.young].forEach((a,k)=>{const b=document.createElement('button');b.className='kf-btn';b.dataset.k=k;b.innerHTML='<span class="ic">'+ART(a.n,a.s?a.s*1.1:1.3)+'</span>'+a.name;b.onclick=()=>pick(k,b);bt.appendChild(b)});
+  try{cur.scrollIntoView({block:'nearest'})}catch(e){}}
+ function pick(k,b){if(S.locked||stage!=='ask')return;const p=pairs[pi],d=p.diffs[qi];
+  if(k===d.who){S.locked=true;b.classList.add('good');const tb=S.play.querySelector('[data-k="cur"] [data-k="tab"]'),tr=document.createElement('tr');tr.className='new';tr.innerHTML='<td>'+d.feat+'</td><td>'+d.a+'</td><td>'+d.b+'</td>';tb.appendChild(tr);S.right(idx++,tries===0,d.w||(d.feat+': the '+(d.who?p.young:p.parent).name+'.'));qi++;
+   setTimeout(()=>{if(qi>=p.diffs.length){pairDone()}else ask()},1200)}
+  else{tries++;b.classList.add('bad');setTimeout(()=>b.classList.remove('bad'),450);S.dot(idx,false);if(tries>=2){const g=S.play.querySelector('.kf-btn[data-k="'+d.who+'"]');g&&g.classList.add('hint');S.wrong('Look at the picture again. The glowing one is right.')}else S.wrong('Not that one. Look at the two pictures and try again!')}}
+ function pairDone(){const p=pairs[pi],cur=S.play.querySelector('[data-k="cur"]'),alb=S.play.querySelector('[data-k="alb"]');
+  const card=document.createElement('div');card.className='kf-card';card.innerHTML='<h4>'+p.parent.name+' ➜ '+p.young.name+'</h4>'+famscene(p,true)+cur.querySelector('.kf-tab').outerHTML;alb.appendChild(card);cur.innerHTML='';
+  S.say('⭐ You compared the '+p.parent.name.toLowerCase()+' and the '+p.young.name.toLowerCase()+'. It stays in your album!','ok');pi++;stage='wait';S.locked=true;setTimeout(()=>{S.locked=false;next()},1400)}
+ function finish(){stage='fin';S.play.querySelector('[data-k="cur"]').innerHTML='<button class="kf-fin">⭐ Finish</button>';S.say('🎉 Look at your album. Every family and its differences!');S.play.querySelector('.kf-fin').onclick=()=>S.end()}
+ o._restart=start;start();
+ api.stage._kg={S,solve:()=>{if(stage==='drop')join();else if(stage==='ask'){const d=pairs[pi].diffs[qi];pick(d.who,S.play.querySelector('.kf-btn[data-k="'+d.who+'"]'))}else if(stage==='fin')S.play.querySelector('.kf-fin').click()},get stage(){return stage},get i(){return idx}};return S}
+
+const E={pick,fill,numline,clock,family};
 QLab.km={has:t=>!!E[t],run:(api,o)=>E[o.type](api,o),GEN};
 })();
