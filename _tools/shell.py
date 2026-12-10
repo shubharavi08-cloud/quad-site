@@ -124,7 +124,7 @@ aside.side{display:grid;gap:18px;position:sticky;top:90px}@media (max-width:920p
 .steps b{display:block;font:800 1.02rem/1.25 var(--display)}.steps span{color:var(--ink-2);font-size:.95rem}
 """
 
-NAV = [("/quest.html", "Quest", "qlink"), ("/science-lab/", "Virtual Lab", ""), ("/#videos", "Videos", ""), ("/#chapters", "Chapters", ""), ("/free/", "Free PDFs", ""), ("/countdown/", "Board Countdown", ""),
+NAV = [("/quest.html", "Quest", "qlink"), ("/library/", "Library", ""), ("/science-lab/", "Virtual Lab", ""), ("/#videos", "Videos", ""), ("/#chapters", "Chapters", ""), ("/free/", "Free PDFs", ""), ("/countdown/", "Board Countdown", ""),
        ("/blog/", "Blog", ""), ("/masterclass/", "₹49 Masterclass", ""), ("/board-boost/", "Board Boost · live batches", "boostlink")]
 
 

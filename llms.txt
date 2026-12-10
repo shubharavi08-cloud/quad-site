@@ -2,6 +2,10 @@
 
 > Live online board-exam preparation for Class 10 students in India (CBSE, ICSE and State Boards). Small live batches for Maths and Science taught by a real teacher, a scored mock test every Sunday, weekly parent reports on WhatsApp, and free revision videos on YouTube. A sister concern of OurSchoolHouse (ourschoolhouse.in), India's homeschooling support portal.
 
+
+## Learning library
+- [Learning library](https://quadacademy.org/library/): every QUAD Academy (CBSE Class 10) and OurSchoolHouse (NIOS, homeschooling) video, course, lab and free PDF in one page
+
 ## Board Boost · Batch 1 (CBSE Class 10, Board 2027)
 - Dates: Mon 7 Dec 2026 to Sat 16 Jan 2027 (6 weeks), live online, 25–40 students per batch
 - Maths Board Boost (Maths Standard 041): Mon, Wed, Fri, 6:30–7:30 pm IST, teacher Shwetha J
