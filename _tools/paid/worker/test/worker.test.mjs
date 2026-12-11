@@ -24,3 +24,6 @@ test("webhook: valid payment creates enrolment once; bad signature rejected; sho
   const bad = new Request("https://x/api/webhook", { method: "POST", body: "{}", headers: { "x-razorpay-signature": "nope" } }); assert.equal((await w.fetch(bad, env)).status, 400);
 });
 test("lesson without token is refused", async () => { assert.equal((await w.fetch(new Request("https://x/api/lesson/nios-maths-211/5"), { KV: kv(), FIREBASE_PROJECT: "p" })).status, 401); });
+test("library without token is refused; non-member refused", async () => {
+  assert.equal((await w.fetch(new Request("https://x/api/library"), { KV: kv(), FIREBASE_PROJECT: "p" })).status, 401);
+});

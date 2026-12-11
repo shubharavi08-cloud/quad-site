@@ -4,6 +4,8 @@
 export const PRICES = { "nios-maths-211": 99900, "nios-science-212": 99900, "nios-english-202": 99900, "nios-ai-assistant": 99900 }; // paise (INR 999)
 export const FREE_LESSONS = { "nios-maths-211": [1] };
 export const DAYS = 365, MAX_DEVICES = 2;
+import MEMBERS_HTML from "./library-members.js";
+export const OWNERS = ["shubharavi08@gmail.com"]; // always allowed; add more in env OWNER_EMAILS (comma separated)
 const enc = new TextEncoder();
 const b64u = s => Uint8Array.from(atob(s.replace(/-/g, "+").replace(/_/g, "/")), c => c.charCodeAt(0));
 const json = (o, s = 200, env) => new Response(JSON.stringify(o), { status: s, headers: { "content-type": "application/json", ...cors(env) } });
@@ -71,6 +73,13 @@ export default {
         const dev = req.headers.get("x-device-id"); if (dev) await registerDevice(env.KV, me.uid, dev);
         const out = []; for (const c of Object.keys(PRICES)) { const e = JSON.parse(await env.KV.get(`enr:${me.uid}:${c}`) || "null"); if (e) out.push({ course: c, expiresAt: e.expiresAt, active: isActive(e) }); }
         return json({ email: me.email, enrolments: out }, 200, env);
+      }
+      if (path === "/api/library") { // members-only library (labs, courses, NIOS/OSH videos, PDFs): owner or any active paid enrolment
+        const owners = [...OWNERS, ...String(env.OWNER_EMAILS || "").toLowerCase().split(",").map(x => x.trim()).filter(Boolean)];
+        let ok = me.verified && owners.includes(me.email);
+        if (!ok) for (const c of Object.keys(PRICES)) if (isActive(JSON.parse(await env.KV.get(`enr:${me.uid}:${c}`) || "null"))) { ok = true; break; }
+        if (!ok) return json({ error: "members only" }, 402, env);
+        return new Response(MEMBERS_HTML, { headers: { "content-type": "text/html; charset=utf-8", "cache-control": "private, no-store", ...cors(env) } });
       }
       const m = path.match(/^\/api\/lesson\/([a-z0-9-]+)\/(\d+)$/);
       if (m) {
