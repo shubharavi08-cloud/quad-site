@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Float or Sink? QUAD Science Lab</title>
+<meta name="claude:search" content="A hands-on water tank science game for children in grades 1 to 3. Children drop everyday things like a coin, an apple, ice and a feather into a glass tank and watch them float or sink, play a guess-first game, and turn a sinking clay ball into a boat that carries coins. Bright illustrated lab scene with a duck helper, sounds, a spoken guide and star rewards, like a PhET or Toca Boca style virtual lab.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--ink:#22184a;--sky:#2ec4ff;--sun:#ffc531;--pink:#ff4f9a;--grass:#2fbf71;--deep:#1660d8;--card:#fff}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{font:600 18px/1.3 Fredoka,"Baloo 2",system-ui,sans-serif;color:var(--ink);background:#ffd84d;background-image:radial-gradient(circle at 12% 18%,#ff8fc0 0 90px,transparent 91px),radial-gradient(circle at 92% 8%,#7fe0ff 0 120px,transparent 121px),radial-gradient(circle at 85% 95%,#8ef0b4 0 140px,transparent 141px),linear-gradient(160deg,#ffe46b,#ffb84d);min-height:100vh;overflow-x:clip;-webkit-tap-highlight-color:transparent;user-select:none;-webkit-user-select:none}
+.app{max-width:760px;margin:0 auto;padding:10px 10px 22px;display:flex;flex-direction:column;gap:9px}
+header{display:flex;align-items:center;gap:9px}
+.logo{width:50px;height:50px;border-radius:14px;background:#fff;box-shadow:0 3px 0 #0002;flex:none;object-fit:contain;padding:2px}
+.ttl{flex:1}
+h1{margin:0;font-size:clamp(28px,7vw,40px);line-height:1.02;font-weight:700;color:#fff;text-shadow:0 3px 0 #e0457f,0 5px 0 #0002;letter-spacing:.5px}
+.sub{font-size:15px;color:#7a3a00;font-weight:600}
+.chip{background:#fff;border-radius:99px;padding:5px 12px;font-size:20px;font-weight:700;box-shadow:0 3px 0 #0002;display:flex;align-items:center;gap:4px;white-space:nowrap}
+.chip img{width:24px;height:24px}
+.ib{width:44px;height:44px;border-radius:14px;border:0;background:#fff;box-shadow:0 3px 0 #0002;display:grid;place-items:center;cursor:pointer;flex:none}
+.ib svg{width:26px;height:26px}
+.tabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px}
+.tab{border:0;border-radius:16px;padding:7px 4px;font:inherit;font-size:20px;font-weight:700;color:var(--ink);background:#fff8;display:flex;align-items:center;justify-content:center;gap:6px;cursor:pointer;box-shadow:0 3px 0 #0001;min-height:46px}
+.tab img,.tab svg{width:28px;height:28px}
+.tab.on{background:#fff;box-shadow:0 4px 0 #e0457f;color:#d42a72}
+.stage{position:relative;width:100%;aspect-ratio:4/3;border-radius:24px;overflow:hidden;box-shadow:0 6px 0 #0003,0 0 0 5px #fff;touch-action:none;background:#bfefff}
+.stage>svg.bg{position:absolute;inset:0;width:100%;height:100%}
+.body{position:absolute;left:0;top:0;will-change:transform;pointer-events:none;transform-origin:center}
+.body img{width:100%;height:100%;display:block;filter:drop-shadow(0 3px 2px #0003)}
+.front{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.say{position:absolute;left:3%;top:3%;max-width:48%;background:#fff;border-radius:18px;padding:7px 13px;font-size:clamp(17px,4.4vw,22px);font-weight:700;line-height:1.2;box-shadow:0 4px 0 #0002;transition:transform .25s;transform-origin:85% 100%;z-index:5}
+.say::after{content:"";position:absolute;right:-12px;bottom:10px;border:9px solid transparent;border-left:16px solid #fff}
+.say.pop{animation:pop .35s}
+@keyframes pop{0%{transform:scale(.7)}70%{transform:scale(1.06)}100%{transform:scale(1)}}
+.duck{position:absolute;right:1.5%;top:4%;width:21%;cursor:pointer;z-index:6;pointer-events:auto;transform-origin:50% 90%}
+.duck.talk{animation:wob .5s 2}
+@keyframes wob{0%,100%{transform:rotate(0)}30%{transform:rotate(-8deg)}70%{transform:rotate(7deg)}}
+.tag{position:absolute;z-index:7;pointer-events:none;font-size:clamp(16px,4vw,21px);font-weight:700;color:#fff;border-radius:99px;padding:3px 11px;transform:translate(-50%,-100%);animation:tagup 1.6s forwards;white-space:nowrap;box-shadow:0 3px 0 #0003}
+.tag.f{background:var(--grass)}.tag.s{background:var(--deep)}
+@keyframes tagup{0%{opacity:0;transform:translate(-50%,-60%) scale(.6)}15%{opacity:1;transform:translate(-50%,-110%) scale(1.1)}25%{transform:translate(-50%,-110%) scale(1)}80%{opacity:1}100%{opacity:0;transform:translate(-50%,-160%)}}
+.big{position:absolute;left:50%;top:45%;transform:translate(-50%,-50%);font-size:clamp(60px,18vw,110px);font-weight:700;color:#fff;text-shadow:0 5px 0 #d42a72,0 8px 10px #0004;z-index:8;pointer-events:none;animation:pop .4s}
+.panel{background:#fff;border-radius:22px;padding:9px;box-shadow:0 5px 0 #0002}
+.shelf{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:6px}
+.it{position:relative;border:0;border-radius:16px;background:linear-gradient(#fff7d6,#ffe9a3);padding:4px 2px 3px;cursor:grab;touch-action:none;font:inherit;color:var(--ink);display:flex;flex-direction:column;align-items:center;box-shadow:0 3px 0 #e0a52a}
+.it img{width:min(58px,12vw);height:min(58px,12vw);pointer-events:none;transition:transform .2s}
+.it span{font-size:clamp(13px,3.3vw,16px);line-height:1.1;pointer-events:none}
+.it:active img{transform:scale(1.15)}
+.it.used{background:#eef3f7;box-shadow:0 3px 0 #c9d4de}
+.it.used img{opacity:.45}
+.it b{position:absolute;top:-6px;right:-4px;width:26px;height:26px;border-radius:50%;display:grid;place-items:center;color:#fff;font-size:17px;box-shadow:0 2px 0 #0003}
+.it b.f{background:var(--grass)}.it b.s{background:var(--deep)}
+.row{display:flex;gap:8px;align-items:center;justify-content:center;flex-wrap:wrap}
+.btn{border:0;border-radius:18px;font:inherit;font-size:22px;font-weight:700;color:#fff;padding:9px 18px;min-height:52px;display:inline-flex;align-items:center;gap:8px;cursor:pointer;box-shadow:0 5px 0 #0003;transition:transform .1s}
+.btn:active{transform:translateY(3px);box-shadow:0 2px 0 #0003}
+.btn svg,.btn img{width:30px;height:30px}
+.btn.f{background:var(--grass)}.btn.s{background:var(--deep)}.btn.p{background:var(--pink)}.btn.o{background:#ff8a1f}.btn.g{background:#fff;color:var(--ink)}
+.btn[disabled]{opacity:.45;pointer-events:none}
+.guess{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.guess .btn{justify-content:center;min-height:64px;font-size:26px}
+.dots{display:flex;gap:6px;justify-content:center;margin:2px 0 8px}
+.dots i{width:16px;height:16px;border-radius:50%;background:#e6e1f5}
+.dots i.ok{background:var(--sun);box-shadow:0 0 0 2px #e0a52a inset}.dots i.no{background:#c9d4de}.dots i.now{background:var(--pink)}
+.ghost{position:fixed;z-index:50;width:70px;height:70px;pointer-events:none;transform:translate(-50%,-50%) scale(1.15);filter:drop-shadow(0 8px 6px #0004)}
+.over{position:absolute;inset:0;z-index:9;display:grid;place-items:center;background:#22184a55;padding:4%;animation:fade .3s}
+@keyframes fade{from{opacity:0}}
+.res{background:#fff;border-radius:22px;padding:10px 12px;width:100%;max-width:440px;text-align:center;box-shadow:0 6px 0 #0003;animation:pop .4s}
+.res h2{margin:0 0 6px;font-size:clamp(24px,6vw,32px);line-height:1.05}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.col{border-radius:16px;padding:6px 4px}
+.col.f{background:#dcfbe6}.col.s{background:#dceaff}
+.col h3{margin:0 0 4px;font-size:21px;display:flex;align-items:center;justify-content:center;gap:4px}
+.col div{display:flex;flex-wrap:wrap;justify-content:center;gap:2px}
+.col img{width:min(40px,9vw);height:min(40px,9vw)}
+.res .trophy{width:62px;height:62px;animation:wob .6s 3}
+.fact{font-size:17px;color:#5a4f86;margin:6px 0 8px}
+canvas.cf{position:fixed;inset:0;width:100vw;height:100vh;pointer-events:none;z-index:60}
+.coins{display:flex;align-items:center;gap:10px;justify-content:center}
+.cnt{font-size:34px;font-weight:700;min-width:70px;text-align:center;color:#c47b00}
+.cnt img{width:30px;height:30px;vertical-align:-4px}
+.hidden{display:none!important}
+@media (prefers-reduced-motion:reduce){*{animation-duration:.01ms!important}}
+</style>
+</head>
+<body>
+<div class="app">
+<header>
+<img class="logo" alt="QUAD Academy" src="/quad_logo.jpg">
+<div class="ttl"><h1>Float or Sink?</h1><div class="sub">QUAD Science Lab · Grades 1 to 3</div></div>
+<div class="chip" aria-label="Stars"><img alt="" data-i="2b50"><span id="stars">0</span></div>
+<button class="ib" id="snd" aria-label="Sound on or off"></button>
+</header>
+<nav class="tabs">
+<button class="tab on" data-m="play"><img alt="" data-i="1f4a7">Play</button>
+<button class="tab" data-m="guess"><svg viewBox="0 0 40 40"><circle cx="20" cy="20" r="18" fill="#9b5cff"/><text x="20" y="29" font-size="26" font-weight="700" text-anchor="middle" fill="#fff" font-family="Fredoka,sans-serif">?</text></svg>Guess</button>
+<button class="tab" data-m="boat"><svg viewBox="0 0 40 40"><path d="M4 22h32l-6 11H10z" fill="#c8662a"/><path d="M20 4v18" stroke="#6b3a12" stroke-width="2.5"/><path d="M21 5l12 14H21z" fill="#ff4f9a"/><path d="M19 8L9 19h10z" fill="#ffc531"/><path d="M0 35q5-4 10 0t10 0 10 0 10 0v5H0z" fill="#2ec4ff"/></svg>Boat</button>
+</nav>
+<div class="stage" id="stage">
+<svg class="bg" viewBox="0 0 400 300" preserveAspectRatio="none" aria-hidden="true">
+<defs>
+<linearGradient id="wall" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8ad8ff"/><stop offset="1" stop-color="#d9f4ff"/></linearGradient>
+<linearGradient id="wat" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#41d3ff" stop-opacity=".78"/><stop offset="1" stop-color="#1257c9" stop-opacity=".9"/></linearGradient>
+<linearGradient id="tbl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f2b25c"/><stop offset="1" stop-color="#c57a2c"/></linearGradient>
+<linearGradient id="glass" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity=".55"/><stop offset=".12" stop-color="#fff" stop-opacity=".08"/><stop offset=".9" stop-color="#fff" stop-opacity=".05"/><stop offset="1" stop-color="#fff" stop-opacity=".4"/></linearGradient>
+</defs>
+<rect width="400" height="300" fill="url(#wall)"/>
+<g opacity=".9"><circle cx="40" cy="40" r="24" fill="#ffe36b"/><circle cx="40" cy="40" r="30" fill="#ffe36b" opacity=".35"/></g>
+<g fill="#fff" opacity=".9"><ellipse cx="120" cy="30" rx="26" ry="10"/><ellipse cx="138" cy="24" rx="16" ry="11"/><ellipse cx="250" cy="44" rx="22" ry="8"/><ellipse cx="264" cy="39" rx="13" ry="9"/></g>
+<path d="M0 6 Q100 30 200 8 T400 10" stroke="#8a5a2b" stroke-width="1.5" fill="none"/>
+<g id="bunting"></g>
+<rect x="0" y="272" width="400" height="28" fill="url(#tbl)"/><rect x="0" y="270" width="400" height="5" fill="#a5601f" opacity=".5"/>
+<rect x="44" y="86" width="312" height="184" rx="12" fill="#ffffff" fill-opacity=".22" stroke="#ffffff" stroke-width="5"/>
+<path id="wave" d="" fill="url(#wat)"/>
+<path d="M50 255 Q90 246 130 254 T210 252 T290 255 T350 250 V264 H50Z" fill="#f6d58a"/>
+<g fill="#c9a15a"><circle cx="90" cy="258" r="4"/><circle cx="102" cy="261" r="3"/><circle cx="240" cy="259" r="4"/><circle cx="322" cy="258" r="3.5"/></g>
+<g id="weed" fill="#2fbf71"><path d="M70 262 q-8-22 4-40 q-4 20 4 40z"/><path d="M80 262 q10-26-2-48 q10 22 8 48z" fill="#25a862"/><path d="M332 262 q-10-20 2-36 q-3 18 5 36z"/><path d="M340 262 q9-18 0-30 q8 14 5 30z" fill="#25a862"/></g>
+<g id="bubbles"></g>
+<g id="fish"></g>
+<g id="ripples"></g>
+</svg>
+<div id="bodies"></div>
+<svg class="front" viewBox="0 0 400 300" preserveAspectRatio="none" aria-hidden="true">
+<rect x="44" y="86" width="312" height="184" rx="12" fill="url(#glass)"/>
+<g id="drops"></g>
+</svg>
+<div class="say" id="say">Drop things in the water!</div>
+<svg class="duck" id="duck" viewBox="0 0 120 110" aria-label="Chintu the duck"><ellipse cx="62" cy="78" rx="46" ry="26" fill="#ffd21f"/><path d="M96 70q22-6 20 10q-8 10-26 4z" fill="#ffc400"/><circle cx="46" cy="44" r="27" fill="#ffd21f"/><path d="M8 46q10-10 22-4q-4 10-22 6z" fill="#ff8a1f"/><path d="M10 49q10 4 20-2q-6 9-20 4z" fill="#e8700c"/><g id="eye"><circle cx="40" cy="38" r="6.5" fill="#22184a"/><circle cx="42" cy="36" r="2.2" fill="#fff"/></g><ellipse cx="54" cy="50" rx="6" ry="4" fill="#ff9fbf" opacity=".8"/><path d="M50 78q16 14 34 0" stroke="#e8b400" stroke-width="4" fill="none" stroke-linecap="round"/><path d="M38 17q6-12 12-2" stroke="#ffc400" stroke-width="5" fill="none" stroke-linecap="round"/></svg>
+</div>
+<div class="panel" id="ctrl"></div>
+</div>
+<canvas class="cf" id="cf"></canvas>
+<script>
+{
+const IMG={};
+const src=c=>'/science-lab/home-img/'+c+'.webp';
+document.querySelectorAll('img[data-i]').forEach(e=>e.src=src(e.dataset.i));
+const $=s=>document.querySelector(s),stage=$('#stage'),bodiesEl=$('#bodies'),ctrl=$('#ctrl');
+const NS='http://www.w3.org/2000/svg';
+const OBJ=[
+{id:'stone',n:'Stone',i:'1faa8',d:2.6,fx:'The stone sinks. It is heavy for its size.'},
+{id:'coin',n:'Coin',i:'1fa99',d:7.5,fx:'The coin sinks. Metal sinks.'},
+{id:'key',n:'Key',i:'1f511',d:7.5,fx:'The key sinks to the bottom.'},
+{id:'spoon',n:'Spoon',i:'1f944',d:7.8,fx:'The steel spoon sinks.'},
+{id:'bolt',n:'Bolt',i:'1f529',d:7.8,fx:'The iron bolt sinks.'},
+{id:'potato',n:'Potato',i:'1f954',d:1.08,fx:'Surprise! The potato sinks, slowly.'},
+{id:'leaf',n:'Leaf',i:'1f343',d:.18,fx:'The leaf floats. It is so light!'},
+{id:'log',n:'Wood',i:'1fab5',d:.6,fx:'Wood floats!'},
+{id:'ball',n:'Ball',i:'26bd',d:.2,fx:'The ball floats. It has air inside.'},
+{id:'feather',n:'Feather',i:'1fab6',d:.08,fx:'The feather floats on top.'},
+{id:'apple',n:'Apple',i:'1f34e',d:.8,fx:'Wow, the apple floats! It has air inside.'},
+{id:'ice',n:'Ice',i:'1f9ca',d:.9,fx:'Ice floats! But most of it stays under water.'}];
+const by=Object.fromEntries(OBJ.map(o=>[o.id,o]));
+// tank geometry in stage units (400 x 300)
+const TL=50,TR=350,SURF=126,BOT=262,SIZE=50,G=900;
+const SLOTS=[82,125,168,211,254,297,320].slice(0,6);
+
+/* ---------- saved state ---------- */
+let S={mode:'play',tested:{},stars:0,best:0,gi:0,gorder:null,gres:[],mute:false};
+const hot=window.claude&&window.claude.hot;
+function save(){try{hot&&hot.snapshot&&hot.snapshot(()=>S)}catch(e){}}
+
+/* ---------- sound + voice ---------- */
+let AC=null;
+function ac(){if(!AC){try{AC=new (window.AudioContext||window.webkitAudioContext)()}catch(e){}}if(AC&&AC.state==='suspended')AC.resume();return AC}
+function tone(f,f2,dur,type,vol,delay){const a=ac();if(!a||S.mute)return;const t=a.currentTime+(delay||0),o=a.createOscillator(),g=a.createGain();o.type=type||'sine';o.frequency.setValueAtTime(f,t);if(f2)o.frequency.exponentialRampToValueAtTime(f2,t+dur);g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(vol||.25,t+.015);g.gain.exponentialRampToValueAtTime(.001,t+dur);o.connect(g).connect(a.destination);o.start(t);o.stop(t+dur+.05)}
+function noise(dur,freq,vol){const a=ac();if(!a||S.mute)return;const n=Math.floor(a.sampleRate*dur),b=a.createBuffer(1,n,a.sampleRate),d=b.getChannelData(0);for(let i=0;i<n;i++)d[i]=(Math.random()*2-1)*Math.pow(1-i/n,2.2);const s=a.createBufferSource();s.buffer=b;const f=a.createBiquadFilter();f.type='bandpass';f.frequency.value=freq;f.Q.value=.8;const g=a.createGain();g.gain.value=vol;s.connect(f).connect(g).connect(a.destination);s.start()}
+const SND={
+splash:k=>{noise(.45,900,.9*k);tone(500,180,.18,'sine',.18*k)},
+plop:()=>{tone(220,70,.25,'sine',.35)},
+pick:()=>tone(600,900,.08,'triangle',.15),
+ding:()=>{tone(880,0,.18,'sine',.25);tone(1320,0,.3,'sine',.22,.12)},
+boing:()=>tone(300,120,.35,'triangle',.22),
+quack:()=>{tone(520,380,.12,'sawtooth',.12);tone(500,360,.14,'sawtooth',.12,.15)},
+squish:()=>{noise(.2,400,.5);tone(160,90,.2,'sine',.2)},
+glug:()=>{for(let i=0;i<5;i++)tone(300+Math.random()*200,120,.12,'sine',.18,i*.12)},
+coin:()=>{tone(1500,0,.08,'square',.06);tone(2000,0,.15,'square',.05,.06)},
+win:()=>[523,659,784,1047].forEach((f,i)=>tone(f,0,.3,'triangle',.2,i*.13))};
+let VOICE=null;
+function pickVoice(){const vs=(window.speechSynthesis&&speechSynthesis.getVoices())||[];VOICE=vs.find(v=>/en[-_]IN/i.test(v.lang))||vs.find(v=>/india/i.test(v.name))||vs.find(v=>/^en/i.test(v.lang))||null}
+if(window.speechSynthesis){pickVoice();speechSynthesis.onvoiceschanged=pickVoice}
+function speak(t){if(S.mute||!window.speechSynthesis)return;try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(t.replace(/!+/g,'!'));if(VOICE){u.voice=VOICE;u.lang=VOICE.lang}else u.lang='en-IN';u.rate=.95;u.pitch=1.15;speechSynthesis.speak(u)}catch(e){}}
+function say(t,spoken){const b=$('#say');b.textContent=t;b.classList.remove('pop');void b.offsetWidth;b.classList.add('pop');const d=$('#duck');d.classList.remove('talk');void d.offsetWidth;d.classList.add('talk');speak(spoken||t)}
+function sndIcon(){$('#snd').innerHTML=S.mute?'<svg viewBox="0 0 24 24"><path d="M4 9h4l5-4v14l-5-4H4z" fill="#22184a"/><path d="M16 9l5 6M21 9l-5 6" stroke="#ff4f9a" stroke-width="2.4" stroke-linecap="round"/></svg>':'<svg viewBox="0 0 24 24"><path d="M4 9h4l5-4v14l-5-4H4z" fill="#22184a"/><path d="M16 8.5q3 3.5 0 7M18.5 6q5 6 0 12" stroke="#2fbf71" stroke-width="2.2" fill="none" stroke-linecap="round"/></svg>'}
+$('#snd').onclick=()=>{S.mute=!S.mute;if(S.mute&&window.speechSynthesis)speechSynthesis.cancel();sndIcon();save()};
+$('#duck').addEventListener('click',()=>{SND.quack();const l=['Quack! I love water!','Try the apple!','Is ice heavy?','Splash time!'];say(l[Math.floor(Math.random()*l.length)])});
+
+/* ---------- scene decoration ---------- */
+(function(){const g=$('#bunting'),c=['#ff4f9a','#ffc531','#2fbf71','#9b5cff','#ff8a1f','#2ec4ff'];let h='';for(let i=0;i<14;i++){const x=6+i*29,y=6+Math.sin(i/13*Math.PI)*10+ (i%2?2:0);h+=`<path d="M${x} ${y} l20 0 l-10 16z" fill="${c[i%6]}"/>`}g.innerHTML=h;
+const f=$('#fish');f.innerHTML=`<g id="fsh"><image href="${src('1f420')}" width="30" height="30" x="-15" y="-15"/></g>`})();
+/* animated water surface */
+let tt=0,ripples=[];
+function drawWater(){const w=$('#wave');let d=`M${TL} ${SURF}`;for(let x=TL;x<=TR;x+=10){let y=SURF+Math.sin(x/22+tt*2.2)*1.6;for(const r of ripples){const dx=Math.abs(x-r.x)-r.age*120;if(Math.abs(dx)<18)y+=Math.cos(dx/18*Math.PI/2)*r.a*Math.max(0,1-r.age/1.3)*-1}d+=` L${x} ${y.toFixed(1)}`}d+=` L${TR} 264 L${TL} 264Z`;w.setAttribute('d',d)}
+function ambientBubble(){const g=$('#bubbles');if(g.childElementCount>10)return;const c=document.createElementNS(NS,'circle');const x=70+Math.random()*260;c.setAttribute('cx',x);c.setAttribute('cy',255);c.setAttribute('r',1.5+Math.random()*2.5);c.setAttribute('fill','#fff');c.setAttribute('fill-opacity','.6');c._v=18+Math.random()*20;g.appendChild(c)}
+function bubbleAt(x,y,n){const g=$('#bubbles');for(let i=0;i<n;i++){const c=document.createElementNS(NS,'circle');c.setAttribute('cx',x+(Math.random()-.5)*22);c.setAttribute('cy',y+(Math.random()-.5)*10);c.setAttribute('r',2+Math.random()*4);c.setAttribute('fill','#fff');c.setAttribute('fill-opacity','.75');c._v=40+Math.random()*50;g.appendChild(c)}}
+let drops=[];
+function splashAt(x,k){ripples.push({x,age:0,a:6*k});const g=$('#drops');for(let i=0;i<Math.round(6+8*k);i++){const c=document.createElementNS(NS,'circle');c.setAttribute('r',2+Math.random()*3);c.setAttribute('fill','#7fe0ff');g.appendChild(c);drops.push({el:c,x,y:SURF-2,vx:(Math.random()-.5)*160,vy:-(120+Math.random()*200)*k})}}
+function stepFx(dt){tt+=dt;ripples.forEach(r=>r.age+=dt);ripples=ripples.filter(r=>r.age<1.4);drawWater();
+for(const c of [...$('#bubbles').children]){const y=+c.getAttribute('cy')-c._v*dt;c.setAttribute('cx',+c.getAttribute('cx')+Math.sin(tt*4+y/9)*.3);if(y<SURF+4)c.remove();else c.setAttribute('cy',y)}
+drops=drops.filter(p=>{p.vy+=700*dt;p.x+=p.vx*dt;p.y+=p.vy*dt;p.el.setAttribute('cx',p.x);p.el.setAttribute('cy',p.y);if(p.y>SURF+2&&p.vy>0){p.el.remove();return false}return true});
+if(Math.random()<dt*1.2)ambientBubble();const fx=200+Math.sin(tt*.35)*120,fy=205+Math.sin(tt*.9)*18,dir=Math.cos(tt*.35)>0?-1:1;$('#fsh').setAttribute('transform',`translate(${fx.toFixed(1)} ${fy.toFixed(1)}) scale(${dir} 1)`)}
+
+/* ---------- bodies + physics ---------- */
+let bodies=[];
+function scale(){return stage.clientWidth/400}
+function makeBody(o){const el=document.createElement('div');el.className='body';el.innerHTML=o.html||`<img alt="${o.n||''}" src="${src(o.i)}">`;bodiesEl.appendChild(el);const b=Object.assign({el,x:200,y:40,vx:0,vy:0,w:SIZE,h:SIZE,rot:0,vr:0,state:'hold',t:0,tx:null},o);place(b);bodies.push(b);return b}
+function place(b){const k=scale(),bob=b.state==='float'?Math.sin(tt*2.2+b.x/22)*1.5:0;b.el.style.width=b.w*k+'px';b.el.style.height=b.h*k+'px';b.el.style.transform=`translate(${(b.x-b.w/2)*k}px,${(b.y-b.h/2+bob)*k}px) rotate(${b.rot+(b.state==='float'?Math.sin(tt*1.8+b.x)*4:0)}deg)`}
+function removeBody(b){b.el.remove();bodies=bodies.filter(x=>x!==b)}
+function clearBodies(){bodies.forEach(b=>b.el.remove());bodies=[]}
+function drop(b,tx,cb){b.state='fall';b.vy=0;b.t=0;b.tx=tx;b.onDone=cb;b.splashed=false;b.vr=(Math.random()-.5)*60}
+function stepBody(b,dt){if(b.state==='hold'||b.state==='bottom'){place(b);return}
+ const r=b.h/2,sub=Math.max(0,Math.min(1,(b.y+r-SURF)/b.h));
+ let a=G*(1-sub/b.d);
+ if(b.d>=1&&sub>=1)a=Math.max(a,G*.32);
+ const inW=sub>0;a-=(inW?5.5:.3)*b.vy+(inW?.006*b.vy*Math.abs(b.vy):0);
+ b.vy+=a*dt;b.y+=b.vy*dt;b.t+=dt;
+ if(b.tx!=null)b.x+=(b.tx-b.x)*Math.min(1,dt*3.2);
+ b.rot+=b.vr*dt;b.vr*=inW?.96:1;
+ if(!b.splashed&&b.y+r>SURF){b.splashed=true;const k=Math.min(1.4,Math.abs(b.vy)/420+.3);splashAt(b.x,k);SND.splash(k);if(b.d>=1)bubbleAt(b.x,SURF+12,5)}
+ if(b.d>=1&&b.y+r>=BOT){b.y=BOT-r;b.vy=0;b.state='bottom';b.rot=b.rot%30;SND.plop();bubbleAt(b.x,BOT-r,7);ripples.push({x:b.x,age:.6,a:1.5});b.onDone&&b.onDone(b,'s')}
+ if(b.d<1&&b.state==='fall'&&b.t>1.2&&Math.abs(b.vy)<12&&sub>0){b.state='float';b.vy=0;b.rot=0;b.y=SURF-r+b.h*b.d;b.onDone&&b.onDone(b,'f')}
+ if(b.state==='float'){b.y+=(SURF-r+b.h*b.d-b.y)*Math.min(1,dt*4)}
+ place(b)}
+function fltSlotY(b){return SURF-b.h/2+b.h*b.d}
+let last=performance.now();
+function loop(now){const dt=Math.min(.033,(now-last)/1000);last=now;stepFx(dt);bodies.forEach(b=>stepBody(b,dt));confettiStep(dt);requestAnimationFrame(loop)}
+requestAnimationFrame(loop);
+addEventListener('resize',()=>bodies.forEach(place));
+
+/* ---------- helpers ---------- */
+function tagAt(b,kind){const k=scale(),t=document.createElement('div');t.className='tag '+kind;t.textContent=kind==='f'?'⬆ Floats':'⬇ Sinks';t.style.left=b.x*k+'px';t.style.top=(b.y-b.h/2-4)*k+'px';stage.appendChild(t);setTimeout(()=>t.remove(),1700)}
+function addStars(n){S.stars+=n;$('#stars').textContent=S.stars;const c=$('#stars').parentNode;c.classList.remove('pop');void c.offsetWidth;c.style.animation='pop .35s';setTimeout(()=>c.style.animation='',400);save()}
+function overlay(html){const o=document.createElement('div');o.className='over';o.innerHTML=`<div class="res">${html}</div>`;stage.appendChild(o);return o}
+function clearOver(){stage.querySelectorAll('.over,.big').forEach(e=>e.remove())}
+function shuffle(a){a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+/* confetti */
+const cv=$('#cf'),cx=cv.getContext('2d');let conf=[];
+function confetti(n){cv.width=innerWidth;cv.height=innerHeight;const c=['#ff4f9a','#ffc531','#2fbf71','#9b5cff','#2ec4ff','#ff8a1f'];for(let i=0;i<(n||120);i++)conf.push({x:innerWidth/2+(Math.random()-.5)*200,y:innerHeight*.35,vx:(Math.random()-.5)*700,vy:-Math.random()*700-150,r:Math.random()*6,c:c[i%6],a:Math.random()*6,life:2.6})}
+function confettiStep(dt){if(!conf.length)return;cx.clearRect(0,0,cv.width,cv.height);conf=conf.filter(p=>{p.vy+=900*dt;p.x+=p.vx*dt;p.y+=p.vy*dt;p.vx*=.99;p.a+=dt*8;p.life-=dt;cx.save();cx.translate(p.x,p.y);cx.rotate(p.a);cx.fillStyle=p.c;cx.fillRect(-5,-3,10,6);cx.restore();return p.life>0&&p.y<cv.height+20});if(!conf.length)cx.clearRect(0,0,cv.width,cv.height)}
+function toStage(px,py){const r=stage.getBoundingClientRect();return{x:(px-r.left)/r.width*400,y:(py-r.top)/r.height*300,inside:px>=r.left&&px<=r.right&&py>=r.top&&py<=r.bottom}}
+
+/* ================= MODE 1: PLAY ================= */
+function freeSlot(kind,x){const used=bodies.filter(b=>b.kind===kind).map(b=>b.slot);let best=null,bd=1e9;SLOTS.forEach((s,i)=>{if(used.includes(i))return;const d=Math.abs(s-x);if(d<bd){bd=d;best=i}});return best==null?Math.floor(Math.random()*SLOTS.length):best}
+function playDrop(o,sx,sy){if(S.tested[o.id]&&bodies.some(b=>b.id===o.id))return;const kind=o.d<1?'f':'s',slot=freeSlot(kind,sx),b=makeBody(Object.assign({},o,{kind,slot}));b.x=Math.max(TL+25,Math.min(TR-25,sx));b.y=Math.min(sy,SURF-40);place(b);SND.pick();
+ drop(b,SLOTS[slot],(bb,k)=>{tagAt(bb,k);const first=!S.tested[o.id];S.tested[o.id]=k;if(first)addStars(1);say((k==='f'?'⬆ ':'⬇ ')+o.n+(k==='f'?' floats!':' sinks!'),o.fx);renderShelf();save();if(Object.keys(S.tested).length===OBJ.length&&first)setTimeout(playDone,1700)})}
+function renderShelf(){const sh=ctrl.querySelector('.shelf');if(!sh)return;sh.innerHTML=OBJ.map(o=>{const k=S.tested[o.id];return`<button class="it${k&&bodies.some(b=>b.id===o.id)?' used':''}" data-id="${o.id}" aria-label="${o.n}"><img alt="" src="${src(o.i)}"><span>${o.n}</span>${k?`<b class="${k}">${k==='f'?'⬆':'⬇'}</b>`:''}</button>`}).join('')}
+function playMode(){clearBodies();clearOver();ctrl.innerHTML=`<div class="shelf"></div><div class="row" style="margin-top:8px"><button class="btn g" id="empty"><svg viewBox="0 0 24 24"><path d="M5 12a7 7 0 1 0 2-5" stroke="#22184a" stroke-width="2.6" fill="none" stroke-linecap="round"/><path d="M4 3v5h5" stroke="#22184a" stroke-width="2.6" fill="none" stroke-linecap="round"/></svg>Empty tank</button></div>`;
+ // put back things already tested
+ OBJ.forEach(o=>{const k=S.tested[o.id];if(!k)return;const slot=freeSlot(k,200),b=makeBody(Object.assign({},o,{kind:k,slot}));b.x=SLOTS[slot];if(k==='s'){b.state='bottom';b.y=BOT-b.h/2;b.rot=(Math.random()-.5)*20}else{b.state='float';b.y=fltSlotY(b)}place(b)});
+ renderShelf();say(Object.keys(S.tested).length?'Drop more things in!':'Drag things into the water!','Hello! Drag things into the water. Will they float or sink?');
+ $('#empty').onclick=()=>{clearBodies();S.tested={};renderShelf();SND.glug();say('All clean! Try again.');save()}}
+/* drag from shelf */
+let drag=null;
+ctrl.addEventListener('pointerdown',e=>{const it=e.target.closest('.it');if(!it||S.mode!=='play')return;const o=by[it.dataset.id];if(it.classList.contains('used')){SND.boing();say('It is in the tank!');return}ac();
+ const g=document.createElement('img');g.className='ghost';g.src=src(o.i);g.style.left=e.clientX+'px';g.style.top=e.clientY+'px';document.body.appendChild(g);drag={o,g,x0:e.clientX,y0:e.clientY,moved:false};it.setPointerCapture&&it.setPointerCapture(e.pointerId);SND.pick()});
+addEventListener('pointermove',e=>{if(!drag)return;drag.g.style.left=e.clientX+'px';drag.g.style.top=e.clientY+'px';if(Math.hypot(e.clientX-drag.x0,e.clientY-drag.y0)>10)drag.moved=true});
+function endDrag(e){if(!drag)return;const d=drag;drag=null;d.g.remove();const p=toStage(e.clientX,e.clientY);if(p.inside&&d.moved)playDrop(d.o,p.x,p.y);else if(!d.moved)playDrop(d.o,200,20);else say('Drop it on the water!')}
+addEventListener('pointerup',endDrag);addEventListener('pointercancel',()=>{if(drag){drag.g.remove();drag=null}});
+function playDone(){SND.win();confetti();addStars(3);const f=OBJ.filter(o=>S.tested[o.id]==='f'),s=OBJ.filter(o=>S.tested[o.id]==='s');
+ const ov=overlay(`<img class="trophy" alt="" src="${src('1f3c6')}"><h2>You are a scientist!</h2><div class="cols"><div class="col f"><h3>⬆ Float</h3><div>${f.map(o=>`<img alt="${o.n}" src="${src(o.i)}">`).join('')}</div></div><div class="col s"><h3>⬇ Sink</h3><div>${s.map(o=>`<img alt="${o.n}" src="${src(o.i)}">`).join('')}</div></div></div><p class="fact">Light things and things with air inside float.</p><div class="row"><button class="btn p" id="ng">Play Guess</button><button class="btn g" id="cl">Close</button></div>`);
+ say('Light things float. Heavy things sink!','Well done, scientist! Light things, and things with air inside, float. Heavy things sink.');
+ ov.querySelector('#cl').onclick=()=>ov.remove();ov.querySelector('#ng').onclick=()=>setMode('guess')}
+
+/* ================= MODE 2: GUESS ================= */
+let gb=null,gbusy=false;
+function guessMode(){clearBodies();clearOver();if(!S.gorder||S.gi>=S.gorder.length){S.gorder=shuffle(['apple','potato','ice','coin','ball','stone','log','spoon']);S.gi=0;S.gres=[]}
+ ctrl.innerHTML=`<div class="dots" id="dots"></div><div class="guess"><button class="btn f" data-g="f"><svg viewBox="0 0 30 30"><path d="M15 3l9 10h-6v8h-6v-8H6z" fill="#fff"/><path d="M2 26q3-3 6.5 0t6.5 0 6.5 0 6.5 0" stroke="#fff" stroke-width="2.4" fill="none"/></svg>Float</button><button class="btn s" data-g="s"><svg viewBox="0 0 30 30"><path d="M2 5q3-3 6.5 0t6.5 0 6.5 0 6.5 0" stroke="#fff" stroke-width="2.4" fill="none"/><path d="M15 28l9-10h-6v-8h-6v8H6z" fill="#fff"/></svg>Sink</button></div>`;
+ ctrl.querySelectorAll('[data-g]').forEach(b=>b.onclick=()=>guess(b.dataset.g));nextGuess()}
+function dots(){$('#dots').innerHTML=S.gorder.map((x,i)=>`<i class="${i<S.gres.length?(S.gres[i]?'ok':'no'):(i===S.gi?'now':'')}"></i>`).join('')}
+function nextGuess(){clearBodies();gbusy=false;dots();const o=by[S.gorder[S.gi]];gb=makeBody(Object.assign({},o,{w:66,h:66}));gb.x=258;gb.y=58;place(gb);gb.el.animate([{marginTop:'0px'},{marginTop:'-8px'},{marginTop:'0px'}],{duration:1200,iterations:Infinity});
+ ctrl.querySelectorAll('[data-g]').forEach(b=>b.disabled=false);say(`${o.n}: float or sink?`,`Look! A ${o.n.toLowerCase()}. Will it float or sink? Guess!`)}
+function guess(g){if(gbusy)return;gbusy=true;ac();ctrl.querySelectorAll('[data-g]').forEach(b=>b.disabled=b.dataset.g!==g);const o=by[S.gorder[S.gi]];gb.el.getAnimations().forEach(a=>a.cancel());say(g==='f'?'You said float…':'You said sink…');
+ drop(gb,200,(b,k)=>{tagAt(b,k);const ok=k===g;S.gres.push(ok);S.gi++;if(ok){SND.ding();addStars(1);say('Yes! '+o.n+(k==='f'?' floats!':' sinks!'),'Yes! '+o.fx)}else{SND.boing();say('Oh! '+o.n+(k==='f'?' floats!':' sinks!'),'Oh! '+o.fx)}dots();save();
+  setTimeout(()=>{if(S.mode!=='guess')return;if(S.gi>=S.gorder.length)guessDone();else nextGuess()},2600)})}
+function guessDone(){const n=S.gres.filter(Boolean).length;SND.win();confetti();const ov=overlay(`<img class="trophy" alt="" src="${src(n>=6?'1f3c6':'2b50')}"><h2>${n} out of ${S.gorder.length}!</h2><div class="row" style="gap:3px;margin-bottom:6px">${S.gres.map(x=>`<img alt="" style="width:30px;height:30px;${x?'':'filter:grayscale(1);opacity:.4'}" src="${src('2b50')}">`).join('')}</div><p class="fact">The apple floats and the potato sinks. Surprise!</p><div class="row"><button class="btn p" id="ag">Play again</button><button class="btn o" id="bt">Boat game</button></div>`);
+ say(n>=6?'Super guessing!':'Good try! Play again?',`You got ${n} out of ${S.gorder.length}. ${n>=6?'Super guessing!':'Good try! Play again!'}`);
+ ov.querySelector('#ag').onclick=()=>{S.gorder=null;guessMode()};ov.querySelector('#bt').onclick=()=>setMode('boat')}
+
+/* ================= MODE 3: CLAY BOAT ================= */
+const CLAY=['<svg viewBox="0 0 100 100"><defs><radialGradient id="cl" cx=".35" cy=".3"><stop offset="0" stop-color="#ff9e6b"/><stop offset="1" stop-color="#d4501f"/></radialGradient></defs><circle cx="50" cy="52" r="42" fill="url(#cl)"/><circle cx="34" cy="36" r="9" fill="#fff" opacity=".35"/><circle cx="62" cy="66" r="3" fill="#b8431a"/><circle cx="45" cy="72" r="2.5" fill="#b8431a"/></svg>',
+'<svg viewBox="0 0 160 70"><defs><radialGradient id="cl2" cx=".4" cy=".3"><stop offset="0" stop-color="#ff9e6b"/><stop offset="1" stop-color="#d4501f"/></radialGradient></defs><ellipse cx="80" cy="40" rx="74" ry="24" fill="url(#cl2)"/><ellipse cx="60" cy="30" rx="18" ry="5" fill="#fff" opacity=".3"/></svg>',
+'<svg viewBox="0 0 160 70"><defs><linearGradient id="cl3" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff9e6b"/><stop offset="1" stop-color="#c9461a"/></linearGradient></defs><path d="M4 14 Q8 66 80 66 Q152 66 156 14 Q150 20 80 22 Q10 20 4 14Z" fill="url(#cl3)"/><path d="M4 14 Q80 30 156 14" stroke="#a83a12" stroke-width="3" fill="none"/><ellipse cx="80" cy="16" rx="70" ry="5" fill="#8f3410" opacity=".55"/></svg>'];
+let boat=null,coins=0,bstage=0,bsunk=false;
+function boatMode(){clearBodies();clearOver();coins=0;bstage=0;bsunk=false;
+ boat=makeBody({html:CLAY[0],w:56,h:56,d:1.6,n:'Clay'});boat.x=255;boat.y=58;place(boat);
+ ctrl.innerHTML=`<div class="row" id="brow"><button class="btn o" id="bdrop"><img alt="" src="${src('1f4a7')}">Drop the clay</button></div>`;
+ $('#bdrop').onclick=dropBall;say('Clay ball. Float or sink?','This is a clay ball. Drop it in. Will it float or sink?')}
+function dropBall(){ac();$('#bdrop').disabled=true;drop(boat,200,(b,k)=>{tagAt(b,k);say('It sinks! Let us make a boat.','It sinks! Can we make it float? Let us change its shape!');setTimeout(()=>{if(S.mode!=='boat')return;lift();},1800)})}
+function lift(){boat.state='hold';boat.vr=0;boat.rot=0;const y0=boat.y,t0=performance.now();SND.glug();(function up(now){const p=Math.min(1,(now-t0)/700);boat.y=y0+(58-y0)*(1-Math.pow(1-p,3));boat.x=200+55*(1-Math.pow(1-p,3));place(boat);if(p<1)requestAnimationFrame(up)})(t0);
+ $('#brow').innerHTML=`<button class="btn p" id="sq"><img alt="" src="${src('270b')}">Squash it! <span id="sqn">0/3</span></button>`;$('#sq').onclick=squash}
+let sq=0;
+function squash(){ac();sq++;SND.squish();boat.el.animate([{transform:boat.el.style.transform+' scale(1.25,.7)'},{transform:boat.el.style.transform}],{duration:260});$('#sqn').textContent=sq+'/3';
+ if(sq===1){boat.el.innerHTML=CLAY[1];boat.w=96;boat.h=40;place(boat);say('Flat! Squash more!')}
+ else if(sq===2){boat.el.innerHTML=CLAY[2];boat.w=118;boat.h=46;place(boat);say('Push up the sides!')}
+ else{sq=0;boat.d=.22;boat.vr=0;bstage=1;say('A boat! Put it in!','Now it is a boat shape! Put it in the water.');$('#brow').innerHTML=`<button class="btn f" id="bput"><img alt="" src="${src('1f4a7')}">Put it in</button>`;$('#bput').onclick=putBoat}}
+function putBoat(){$('#bput').disabled=true;boat.vr=0;drop(boat,200,(b,k)=>{b.rot=0;if(k==='f'){SND.ding();addStars(3);confetti(60);tagAt(b,'f');say('It floats! Now load coins!','Wow! The same clay floats now, because of its boat shape! How many coins can it carry?');
+ $('#brow').innerHTML=`<div class="coins"><button class="btn o" id="addc"><img alt="" src="${src('1fa99')}">Add a coin</button><div class="cnt" id="cnt"><img alt="" src="${src('1fa99')}"> 0</div></div>`;$('#addc').onclick=addCoin}})}
+function addCoin(){if(bsunk)return;ac();coins++;SND.coin();$('#cnt').innerHTML=`<img alt="" src="${src('1fa99')}"> ${coins}`;
+ const c=document.createElement('img');c.src=src('1fa99');c.alt='';c.style.cssText=`position:absolute;width:24%;height:auto;left:${14+((coins-1)%5)*14}%;top:${-8-Math.floor((coins-1)/5)*18}%;filter:drop-shadow(0 2px 1px #0004);animation:pop .3s`;boat.el.appendChild(c);
+ boat.d=.22+coins*.115;const r=boat.h/2;ripples.push({x:boat.x,age:.5,a:2});
+ if(boat.d>=1){bsunk=true;boat.state='fall';boat.vy=40;boat.splashed=true;boat.vr=25;SND.glug();bubbleAt(boat.x,SURF+8,14);
+  boat.onDone=()=>{const n=coins-1;if(n>S.best)S.best=n;addStars(n);SND.win();confetti();save();
+   const ov=overlay(`<img class="trophy" alt="" src="${src('1f3c6')}"><h2>Your boat carried ${n} coins!</h2><p class="fact">Coin ${coins} made it too heavy. Big iron ships float because of their shape!</p><p class="fact">Best: ${S.best} coins</p><div class="row"><button class="btn p" id="ba">Try again</button><button class="btn g" id="bp">Play</button></div>`);
+   say(`${n} coins! Too heavy now!`,`Glug glug! Your boat carried ${n} coins. Then it got too heavy and sank. Big ships float because of their boat shape!`);
+   ov.querySelector('#ba').onclick=boatMode;ov.querySelector('#bp').onclick=()=>setMode('play')};
+  $('#addc').disabled=true}
+ else if(coins===3)say('It is going lower!');else if(boat.d>.85)say('Careful! Nearly full!')}
+
+/* ---------- modes ---------- */
+function setMode(m){S.mode=m;document.querySelectorAll('.tab').forEach(t=>t.classList.toggle('on',t.dataset.m===m));sq=0;({play:playMode,guess:guessMode,boat:boatMode})[m]();save()}
+document.querySelectorAll('.tab').forEach(t=>t.onclick=()=>{ac();SND.pick();setMode(t.dataset.m)});
+function start(d){if(d&&typeof d==='object'&&d.tested)S=Object.assign(S,d);$('#stars').textContent=S.stars;sndIcon();setMode(S.mode||'play')}
+/* blink */
+setInterval(()=>{const e=$('#eye');e.style.transform='scaleY(.1)';e.style.transformOrigin='40px 38px';setTimeout(()=>e.style.transform='',140)},3200);
+hot&&hot.ready?hot.ready(start):start(hot&&hot.data);
+}
+</script>
+</body>
+</html>
