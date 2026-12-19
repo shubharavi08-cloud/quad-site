@@ -193,7 +193,7 @@ const A=[{id:'elephant',n:'Elephant',m:'walk'},{id:'cow',n:'Cow',m:'walk'},{id:'
 {id:'eagle',n:'Eagle',m:'fly'},{id:'parrot',n:'Parrot',m:'fly'},{id:'butterfly',n:'Butterfly',m:'fly'},{id:'bee',n:'Bee',m:'fly'}];
 const by=Object.fromEntries(A.map(a=>[a.id,a]));
 const ZN={fly:{n:'Fly',y:[0,130]},walk:{n:'Walk',y:[130,205]},swim:{n:'Swim',y:[205,300]}};
-const SCENE=K.sky('#7fd3ff','#e2f7ff')+K.clouds+`<path d="M0 140 Q100 120 200 134 T400 128 V215 H0Z" fill="#8be36b"/><g fill="#3fae4a"><circle cx="40" cy="128" r="22"/><circle cx="360" cy="124" r="26"/></g>
+const SCENE=K.sky('#7fd3ff','#e2f7ff')+K.clouds+`<path d="M0 140 Q100 120 200 134 T400 128 V215 H0Z" fill="#8be36b"/><g><rect x="36" y="118" width="8" height="30" fill="#8a5a2b"/><circle cx="40" cy="112" r="18" fill="#3fae4a"/><rect x="356" y="112" width="8" height="34" fill="#8a5a2b"/><circle cx="360" cy="104" r="22" fill="#3fae4a"/></g>
 <path d="M0 205 Q100 196 200 204 T400 200 V300 H0Z" fill="#1f8fe0"/><g fill="#fff" opacity=".35">${Array.from({length:10},(_,i)=>`<circle cx="${20+i*40}" cy="${250+(i%3)*14}" r="3"/>`).join('')}</g>
 <g font-family="Fredoka,sans-serif" font-size="13" font-weight="700" fill="#fff"><text x="12" y="110">FLY</text><text x="12" y="192">WALK</text><text x="12" y="228">SWIM</text></g>`;
 const zoneAt=y=>y<130?'fly':y<205?'walk':'swim';

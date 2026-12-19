@@ -190,14 +190,14 @@ return K})();
 (()=>{
 const C=[{id:'carrot',n:'Carrot',p:'root',how:'pull',x:70,y:214},{id:'sweetpotato',n:'Sweet potato',p:'root',how:'pull',x:120,y:214},
 {id:'leafy',n:'Spinach',p:'leaf',how:'pluck',x:172,y:200},{id:'herb',n:'Coriander',p:'leaf',how:'pluck',x:222,y:200},
-{id:'mango',n:'Mango',p:'fruit',how:'shake',x:322,y:96},{id:'tomato',n:'Tomato',p:'fruit',how:'pluck',x:272,y:196},{id:'banana',n:'Banana',p:'fruit',how:'pluck',x:350,y:150},
+{id:'mango',n:'Mango',p:'fruit',how:'shake',x:252,y:100},{id:'tomato',n:'Tomato',p:'fruit',how:'pluck',x:272,y:196},{id:'banana',n:'Banana',p:'fruit',how:'pluck',x:350,y:150},
 {id:'corn',n:'Corn',p:'seed',how:'pluck',x:40,y:166},{id:'wheat',n:'Wheat',p:'seed',how:'pluck',x:100,y:160},{id:'peanut',n:'Peanut',p:'seed',how:'pull',x:240,y:240}];
 const PART={root:{n:'Root',x:60},leaf:{n:'Leaf',x:150},fruit:{n:'Fruit',x:240},seed:{n:'Seed',x:330}};
 const SCENE=K.sky('#8fdcff','#f0fbff')+`<path d="M0 170 Q200 150 400 168 V300 H0Z" fill="#7ad457"/><rect x="0" y="205" width="400" height="40" fill="#8a5a33"/><g stroke="#6e4524" stroke-width="2">${Array.from({length:10},(_,i)=>`<line x1="${i*40}" y1="215" x2="${i*40+20}" y2="215"/>`).join('')}</g>
-<rect x="312" y="96" width="14" height="110" fill="#8a5a2b"/><circle cx="320" cy="80" r="44" fill="#3fae4a"/><circle cx="292" cy="98" r="26" fill="#37a043"/>
+<rect x="243" y="96" width="14" height="110" fill="#8a5a2b"/><circle cx="250" cy="82" r="44" fill="#3fae4a"/><circle cx="222" cy="100" r="26" fill="#37a043"/>
 ${Object.entries({root:60,leaf:150,fruit:240,seed:330}).map(([k,x])=>`<g transform="translate(${x} 272)"><path d="M-34 -16 H34 L28 22 H-28Z" fill="#c98d4a"/><path d="M-34 -16 H34" stroke="#8a5a2b" stroke-width="4"/><text y="10" text-anchor="middle" font-size="13" font-weight="700" fill="#fff" font-family="Fredoka,sans-serif">${PART[k].n.toUpperCase()}</text></g>`).join('')}`;
 let got={};
-function harvest(){got={};C.forEach(c=>{const b=K.body({img:c.id,x:c.x,y:c.how==='pull'?c.y+8:c.y,w:c.how==='pull'?38:40,z:4});b.c=c;
+function harvest(){got={};C.forEach(c=>{const b=K.body({img:c.id,x:c.x,y:c.how==='pull'?c.y+8:c.y,w:c.how==='pull'?44:46,z:4});b.c=c;
  if(c.how==='pull'){const top=K.body({img:'leafy',x:c.x,y:c.y-18,w:22,z:5});b.top=top;b.el.style.clipPath='inset(0 0 50% 0)'}
  b.el.style.pointerEvents='auto';b.el.style.cursor='pointer';if(b.top){b.top.el.style.pointerEvents='auto';b.top.el.style.cursor='pointer';b.top.el.onclick=()=>pick(b)}b.el.onclick=()=>pick(b)});
  K.ctrl.innerHTML='<p class="fact" style="text-align:center;margin:0">Tap each plant to harvest it. It goes into the right basket!</p>';K.say('Harvest time!','Harvest time! Tap each plant. Which part do we eat?')}
