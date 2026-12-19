@@ -12,11 +12,11 @@
 *{box-sizing:border-box;min-width:0}
 html,body{margin:0}
 body{font:600 18px/1.3 Fredoka,"Baloo 2",system-ui,sans-serif;color:var(--ink);background:#ffd84d;background-image:radial-gradient(circle at 12% 18%,#ff8fc0 0 90px,transparent 91px),radial-gradient(circle at 92% 8%,#7fe0ff 0 120px,transparent 121px),radial-gradient(circle at 85% 95%,#8ef0b4 0 140px,transparent 141px),linear-gradient(160deg,#ffe46b,#ffb84d);min-height:100vh;overflow-x:clip;-webkit-tap-highlight-color:transparent;user-select:none;-webkit-user-select:none}
-.app{max-width:760px;margin:0 auto;padding:10px 10px 22px;display:flex;flex-direction:column;gap:9px}
+.app{max-width:640px;margin:0 auto;padding:10px 10px 22px;display:flex;flex-direction:column;gap:9px}
 header{display:flex;align-items:center;gap:9px}
 .logo{width:50px;height:50px;border-radius:14px;background:#fff;box-shadow:0 3px 0 #0002;flex:none;object-fit:contain;padding:2px}
 .ttl{flex:1}
-h1{margin:0;font-size:clamp(28px,7vw,40px);line-height:1.02;font-weight:700;color:#fff;text-shadow:0 3px 0 #e0457f,0 5px 0 #0002;letter-spacing:.5px}
+h1{margin:0;white-space:nowrap;font-size:clamp(25px,6.6vw,40px);line-height:1.02;font-weight:700;color:#fff;text-shadow:0 3px 0 #e0457f,0 5px 0 #0002;letter-spacing:.5px}
 .sub{font-size:15px;color:#7a3a00;font-weight:600}
 .chip{background:#fff;border-radius:99px;padding:5px 12px;font-size:20px;font-weight:700;box-shadow:0 3px 0 #0002;display:flex;align-items:center;gap:4px;white-space:nowrap}
 .chip img{width:24px;height:24px}
@@ -57,6 +57,7 @@ h1{margin:0;font-size:clamp(28px,7vw,40px);line-height:1.02;font-weight:700;colo
 .btn:active{transform:translateY(3px);box-shadow:0 2px 0 #0003}
 .btn svg,.btn img{width:30px;height:30px}
 .btn.f{background:var(--grass)}.btn.s{background:var(--deep)}.btn.p{background:var(--pink)}.btn.o{background:#ff8a1f}.btn.g{background:#fff;color:var(--ink)}
+.btn.sm{font-size:18px;min-height:42px;padding:5px 14px;border-radius:14px;box-shadow:0 3px 0 #0002}.btn.sm svg{width:22px;height:22px}
 .btn[disabled]{opacity:.45;pointer-events:none}
 .guess{display:grid;grid-template-columns:1fr 1fr;gap:10px}
 .guess .btn{justify-content:center;min-height:64px;font-size:26px}
@@ -88,7 +89,7 @@ canvas.cf{position:fixed;inset:0;width:100vw;height:100vh;pointer-events:none;z-
 <div class="app">
 <header>
 <img class="logo" alt="QUAD Academy" src="/quad_logo.jpg">
-<div class="ttl"><h1>Float or Sink?</h1><div class="sub">QUAD Science Lab · Grades 1 to 3</div></div>
+<div class="ttl"><h1>Float or Sink?</h1><div class="sub">Science Lab · Grades 1–3</div></div>
 <div class="chip" aria-label="Stars"><img alt="" data-i="2b50"><span id="stars">0</span></div>
 <button class="ib" id="snd" aria-label="Sound on or off"></button>
 </header>
@@ -245,7 +246,7 @@ function freeSlot(kind,x){const used=bodies.filter(b=>b.kind===kind).map(b=>b.sl
 function playDrop(o,sx,sy){if(S.tested[o.id]&&bodies.some(b=>b.id===o.id))return;const kind=o.d<1?'f':'s',slot=freeSlot(kind,sx),b=makeBody(Object.assign({},o,{kind,slot}));b.x=Math.max(TL+25,Math.min(TR-25,sx));b.y=Math.min(sy,SURF-40);place(b);SND.pick();
  drop(b,SLOTS[slot],(bb,k)=>{tagAt(bb,k);const first=!S.tested[o.id];S.tested[o.id]=k;if(first)addStars(1);say((k==='f'?'⬆ ':'⬇ ')+o.n+(k==='f'?' floats!':' sinks!'),o.fx);renderShelf();save();if(Object.keys(S.tested).length===OBJ.length&&first)setTimeout(playDone,1700)})}
 function renderShelf(){const sh=ctrl.querySelector('.shelf');if(!sh)return;sh.innerHTML=OBJ.map(o=>{const k=S.tested[o.id];return`<button class="it${k&&bodies.some(b=>b.id===o.id)?' used':''}" data-id="${o.id}" aria-label="${o.n}"><img alt="" src="${src(o.i)}"><span>${o.n}</span>${k?`<b class="${k}">${k==='f'?'⬆':'⬇'}</b>`:''}</button>`}).join('')}
-function playMode(){clearBodies();clearOver();ctrl.innerHTML=`<div class="shelf"></div><div class="row" style="margin-top:8px"><button class="btn g" id="empty"><svg viewBox="0 0 24 24"><path d="M5 12a7 7 0 1 0 2-5" stroke="#22184a" stroke-width="2.6" fill="none" stroke-linecap="round"/><path d="M4 3v5h5" stroke="#22184a" stroke-width="2.6" fill="none" stroke-linecap="round"/></svg>Empty tank</button></div>`;
+function playMode(){clearBodies();clearOver();ctrl.innerHTML=`<div class="shelf"></div><div class="row" style="margin-top:8px"><button class="btn g sm" id="empty"><svg viewBox="0 0 24 24"><path d="M5 12a7 7 0 1 0 2-5" stroke="#22184a" stroke-width="2.6" fill="none" stroke-linecap="round"/><path d="M4 3v5h5" stroke="#22184a" stroke-width="2.6" fill="none" stroke-linecap="round"/></svg>Empty tank</button></div>`;
  // put back things already tested
  OBJ.forEach(o=>{const k=S.tested[o.id];if(!k)return;const slot=freeSlot(k,200),b=makeBody(Object.assign({},o,{kind:k,slot}));b.x=SLOTS[slot];if(k==='s'){b.state='bottom';b.y=BOT-b.h/2;b.rot=(Math.random()-.5)*20}else{b.state='float';b.y=fltSlotY(b)}place(b)});
  renderShelf();say(Object.keys(S.tested).length?'Drop more things in!':'Drag things into the water!','Hello! Drag things into the water. Will they float or sink?');
@@ -297,7 +298,7 @@ function squash(){ac();sq++;SND.squish();boat.el.animate([{transform:boat.el.sty
 function putBoat(){$('#bput').disabled=true;boat.vr=0;drop(boat,200,(b,k)=>{b.rot=0;if(k==='f'){SND.ding();addStars(3);confetti(60);tagAt(b,'f');say('It floats! Now load coins!','Wow! The same clay floats now, because of its boat shape! How many coins can it carry?');
  $('#brow').innerHTML=`<div class="coins"><button class="btn o" id="addc"><img alt="" src="${src('1fa99')}">Add a coin</button><div class="cnt" id="cnt"><img alt="" src="${src('1fa99')}"> 0</div></div>`;$('#addc').onclick=addCoin}})}
 function addCoin(){if(bsunk)return;ac();coins++;SND.coin();$('#cnt').innerHTML=`<img alt="" src="${src('1fa99')}"> ${coins}`;
- const c=document.createElement('img');c.src=src('1fa99');c.alt='';c.style.cssText=`position:absolute;width:24%;height:auto;left:${14+((coins-1)%5)*14}%;top:${-8-Math.floor((coins-1)/5)*18}%;filter:drop-shadow(0 2px 1px #0004);animation:pop .3s`;boat.el.appendChild(c);
+ const c=document.createElement('img');c.src=src('1fa99');c.alt='';c.style.cssText=`position:absolute;width:24%;height:auto;left:${14+((coins-1)%5)*14}%;top:${-1-Math.floor((coins-1)/5)*18}%;filter:drop-shadow(0 2px 1px #0004);animation:pop .3s`;boat.el.appendChild(c);
  boat.d=.22+coins*.115;const r=boat.h/2;ripples.push({x:boat.x,age:.5,a:2});
  if(boat.d>=1){bsunk=true;boat.state='fall';boat.vy=40;boat.splashed=true;boat.vr=25;SND.glug();bubbleAt(boat.x,SURF+8,14);
   boat.onDone=()=>{const n=coins-1;if(n>S.best)S.best=n;addStars(n);SND.win();confetti();save();
