@@ -207,7 +207,7 @@ M.spots=(n,b,j)=>{const cols=Math.ceil(Math.sqrt(n*b.w/b.h)),rows=Math.ceil(n/co
 M.big=(x,y,t,cls)=>{const k=K.scale(),e=document.createElement('div');e.className='big'+(cls?' '+cls:'');e.innerHTML=t;e.style.left=x*k+'px';e.style.top=y*k+'px';K.layer.appendChild(e);return e};
 M.words=['zero','one','two','three','four','five','six','seven','eight','nine','ten','eleven','twelve','thirteen','fourteen','fifteen','sixteen','seventeen','eighteen','nineteen','twenty'];
 /* answer buttons */
-M.buttons=(ch,cb,o)=>{o=o||{};K.ctrl.innerHTML=`<div id="qd"></div><div class="grid2" style="--n:${o.cols||ch.length}">${ch.map((v,i)=>`<button class="btn ${o.cls?o.cls[i%o.cls.length]:['s','o','v','f'][i%4]} nb ${String(v).length>3?'nbw':''}" data-v="${v}">${v}</button>`).join('')}</div>`;K.ctrl.querySelectorAll('.nb').forEach(b=>b.onclick=()=>cb(b.dataset.v,b))};
+M.buttons=(ch,cb,o)=>{o=o||{};const prev=(K.$('#qd')||{}).innerHTML||'';K.ctrl.innerHTML=`<div id="qd">${prev}</div><div class="grid2" style="--n:${o.cols||ch.length}">${ch.map((v,i)=>`<button class="btn ${o.cls?o.cls[i%o.cls.length]:['s','o','v','f'][i%4]} nb ${String(v).length>3?'nbw':''}" data-v="${v}">${v}</button>`).join('')}</div>`;K.ctrl.querySelectorAll('.nb').forEach(b=>b.onclick=()=>cb(b.dataset.v,b))};
 /* quick game runner: o={mode,n,round:i=>({q,qs,a,ch,draw,yes,no}),title,fact,again,other} */
 M.quiz=o=>{const n=o.n||8;let i=0,res=[],busy=false,r;
  const go=()=>{busy=false;K.layer.innerHTML='';K.svg.querySelector('#play').innerHTML='';r=o.round(i);r.draw&&r.draw();
@@ -238,10 +238,10 @@ return M})();
 const SCENE=K.sky('#c9f0ff','#f2fbff')+`<line x1="10" y1="104" x2="390" y2="104" stroke="#8a5a2b" stroke-width="3"/><rect y="250" width="400" height="50" fill="#ffd9a0"/><rect x="10" y="176" width="380" height="70" rx="14" fill="#fff" opacity=".7"/>`;
 const COL=['#ff4f9a','#2fbf71','#1660d8','#ff8a1f','#9b5cff','#ffc531','#2ec4ff','#e8323c'];
 const sock=c=>`<svg viewBox="0 0 30 40"><path d="M8 2 H20 V22 L28 30 Q30 38 22 38 L10 34 Q6 32 8 26Z" fill="${c}"/><rect x="8" y="2" width="12" height="5" fill="#fff"/><circle cx="20" cy="34" r="3" fill="#fff8"/></svg>`;
-function round(i,done,dots){const N=[6,7,10,9,12,11,8,13][i];let moved=0;const lab=M.big(200,152,'0 socks');lab.style.fontSize='clamp(15px,4.2vw,22px)';
+function round(i,done,dots){const N=[6,7,10,9,12,11,8,13][i];let moved=0;const lab=M.big(200,272,'0 socks');lab.style.fontSize='clamp(15px,4.2vw,22px)';
  for(let k=0;k<N;k++){const x=28+k*(344/(N-1)),y=124+(k%2)*8;K.body({html:'<svg viewBox="0 0 10 10"><rect x="4" y="0" width="2" height="10" fill="#8a5a2b"/></svg>',x,y:110,w:6,h:12,z:4});
-  const b=K.body({html:sock(COL[Math.floor(k/2)%8]),x,y:y+12,w:26,h:34,z:3});b.el.firstElementChild.style.animation=`bob ${1+k%3*.2}s infinite`;
-  M.tap(b,()=>{if(b.done)return;b.done=1;const p=Math.floor(moved/2),s=moved%2;moved++;K.sfx.pop();b.el.firstElementChild.style.animation='';K.tween(b,{x:36+p*48+s*18,y:212},350);lab.textContent=`${moved} sock${moved>1?'s':''}`;M.count(moved);if(moved===N)setTimeout(ask,500)})}
+  const b=K.body({html:sock(COL[Math.floor(k/2)%8]),x,y:y+16,w:32,h:42,z:3});
+  M.tap(b,()=>{if(b.done)return;b.done=1;const p=Math.floor(moved/2),s=moved%2;moved++;K.sfx.pop();b.el.firstElementChild.style.animation='';K.tween(b,{x:36+p*50+s*20,y:212},350);lab.textContent=`${moved} sock${moved>1?'s':''}`;M.count(moved);if(moved===N)setTimeout(ask,500)})}
  K.ctrl.innerHTML=M.hint('Tap every sock to make pairs!');K.$('#qd').innerHTML=dots();
  K.say('Make pairs of socks!',`Tap the socks on the line to put them in pairs.`);
  function ask(){const odd=N%2===1;if(odd)K.tag(36+Math.floor((N-1)/2)*48,186,'All alone!','no');K.say(`${N} socks. Odd or even?`,odd?`${N} socks. One sock has no partner. Is ${N} odd or even?`:`${N} socks. Every sock has a partner. Is ${N} odd or even?`);

@@ -207,7 +207,7 @@ M.spots=(n,b,j)=>{const cols=Math.ceil(Math.sqrt(n*b.w/b.h)),rows=Math.ceil(n/co
 M.big=(x,y,t,cls)=>{const k=K.scale(),e=document.createElement('div');e.className='big'+(cls?' '+cls:'');e.innerHTML=t;e.style.left=x*k+'px';e.style.top=y*k+'px';K.layer.appendChild(e);return e};
 M.words=['zero','one','two','three','four','five','six','seven','eight','nine','ten','eleven','twelve','thirteen','fourteen','fifteen','sixteen','seventeen','eighteen','nineteen','twenty'];
 /* answer buttons */
-M.buttons=(ch,cb,o)=>{o=o||{};K.ctrl.innerHTML=`<div id="qd"></div><div class="grid2" style="--n:${o.cols||ch.length}">${ch.map((v,i)=>`<button class="btn ${o.cls?o.cls[i%o.cls.length]:['s','o','v','f'][i%4]} nb ${String(v).length>3?'nbw':''}" data-v="${v}">${v}</button>`).join('')}</div>`;K.ctrl.querySelectorAll('.nb').forEach(b=>b.onclick=()=>cb(b.dataset.v,b))};
+M.buttons=(ch,cb,o)=>{o=o||{};const prev=(K.$('#qd')||{}).innerHTML||'';K.ctrl.innerHTML=`<div id="qd">${prev}</div><div class="grid2" style="--n:${o.cols||ch.length}">${ch.map((v,i)=>`<button class="btn ${o.cls?o.cls[i%o.cls.length]:['s','o','v','f'][i%4]} nb ${String(v).length>3?'nbw':''}" data-v="${v}">${v}</button>`).join('')}</div>`;K.ctrl.querySelectorAll('.nb').forEach(b=>b.onclick=()=>cb(b.dataset.v,b))};
 /* quick game runner: o={mode,n,round:i=>({q,qs,a,ch,draw,yes,no}),title,fact,again,other} */
 M.quiz=o=>{const n=o.n||8;let i=0,res=[],busy=false,r;
  const go=()=>{busy=false;K.layer.innerHTML='';K.svg.querySelector('#play').innerHTML='';r=o.round(i);r.draw&&r.draw();
@@ -223,6 +223,13 @@ M.rounds=o=>{const n=o.n||5;let i=0,res=[];
 M.tap=(b,f)=>{b.el.classList.add('tap');b.el.style.pointerEvents='auto';b.el.style.touchAction='none';b.el.addEventListener('pointerdown',e=>{e.preventDefault();K.ac();f(b,e)});return b};
 M.hint=(t)=>`<div id="qd"></div><div style="text-align:center;font-size:clamp(17px,4.6vw,22px);padding:4px 0">${t}</div>`;
 M.count=n=>{K.speak(M.words[n]||String(n));K.tone(330*Math.pow(1.06,n),0,.15,'triangle',.18)};
+M.ROD=`<svg viewBox="0 0 12 100" preserveAspectRatio="none">${[...Array(10)].map((_,k)=>`<rect x="1" y="${k*10+.5}" width="10" height="9.4" rx="1.5" fill="#2ec4ff" stroke="#1660d8" stroke-width="1"/>`).join('')}</svg>`;
+M.CUBE=`<svg viewBox="0 0 12 12"><rect x="1" y="1" width="10" height="10" rx="2" fill="#ffc531" stroke="#d98a12" stroke-width="1.2"/></svg>`;
+/* base-ten set: lay out rods then cubes inside box {x,y,w,h}; returns {rods,cubes,lay} */
+M.base10=(n,box,z)=>{const o={rods:[],cubes:[],box};for(let k=0;k<Math.floor(n/10);k++)o.rods.push(K.body({html:M.ROD,x:box.x,y:box.y,w:12,h:100,z:z||3}));for(let k=0;k<n%10;k++)o.cubes.push(K.body({html:M.CUBE,x:box.x,y:box.y,w:13,h:13,z:z||3}));o.lay=(ms)=>M.lay(o,ms);o.lay(0);return o};
+M.lay=(o,ms)=>{const b=o.box,rows=Math.max(1,Math.ceil(o.rods.length*15/(b.w-40))),per=Math.ceil(o.rods.length/rows)||1;const P=[];o.rods.forEach((r,k)=>P.push([r,b.x+8+(k%per)*15,b.y+54+Math.floor(k/per)*104]));
+ const cx=b.x+8+Math.min(o.rods.length,per)*15+10;o.cubes.forEach((c,k)=>P.push([c,cx+(k%5)*14,b.y+12+Math.floor(k/5)*14]));P.forEach(([q,x,y])=>{if(ms)K.tween(q,{x,y},ms);else{q.x=x;q.y=y;K.place(q)}})};
+M.val=o=>o.rods.length*10+o.cubes.length;
 return M})();
 
 /* Grade 1 Maths · Equal groups: share sweets on plates */

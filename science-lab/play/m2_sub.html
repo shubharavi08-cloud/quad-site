@@ -207,7 +207,7 @@ M.spots=(n,b,j)=>{const cols=Math.ceil(Math.sqrt(n*b.w/b.h)),rows=Math.ceil(n/co
 M.big=(x,y,t,cls)=>{const k=K.scale(),e=document.createElement('div');e.className='big'+(cls?' '+cls:'');e.innerHTML=t;e.style.left=x*k+'px';e.style.top=y*k+'px';K.layer.appendChild(e);return e};
 M.words=['zero','one','two','three','four','five','six','seven','eight','nine','ten','eleven','twelve','thirteen','fourteen','fifteen','sixteen','seventeen','eighteen','nineteen','twenty'];
 /* answer buttons */
-M.buttons=(ch,cb,o)=>{o=o||{};K.ctrl.innerHTML=`<div id="qd"></div><div class="grid2" style="--n:${o.cols||ch.length}">${ch.map((v,i)=>`<button class="btn ${o.cls?o.cls[i%o.cls.length]:['s','o','v','f'][i%4]} nb ${String(v).length>3?'nbw':''}" data-v="${v}">${v}</button>`).join('')}</div>`;K.ctrl.querySelectorAll('.nb').forEach(b=>b.onclick=()=>cb(b.dataset.v,b))};
+M.buttons=(ch,cb,o)=>{o=o||{};const prev=(K.$('#qd')||{}).innerHTML||'';K.ctrl.innerHTML=`<div id="qd">${prev}</div><div class="grid2" style="--n:${o.cols||ch.length}">${ch.map((v,i)=>`<button class="btn ${o.cls?o.cls[i%o.cls.length]:['s','o','v','f'][i%4]} nb ${String(v).length>3?'nbw':''}" data-v="${v}">${v}</button>`).join('')}</div>`;K.ctrl.querySelectorAll('.nb').forEach(b=>b.onclick=()=>cb(b.dataset.v,b))};
 /* quick game runner: o={mode,n,round:i=>({q,qs,a,ch,draw,yes,no}),title,fact,again,other} */
 M.quiz=o=>{const n=o.n||8;let i=0,res=[],busy=false,r;
  const go=()=>{busy=false;K.layer.innerHTML='';K.svg.querySelector('#play').innerHTML='';r=o.round(i);r.draw&&r.draw();
@@ -240,7 +240,7 @@ const PAIRS=[[38,15],[47,23],[56,31],[42,17],[53,26],[61,24],[75,38],[84,49]];
 function round(i,done,dots){const [a,b]=PAIRS[i];let S=M.base10(a,{x:20,y:122,w:280,h:120}),gone=0;
  const lab=M.big(160,92,`${a} − ${b}`),gl=M.big(352,150,'0');K.body({img:'basket',x:352,y:206,w:64,z:2});
  const wire=()=>{S.rods.concat(S.cubes).forEach(q=>{if(q.wired)return;q.wired=1;M.tap(q,()=>{if(K.ctrl.dataset.lock)return;const isRod=S.rods.includes(q);if(gone+(isRod?10:1)>b){K.sfx.boing();K.say(isRod&&S.cubes.length<b-gone?'Break a ten into ones first!':'That is too many!');return}
-   if(isRod)S.rods.splice(S.rods.indexOf(q),1);else S.cubes.splice(S.cubes.indexOf(q),1);gone+=isRod?10:1;gl.textContent=gone;K.sfx.pop();K.tween(q,{x:352,y:200,w:isRod?6:8,h:isRod?40:8},400).then(()=>q.el.remove());if(gone===b){K.ctrl.dataset.lock=1;setTimeout(ask,600)}})})};wire();
+   if(isRod)S.rods.splice(S.rods.indexOf(q),1);else S.cubes.splice(S.cubes.indexOf(q),1);gone+=isRod?10:1;gl.textContent=gone;K.sfx.pop();M.lay(S,250);K.tween(q,{x:352,y:200,w:isRod?6:8,h:isRod?40:8},400).then(()=>q.el.remove());if(gone===b){K.ctrl.dataset.lock=1;setTimeout(ask,600)}})})};wire();
  K.ctrl.innerHTML=`<div id="qd">${dots()}</div><div class="row" style="justify-content:center;margin-top:4px"><button class="btn o" id="brk">Break a ten</button></div>`;
  K.say(`Take away ${b}!`,`Rani has ${a} beads and uses ${b} for a bracelet. Tap blocks to take away ${b}. Break a ten if you need more ones.`);
  K.$('#brk').onclick=()=>{if(!S.rods.length||K.ctrl.dataset.lock)return;const r=S.rods.pop();const x=r.x,y=r.y;r.el.remove();for(let k=0;k<10;k++)S.cubes.push(K.body({html:M.CUBE,x,y:y-45+k*10,w:13,h:13,z:3}));M.lay(S,500);wire();K.sfx.ding();K.say('1 ten is now 10 ones!')};
