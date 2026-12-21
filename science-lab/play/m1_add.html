@@ -236,14 +236,14 @@ const SCENE=K.sky('#8fd8ff','#e4f7ff')+K.clouds+`<rect x="0" y="96" width="400" 
 const bs=k=>({x:318+(k%5)*14,y:272-Math.floor(k/5)*14});
 function farm(i,done,dots){const a=[2,3,4,3,5,6][i],b=[1,2,2,4,3,4][i],v=M.pick(VEG);let n=0,tot=a+b;
  const la=M.big(78,262,String(a)),lb=M.big(222,262,String(b)),lt=M.big(346,214,'0');
- const plant=(cnt,box)=>M.spots(cnt,box,.3).forEach(p=>{const s=K.body({img:v[0],x:p.x,y:p.y,w:34,z:3});M.tap(s,()=>{if(s.done)return;s.done=1;n++;M.count(n);lt.textContent=n;const t=bs(n-1);K.tween(s,{x:t.x,y:t.y,w:24,h:24},420).then(()=>{if(n===tot&&!s.last){s.last=1;ask()}})})});
+ const plant=(cnt,box)=>M.spots(cnt,box,.3).forEach(p=>{const s=K.body({img:v[0],x:p.x,y:p.y,w:40,z:3});M.tap(s,()=>{if(s.done)return;s.done=1;n++;M.count(n);lt.textContent=n;const t=bs(n-1);K.tween(s,{x:t.x,y:t.y,w:24,h:24},420).then(()=>{if(n===tot&&!s.last){s.last=1;ask()}})})});
  plant(a,{x:22,y:118,w:112,h:108});plant(b,{x:166,y:118,w:112,h:108});
  K.ctrl.innerHTML=M.hint('Tap every vegetable to put it in the basket!');K.$('#qd').innerHTML=dots();
  K.say(`${a} + ${b}: pick them all!`,`${a} ${v[1]} here and ${b} ${v[1]} there. Tap them all into the basket.`);
  function ask(){K.say(`${a} + ${b} = ?`,`${a} plus ${b} makes how many?`);M.buttons(M.choices(tot,1,12),(x,btn)=>{if(K.ctrl.dataset.busy)return;K.ctrl.dataset.busy=1;const ok=+x===tot;if(ok){K.sfx.ding();K.stars(1);K.say(`${a} + ${b} = ${tot}!`)}else{K.sfx.boing();K.anim(btn,'shake');K.say(`Count the basket: ${a} + ${b} = ${tot}.`)}delete K.ctrl.dataset.busy;K.ctrl.querySelectorAll('.nb').forEach(z=>z.disabled=true);done(ok)})}}
 function play(){M.rounds({mode:'farm',n:6,start:farm,title:'Happy farmer!',fact:'Adding puts two groups together to make one bigger group.',other:[{t:'Quick sums',c:'f',f:()=>K.setMode('quiz')}]})}
 function quiz(){M.quiz({mode:'quiz',n:8,fact:'Start from the bigger number and count on.',other:[{t:'Farm',c:'f',f:()=>K.setMode('farm')}],round:()=>{const a=M.rnd(1,6),b=M.rnd(1,10-a),v=M.pick(VEG);
- return{q:`${a} + ${b} = ?`,qs:`${a} plus ${b}?`,a:a+b,ch:M.choices(a+b,1,10),draw:()=>{M.spots(a,{x:22,y:118,w:112,h:108},.3).forEach(p=>K.body({img:v[0],x:p.x,y:p.y,w:34,z:3}));M.spots(b,{x:166,y:118,w:112,h:108},.3).forEach(p=>K.body({img:v[0],x:p.x,y:p.y,w:34,z:3}))}}}})}
+ return{q:`${a} + ${b} = ?`,qs:`${a} plus ${b}?`,a:a+b,ch:M.choices(a+b,1,10),draw:()=>{M.spots(a,{x:22,y:118,w:112,h:108},.3).forEach(p=>K.body({img:v[0],x:p.x,y:p.y,w:40,z:3}));M.spots(b,{x:166,y:118,w:112,h:108},.3).forEach(p=>K.body({img:v[0],x:p.x,y:p.y,w:40,z:3}))}}}})}
 K.init({id:'m1_add',title:'Vegetable farm: adding',sub:'Maths Lab · Grade 1',lab:'Maths Lab',scene:SCENE,tabs:[{m:'farm',label:'Pick and add',icon:'carrot'},{m:'quiz',label:'Quick sums',icon:'star'}],duckLines:['Carrots are crunchy!','Plus means put together!'],modes:{farm:play,quiz}});
 })();
 </script>

@@ -231,7 +231,7 @@ return M})();
 const BEAD=['rose','sunflower','blossom','flower','star','balloon','mango','candy'];
 const SCENE=K.sky('#ffd6ea','#fff4fa')+`<rect x="0" y="0" width="400" height="300" fill="#fff1f7"/><rect x="0" y="236" width="400" height="64" fill="#ff8a1f"/>
 <g fill="#fff">${[0,1,2,3,4,5,6,7].map(k=>`<path d="M${k*50+25} 250 l6 12 l13 2 l-10 9 l3 13 l-12-6 l-12 6 l3-13 l-10-9 l13-2z" opacity=".55"/>`).join('')}</g>
-<path d="M14 130 Q200 200 386 130" stroke="#2fbf71" stroke-width="4" fill="none"/>`;
+<path d="M14 130 Q200 234 386 130" stroke="#2fbf71" stroke-width="4" fill="none"/>`;
 const SPOT=k=>{const t=(k+.5)/8,x=14+372*t,y=130+Math.sin(t*Math.PI)*52;return{x,y}};
 function round(i,done,dots){const L=[2,2,3,2,3,3][i],set=K.shuffle(BEAD).slice(0,L),unit=i===3?[set[0],set[0],set[1]]:set,seq=[...Array(8)].map((_,k)=>unit[k%unit.length]);const blank=i<2?7:i<4?[6,7][i%2]:7;
  seq.forEach((b,k)=>{const p=SPOT(k);if(k===blank){K.body({html:'<svg viewBox="0 0 40 40"><circle cx="20" cy="20" r="17" fill="#fff" stroke="#ff4f9a" stroke-width="3" stroke-dasharray="5 4"/><text x="20" y="28" text-anchor="middle" font-family="Fredoka" font-weight="700" font-size="22" fill="#ff4f9a">?</text></svg>',x:p.x,y:p.y,w:42,z:3})}else{const x=K.body({img:b,x:p.x,y:p.y,w:40,z:3});x.el.firstElementChild.style.animation=`bob ${1.2+k*.1}s infinite`}});
@@ -240,7 +240,7 @@ function round(i,done,dots){const L=[2,2,3,2,3,3][i],set=K.shuffle(BEAD).slice(0
  K.say('What comes in the gap?','Look at the garland pattern. What goes in the empty spot?');
  const p=SPOT(blank);
  K.drag(K.ctrl,'.it',{tap:it=>pick(it),drop:(it)=>pick(it)});
- function pick(it){if(K.ctrl.dataset.busy)return;const o=it.dataset.o;if(o===seq[blank]){K.ctrl.dataset.busy=1;const b=K.body({img:o,x:p.x,y:p.y,w:40,z:4});K.anim(b.el,'pop');K.sfx.ding();K.stars(1);K.say(`Yes! The pattern repeats.`);setTimeout(()=>delete K.ctrl.dataset.busy,1600);done(true)}else{K.sfx.boing();K.anim(it,'shake');K.say('Say the pattern out loud and try again!')}}}
+ function pick(it){if(K.ctrl.dataset.busy)return;const o=it.dataset.o;if(o===seq[blank]){K.ctrl.dataset.busy=1;const b=K.body({img:o,x:p.x,y:p.y,w:46,z:4});K.anim(b.el,'pop');K.sfx.ding();K.stars(1);K.say(`Yes! The pattern repeats.`);setTimeout(()=>delete K.ctrl.dataset.busy,1600);done(true)}else{K.sfx.boing();K.anim(it,'shake');K.say('Say the pattern out loud and try again!')}}}
 function play(){M.rounds({mode:'garland',n:6,start:round,title:'Pattern maker!',fact:'A pattern is a group that repeats again and again.',other:[{t:'Make your own',c:'f',f:()=>K.setMode('make')}]})}
 function make(){let seq=[];const opts=['rose','sunflower','blossom','star'];K.ctrl.innerHTML=`<div class="shelf" style="--cols:5">${opts.map(o=>`<button class="it" data-o="${o}"><img alt="" src="${K.src(o)}"></button>`).join('')}<button class="it" id="clr"><img alt="" src="${K.src('thumbsdown')}"><span>Clear</span></button></div>`;
  K.say('Make your own garland!','Tap flowers to make your own pattern for the festival.');

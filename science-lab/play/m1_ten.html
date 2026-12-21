@@ -228,19 +228,19 @@ return M})();
 /* Grade 1 Maths · Making 10: fill the egg box */
 /*@mlib*/
 (()=>{
-const SCENE=K.sky('#ffe0f0','#fff5fa')+`<rect x="0" y="0" width="400" height="300" fill="#fff1e0"/><rect x="0" y="230" width="400" height="70" fill="#ffd28a"/>
-<rect x="40" y="108" width="320" height="140" rx="22" fill="#c9a06a"/><rect x="48" y="116" width="304" height="124" rx="16" fill="#e7c48e"/>`;
+const SCENE=K.sky('#ffe0f0','#fff5fa')+`<rect x="0" y="0" width="400" height="300" fill="#fff1e0"/><rect x="0" y="230" width="400" height="70" fill="#ffd28a"/>`;
+const BOX='<rect x="40" y="108" width="320" height="140" rx="22" fill="#c9a06a"/><rect x="48" y="116" width="304" height="124" rx="16" fill="#e7c48e"/>';
 const C=[...Array(10)].map((_,k)=>({x:80+(k%5)*60,y:148+Math.floor(k/5)*62}));
-function round(i,done,dots){const have=[6,4,7,3,8,5,2,9][i];let n=have;
+function round(i,done,dots){const have=[6,4,7,3,8,5,2,9][i];let n=have;K.svg.querySelector('#play').innerHTML=BOX;
  C.forEach((c,k)=>{K.body({html:'<svg viewBox="0 0 40 40"><ellipse cx="20" cy="24" rx="18" ry="14" fill="#b88a50"/></svg>',x:c.x,y:c.y+6,w:52,z:2});if(k<have){K.body({img:'egg',x:c.x,y:c.y,w:44,z:3})}else{const h=K.body({html:'<div style="width:100%;height:100%"></div>',x:c.x,y:c.y,w:54,z:4});M.tap(h,()=>{if(h.done||K.ctrl.dataset.busy)return;h.done=1;n++;const e=K.body({img:'egg',x:c.x,y:c.y-60,w:44,z:3});K.tween(e,{y:c.y},300);M.count(n);lab.textContent=`${have} + ${n-have}`;if(n===10)setTimeout(ask,500)})}});
  const lab=M.big(200,90,`${have} + 0`);
  K.ctrl.innerHTML=M.hint('Tap the empty holes to fill the box!');K.$('#qd').innerHTML=dots();
  K.say(`${have} eggs. Fill the box to 10!`,`There are ${have} eggs. Tap the empty holes until the box has 10.`);
  function ask(){K.say(`${have} and how many make 10?`);M.buttons(M.choices(10-have,1,9),(x,btn)=>{if(K.ctrl.dataset.busy)return;K.ctrl.dataset.busy=1;const ok=+x===10-have;lab.textContent=`${have} + ${10-have} = 10`;if(ok){K.sfx.ding();K.stars(1);K.say(`Yes! ${have} + ${10-have} = 10`)}else{K.sfx.boing();K.anim(btn,'shake');K.say(`We added ${10-have}. ${have} + ${10-have} = 10`)}delete K.ctrl.dataset.busy;K.ctrl.querySelectorAll('.nb').forEach(z=>z.disabled=true);done(ok)})}}
 function play(){M.rounds({mode:'fill',n:8,start:round,title:'Ten champion!',fact:'1+9, 2+8, 3+7, 4+6 and 5+5 all make 10.',other:[{t:'Finger game',c:'f',f:()=>K.setMode('quiz')}]})}
-const hands=up=>{let h='<svg viewBox="0 0 200 80">';for(let k=0;k<10;k++){const x=12+k*19+(k>4?10:0),u=k<up;h+=`<rect x="${x}" y="${u?6:40}" width="14" height="${u?50:16}" rx="7" fill="${u?'#ffcf9e':'#e8a774'}" stroke="#c9875a" stroke-width="1.5"/>`}return h+'<rect x="6" y="52" width="92" height="26" rx="12" fill="#ffcf9e" stroke="#c9875a" stroke-width="1.5"/><rect x="104" y="52" width="92" height="26" rx="12" fill="#ffcf9e" stroke="#c9875a" stroke-width="1.5"/></svg>'};
+const hands=up=>{let h='<svg viewBox="0 0 200 80">';for(let k=0;k<10;k++){const x=8+k*18+(k>4?8:0),u=k<up;h+=`<rect x="${x}" y="${u?6:40}" width="14" height="${u?50:16}" rx="7" fill="${u?'#ffcf9e':'#e8a774'}" stroke="#c9875a" stroke-width="1.5"/>`}return h+'<rect x="6" y="52" width="92" height="26" rx="12" fill="#ffcf9e" stroke="#c9875a" stroke-width="1.5"/><rect x="104" y="52" width="92" height="26" rx="12" fill="#ffcf9e" stroke="#c9875a" stroke-width="1.5"/></svg>'};
 function quiz(){M.quiz({mode:'quiz',n:8,fact:'Two hands have 10 fingers. Fingers down plus fingers up make 10.',other:[{t:'Egg box',c:'f',f:()=>K.setMode('fill')}],round:()=>{const up=M.rnd(1,9);
- return{q:`${up} fingers up. How many are down?`,a:10-up,ch:M.choices(10-up,1,9),draw:()=>K.body({html:hands(up),x:200,y:178,w:300,h:120,z:3}),yes:`Yes! ${up} + ${10-up} = 10`}}})}
+ return{q:`${up} fingers up. How many are down?`,a:10-up,ch:M.choices(10-up,1,9),draw:()=>K.body({html:hands(up),x:200,y:180,w:340,h:136,z:3}),yes:`Yes! ${up} + ${10-up} = 10`}}})}
 K.init({id:'m1_ten',title:'Making 10',sub:'Maths Lab · Grade 1',lab:'Maths Lab',scene:SCENE,tabs:[{m:'fill',label:'Egg box',icon:'egg'},{m:'quiz',label:'Finger game',icon:'hand'}],duckLines:['Are those my eggs?','Ten is my favourite!'],modes:{fill:play,quiz}});
 })();
 </script>
