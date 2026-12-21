@@ -229,16 +229,16 @@ return M})();
 /*@mlib*/
 (()=>{
 const SHOP=[['candy',2],['lollipop',3],['apple',4],['balloon',5],['cookie',6],['ball',7],['icecream',8],['kite',9],['teddy',12],['book',11],['cupcake',10],['robot',15]];
-const SCENE=K.sky('#d8f1ff','#f6fcff')+`<rect x="0" y="0" width="400" height="300" fill="#eaf6ff"/><rect x="0" y="210" width="400" height="90" fill="#ffd28a"/><rect x="0" y="204" width="400" height="10" fill="#e0a84d"/>
-<rect x="210" y="92" width="180" height="10" rx="4" fill="#a86a2b"/><rect x="210" y="160" width="180" height="10" rx="4" fill="#a86a2b"/>`;
+const SCENE=K.sky('#d8f1ff','#f6fcff')+`<rect x="0" y="0" width="400" height="300" fill="#eaf6ff"/><rect x="0" y="210" width="400" height="90" fill="#ffd28a"/><rect x="0" y="204" width="400" height="10" fill="#e0a84d"/>`;
+const SHELF='<rect x="210" y="92" width="180" height="10" rx="4" fill="#a86a2b"/><rect x="210" y="160" width="180" height="10" rx="4" fill="#a86a2b"/>';
 function piggy(i,done,dots){const k=[2,2,3,3,3,4][i];const cs=[...Array(k)].map(()=>M.pick(i<2?[1,2]:[1,2,5])).sort((a,b)=>b-a),tot=cs.reduce((a,b)=>a+b,0);let stage=0;
- const pig=K.body({img:'pig',x:100,y:150,w:110,z:3});pig.el.firstElementChild.style.animation='bob 1.6s infinite';
+ const pig=K.body({img:'pig',x:200,y:150,w:120,z:3});pig.el.firstElementChild.style.animation='bob 1.6s infinite';
  K.ctrl.innerHTML=M.hint('Tap the piggy bank to shake out the coins!');K.$('#qd').innerHTML=dots();
  K.say('Shake the piggy bank!','Tap the piggy bank to shake out the coins.');
  M.tap(pig,()=>{if(stage)return;stage=1;K.anim(pig.el,'shake');let run=0;
-  cs.forEach((v,j)=>setTimeout(()=>{const c=K.body({html:`<img alt="" src="${M.coin(v)}">`,x:100,y:150,w:v===5?44:38,z:4});K.sfx.coin();K.tween(c,{x:60+j*44,y:250},500,p=>p<.7?p/.7:1-Math.sin((p-.7)/.3*Math.PI)*.08).then(()=>{run+=v;K.tag(c.x,c.y-20,'₹'+run,'b');K.speak(String(run));if(j===cs.length-1)setTimeout(ask,700)})},j*650))});
+  cs.forEach((v,j)=>setTimeout(()=>{const c=K.body({html:`<img alt="" src="${M.coin(v)}">`,x:200,y:150,w:v===5?44:38,z:4});K.sfx.coin();K.tween(c,{x:200-(cs.length-1)*24+j*48,y:250},500,p=>p<.7?p/.7:1-Math.sin((p-.7)/.3*Math.PI)*.08).then(()=>{run+=v;K.tag(c.x,c.y-20,'₹'+run,'b');K.speak(String(run));if(j===cs.length-1)setTimeout(ask,700)})},j*650))});
  function ask(){K.say('How much money is there?');M.buttons(M.choices(tot,2,20).map(v=>'₹'+v),(v,b)=>{if(stage!==1)return;if(v==='₹'+tot){stage=2;K.sfx.ding();K.stars(1);K.say(`Yes! ₹${tot}. What can you buy?`);shop()}else{K.sfx.boing();K.anim(b,'shake');K.say('Count the coins again. Start with the biggest!')}})}
- function shop(){const can=K.shuffle(SHOP.filter(s=>s[1]<=tot)),cant=K.shuffle(SHOP.filter(s=>s[1]>tot));const pick=[can[0]].concat(cant.slice(0,2));K.shuffle(pick).forEach((s,j)=>{const b=K.body({img:s[0],x:240+j*58,y:j%2?138:70,w:50,z:3});M.big(240+j*58,(j%2?138:70)+34,'₹'+s[1]).style.fontSize='clamp(14px,4vw,20px)';
+ function shop(){K.svg.querySelector('#play').innerHTML=SHELF;K.tween(pig,{x:96,w:96,h:96},500);const can=K.shuffle(SHOP.filter(s=>s[1]<=tot)),cant=K.shuffle(SHOP.filter(s=>s[1]>tot));const pick=[can[0]].concat(cant.slice(0,2));K.shuffle(pick).forEach((s,j)=>{const b=K.body({img:s[0],x:240+j*58,y:j%2?138:70,w:50,z:3});M.big(240+j*58,(j%2?138:70)+34,'₹'+s[1]).style.fontSize='clamp(14px,4vw,20px)';
    M.tap(b,()=>{if(stage!==2)return;if(s[1]<=tot){stage=3;K.sfx.ding();K.stars(1);K.tween(b,{x:100,y:180},500);K.say(`Yes! ₹${s[1]} is not more than ₹${tot}.`);done(true)}else{K.sfx.boing();K.anim(b.el,'shake');K.say(`₹${s[1]} is more than ₹${tot}. Too costly!`)}})});
   K.ctrl.innerHTML=M.hint('Tap a toy you can buy with your coins!');K.$('#qd').innerHTML=dots()}}
 function play(){M.rounds({mode:'piggy',n:6,start:piggy,title:'Money star!',fact:'Add the coins. You can buy anything that costs the same or less.',other:[{t:'Count coins',c:'f',f:()=>K.setMode('quiz')}]})}
