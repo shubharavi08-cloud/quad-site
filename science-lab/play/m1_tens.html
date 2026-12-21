@@ -230,14 +230,14 @@ return M})();
 (()=>{
 const SCENE=K.sky('#ffe7a8','#fff6dc')+`<rect x="0" y="0" width="400" height="300" fill="#fff4d6"/><rect x="0" y="96" width="400" height="204" fill="#c98a45"/><rect x="0" y="90" width="400" height="10" fill="#a86a2b"/>
 <rect x="16" y="114" width="190" height="168" rx="14" fill="#e9b877"/><rect x="216" y="114" width="168" height="168" rx="14" fill="#ffffff55"/>
-<text x="111" y="134" text-anchor="middle" font-family="Fredoka" font-weight="700" font-size="16" fill="#7a4a10">LOOSE STICKS</text><text x="300" y="134" text-anchor="middle" font-family="Fredoka" font-weight="700" font-size="16" fill="#fff">BUNDLES OF 10</text>`;
+`;
 const stick=`<svg viewBox="0 0 10 60"><rect x="2" y="2" width="6" height="56" rx="3" fill="#ffb02e" stroke="#c9771a" stroke-width="1.2"/></svg>`;
 const bundle=`<svg viewBox="0 0 40 64">${[...Array(10)].map((_,k)=>`<rect x="${3+k*3.4}" y="3" width="4" height="58" rx="2" fill="#ffb02e" stroke="#c9771a" stroke-width=".8"/>`).join('')}<rect x="1" y="28" width="38" height="8" rx="3" fill="#e8323c"/></svg>`;
-const sp=k=>({x:26+(k%20)*9,y:168+Math.floor(k/20)*42});
+const sp=k=>({x:26+(k%20)*9,y:176+Math.floor(k/20)*42});
 function round(i,done,dots){const N=[13,24,17,35,42,58][i];let loose=[],tens=0;
  const add=(k)=>{const p=sp(k);const b=K.body({html:stick,x:p.x,y:p.y,w:7,h:38,z:3});loose.push(b)};
  for(let k=0;k<N;k++)add(k);
- const lab=M.big(200,62,'');const upd=()=>{lab.innerHTML=`${tens} tens and ${loose.length} ones`};upd();
+ const lo=M.big(111,138,''),te=M.big(300,138,'');lo.style.fontSize=te.style.fontSize='clamp(14px,4vw,20px)';const upd=()=>{lo.textContent=`${loose.length} ones`;te.textContent=`${tens} tens`};upd();
  K.ctrl.innerHTML=`<div id="qd">${dots()}</div><div class="row" style="justify-content:center;gap:8px;margin-top:4px"><button class="btn o" id="tie">Tie 10 together</button></div>`;
  K.say(`${N} sticks! Tie bundles of 10.`,`Here are ${N} sticks. Tap the button to tie 10 sticks into a bundle.`);
  K.$('#tie').onclick=()=>{if(K.ctrl.dataset.busy)return;if(loose.length<10){K.sfx.boing();K.say(`Only ${loose.length} left. Not enough for a bundle!`);ask();return}K.ctrl.dataset.busy=1;const ten=loose.splice(loose.length-10,10);const tx=242+(tens%4)*36,ty=176+Math.floor(tens/4)*72;

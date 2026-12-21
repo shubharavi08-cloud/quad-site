@@ -229,14 +229,14 @@ return M})();
 /*@mlib*/
 (()=>{
 const P={id:'m1_count20',title:'How many? Counting to 20',levels:[8,11,13,16,19],qmin:6,qmax:20,items:[['star','stars'],['chick','chicks'],['candy','sweets'],['lollipop','lollipops']],mat:'#9b5cff'};
-const JAR={x:318,y:112,w:72,h:172};
+const JAR={x:318,y:132,w:72,h:154};
 const SCENE=K.sky('#ffe7a8','#fff6dc')+`<rect x="0" y="96" width="400" height="204" fill="#8bd86f"/><rect x="12" y="108" width="296" height="184" rx="20" fill="${P.mat}"/>
 <g stroke="#fff" stroke-opacity=".35" stroke-width="10">${[40,80,120,160,200,240,280].map(x=>`<line x1="${x}" y1="110" x2="${x}" y2="290"/>`).join('')}${[130,170,210,250].map(y=>`<line x1="14" y1="${y}" x2="306" y2="${y}"/>`).join('')}</g>
 <rect x="${JAR.x}" y="${JAR.y}" width="${JAR.w}" height="${JAR.h}" rx="16" fill="#e9fbff" fill-opacity=".7" stroke="#fff" stroke-width="4"/><rect x="${JAR.x+8}" y="${JAR.y-12}" width="${JAR.w-16}" height="16" rx="5" fill="#ff8a1f"/>`;
 const slot=(k,n)=>{const cols=n>12?3:2,s=JAR.w/cols,c=k%cols,r=Math.floor(k/cols);return{x:JAR.x+s*(c+.5),y:JAR.y+JAR.h-s*.55-r*s*.82,w:Math.min(30,s*.9)}};
 function count(i,done){const N=P.levels[i],it=M.pick(P.items),pos=M.spots(N,{x:24,y:118,w:272,h:166},.45);let c=0,lab;
  K.ctrl.innerHTML=M.hint('Tap each one to count it!');K.$('#qd').innerHTML=K.dots(P.levels.length,[],i);
- lab=M.big(JAR.x+JAR.w/2,JAR.y-30,'0');
+ lab=M.big(JAR.x+JAR.w/2,JAR.y-26,'0');
  pos.forEach(p=>{const b=K.body({img:it[0],x:p.x,y:p.y,w:N>12?32:40,z:3});M.tap(b,()=>{if(b.done)return;b.done=1;c++;const s=slot(c-1,N);M.count(c);K.tag(b.x,b.y-14,String(c),'b');lab.textContent=c;
    K.tween(b,{x:s.x,y:s.y,w:s.w,h:s.w},420).then(()=>{if(c===N&&!b.last){b.last=1;ask()}})})});
  K.say(`Count the ${it[1]}!`,`Let's count the ${it[1]}. Tap each one!`);

@@ -231,14 +231,14 @@ return M})();
 const SHOP=[['candy','Sweet',3],['ball','Ball',7],['kite','Kite',6],['icecream','Ice cream',8],['lollipop','Lollipop',4],['teddy','Teddy',10],['apple','Apple',5],['book','Book',9],['cake','Cake',10]];
 const SCENE=K.sky('#ffd9a0','#fff1d9')+`<rect x="0" y="0" width="400" height="300" fill="#fff1d9"/><path d="M0 0 H400 V40 H0Z" fill="#ff4f9a"/>${[0,1,2,3,4,5,6,7].map(k=>`<path d="M${k*50} 40 q25 26 50 0" fill="${k%2?'#ff4f9a':'#fff'}"/>`).join('')}
 <rect x="0" y="196" width="400" height="104" fill="#c98a45"/><rect x="0" y="190" width="400" height="12" fill="#a86a2b"/><rect x="190" y="210" width="196" height="76" rx="14" fill="#8a5a2b"/><rect x="196" y="216" width="184" height="64" rx="10" fill="#6b4220"/>`;
-const tray=k=>({x:216+(k%7)*26,y:236+Math.floor(k/7)*26});
+const tray=k=>({x:220+(k%5)*36,y:234+Math.floor(k/5)*32});
 function pay(i,done,dots){const it=SHOP[[0,4,8,2,1,6,3,5][i]],price=it[2];let paid=[];
  K.body({img:it[0],x:96,y:140,w:84,z:2});M.big(96,206,`₹${price}`);
  const lab=M.big(288,206,'₹0');
  const sum=()=>paid.reduce((a,b)=>a+b.v,0);
  const redraw=()=>{paid.forEach((p,k)=>{const t=tray(k);p.x=t.x;p.y=t.y;K.place(p)});lab.textContent='₹'+sum()};
  K.ctrl.innerHTML=`<div id="qd">${dots()}</div><div class="shelf" style="--cols:4;margin-top:4px">${[1,2,5].map(v=>`<button class="it" data-v="${v}"><img alt="" src="${M.coin(v)}"><span>₹${v}</span></button>`).join('')}<button class="it" id="ok" style="background:linear-gradient(#b6f5cf,#62d996);box-shadow:0 3px 0 #2a9d5c"><img alt="" src="${K.src('thumbsup')}"><span>Pay</span></button></div>`;
- K.ctrl.querySelectorAll('[data-v]').forEach(b=>b.onclick=()=>{if(K.ctrl.dataset.lock)return;const v=+b.dataset.v;const c=K.body({img:'x',html:`<img alt="" src="${M.coin(v)}">`,x:200,y:300,w:v===5?28:24,z:4});c.v=v;paid.push(c);K.sfx.coin();M.tap(c,()=>{if(K.ctrl.dataset.lock)return;paid=paid.filter(x=>x!==c);c.el.remove();K.sfx.pop();redraw()});const t=tray(paid.length-1);K.tween(c,t,300).then(redraw);lab.textContent='₹'+sum()});
+ K.ctrl.querySelectorAll('[data-v]').forEach(b=>b.onclick=()=>{if(K.ctrl.dataset.lock)return;const v=+b.dataset.v;const c=K.body({img:'x',html:`<img alt="" src="${M.coin(v)}">`,x:200,y:300,w:v===5?36:32,z:4});c.v=v;paid.push(c);K.sfx.coin();M.tap(c,()=>{if(K.ctrl.dataset.lock)return;paid=paid.filter(x=>x!==c);c.el.remove();K.sfx.pop();redraw()});const t=tray(paid.length-1);K.tween(c,t,300).then(redraw);lab.textContent='₹'+sum()});
  K.say(`The ${it[1].toLowerCase()} costs ₹${price}`,`The ${it[1].toLowerCase()} costs ${price} rupees. Tap coins to pay exactly ${price} rupees.`);
  K.$('#ok').onclick=()=>{if(K.ctrl.dataset.lock)return;const s=sum();if(s===price){K.ctrl.dataset.lock=1;K.sfx.win&&K.sfx.coin();K.sfx.ding();K.stars(paid.length<=2?2:1);K.say(`Paid ₹${price}! Here is your ${it[1].toLowerCase()}.`);setTimeout(()=>delete K.ctrl.dataset.lock,1700);done(true)}
   else{K.sfx.boing();K.say(s<price?`₹${s} is too little. Add ₹${price-s}.`:`₹${s} is too much! Tap a coin to take it back.`)}}}
