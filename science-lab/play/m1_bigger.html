@@ -231,19 +231,21 @@ return M})();
 const SNACK=['candy','cookie','grapes','cherry','donut','cupcake'];
 const SCENE=K.sky('#a8e6ff','#ecfaff')+`<rect x="0" y="120" width="400" height="180" fill="#2ea7f0"/><path d="M0 132 q25-8 50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0" stroke="#bfe9ff" stroke-width="3" fill="none"/>
 <rect x="20" y="150" width="140" height="120" rx="20" fill="#fff" opacity=".9"/><rect x="240" y="150" width="140" height="120" rx="20" fill="#fff" opacity=".9"/>`;
-function croc(dir){const c=K.body({img:'croc',x:200,y:214,w:84,z:5});c.sx=dir<0?1:-1;K.place(c);return c}
+const teeth=(x1,y1,x2,y2,d)=>{let p='';for(let k=0;k<7;k++){const t=k/7,t2=(k+.5)/7,t3=(k+1)/7;p+=`<path d="M${x1+(x2-x1)*t} ${y1+(y2-y1)*t} L${x1+(x2-x1)*t2} ${y1+(y2-y1)*t2+d} L${x1+(x2-x1)*t3} ${y1+(y2-y1)*t3}Z" fill="#fff"/>`}return p};
+const CROC=`<svg viewBox="0 0 120 80"><ellipse cx="28" cy="42" rx="27" ry="24" fill="#2f9e44"/><path d="M34 28 L114 4 Q122 12 115 20 L46 40Z" fill="#3fbf55"/><path d="M34 56 L114 76 Q122 68 115 60 L46 44Z" fill="#3fbf55"/>${teeth(48,39,112,20,6)}${teeth(48,45,112,61,-6)}<ellipse cx="108" cy="9" rx="3" ry="2" fill="#1d6b2c"/><circle cx="38" cy="22" r="9" fill="#fff"/><circle cx="41" cy="22" r="5" fill="#22184a"/><path d="M8 30 q6-6 12 0 M10 50 q6 6 12 0" stroke="#1d6b2c" stroke-width="3" fill="none"/></svg>`;
+function croc(dir){const c=K.body({html:CROC,x:200,y:214,w:92,h:62,z:5});c.sx=dir>0?1:-1;K.place(c);return c}
 function round(i,done,dots){const max=[5,9,10,15,20,20][i];let a=M.rnd(1,max),b=M.rnd(1,max);while(b===a)b=M.rnd(1,max);const s=M.pick(SNACK),show=i<3;
  const side=(n,x)=>{if(show)M.spots(n,{x:x+8,y:184,w:124,h:80},.3).forEach(p=>K.body({img:s,x:p.x,y:p.y,w:n>12?20:26,z:3}));return M.big(x+70,166,String(n))};
  side(a,20);side(b,240);const c=croc(1);
  K.ctrl.innerHTML=`<div id="qd">${dots()}</div><div class="grid2"><button class="btn s nb" data-s="0">${a}</button><button class="btn o nb" data-s="1">${b}</button></div>`;
  K.say('Which is bigger?','The hungry crocodile always eats the bigger number. Which one is bigger?');
  K.ctrl.querySelectorAll('[data-s]').forEach(btn=>btn.onclick=()=>{if(K.ctrl.dataset.busy)return;K.ctrl.dataset.busy=1;const pickA=btn.dataset.s==='0',ok=(pickA?a:b)===Math.max(a,b);const big=a>b?0:1;
-  c.sx=big===0?1:-1;K.place(c);K.tween(c,{x:big===0?120:280},500).then(()=>{K.sfx.squish();K.anim(c.el,'pop')});
+  c.sx=big===0?-1:1;K.place(c);K.tween(c,{x:big===0?176:224},500).then(()=>{K.sfx.squish();K.anim(c.el,'pop')});
   if(ok){K.sfx.ding();K.stars(1);K.say(`Yes! ${Math.max(a,b)} > ${Math.min(a,b)}`,`Yes! ${Math.max(a,b)} is bigger than ${Math.min(a,b)}.`)}else{K.sfx.boing();K.say(`${Math.max(a,b)} is bigger. The croc eats it!`)}delete K.ctrl.dataset.busy;K.ctrl.querySelectorAll('.nb').forEach(z=>z.disabled=true);done(ok)})}
 function play(){M.rounds({mode:'croc',n:6,start:round,title:'Croc is full!',fact:'The bigger number has more. The crocodile mouth opens to the bigger one.',other:[{t:'Smaller game',c:'f',f:()=>K.setMode('small')}]})}
 function small(){M.quiz({mode:'small',n:8,fact:'The smaller number has fewer.',other:[{t:'Hungry croc',c:'f',f:()=>K.setMode('croc')}],round:()=>{const ch=K.shuffle([...new Set([...Array(3)].map(()=>M.rnd(1,20)))]);while(ch.length<3){const v=M.rnd(1,20);if(!ch.includes(v))ch.push(v)}
  return{q:'Tap the smallest number',a:Math.min(...ch),ch,draw:()=>K.body({img:'ant',x:200,y:200,w:70,z:3}),yes:`Yes! ${Math.min(...ch)} is the smallest.`}}})}
-K.init({id:'m1_bigger',title:'Bigger and smaller numbers',sub:'Maths Lab · Grade 1',lab:'Maths Lab',scene:SCENE,tabs:[{m:'croc',label:'Hungry croc',icon:'croc'},{m:'small',label:'Smaller game',icon:'ant'}],duckLines:['Do not eat me, croc!','Bigger means more!'],modes:{croc:play,small}});
+K.init({id:'m1_bigger',title:'Bigger and smaller numbers',sub:'Maths Lab · Grade 1',lab:'Maths Lab',scene:SCENE,tabs:[{m:'croc',label:'Hungry croc',icon:'candy'},{m:'small',label:'Smaller game',icon:'ant'}],duckLines:['Do not eat me, croc!','Bigger means more!'],modes:{croc:play,small}});
 })();
 </script>
 </body></html>

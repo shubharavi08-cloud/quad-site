@@ -230,18 +230,19 @@ return M})();
 (()=>{
 const SCENE=`<rect width="400" height="300" fill="#fff4dc"/><rect y="236" width="400" height="64" fill="#e0b27a"/><rect y="230" width="400" height="8" fill="#c98a45"/>
 <rect x="150" y="150" width="140" height="14" rx="4" fill="#a86a2b"/><rect x="160" y="164" width="12" height="72" fill="#8a5a2b"/><rect x="268" y="164" width="12" height="72" fill="#8a5a2b"/>
-<path d="M30 236 L30 170 L100 170 L100 236Z" fill="#c98a45"/><path d="M30 170 L45 150 L115 150 L100 170Z" fill="#e0a860"/><path d="M100 170 L115 150 L115 216 L100 236Z" fill="#a86a2b"/>`;
-const P={on:{x:220,y:126,n:'on the table'},under:{x:220,y:212,n:'under the table'},in:{x:66,y:186,n:'in the box'},beside:{x:330,y:206,n:'beside the table'},above:{x:220,y:64,n:'above the table'}};
+<path d="M30 236 L30 170 L45 150 L115 150 L115 216 L100 236Z" fill="#6b4220"/><path d="M45 150 L115 150 L100 170 L30 170Z" fill="#4a2c14"/>`;
+const FRONT=`<path d="M30 236 L30 190 L100 190 L100 236Z" fill="#c98a45"/><path d="M100 190 L115 170 L115 216 L100 236Z" fill="#a86a2b"/><path d="M30 190 L100 190" stroke="#e0a860" stroke-width="3"/>`;
+const P={on:{x:220,y:126,n:'on the table'},under:{x:220,y:212,n:'under the table'},in:{x:64,y:178,n:'in the box'},beside:{x:330,y:206,n:'beside the table'},above:{x:220,y:64,n:'above the table'}};
 const WORDS=Object.keys(P);
-function round(i,done,dots){const w=['on','under','in','beside','above','under','in','on'][i];const cat=K.body({img:'cat',x:360,y:110,w:52,z:5});cat.el.firstElementChild.style.animation='bob 1.4s infinite';
+function round(i,done,dots){const w=['on','under','in','beside','above','under','in','on'][i];const cat=K.body({img:'cat',x:350,y:120,w:52,z:3});cat.el.firstElementChild.style.animation='bob 1.4s infinite';
  K.dragBody(cat,{drop:(b,p)=>{let best=null,d=1e9;for(const k in P){const dd=Math.hypot(P[k].x-p.x,P[k].y-p.y);if(dd<d){d=dd;best=k}}if(d<55){K.tween(cat,{x:P[best].x,y:P[best].y},200)}
   if(best===w&&d<55){if(cat.ok)return;cat.ok=1;K.sfx.ding();K.stars(1);K.say(`Yes! The cat is ${P[w].n}.`);done(true)}else{K.sfx.boing();K.say(d<55?`Now the cat is ${P[best].n}. Put it ${P[w].n}!`:`Put the cat ${P[w].n}!`)}}});
  K.ctrl.innerHTML=M.hint('Drag the cat!');K.$('#qd').innerHTML=dots();
  K.say(`Put the cat ${P[w].n}!`,`Drag the cat. Put it ${P[w].n}.`)}
 function play(){M.rounds({mode:'place',n:8,start:round,title:'Cat helper!',fact:'On, under, in, beside and above tell us where things are.',other:[{t:'Where is it?',c:'f',f:()=>K.setMode('quiz')}]})}
 function quiz(){M.quiz({mode:'quiz',n:8,fact:'Look at the table or box to decide.',other:[{t:'Move the cat',c:'f',f:()=>K.setMode('place')}],round:()=>{const w=M.pick(WORDS),a=M.pick(['cat','puppy','ball','teddy']);
- return{q:`Where is the ${a==='puppy'?'puppy':a}?`,a:w,ch:K.shuffle([w].concat(K.shuffle(WORDS.filter(x=>x!==w)).slice(0,2))),draw:()=>K.body({img:a,x:P[w].x,y:P[w].y,w:50,z:5}),yes:`Yes! It is ${P[w].n}.`}}})}
-K.init({id:'m1_where',title:'Finding the furry cat',sub:'Maths Lab · Grade 1',lab:'Maths Lab',scene:SCENE,tabs:[{m:'place',label:'Move the cat',icon:'cat'},{m:'quiz',label:'Where is it?',icon:'star'}],duckLines:['Meow? I mean quack!','Where is the cat?'],modes:{place:play,quiz}});
+ return{q:`Where is the ${a==='puppy'?'puppy':a}?`,a:w,ch:K.shuffle([w].concat(K.shuffle(WORDS.filter(x=>x!==w)).slice(0,2))),draw:()=>K.body({img:a,x:P[w].x,y:P[w].y,w:50,z:3}),yes:`Yes! It is ${P[w].n}.`}}})}
+K.init({id:'m1_where',title:'Finding the furry cat',sub:'Maths Lab · Grade 1',lab:'Maths Lab',scene:SCENE,front:FRONT,tabs:[{m:'place',label:'Move the cat',icon:'cat'},{m:'quiz',label:'Where is it?',icon:'star'}],duckLines:['Meow? I mean quack!','Where is the cat?'],modes:{place:play,quiz}});
 })();
 </script>
 </body></html>

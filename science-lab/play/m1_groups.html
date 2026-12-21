@@ -230,15 +230,16 @@ return M})();
 (()=>{
 const SW=['candy','cookie','donut','cupcake','cherry','lollipop'];
 const SCENE=`<rect width="400" height="300" fill="#ffe9d6"/><rect y="86" width="400" height="214" fill="#c98a45"/><rect y="80" width="400" height="10" fill="#a86a2b"/>`;
-const PL=(g)=>[...Array(g)].map((_,k)=>({x:g===2?120+k*160:g===3?70+k*130:56+k*96,y:210}));
+const PL=(g)=>[...Array(g)].map((_,k)=>({x:g===2?120+k*160:g===3?70+k*130:56+k*96,y:222}));
 function round(i,done,dots){const g=[2,2,3,3,4,4][i],n=[2,3,2,3,2,3][i],tot=g*n,sw=M.pick(SW),pl=PL(g),cnt=Array(g).fill(0);let placed=0;
- pl.forEach(p=>K.body({html:'<svg viewBox="0 0 100 50"><ellipse cx="50" cy="28" rx="48" ry="20" fill="#0002"/><ellipse cx="50" cy="24" rx="48" ry="20" fill="#fff"/><ellipse cx="50" cy="24" rx="34" ry="13" fill="#eef3f7"/></svg>',x:p.x,y:p.y,w:g===4?88:104,h:g===4?44:52,z:2}));
- const lab=M.big(200,262,`${g} plates, ${n} on each`);
- K.ctrl.innerHTML=`<div id="qd">${dots()}</div><div class="shelf" style="--cols:6;margin-top:4px"><button class="it" id="src"><img alt="" src="${K.src(sw)}"><span>Drag</span></button></div>`;
- K.say(`Put ${n} on each plate!`,`Drag sweets onto the plates. Put ${n} on every plate.`);
- K.drag(K.ctrl,'#src',{tap:()=>K.say('Drag a sweet onto a plate!'),drop:(it,p)=>{let k=-1,d=1e9;pl.forEach((q,j)=>{const dd=Math.hypot(q.x-p.x,q.y-p.y);if(dd<d){d=dd;k=j}});if(d>70)return;if(cnt[k]>=n){K.sfx.boing();K.say(`That plate already has ${n}!`);return}
-  const off=cnt[k]-(n-1)/2;cnt[k]++;placed++;K.body({img:sw,x:pl[k].x+off*24,y:pl[k].y-6,w:28,z:3});M.count(placed);
-  if(placed===tot){K.say(`${g} groups of ${n}. How many in all?`);M.buttons(M.choices(tot,2,16),(x,btn)=>{if(K.ctrl.dataset.busy)return;K.ctrl.dataset.busy=1;const ok=+x===tot;lab.textContent=`${g} groups of ${n} = ${tot}`;if(ok){K.sfx.ding();K.stars(1);K.say(`Yes! ${Array(g).fill(n).join(' + ')} = ${tot}`)}else{K.sfx.boing();K.anim(btn,'shake');K.say(`Count them: ${Array(g).fill(n).join(' + ')} = ${tot}`)}delete K.ctrl.dataset.busy;K.ctrl.querySelectorAll('.nb').forEach(z=>z.disabled=true);done(ok)})}}})}
+ pl.forEach(p=>K.body({html:'<svg viewBox="0 0 100 50"><ellipse cx="50" cy="28" rx="48" ry="20" fill="#0002"/><ellipse cx="50" cy="24" rx="48" ry="20" fill="#fff"/><ellipse cx="50" cy="24" rx="34" ry="13" fill="#eef3f7"/></svg>',x:p.x,y:p.y,w:g===4?92:120,h:g===4?46:60,z:2}));
+ const lab=M.big(200,276,`${g} plates, ${n} on each`);
+ const jar=K.body({img:sw,x:200,y:128,w:64,z:3});jar.el.firstElementChild.style.animation='bob 1.4s infinite';
+ K.ctrl.innerHTML=M.hint('Tap a plate to put a sweet on it!');K.$('#qd').innerHTML=dots();
+ K.say(`Put ${n} on each plate!`,`Tap the plates to share the sweets. Put ${n} on every plate.`);
+ pl.forEach((q,k)=>{const hit=K.body({html:'<div style="width:100%;height:100%"></div>',x:q.x,y:q.y-10,w:g===4?88:110,h:70,z:4});M.tap(hit,()=>{if(placed>=tot)return;if(cnt[k]>=n){K.sfx.boing();K.say(`That plate already has ${n}!`);return}
+  const off=cnt[k]-(n-1)/2;cnt[k]++;placed++;const c=K.body({img:sw,x:200,y:128,w:32,z:3});K.tween(c,{x:pl[k].x+off*(g===4?22:26),y:pl[k].y-8},350);M.count(placed);
+  if(placed===tot){K.say(`${g} groups of ${n}. How many in all?`);M.buttons(M.choices(tot,2,16),(x,btn)=>{if(K.ctrl.dataset.busy)return;K.ctrl.dataset.busy=1;const ok=+x===tot;lab.textContent=`${g} groups of ${n} = ${tot}`;if(ok){K.sfx.ding();K.stars(1);K.say(`Yes! ${Array(g).fill(n).join(' + ')} = ${tot}`)}else{K.sfx.boing();K.anim(btn,'shake');K.say(`Count them: ${Array(g).fill(n).join(' + ')} = ${tot}`)}delete K.ctrl.dataset.busy;K.ctrl.querySelectorAll('.nb').forEach(z=>z.disabled=true);done(ok)})}})})}
 function play(){M.rounds({mode:'share',n:6,start:round,title:'Fair sharer!',fact:'Equal groups have the same number. 3 groups of 2 is 2 + 2 + 2 = 6.',other:[{t:'Count the groups',c:'f',f:()=>K.setMode('quiz')}]})}
 function quiz(){M.quiz({mode:'quiz',n:8,fact:'Add the same number again and again.',other:[{t:'Share sweets',c:'f',f:()=>K.setMode('share')}],round:()=>{const g=M.rnd(2,4),n=M.rnd(2,4),sw=M.pick(SW),pl=PL(g);
  return{q:`${g} plates, ${n} on each. How many?`,a:g*n,ch:M.choices(g*n,2,16),draw:()=>pl.forEach(p=>{K.body({html:'<svg viewBox="0 0 100 50"><ellipse cx="50" cy="24" rx="48" ry="20" fill="#fff"/></svg>',x:p.x,y:p.y,w:g===4?88:104,h:g===4?44:52,z:2});for(let k=0;k<n;k++)K.body({img:sw,x:p.x+(k-(n-1)/2)*22,y:p.y-6,w:26,z:3})})}}})}
