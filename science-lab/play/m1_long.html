@@ -229,13 +229,13 @@ return M})();
 /*@mlib*/
 (()=>{
 const COL=['#ff4f9a','#2fbf71','#1660d8','#ff8a1f','#9b5cff'];
-const SCENE=K.sky('#c9f0ff','#f2fbff')+`<rect y="250" width="400" height="50" fill="#7ad457"/>`;
-const snake=(len,col)=>`<svg viewBox="0 0 ${len} 30" preserveAspectRatio="none"><rect x="0" y="6" width="${len}" height="18" rx="9" fill="${col}"/><circle cx="${len-10}" cy="12" r="3" fill="#fff"/><circle cx="${len-10}" cy="12" r="1.5" fill="#000"/>${[...Array(Math.floor(len/22))].map((_,k)=>`<circle cx="${12+k*22}" cy="15" r="3.5" fill="#fff6"/>`).join('')}</svg>`;
+const SCENE=K.sky('#c9f0ff','#f2fbff')+K.clouds+K.hills('#a6e67c','#86d65e');
+const snake=(len,col)=>`<svg viewBox="0 0 ${len} 44" preserveAspectRatio="none"><rect x="0" y="12" width="${len-14}" height="24" rx="12" fill="${col}"/>${[...Array(Math.max(1,Math.floor((len-40)/26)))].map((_,k)=>`<rect x="${14+k*26}" y="12" width="12" height="24" fill="#ffffff55"/>`).join('')}<ellipse cx="${len-20}" cy="22" rx="20" ry="17" fill="${col}"/><circle cx="${len-16}" cy="15" r="5" fill="#fff"/><circle cx="${len-14}" cy="15" r="2.5" fill="#22184a"/><path d="M${len-2} 26 l-6 0 M${len-2} 26 l3 -3 M${len-2} 26 l3 3" stroke="#e8323c" stroke-width="2"/></svg>`;
 const tower=(h,col)=>`<svg viewBox="0 0 40 ${h}" preserveAspectRatio="none">${[...Array(Math.ceil(h/20))].map((_,k)=>`<rect x="2" y="${h-20-k*20+1}" width="36" height="18" rx="4" fill="${col}"/>`).join('')}</svg>`;
 function round(i,done,dots){const tall=i%2===1,want=i<2?(tall?'taller':'longer'):M.pick(tall?['taller','shorter']:['longer','shorter']);
  const n=i<4?2:3,lens=K.shuffle([...new Set([...Array(12)].map(()=>M.rnd(tall?3:4,tall?9:11)))]).slice(0,n),cols=K.shuffle(COL).slice(0,n);
  const big=want==='shorter'?Math.min(...lens):Math.max(...lens);
- lens.forEach((L,k)=>{let b;if(tall){const h=L*20;b=K.body({html:tower(h,cols[k]),x:120+k*(n===2?160:100),y:250-h/2,w:40,h,z:3})}else{const w=L*28;b=K.body({html:snake(w,cols[k]),x:40+w/2,y:130+k*(n===2?60:44),w,h:30,z:3})}
+ lens.forEach((L,k)=>{let b;if(tall){const h=L*20;b=K.body({html:tower(h,cols[k]),x:120+k*(n===2?160:100),y:250-h/2,w:40,h,z:3})}else{const w=L*28;b=K.body({html:snake(w,cols[k]),x:40+w/2,y:126+k*(n===2?64:48),w,h:44,z:3})}
   M.tap(b,()=>{if(K.ctrl.dataset.busy)return;K.ctrl.dataset.busy=1;const ok=L===big;if(ok){K.sfx.ding();K.stars(1);K.anim(b.el,'pop');K.say(`Yes! That one is ${want}.`)}else{K.sfx.boing();K.anim(b.el,'shake');K.say(`Look again: that one is not ${want}.`)}delete K.ctrl.dataset.busy;done(ok)})});
  K.ctrl.innerHTML=M.hint(tall?`Tap the ${want} tower!`:`Tap the ${want} snake!`);K.$('#qd').innerHTML=dots();
  K.say(n===3?`Which is ${want==='shorter'?'shortest':want==='taller'?'tallest':'longest'}?`:`Which is ${want}?`,n===3?`Tap the ${want==='shorter'?'shortest':want==='taller'?'tallest':'longest'} one.`:`Tap the ${want} one.`)}
