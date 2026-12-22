@@ -262,8 +262,8 @@ M.sort=o=>{const done={},cnt={};let sel=null;for(const k in o.bins)cnt[k]=0;
 /* Grade 5 · From seed to fruit: grow a mango plant with water and sunlight, then a quiz */
 /*@mlib*/
 (()=>{
-const SCENE=`<defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop id="s0" offset="0" stop-color="#8fd8ff"/><stop offset="1" stop-color="#e8f8ff"/></linearGradient></defs><rect width="400" height="300" fill="url(#g)"/><rect id="dark" width="400" height="300" fill="#0b1240" opacity="0"/>
-<path d="M0 230 Q200 218 400 230 V300 H0Z" fill="#8a5a2b"/><path d="M0 238 Q200 228 400 238" stroke="#6e4520" stroke-width="3" fill="none"/>`;
+const SCENE=`<defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop id="s0" offset="0" stop-color="#8fd8ff"/><stop offset="1" stop-color="#e8f8ff"/></linearGradient></defs><rect width="400" height="300" fill="url(#g)"/><g id="sunc"><circle cx="300" cy="104" r="34" fill="#ffd23a" opacity=".25"/><circle cx="300" cy="104" r="22" fill="#ffd23a"/></g><path d="M20 150 q20 -14 40 0 q16 -12 30 0z M300 170 q18 -12 36 0 q14 -10 28 0z" fill="#fff" opacity=".9"/><rect id="dark" width="400" height="300" fill="#0b1240" opacity="0"/>
+<path d="M0 230 Q200 218 400 230 V300 H0Z" fill="#8a5a2b"/><path d="M0 238 Q200 228 400 238" stroke="#6e4520" stroke-width="3" fill="none"/>${[30,70,110,290,330,370].map(x=>`<path d="M${x} 232 l-5 -12 M${x} 232 l0 -15 M${x} 232 l5 -12" stroke="#5cb84a" stroke-width="3" stroke-linecap="round"/>`).join('')}`;
 const ST=[['Seed','A seed rests in the soil.'],['Sprout','The seed sprouts! A root goes down, a shoot comes up.'],['Young plant','Leaves grow. Leaves make food from sunlight.'],['Flowering plant','Flowers bloom! Bees visit them.'],['Fruit','Flowers became mangoes with new seeds inside!']];
 function plantSvg(k,wilt){const s=['','',''];const lean=wilt?18:0;
  if(k===0)return`<ellipse cx="200" cy="246" rx="12" ry="8" fill="#a86a2a"/>`;
@@ -278,7 +278,7 @@ function grow(){let k=0,water=false,sun=true,dry=0;const p=K.svg.querySelector('
  K.ctrl.innerHTML=`<div class="grid2" style="--n:3"><button class="btn s" id="w"><img alt="" src="${K.src('drop')}">Water</button><button class="btn y" id="s"><img alt="" src="${K.src('sun')}">Sun: on</button><button class="btn f" id="t">Wait a week</button></div>`;
  K.say('Grow a mango tree!','Plant care time! Give water and sunlight, then wait a week. See what the seed needs to grow.');
  K.$('#w').onclick=()=>{K.ac();if(water){K.say('That is enough water for this week!');return}water=true;K.sfx.pop();for(let n=0;n<5;n++){const d=K.body({img:'drop',x:180+n*10,y:120,w:14,z:4});K.tween(d,{y:238},500+n*60).then(()=>d.el.remove())}K.say('Splash! The soil is wet.')};
- K.$('#s').onclick=()=>{K.ac();sun=!sun;K.$('#s').innerHTML=`<img alt="" src="${K.src('sun')}">Sun: ${sun?'on':'off'}`;K.svg.querySelector('#dark').setAttribute('opacity',sun?0:.55);K.sfx.tick&&K.sfx.tick()};
+ K.$('#s').onclick=()=>{K.ac();sun=!sun;K.$('#s').innerHTML=`<img alt="" src="${K.src('sun')}">Sun: ${sun?'on':'off'}`;K.svg.querySelector('#dark').setAttribute('opacity',sun?0:.55);K.svg.querySelector('#sunc').style.opacity=sun?1:0;K.sfx.tick&&K.sfx.tick()};
  K.$('#t').onclick=async()=>{K.ac();if(k>=4)return;K.$('#t').disabled=true;
   if(!water||(!sun&&k>0)){dry++;draw(true);K.sfx.boing();K.say(!water?'The plant is thirsty and drooping! It needs water.':'No sunlight! Leaves need light to make food.');await K.wait(1600);draw(false);water=false;K.$('#t').disabled=false;return}
   for(let n=0;n<3;n++){K.svg.querySelector('#s0').setAttribute('stop-color',n%2?'#1a2a6a':'#8fd8ff');await K.wait(220)}
