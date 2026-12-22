@@ -1,6 +1,12 @@
 {
  "posts": [
   {
+   "title": "Human Eye Numericals Class 10: Lens Power for Myopia, Hypermetropia and Presbyopia, 5 Solved Questions (CBSE Science Chapter 10)",
+   "url": "https://quadacademy.org/blog/human-eye-numericals-class-10-lens-power-near-far-point/",
+   "date": "2026-12-22",
+   "description": "Human eye numericals for CBSE Class 10 Science: find the lens power for myopia and hypermetropia from the far point or near point, and the far point from a prescription, with 5 solved questions and the sign traps."
+  },
+  {
    "title": "nth Term of an AP Class 10: Which Term Is It, Is It a Term at All, and Terms from the End (CBSE Maths Chapter 5)",
    "url": "https://quadacademy.org/blog/ap-nth-term-which-term-terms-from-end/",
    "date": "2026-12-09",
@@ -221,6 +227,12 @@
      "blogPost": [
       {
        "@type": "BlogPosting",
+       "headline": "Human Eye Numericals Class 10: Lens Power for Myopia, Hypermetropia and Presbyopia, 5 Solved Questions (CBSE Science Chapter 10)",
+       "url": "https://quadacademy.org/blog/human-eye-numericals-class-10-lens-power-near-far-point/",
+       "datePublished": "2026-12-22"
+      },
+      {
+       "@type": "BlogPosting",
        "headline": "nth Term of an AP Class 10: Which Term Is It, Is It a Term at All, and Terms from the End (CBSE Maths Chapter 5)",
        "url": "https://quadacademy.org/blog/ap-nth-term-which-term-terms-from-end/",
        "datePublished": "2026-12-09"
@@ -424,6 +436,38 @@
        "datePublished": "2026-11-06"
       }
      ]
+    }
+   ]
+  },
+  {
+   "path": "blog/human-eye-numericals-class-10-lens-power-near-far-point/index.html",
+   "priority": 0.6,
+   "jsonld": [
+    {
+     "@type": "BlogPosting",
+     "headline": "Human Eye Numericals Class 10: Lens Power for Myopia, Hypermetropia and Presbyopia, 5 Solved Questions (CBSE Science Chapter 10)",
+     "description": "Human eye numericals for CBSE Class 10 Science: find the lens power for myopia and hypermetropia from the far point or near point, and the far point from a prescription, with 5 solved questions and the sign traps.",
+     "url": "https://quadacademy.org/blog/human-eye-numericals-class-10-lens-power-near-far-point/",
+     "mainEntityOfPage": "https://quadacademy.org/blog/human-eye-numericals-class-10-lens-power-near-far-point/",
+     "datePublished": "2026-12-22",
+     "dateModified": "2026-12-22",
+     "inLanguage": "en-IN",
+     "wordCount": 772,
+     "author": {
+      "@type": "Organization",
+      "name": "Team QUAD",
+      "@id": "https://quadacademy.org/#org"
+     },
+     "publisher": {
+      "@id": "https://quadacademy.org/#org"
+     },
+     "educationalLevel": "Class 10",
+     "keywords": "Science, Chapter 10, human eye, numericals, power of lens, myopia, hypermetropia, presbyopia, near point, far point, CBSE board questions",
+     "image": "https://quadacademy.org/quad_logo.jpg",
+     "isPartOf": {
+      "@type": "Blog",
+      "url": "https://quadacademy.org/blog/"
+     }
     }
    ]
   },
