@@ -246,9 +246,9 @@ return M})();
 /* Grade 3 Maths · What's in a name? Number names and numbers */
 /*@mlib*/
 (()=>{
-const SCENE=K.sky('#c9f0ff','#f2fbff')+`<path d="M40 104 L200 62 L360 104Z" fill="#ff8a1f"/>`+M.pvChart(104,180);
+const SCENE=K.sky('#c9f0ff','#f2fbff')+`<path d="M40 104 L200 62 L360 104Z" fill="#ff8a1f"/>`+M.pvChart(104,160);
 function build(i,done,dots){const T=[146,230,308,472,519,666,804,915][i];const S=M.pv(0,150);
- const lab=M.big(200,292,'0');lab.style.fontSize='clamp(18px,5vw,26px)';const tag=M.big(200,76,M.name(T));tag.style.fontSize='clamp(15px,4.2vw,22px)';
+ const lab=M.big(200,280,'0');lab.style.fontSize='clamp(18px,5vw,26px)';const tag=M.big(200,76,M.name(T));tag.style.fontSize='clamp(15px,4.2vw,22px)';
  const upd=()=>{M.pvLay(S,200);lab.textContent=M.pvVal(S)};
  K.ctrl.innerHTML=`<div id="qd">${dots()}</div><div class="grid2" style="--n:4;margin-top:4px"><button class="btn v" data-a="100">+100</button><button class="btn s" data-a="10">+10</button><button class="btn y" data-a="1">+1</button><button class="btn f" id="ok">Check</button></div><div class="row" style="justify-content:center;margin-top:6px"><button class="btn g sm" id="un">Take one back</button></div>`;
  K.say(`Build: ${M.name(T)}`,`Read the number name and build it: ${M.name(T)}.`);

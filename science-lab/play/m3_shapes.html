@@ -246,7 +246,7 @@ return M})();
 /* Grade 3 Maths · Fun with shapes: make shapes on a peg board */
 /*@mlib*/
 (()=>{
-const COLS=6,ROWS=5,GX=c=>70+c*52,GY=r=>104+r*44;
+const COLS=6,ROWS=5,GX=c=>90+c*44,GY=r=>104+r*44;
 const SCENE=`<rect width="400" height="300" fill="#f3ecff"/><rect x="40" y="80" width="320" height="216" rx="16" fill="#c98a45"/><rect x="46" y="86" width="308" height="204" rx="12" fill="#e7c48e"/>`+[...Array(COLS*ROWS)].map((_,k)=>`<circle cx="${GX(k%COLS)}" cy="${GY(Math.floor(k/COLS))}" r="6" fill="#8a5a2b"/>`).join('');
 const TASK=[['triangle',3,'Make a triangle: 3 corners.'],['square',4,'Make a square: 4 equal sides.'],['rectangle',4,'Make a long rectangle.'],['triangle',3,'Make a big triangle.'],['square',4,'Make a bigger square.'],['pentagon',5,'Make a shape with 5 corners.']];
 function check(pts,kind){const n=pts.length;if(kind==='triangle')return n===3&&Math.abs((pts[1][0]-pts[0][0])*(pts[2][1]-pts[0][1])-(pts[2][0]-pts[0][0])*(pts[1][1]-pts[0][1]))>0;if(kind==='pentagon')return n===5;if(n!==4)return false;

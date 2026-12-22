@@ -254,7 +254,7 @@ const ord=d=>d+(d%10===1&&d!==11?'st':d%10===2&&d!==12?'nd':d%10===3&&d!==13?'rd
 const cell=(d,s)=>{const k=d-1+s;return{x:40+(k%7)*53,y:150+Math.floor(k/7)*27}};
 function page(m,s,mark){const p=K.svg.querySelector('#play');let h=`<text x="200" y="105" text-anchor="middle" font-family="Fredoka" font-weight="700" font-size="20" fill="#fff">${MO[m]}</text>`+DAYS.map((d,k)=>`<text x="${40+k*53}" y="130" text-anchor="middle" font-family="Fredoka" font-weight="700" font-size="14" fill="${k===0?'#e8323c':'#22184a'}">${d}</text>`).join('');
  for(let d=1;d<=DL[m];d++){const c=cell(d,s);h+=`<text x="${c.x}" y="${c.y+5}" text-anchor="middle" font-family="Fredoka" font-weight="700" font-size="15" fill="${(d-1+s)%7===0?'#e8323c':'#22184a'}">${d}</text>`}p.innerHTML=h;return p}
-function round(i,done,dots){const m=[0,1,3,5,7,9][i],s=M.rnd(0,6);page(m,s);const ev=EV[i%5];const d=M.rnd(3,DL[m]-3);const c=cell(d,s);K.body({img:ev[0],x:c.x+16,y:c.y-8,w:22,z:3});
+function round(i,done,dots){const m=[0,1,3,5,7,9][i],s=M.rnd(0,6);const pg=page(m,s);const ev=EV[i%5];const d=M.rnd(3,DL[m]-3);const c=cell(d,s);pg.insertAdjacentHTML('afterbegin',`<circle cx="${c.x}" cy="${c.y}" r="13" fill="#ffd84d" stroke="#ff8a1f" stroke-width="3"/>`);K.body({img:ev[0],x:c.x+12,y:c.y-12,w:16,z:3});
  const kind=i%3;let q,a,ch;
  if(kind===0){q=`The ${ev[1]} is on the ${ord(d)}. What day is it?`;a=DN[(d-1+s)%7];ch=K.shuffle([a,DN[(d+s)%7],DN[(d+s+3)%7]])}
  else if(kind===1){q=`How many Sundays in ${MO[m]}?`;a=String([...Array(DL[m])].filter((_,k)=>(k+s)%7===0).length);ch=K.shuffle(['4','5','6'])}
