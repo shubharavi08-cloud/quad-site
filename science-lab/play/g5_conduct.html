@@ -253,7 +253,7 @@ M.sort=o=>{const done={},cnt={};let sel=null;for(const k in o.bins)cnt[k]=0;
   const bd=K.body(it.html?{html:it.html,x:p.x,y:p.y,w:p.w,h:p.w,z:3}:{img:it.img||it.id,x:p.x,y:p.y,w:p.w,z:3});bd.el.style.pointerEvents='none';K.sfx.ding();K.stars(1);K.say(it.w||`Yes! ${b.label}.`);o.onRight&&o.onRight(it,b,bd);
   if(!o.noFinish&&Object.keys(done).length===o.items.length)setTimeout(()=>K.state.mode===o.mode&&K.finish(o.title||'All sorted!',o.fact,null,[{t:'Again',f:()=>K.setMode(o.mode)}].concat(o.other||[])),1500)};
  const at=p=>Object.keys(o.bins).find(k=>{const b=o.bins[k];return Math.abs(p.x-b.x)<=b.w/2&&Math.abs(p.y-b.y)<=b.h/2+30});
- K.drag(K.ctrl,'.it',{ghost:el=>{const it=find(el.dataset.id);return it.html?M.uri(it.html.replace('<svg','<svg xmlns="http://www.w3.org/2000/svg"')):K.src(it.img||it.id)},can:el=>!el.classList.contains('used'),
+ K.drag(K.ctrl,'.it',{ghost:el=>{const it=find(el.dataset.id);return it.html&&it.html.startsWith('<svg')?M.uri(it.html.replace('<svg','<svg xmlns="http://www.w3.org/2000/svg"')):K.src(it.img||it.id)},can:el=>!el.classList.contains('used'),
   tap:el=>{K.ctrl.querySelectorAll('.it').forEach(z=>z.style.outline='');sel=el;el.style.outline='4px solid #ff4f9a';K.sfx.pop();K.say('Now tap where it goes!')},
   drop:(el,p)=>{const k=at(p);if(k)drop(el,k)}});
  for(const k in o.bins){const b=o.bins[k];M.tap(K.body({html:`<div style="width:100%;height:100%;color:transparent;overflow:hidden">${b.label}</div>`,x:b.x,y:b.y,w:b.w,h:b.h,z:2}),()=>{if(!sel){K.say('Pick a thing below first!');return}const el=sel;sel=null;el.style.outline='';drop(el,k)})}

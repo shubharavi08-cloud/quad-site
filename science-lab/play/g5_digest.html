@@ -253,7 +253,7 @@ M.sort=o=>{const done={},cnt={};let sel=null;for(const k in o.bins)cnt[k]=0;
   const bd=K.body(it.html?{html:it.html,x:p.x,y:p.y,w:p.w,h:p.w,z:3}:{img:it.img||it.id,x:p.x,y:p.y,w:p.w,z:3});bd.el.style.pointerEvents='none';K.sfx.ding();K.stars(1);K.say(it.w||`Yes! ${b.label}.`);o.onRight&&o.onRight(it,b,bd);
   if(!o.noFinish&&Object.keys(done).length===o.items.length)setTimeout(()=>K.state.mode===o.mode&&K.finish(o.title||'All sorted!',o.fact,null,[{t:'Again',f:()=>K.setMode(o.mode)}].concat(o.other||[])),1500)};
  const at=p=>Object.keys(o.bins).find(k=>{const b=o.bins[k];return Math.abs(p.x-b.x)<=b.w/2&&Math.abs(p.y-b.y)<=b.h/2+30});
- K.drag(K.ctrl,'.it',{ghost:el=>{const it=find(el.dataset.id);return it.html?M.uri(it.html.replace('<svg','<svg xmlns="http://www.w3.org/2000/svg"')):K.src(it.img||it.id)},can:el=>!el.classList.contains('used'),
+ K.drag(K.ctrl,'.it',{ghost:el=>{const it=find(el.dataset.id);return it.html&&it.html.startsWith('<svg')?M.uri(it.html.replace('<svg','<svg xmlns="http://www.w3.org/2000/svg"')):K.src(it.img||it.id)},can:el=>!el.classList.contains('used'),
   tap:el=>{K.ctrl.querySelectorAll('.it').forEach(z=>z.style.outline='');sel=el;el.style.outline='4px solid #ff4f9a';K.sfx.pop();K.say('Now tap where it goes!')},
   drop:(el,p)=>{const k=at(p);if(k)drop(el,k)}});
  for(const k in o.bins){const b=o.bins[k];M.tap(K.body({html:`<div style="width:100%;height:100%;color:transparent;overflow:hidden">${b.label}</div>`,x:b.x,y:b.y,w:b.w,h:b.h,z:2}),()=>{if(!sel){K.say('Pick a thing below first!');return}const el=sel;sel=null;el.style.outline='';drop(el,k)})}
@@ -263,19 +263,19 @@ M.sort=o=>{const done={},cnt={};let sel=null;for(const k in o.bins)cnt[k]=0;
 /*@mlib*/
 (()=>{
 const SCENE=`<rect width="400" height="300" fill="#fff3ea"/>`;
-const BODY=`<g transform="translate(130 0)"><circle cx="70" cy="46" r="36" fill="#f3c49b" stroke="#c98a5e" stroke-width="3"/><circle cx="58" cy="40" r="4" fill="#22184a"/><circle cx="82" cy="40" r="4" fill="#22184a"/>
+const BODY=`<g transform="translate(150 70) scale(.78)"><circle cx="70" cy="46" r="36" fill="#f3c49b" stroke="#c98a5e" stroke-width="3"/><circle cx="58" cy="40" r="4" fill="#22184a"/><circle cx="82" cy="40" r="4" fill="#22184a"/>
 <path d="M18 300 V128 Q18 96 52 92 H88 Q122 96 122 128 V300Z" fill="#ffd9b8" stroke="#c98a5e" stroke-width="3"/>
 <path id="mouth" d="M56 60 Q70 72 84 60" stroke="#c0392b" stroke-width="5" fill="#ff8a8a"/>
 <path id="pipe" d="M70 66 V138" stroke="#ff9d9d" stroke-width="10" stroke-linecap="round"/>
 <path id="stom" d="M70 138 C110 132 112 178 90 186 C74 192 56 184 62 168" fill="#ff7aa8" stroke="#d14f7c" stroke-width="3"/>
 <path id="large" d="M40 270 V196 H104 V270" stroke="#c99a6a" stroke-width="14" fill="none" stroke-linejoin="round"/>
 <path id="small" d="M62 172 C40 190 50 206 70 204 C90 202 96 216 76 222 C56 228 48 242 70 244 C92 246 96 258 70 262" stroke="#ffb57a" stroke-width="9" fill="none" stroke-linecap="round"/></g>`;
-const ORG=[['Mouth',[200,66],'Chew','Teeth chew the food into small bits. Saliva makes it wet.'],['Food pipe',[200,104],'Swallow','The food pipe squeezes the food down to the stomach.'],['Stomach',[226,162],'Churn','The stomach churns the food with strong juices.'],['Small intestine',[204,230],'Soak up','The small intestine soaks up the goodness into the blood.'],['Large intestine',[176,268],'Take water','The large intestine takes back water. The rest leaves as waste.']];
+const ORG=[['Mouth',[205,121],'Chew','Teeth chew the food into small bits. Saliva makes it wet.'],['Food pipe',[205,150],'Swallow','The food pipe squeezes the food down to the stomach.'],['Stomach',[222,194],'Churn','The stomach churns the food with strong juices.'],['Small intestine',[205,236],'Soak up','The small intestine soaks up the goodness into the blood.'],['Large intestine',[182,272],'Take water','The large intestine takes back water. The rest leaves as waste.']];
 const JOBS=ORG.map(o=>o[2]);
 function journey(){const p=K.svg.querySelector('#play');p.innerHTML=BODY+`<g id="dots"></g>`;let at=0,miss=0;
- const foods=['banana','bread','apple','carrot'];const f=M.pick(foods);const ball=K.body({img:f,x:200,y:66,w:44,z:4});
- const lab=M.big(330,40,'');lab.style.fontSize='clamp(13px,3.6vw,18px)';
- const next=()=>{lab.textContent=ORG[at][0];K.say(`At the ${ORG[at][0].toLowerCase()}. What happens here?`);
+ const foods=['banana','bread','apple','carrot'];const f=M.pick(foods);const ball=K.body({img:f,x:205,y:121,w:34,z:4});
+ const lab=M.big(80,121,'');lab.style.fontSize='clamp(13px,3.6vw,18px)';
+ const next=()=>{lab.textContent=ORG[at][0]+' →';lab.style.top=ORG[at][1][1]*K.scale()+'px';K.say(`At the ${ORG[at][0].toLowerCase()}. What happens here?`);
   K.ctrl.innerHTML=`<div class="grid2" style="--n:3">${K.shuffle(JOBS.slice()).slice(0,5).map(j=>`<button class="btn ${['s','o','v','f','y'][JOBS.indexOf(j)]} sm" data-j="${j}">${j}</button>`).join('')}</div>`;
   K.ctrl.querySelectorAll('[data-j]').forEach(b=>b.onclick=async()=>{if(b.dataset.j!==ORG[at][2]){miss++;K.sfx.boing();K.anim(b,'shake');K.say(`Not here! Think about what the ${ORG[at][0].toLowerCase()} does.`);return}
    K.ctrl.querySelectorAll('button').forEach(z=>z.disabled=true);K.sfx.ding();K.stars(1);K.say(ORG[at][3]);await act(at);at++;if(at<ORG.length){await K.tween(ball,{x:ORG[at][1][0],y:ORG[at][1][1]},800);next()}else{
@@ -283,11 +283,11 @@ function journey(){const p=K.svg.querySelector('#play');p.innerHTML=BODY+`<g id=
  async function act(k){if(k===0){for(let n=0;n<4;n++){K.tone(220,180,.06,'square',.1);await K.tween(ball,{sy:.7},110);await K.tween(ball,{sy:1},110)}await K.tween(ball,{w:30,h:30},300)}
   if(k===1){for(let n=0;n<3;n++){await K.tween(ball,{sx:.7},150);await K.tween(ball,{sx:1},150)}}
   if(k===2){const s=p.querySelector('#stom');for(let n=0;n<4;n++){s.setAttribute('transform',`translate(70 160) scale(${n%2?1.08:.94}) translate(-70 -160)`);K.tone(120,90,.15,'sawtooth',.06);await K.wait(220)}s.removeAttribute('transform');ball.el.style.filter='hue-rotate(60deg) saturate(.5)';await K.tween(ball,{w:22,h:22},300)}
-  if(k===3){const d=p.querySelector('#dots');for(let n=0;n<10;n++){const c=K.svgEl('circle',{cx:200,cy:230,r:4,fill:'#ff3355'},d);const tx=150+Math.random()*120,ty=110+Math.random()*60;let u=0;const st=K.onFrame(()=>{u+=.03;c.setAttribute('cx',200+(tx-200)*u);c.setAttribute('cy',230+(ty-230)*u);if(u>=1){st();c.remove()}});await K.wait(90)}await K.wait(500)}
-  if(k===4){for(let n=0;n<3;n++){const w=K.body({img:'drop',x:176,y:268,w:14,z:5});K.tween(w,{x:150+n*30,y:220},600).then(()=>w.el.remove());await K.wait(200)}await K.tween(ball,{y:310},800)}}
+  if(k===3){const d=p.querySelector('#dots');for(let n=0;n<10;n++){const c=K.svgEl('circle',{cx:205,cy:236,r:4,fill:'#ff3355'},d);const tx=170+Math.random()*80,ty=150+Math.random()*40;let u=0;const st=K.onFrame(()=>{u+=.03;c.setAttribute('cx',205+(tx-205)*u);c.setAttribute('cy',236+(ty-236)*u);if(u>=1){st();c.remove()}});await K.wait(90)}await K.wait(500)}
+  if(k===4){for(let n=0;n<3;n++){const w=K.body({img:'drop',x:182,y:272,w:14,z:5});K.tween(w,{x:170+n*20,y:220},600).then(()=>w.el.remove());await K.wait(200)}await K.tween(ball,{y:310},800)}}
  K.say('Eat it! Help the food on its journey.',`Raju eats some food. Help it on its journey through his body!`);setTimeout(()=>K.state.mode==='journey'&&next(),1800)}
 function quiz(){const L=K.shuffle(ORG.map((o,k)=>k).concat([0,2,3]));M.quiz({mode:'quiz',n:8,fact:'Digestion breaks food down so our body can use it.',other:[{t:'Food journey',c:'f',f:()=>K.setMode('journey')}],
- round:i=>{const o=ORG[L[i]],t=i%2;return t?{q:`What does the ${o[0].toLowerCase()} do?`,a:o[2],ch:K.shuffle(JOBS.slice()).filter(x=>x!==o[2]).slice(0,2).concat(o[2]).sort(),cols:3,draw:()=>{K.svg.querySelector('#play').innerHTML=BODY;M.big(o[1][0]+90>380?300:o[1][0]+90,o[1][1],'← '+o[0]).style.fontSize='clamp(12px,3.4vw,16px)'}}
+ round:i=>{const o=ORG[L[i]],t=i%2;return t?{q:`What does the ${o[0].toLowerCase()} do?`,a:o[2],ch:K.shuffle(JOBS.slice()).filter(x=>x!==o[2]).slice(0,2).concat(o[2]).sort(),cols:3,draw:()=>{K.svg.querySelector('#play').innerHTML=BODY;M.big(80,o[1][1],o[0]+' →').style.fontSize='clamp(12px,3.4vw,16px)'}}
   :{q:`Where does this happen? ${o[3].split('.')[0]}.`,a:o[0],ch:K.shuffle(ORG.map(x=>x[0]).filter(x=>x!==o[0])).slice(0,2).concat(o[0]).sort(),cols:1,draw:()=>{K.svg.querySelector('#play').innerHTML=BODY}}}})}
 K.init({id:'g5_digest',title:'Food’s journey inside us',sub:'Science Lab · Grade 5',scene:SCENE,tabs:[{m:'journey',label:'Food journey',icon:'banana'},{m:'quiz',label:'Body quiz',icon:'tooth'}],duckLines:['Chew well!','Drink water too!'],modes:{journey,quiz}});
 })();

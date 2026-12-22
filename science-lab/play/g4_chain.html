@@ -253,7 +253,7 @@ M.sort=o=>{const done={},cnt={};let sel=null;for(const k in o.bins)cnt[k]=0;
   const bd=K.body(it.html?{html:it.html,x:p.x,y:p.y,w:p.w,h:p.w,z:3}:{img:it.img||it.id,x:p.x,y:p.y,w:p.w,z:3});bd.el.style.pointerEvents='none';K.sfx.ding();K.stars(1);K.say(it.w||`Yes! ${b.label}.`);o.onRight&&o.onRight(it,b,bd);
   if(!o.noFinish&&Object.keys(done).length===o.items.length)setTimeout(()=>K.state.mode===o.mode&&K.finish(o.title||'All sorted!',o.fact,null,[{t:'Again',f:()=>K.setMode(o.mode)}].concat(o.other||[])),1500)};
  const at=p=>Object.keys(o.bins).find(k=>{const b=o.bins[k];return Math.abs(p.x-b.x)<=b.w/2&&Math.abs(p.y-b.y)<=b.h/2+30});
- K.drag(K.ctrl,'.it',{ghost:el=>{const it=find(el.dataset.id);return it.html?M.uri(it.html.replace('<svg','<svg xmlns="http://www.w3.org/2000/svg"')):K.src(it.img||it.id)},can:el=>!el.classList.contains('used'),
+ K.drag(K.ctrl,'.it',{ghost:el=>{const it=find(el.dataset.id);return it.html&&it.html.startsWith('<svg')?M.uri(it.html.replace('<svg','<svg xmlns="http://www.w3.org/2000/svg"')):K.src(it.img||it.id)},can:el=>!el.classList.contains('used'),
   tap:el=>{K.ctrl.querySelectorAll('.it').forEach(z=>z.style.outline='');sel=el;el.style.outline='4px solid #ff4f9a';K.sfx.pop();K.say('Now tap where it goes!')},
   drop:(el,p)=>{const k=at(p);if(k)drop(el,k)}});
  for(const k in o.bins){const b=o.bins[k];M.tap(K.body({html:`<div style="width:100%;height:100%;color:transparent;overflow:hidden">${b.label}</div>`,x:b.x,y:b.y,w:b.w,h:b.h,z:2}),()=>{if(!sel){K.say('Pick a thing below first!');return}const el=sel;sel=null;el.style.outline='';drop(el,k)})}
@@ -276,9 +276,9 @@ function build(){M.rounds({mode:'build',n:5,title:'Food chain builder!',fact:'Ev
   const ch=K.shuffle(c.map((x,k)=>({...x,k})));K.ctrl.innerHTML=`<div id="qd">${dots()}</div><div class="shelf" style="--cols:${Math.min(5,n)}">${ch.map(x=>`<button class="it" data-k="${x.k}"><img alt="" src="${K.src(x[0])}"><span>${x[1]}</span></button>`).join('')}</div>`;
   K.ctrl.querySelectorAll('[data-k]').forEach(b=>b.onclick=async()=>{if(b.classList.contains('used'))return;const k=+b.dataset.k;
    if(k!==at){miss++;K.sfx.boing();K.anim(b,'shake');K.say(at===0?'Start with the plant. Plants make their own food!':`Who eats the ${c[at-1][1].toLowerCase()}?`);return}
-   b.classList.add('used');const a=K.body({img:c[k][0],x:200,y:290,w:52,z:3});K.sfx.pop();await K.tween(a,{x:X(n,k),y:150},450);
-   K.say(k===0?`${c[0][1]} uses sunlight to make food.`:`The ${c[k][1].toLowerCase()} eats the ${c[k-1][1].toLowerCase()}.`);at++;
-   if(at===n){K.sfx.ding();K.stars(1);K.say('Chain complete!',`Chain complete! ${c.map(x=>x[1]).join(', then ')}.`);done(miss===0)}})}})}
+   b.classList.add('used');at++;const a=K.body({img:c[k][0],x:200,y:290,w:52,z:3});K.sfx.pop();await K.tween(a,{x:X(n,k),y:150},450);
+   K.say(k===0?`${c[0][1]} uses sunlight to make food.`:`The ${c[k][1].toLowerCase()} eats the ${c[k-1][1].toLowerCase()}.`);
+   if(k===n-1){K.sfx.ding();K.stars(1);K.say('Chain complete!',`Chain complete! ${c.map(x=>x[1]).join(', then ')}.`);done(miss===0)}})}})}
 /* what if one animal goes missing? */
 const GONE=[[0,2,'Frogs are gone. What happens to the grasshoppers?','They grow in number',['They grow in number','They all go away','Nothing changes'],'With no frogs eating them, grasshoppers multiply and eat lots of grass.'],
  [0,2,'Frogs are gone. What happens to the snakes?','They have less food',['They have less food','They get more food','They turn into frogs'],'Snakes eat frogs, so snakes go hungry.'],
