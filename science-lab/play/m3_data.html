@@ -254,7 +254,7 @@ function round(i,done,dots){const n=4;const kinds=ST.slice(0,n);let want=kinds.m
  const tick=M.big(0,0,'');tick.remove();
  const order=K.shuffle(kinds.flatMap((s,k)=>Array(want[k]).fill(k)));let idx=0;
  const card=M.big(210,100,'');card.style.fontSize='clamp(14px,3.8vw,18px)';
- const show=()=>{if(idx>=order.length){card.remove();setTimeout(ask,400);return}const k=order[idx];card.innerHTML=`Sold: ${kinds[k][1]} <small>(${idx+1} of ${order.length})</small>`};
+ const show=()=>{if(idx>=order.length){card.remove();setTimeout(ask,400);return}const k=order[idx];card.innerHTML=`Sold: <img alt="" src="${K.src(kinds[k][0])}" style="height:1.5em;vertical-align:middle"> ${kinds[k][1]} <small>(${idx+1} of ${order.length})</small>`};
  K.ctrl.innerHTML=`<div id="qd">${dots()}</div><div class="grid2" style="--n:4;margin-top:4px">${kinds.map((s,k)=>`<button class="it" data-k="${k}"><img alt="" src="${K.src(s[0])}"><span>+1</span></button>`).join('')}</div>`;
  K.say('Make a bar graph of what was sold!','At the Surajkund fair, each card shows one thing sold. Tap the matching button to grow its bar.');show();
  K.ctrl.querySelectorAll('[data-k]').forEach(b=>b.onclick=()=>{if(idx>=order.length)return;const k=+b.dataset.k;if(k!==order[idx]){K.sfx.boing();K.say(`That card says ${kinds[order[idx]][1]}!`);return}have[k]++;bars[k].setAttribute('y',258-have[k]*14);bars[k].setAttribute('height',have[k]*14);K.tone(300+have[k]*40,0,.12,'triangle',.15);idx++;show()});
