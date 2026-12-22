@@ -250,7 +250,7 @@ M.sort=o=>{const done={},cnt={};let sel=null;for(const k in o.bins)cnt[k]=0;
  const drop=(el,k)=>{const it=find(el.dataset.id),b=o.bins[k];if(!b)return;
   if(it.c!==k){K.sfx.boing();K.anim(el,'shake');K.say(it.no||`Not ${b.label}. Think again!`);return}
   el.classList.add('used');done[it.id]=1;const n=cnt[k]++;const p=o.place?o.place(it,b,n):{x:b.x-b.w/2+22+(n%3)*((b.w-44)/2),y:b.y+b.h/2-24-Math.floor(n/3)*34,w:34};
-  const bd=K.body(it.html?{html:it.html,x:p.x,y:p.y,w:p.w,h:p.w,z:3}:{img:it.img||it.id,x:p.x,y:p.y,w:p.w,z:3});K.sfx.ding();K.stars(1);K.say(it.w||`Yes! ${b.label}.`);o.onRight&&o.onRight(it,b,bd);
+  const bd=K.body(it.html?{html:it.html,x:p.x,y:p.y,w:p.w,h:p.w,z:3}:{img:it.img||it.id,x:p.x,y:p.y,w:p.w,z:3});bd.el.style.pointerEvents='none';K.sfx.ding();K.stars(1);K.say(it.w||`Yes! ${b.label}.`);o.onRight&&o.onRight(it,b,bd);
   if(!o.noFinish&&Object.keys(done).length===o.items.length)setTimeout(()=>K.state.mode===o.mode&&K.finish(o.title||'All sorted!',o.fact,null,[{t:'Again',f:()=>K.setMode(o.mode)}].concat(o.other||[])),1500)};
  const at=p=>Object.keys(o.bins).find(k=>{const b=o.bins[k];return Math.abs(p.x-b.x)<=b.w/2&&Math.abs(p.y-b.y)<=b.h/2+30});
  K.drag(K.ctrl,'.it',{ghost:el=>{const it=find(el.dataset.id);return it.html?M.uri(it.html.replace('<svg','<svg xmlns="http://www.w3.org/2000/svg"')):K.src(it.img||it.id)},can:el=>!el.classList.contains('used'),
@@ -272,19 +272,19 @@ const STAGES=[['Egg','A butterfly lays tiny eggs on a leaf.'],['Caterpillar','Th
 function raise(){let step=0,eats=0,cat=null,eggs=[];const lab=M.big(200,40,'');lab.style.display='none';
  const btn=(t,c,f)=>{K.ctrl.innerHTML=`<div class="row" style="justify-content:center"><button class="btn ${c}" id="b">${t}</button></div>`;K.$('#b').onclick=()=>{K.ac();K.$('#b').disabled=true;f()}};
  const stage=k=>{K.stars(1);K.sfx.ding();K.say(STAGES[k][0]+'!',STAGES[k][0]+'. '+STAGES[k][1])};
- const mom=K.body({img:'butterfly',x:60,y:60,w:56,z:4});
+ const mom=K.body({img:'butterfly',x:70,y:130,w:56,z:4});
  K.say('A butterfly is looking for a leaf.','A butterfly is looking for a good leaf. Tap the button to help her lay her eggs.');
- btn('Lay eggs','o',async()=>{await K.tween(mom,{x:280,y:128},900);for(let k=0;k<3;k++){eggs.push(K.body({html:EGG,x:262+k*16,y:150,w:14,h:18,z:3}));K.sfx.pop();await K.wait(250)}
-  await K.tween(mom,{x:420,y:20},900);stage(0);btn('Wait a few days','s',hatch)});
+ btn('Lay eggs','o',async()=>{await K.tween(mom,{x:280,y:128},900);for(let k=0;k<3;k++){eggs.push(K.body({html:EGG,x:258+k*20,y:148,w:18,h:24,z:3}));K.sfx.pop();await K.wait(250)}
+  await K.tween(mom,{x:440,y:20},900);mom.el.remove();stage(0);btn('Wait a few days','s',hatch)});
  async function hatch(){for(const e of eggs){K.anim(e.el,'shake')}await K.wait(700);eggs.forEach(e=>e.el.remove());cat=K.body({img:'caterpillar',x:270,y:146,w:24,z:3});stage(1);feed()}
  function feed(){K.ctrl.innerHTML=`<div class="row" style="justify-content:center;gap:10px"><button class="btn f" id="b"><img alt="" src="${K.src('leafy')}">Feed a leaf</button><b id="ct">0 of 5</b></div>`;
-  K.$('#b').onclick=async()=>{K.ac();if(eats>=5)return;const lf=K.body({img:'leafy',x:330,y:110,w:26,z:4});await K.tween(lf,{x:cat.x+8,y:cat.y,w:10,h:10},400);lf.el.remove();K.tone(300,200,.08,'square',.08);eats++;
-   await K.tween(cat,{w:24+eats*7,h:24+eats*7,x:cat.x-6},300);K.$('#ct').textContent=eats+' of 5';K.say(['Munch!','Crunch!','Yum, more!','Growing big!','So fat now!'][eats-1]);
+  let fb=false;K.$('#b').onclick=async()=>{K.ac();if(eats>=5||fb)return;fb=true;const lf=K.body({img:'leafy',x:330,y:110,w:26,z:4});await K.tween(lf,{x:cat.x+8,y:cat.y,w:10,h:10},400);lf.el.remove();K.tone(300,200,.08,'square',.08);eats++;
+   await K.tween(cat,{w:24+eats*7,h:24+eats*7,x:cat.x-6},300);K.$('#ct').textContent=eats+' of 5';K.say(['Munch!','Crunch!','Yum, more!','Growing big!','So fat now!'][eats-1]);fb=false;
    if(eats===5){K.$('#b').disabled=true;await K.wait(800);K.say('The caterpillar is full!','The caterpillar is big and full. Now it finds a safe place to hang.');btn('Watch it hang','v',pupa)}}}
- async function pupa(){await K.tween(cat,{x:230,y:108,rot:90},900);cat.el.remove();const pu=K.body({html:PUPA,x:232,y:132,w:24,h:48,z:3});stage(2);
+ async function pupa(){await K.tween(cat,{x:230,y:108,rot:90},900);cat.el.remove();const pu=K.body({html:PUPA,x:232,y:126,w:30,h:58,z:3});stage(2);
   btn('Wait two weeks','s',async()=>{for(let k=0;k<3;k++){K.anim(pu.el,'shake');K.tone(200,260,.1,'sine',.08);await K.wait(500)}pu.el.style.opacity=.5;const bf=K.body({img:'butterfly',x:232,y:150,w:20,z:4});
    await K.tween(bf,{w:60,h:60},900);stage(3);await K.wait(600);
-   for(const [x,y] of [[300,90],[120,70],[80,190],[200,60]]){await K.tween(bf,{x,y,rot:(Math.random()-.5)*20},700)}
+   for(const [x,y] of [[300,100],[120,110],[80,190],[200,120]]){await K.tween(bf,{x,y,rot:(Math.random()-.5)*20},700)}
    K.state.mode==='raise'&&K.finish('You raised a butterfly!','Egg, caterpillar, pupa, butterfly. Then the butterfly lays eggs and the cycle starts again.',null,[{t:'Again',f:()=>K.setMode('raise')},{t:'Order the stages',c:'f',f:()=>K.setMode('order')}])})}}
 function order(){const ICON=[EGG,null,PUPA,null],IMG=[null,'caterpillar',null,'butterfly'];const P=[[200,82],[318,160],[200,238],[82,160]];
  const qs=[['What comes after the egg?',1],['What comes after the caterpillar?',2],['What comes after the pupa?',3],['What does the butterfly lay?',0],['Which stage eats the most leaves?',1],['In which stage does the body change inside a case?',2]];const L=K.shuffle(qs);

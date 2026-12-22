@@ -250,7 +250,7 @@ M.sort=o=>{const done={},cnt={};let sel=null;for(const k in o.bins)cnt[k]=0;
  const drop=(el,k)=>{const it=find(el.dataset.id),b=o.bins[k];if(!b)return;
   if(it.c!==k){K.sfx.boing();K.anim(el,'shake');K.say(it.no||`Not ${b.label}. Think again!`);return}
   el.classList.add('used');done[it.id]=1;const n=cnt[k]++;const p=o.place?o.place(it,b,n):{x:b.x-b.w/2+22+(n%3)*((b.w-44)/2),y:b.y+b.h/2-24-Math.floor(n/3)*34,w:34};
-  const bd=K.body(it.html?{html:it.html,x:p.x,y:p.y,w:p.w,h:p.w,z:3}:{img:it.img||it.id,x:p.x,y:p.y,w:p.w,z:3});K.sfx.ding();K.stars(1);K.say(it.w||`Yes! ${b.label}.`);o.onRight&&o.onRight(it,b,bd);
+  const bd=K.body(it.html?{html:it.html,x:p.x,y:p.y,w:p.w,h:p.w,z:3}:{img:it.img||it.id,x:p.x,y:p.y,w:p.w,z:3});bd.el.style.pointerEvents='none';K.sfx.ding();K.stars(1);K.say(it.w||`Yes! ${b.label}.`);o.onRight&&o.onRight(it,b,bd);
   if(!o.noFinish&&Object.keys(done).length===o.items.length)setTimeout(()=>K.state.mode===o.mode&&K.finish(o.title||'All sorted!',o.fact,null,[{t:'Again',f:()=>K.setMode(o.mode)}].concat(o.other||[])),1500)};
  const at=p=>Object.keys(o.bins).find(k=>{const b=o.bins[k];return Math.abs(p.x-b.x)<=b.w/2&&Math.abs(p.y-b.y)<=b.h/2+30});
  K.drag(K.ctrl,'.it',{ghost:el=>{const it=find(el.dataset.id);return it.html?M.uri(it.html.replace('<svg','<svg xmlns="http://www.w3.org/2000/svg"')):K.src(it.img||it.id)},can:el=>!el.classList.contains('used'),
