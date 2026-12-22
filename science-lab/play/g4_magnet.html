@@ -268,26 +268,26 @@ const TABLE=`<rect width="400" height="300" fill="#fff0f0"/><rect x="0" y="0" wi
 const MAG=`<svg viewBox="0 0 100 100"><path d="M18 10 H42 V58 A8 8 0 0 0 58 58 V10 H82 V58 A32 32 0 0 1 18 58Z" fill="#e8323c" stroke="#9a1d25" stroke-width="3"/><rect x="18" y="10" width="24" height="16" fill="#d9dde3" stroke="#8a93a0" stroke-width="3"/><rect x="58" y="10" width="24" height="16" fill="#d9dde3" stroke="#8a93a0" stroke-width="3"/><text x="30" y="23" font-size="12" font-weight="700" text-anchor="middle" fill="#22184a" font-family="Fredoka">N</text><text x="70" y="23" font-size="12" font-weight="700" text-anchor="middle" fill="#22184a" font-family="Fredoka">S</text></svg>`;
 /* mode 1: guess, then test with the magnet */
 function test(){const list=K.shuffle(K.shuffle(THINGS.filter(x=>x.c==='y')).slice(0,4).concat(K.shuffle(THINGS.filter(x=>x.c==='n')).slice(0,4)));M.rounds({mode:'test',n:8,title:'Magnet scientist!',fact:'Magnets pull iron and steel. Paper, wood, cloth, glass and rubber are not pulled.',other:[{t:'Magnet fishing',c:'f',f:()=>K.setMode('fish')}],
- start:(i,done,dots)=>{const it=list[i];const obj=K.body({img:it.id,x:200,y:196,w:64,z:3});const mag=K.body({html:MAG,x:200,y:60,w:76,h:76,z:4,rot:180});
+ start:(i,done,dots)=>{const it=list[i];const obj=K.body({img:it.id,x:200,y:196,w:64,z:3});const mag=K.body({html:MAG,x:200,y:104,w:76,h:76,z:4,rot:180});
   K.say(`Will the magnet pull the ${it.t.toLowerCase()}?`,`Will the magnet pull the ${it.t.toLowerCase()}? Guess first!`);
   K.ctrl.innerHTML=`<div id="qd">${dots()}</div><div class="grid2" style="--n:2"><button class="btn o" data-g="y">Yes, it sticks</button><button class="btn s" data-g="n">No, it won’t</button></div>`;
   K.ctrl.querySelectorAll('[data-g]').forEach(b=>b.onclick=async()=>{K.ctrl.querySelectorAll('button').forEach(z=>z.disabled=true);const g=b.dataset.g;
-   K.say('Let’s test it!');await K.tween(mag,{y:120},700);
-   if(it.c==='y'){K.tone(300,900,.25,'sine',.15);await K.tween(obj,{y:150,rot:-12},260,p=>p*p);K.sfx.pop();await K.wait(250);await Promise.all([K.tween(mag,{y:60},600),K.tween(obj,{y:90},600)])}
-   else{await K.wait(500);K.anim(obj.el,'shake');await K.tween(mag,{y:60},600)}
+   K.say('Let’s test it!');await K.tween(mag,{y:118},700);
+   if(it.c==='y'){K.tone(300,900,.25,'sine',.15);await K.tween(obj,{y:188,rot:-12},260,p=>p*p);K.sfx.pop();await K.wait(250);await Promise.all([K.tween(mag,{y:96},600),K.tween(obj,{y:166},600)])}
+   else{await K.wait(500);K.anim(obj.el,'shake');await K.tween(mag,{y:104},600)}
    const ok=g===it.c;if(ok){K.sfx.ding();K.stars(1);K.say(`You guessed right! ${it.w}`)}else{K.sfx.boing();K.say(`Oh! ${it.w}`)}done(ok)})}})}
 /* mode 2: magnet fishing - drop the line, magnetic things get caught */
 function fish(){let caught=0,tries=0;const pond=K.shuffle(THINGS.filter(x=>x.c==='y').concat(K.shuffle(THINGS.filter(x=>x.c==='n')).slice(0,5)));
- const svg=K.svg.querySelector('#play');svg.innerHTML=`<rect x="20" y="150" width="360" height="130" rx="40" fill="#5ec8f2"/><path d="M40 176 Q80 166 120 176 T200 176 T280 176 T360 176" stroke="#fff" stroke-width="3" fill="none" opacity=".6"/><line id="ln" x1="200" y1="20" x2="200" y2="60" stroke="#22184a" stroke-width="2"/>`;
- const rod=K.body({html:MAG,x:200,y:70,w:40,h:40,z:5,rot:180});
- const items=pond.map((it,k)=>{const b=K.body({img:it.id,x:60+(k%5)*70,y:k<5?200:248,w:40,z:3});b.data=it;M.tap(b,()=>cast(b));return b});
- K.ctrl.innerHTML=`<div class="row" style="justify-content:center;gap:10px"><div class="big" style="position:static" id="sc">Caught: 0 of 5</div></div>`;
+ const svg=K.svg.querySelector('#play');svg.innerHTML=`<rect x="20" y="150" width="360" height="130" rx="40" fill="#5ec8f2"/><path d="M40 176 Q80 166 120 176 T200 176 T280 176 T360 176" stroke="#fff" stroke-width="3" fill="none" opacity=".6"/><line id="ln" x1="200" y1="0" x2="200" y2="96" stroke="#22184a" stroke-width="2"/>`;
+ const rod=K.body({html:MAG,x:200,y:112,w:40,h:40,z:5,rot:180});
+ const items=pond.map((it,k)=>{const b=K.body({img:it.id,alt:it.t,x:60+(k%5)*70,y:k<5?200:248,w:40,z:3});b.data=it;M.tap(b,()=>cast(b));return b});
+ K.ctrl.innerHTML=`<div class="row" style="justify-content:center;font-weight:700;font-size:clamp(18px,5vw,24px)" id="sc">Caught: 0 of 5</div>`;
  K.say('Magnet fishing! Tap a thing to drop the magnet.','Tap a thing in the pond to drop your magnet on it. Only some things will come up!');
  let busy=false;async function cast(b){if(busy||b.done)return;busy=true;tries++;const ln=svg.querySelector('#ln');const go=y=>{ln.setAttribute('x1',rod.x);ln.setAttribute('x2',rod.x);ln.setAttribute('y2',y-16)};
   await K.tween(rod,{x:b.x},300);go(rod.y);await new Promise(r=>{const y0=rod.y;K.tween(rod,{y:b.y-28},600).then(r);const st=K.onFrame(()=>go(rod.y));setTimeout(st,700)});
-  if(b.data.c==='y'){K.sfx.pop();b.done=1;caught++;const st=K.onFrame(()=>go(rod.y));await Promise.all([K.tween(rod,{y:70},700),K.tween(b,{y:96,rot:15},700)]);st();K.sfx.ding();K.stars(1);K.say(`Caught! ${b.data.w}`);await K.tween(b,{x:20+caught*30,y:30,w:28,h:28,rot:0},400)}
-  else{K.sfx.boing();K.anim(b.el,'shake');K.say(`${b.data.t}: ${b.data.w}`);const st=K.onFrame(()=>go(rod.y));await K.tween(rod,{y:70},600);st()}
-  go(70);K.$('#sc').textContent=`Caught: ${caught} of 5`;busy=false;
+  if(b.data.c==='y'){K.sfx.pop();b.done=1;caught++;const st=K.onFrame(()=>go(rod.y));await Promise.all([K.tween(rod,{y:112},700),K.tween(b,{y:138,rot:15},700)]);st();K.sfx.ding();K.stars(1);K.say(`Caught! ${b.data.w}`);await K.tween(b,{x:300+caught*16,y:122,w:28,h:28,rot:0},400)}
+  else{K.sfx.boing();K.anim(b.el,'shake');K.say(`${b.data.t}: ${b.data.w}`);const st=K.onFrame(()=>go(rod.y));await K.tween(rod,{y:112},600);st()}
+  go(112);K.$('#sc').textContent=`Caught: ${caught} of 5`;busy=false;
   if(caught===5)setTimeout(()=>K.state.mode==='fish'&&K.finish('Super catch!',`You caught all 5 in ${tries} tries. Only iron and steel things come up.`,null,[{t:'Again',f:()=>K.setMode('fish')},{t:'Guess and test',c:'f',f:()=>K.setMode('test')}]),900)}}
 K.init({id:'g4_magnet',title:'Magnet magic',sub:'Science Lab · Grade 4',scene:TABLE,tabs:[{m:'test',label:'Guess and test',icon:'magnet'},{m:'fish',label:'Magnet fishing',icon:'fishing'}],duckLines:['Iron and steel stick!','Magnets pull without touching!'],modes:{test,fish}});
 })();
