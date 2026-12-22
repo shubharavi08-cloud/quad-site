@@ -277,7 +277,7 @@ function heat(){const p=K.svg.querySelector('#play');const N=24;let T=10,seen={}
  const sl=K.$('#sl');sl.oninput=()=>{K.ac();T=+sl.value;label()};
  function state(){return T<30?'s':T<70?'l':'g'}
  function label(){const s=state();const t={s:['Solid ice','The tiny bits are packed tight and only wiggle. A solid keeps its shape.'],l:['Liquid water','The bits slide past each other. A liquid flows and takes the shape of its pot.'],g:['Gas: steam','The bits fly far apart. A gas spreads out to fill the space.']}[s];
-  p.querySelector('#tt').textContent=Math.round(-10+T*1.2)+' °C';
+  p.querySelector('#tt').textContent=Math.round(T<30?-20+T*.6:T<70?(T-30)*2.5:100+(T-70))+' °C';
   const pot=p.querySelector('#pot'),fl=p.querySelector('#flame');
   pot.innerHTML=s==='s'?`<rect x="-26" y="186" width="34" height="34" rx="6" fill="#bfe9ff" stroke="#6ab7e0" stroke-width="3"/><rect x="2" y="196" width="28" height="28" rx="6" fill="#bfe9ff" stroke="#6ab7e0" stroke-width="3"/>`:`<rect x="-52" y="${s==='l'?190:214}" width="104" height="${s==='l'?44:20}" fill="#5ec8f2" opacity=".85"/>`;
   fl.innerHTML=T>12?`<path d="M-20 0 Q-14 ${-14-T/5} -6 -2 Q0 ${-22-T/4} 8 -2 Q14 ${-14-T/5} 20 0Z" fill="#ff8a1f"/><path d="M-8 0 Q0 ${-14-T/6} 8 0Z" fill="#ffd23a"/>`:'';

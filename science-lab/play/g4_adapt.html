@@ -263,6 +263,7 @@ M.sort=o=>{const done={},cnt={};let sel=null;for(const k in o.bins)cnt[k]=0;
 /*@mlib*/
 (()=>{
 const SCENE=`<rect width="400" height="300" fill="#dff6ff"/>`;
+const NM={giraffe:'Giraffe',pig:'Pig',duck:'Duck',elephant:'Elephant',cat:'Cat',sheep:'Sheep',camel1:'Camel',penguin:'Penguin',frog:'Frog',horse:'Horse',monkey:'Monkey',eagle:'Eagle',cow:'Cow',snail:'Snail',polarbear:'Polar bear',lizard:'Lizard',turtle:'Turtle',rabbit:'Rabbit',parrot:'Parrot'};
 const sky=(c1,c2)=>`<defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${c1}"/><stop offset="1" stop-color="${c2}"/></linearGradient></defs><rect width="400" height="300" fill="url(#g)"/>`;
 const JOBS=[
  {q:'Who can eat the leaves at the top of the tree?',a:'giraffe',part:'long neck',other:['pig','duck'],w:'The giraffe’s long neck reaches the high leaves!',
@@ -291,7 +292,7 @@ const JOBS=[
   go:async b=>{await K.tween(b,{x:200,y:200},600);await K.tween(b,{sy:.8},300);await K.wait(500);await K.tween(b,{sy:1},300)}}];
 function play(){const L=K.shuffle(JOBS).slice(0,6);M.rounds({mode:'play',n:6,title:'Body part detective!',fact:'Animals have special body parts that help them live where they live. These are called adaptations.',other:[{t:'Match the part',c:'f',f:()=>K.setMode('quiz')}],
  start:(i,done,dots)=>{const j=L[i];K.svg.querySelector('#play').innerHTML=j.bg;K.say(j.q);
-  const ch=K.shuffle([j.a,...j.other]);K.ctrl.innerHTML=`<div id="qd">${dots()}</div><div class="shelf" style="--cols:3">${ch.map(a=>`<button class="it" data-a="${a}"><img alt="" src="${K.src(a)}"></button>`).join('')}</div>`;
+  const ch=K.shuffle([j.a,...j.other]);K.ctrl.innerHTML=`<div id="qd">${dots()}</div><div class="shelf" style="--cols:3">${ch.map(a=>`<button class="it" data-a="${a}"><img alt="" src="${K.src(a)}"><span>${NM[a]}</span></button>`).join('')}</div>`;
   let used=false;K.ctrl.querySelectorAll('[data-a]').forEach(b=>b.onclick=async()=>{if(used)return;const a=b.dataset.a;if(a!==j.a){K.sfx.boing();K.anim(b,'shake');b.classList.add('used');K.say('Hmm, not that one. Look at its body!');return}
    used=true;K.sfx.ding();K.stars(1);const an=K.body({img:a,x:200,y:200,w:80,z:3});K.say(j.w);await j.go(an);done(true)})}})}
 const PARTS=[['elephant','Long trunk','to drink, smell and lift'],['giraffe','Long neck','to reach high leaves'],['camel1','Hump of fat','to live long without food'],['duck','Webbed feet','to paddle in water'],['eagle','Sharp claws','to grip its food'],['fish','Gills','to breathe in water'],['polarbear','Thick fur','to stay warm'],['turtle','Hard shell','to stay safe']];
