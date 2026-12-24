@@ -138,7 +138,5 @@ No. In the rationalised NCERT book it has two exercises (10.1 and 10.2). That ma
 - Practise these questions as a game: [QUAD Quest](https://quadacademy.org/quest.html?c=m10&utm_source=site&utm_medium=post&utm_campaign=quad-20261128-m10-circles)
 - One board question a day for 90 days: [Board Countdown](https://quadacademy.org/countdown/?utm_source=site&utm_medium=post&utm_campaign=quad-20261128-m10-circles)
 - The chapter before, solved the same way: [Heights and Distances, board questions solved](/blog/heights-and-distances-board-questions/)
-- Two-hour live board revision class: [₹49 Masterclass](/masterclass/)
-- Board Boost batch for Class 10: [Board Boost](/board-boost/)
 
 *Sources: NCERT Class 10 Mathematics (rationalised), Chapter 10 Circles, Theorems 10.1 and 10.2 and Exercises 10.1 and 10.2; questions of the kind set in recent CBSE board papers and the CBSE Sample Paper 2026-27.*

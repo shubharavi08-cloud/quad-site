@@ -119,7 +119,5 @@ Find the acid and the base it was made from. If both are strong, the salt is neu
 - Free Chapter 2 guide and revision notes: [quadacademy.org/free/](https://quadacademy.org/free/?utm_source=site&utm_medium=post&utm_campaign=quad-20261117-s02-acids-bases-salts)
 - Practise these questions as a game: [QUAD Quest](https://quadacademy.org/quest.html?c=s2&utm_source=site&utm_medium=post&utm_campaign=quad-20261117-s02-acids-bases-salts)
 - The chapter before this one: [Chemical Reactions and Equations, board questions solved](/blog/chemical-reactions-equations-board-questions/) · Latest: [Heredity](/blog/heredity-board-questions/)
-- Two-hour live board revision class: [₹49 Masterclass](/masterclass/)
-- Board Boost batch for Class 10: [Board Boost](/board-boost/)
 
 *Sources: NCERT Class 10 Science, Chapter 2 Acids, Bases and Salts (rationalised 2023-24 onwards); questions from recent CBSE board papers.*

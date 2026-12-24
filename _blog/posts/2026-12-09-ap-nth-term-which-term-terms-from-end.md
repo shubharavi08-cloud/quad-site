@@ -131,7 +131,5 @@ The formula works the same way. Keep fractions as fractions until the last step,
 - One board question a day: [Board Countdown](https://quadacademy.org/countdown/?utm_source=site&utm_medium=post&utm_campaign=quad-20261209-m5-ap-nth-term)
 - The sum of n terms and 8 more board questions: [Arithmetic Progressions, board questions solved](/blog/arithmetic-progressions-board-questions/)
 - The chapter before: [Quadratic Equations word problems](/blog/quadratic-equations-word-problems/)
-- Two-hour live board revision class: [Masterclass](/masterclass/)
-- Live Class 10 Maths and Science batch: [Board Boost](/board-boost/?utm_source=site&utm_medium=post&utm_campaign=quad-20261209-m5-ap-nth-term)
 
 *Sources: NCERT Class 10 Mathematics (rationalised), Chapter 5 Arithmetic Progressions, Exercises 5.1 and 5.2; board-style questions as solved in the video above.*

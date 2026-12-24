@@ -142,7 +142,5 @@ The Basic Proportionality Theorem (Thales theorem). It is the one proof that app
 - Practise these questions as a game: [QUAD Quest](https://quadacademy.org/quest.html?c=m6&utm_source=site&utm_medium=post&utm_campaign=quad-20261127-m06-triangles)
 - One board question a day for 90 days: [Board Countdown](https://quadacademy.org/countdown/?utm_source=site&utm_medium=post&utm_campaign=quad-20261127-m06-triangles)
 - The chapter before, solved the same way: [Arithmetic Progressions, board questions solved](/blog/arithmetic-progressions-board-questions/)
-- Two-hour live board revision class: [₹49 Masterclass](/masterclass/)
-- Board Boost batch for Class 10: [Board Boost](/board-boost/)
 
 *Sources: NCERT Class 10 Mathematics (rationalised), Chapter 6 Triangles, Exercises 6.1 to 6.3; questions from CBSE board papers 2025 and 2026 and the CBSE Sample Papers 2023-24, 2024-25 and 2026-27.*

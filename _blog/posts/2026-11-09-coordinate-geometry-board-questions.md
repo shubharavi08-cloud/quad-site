@@ -107,6 +107,6 @@ Substitute the options. If a question says the point lies on the x-axis, any opt
 
 Cover the solutions and solve all six in your notebook. Then watch the **8 must-do questions** video at the top of this page, pausing before every answer.
 
-Free for this chapter: the [revision notes](https://drive.google.com/file/d/1r1Hx0JTNCY_s7aU1-GVjo9SWYTs7Pdt2/view) and the [complete chapter guide](https://drive.google.com/file/d/14JwgcQVKGTmJf90kpjn2_aJmk6L_w3UE/view), plus every chapter on the [free PDFs page](/free/). Practise with points and streaks in [QUAD Quest](/quest.html?c=m7), see the live [Maths Masterclass](/masterclass/) with Shwetha J, then carry these skills into [Introduction to Trigonometry](/blog/introduction-to-trigonometry-board-questions/).
+Free for this chapter: the [revision notes](https://drive.google.com/file/d/1r1Hx0JTNCY_s7aU1-GVjo9SWYTs7Pdt2/view) and the [complete chapter guide](https://drive.google.com/file/d/14JwgcQVKGTmJf90kpjn2_aJmk6L_w3UE/view), plus every chapter on the [free PDFs page](/free/). Practise with points and streaks in [QUAD Quest](/quest.html?c=m7), then carry these skills into [Introduction to Trigonometry](/blog/introduction-to-trigonometry-board-questions/).
 
 *Sources: NCERT Mathematics Class 10 (rationalised), Chapter 7 "Coordinate Geometry" (Exercises 7.1 and 7.2); CBSE Class 10 Mathematics syllabus.*

@@ -135,7 +135,5 @@ Join our WhatsApp Channel for daily updates: [QUAD on WhatsApp](https://whatsapp
 - Free Chapter 13 revision notes and chapter guide: [quadacademy.org/free/](https://quadacademy.org/free/?utm_source=site&utm_medium=post&utm_campaign=quad-20261201-m13-statistics)
 - One board question a day: [Board Countdown](https://quadacademy.org/countdown/?utm_source=site&utm_medium=post&utm_campaign=quad-20261201-m13-statistics)
 - The chapter before, solved the same way: [Surface Areas and Volumes](/blog/surface-areas-and-volumes-board-questions/)
-- Two-hour live board revision class: [₹49 Masterclass](/masterclass/)
-- Live batch for Class 10 (seats close Sat 5 Dec): [Board Boost](/board-boost/?utm_source=site&utm_medium=post&utm_campaign=quad-20261201-m13-statistics)
 
 *Sources: NCERT Class 10 Mathematics (rationalised), Chapter 13 Statistics, Exercises 13.1 to 13.3; questions from the CBSE 2025 board paper, the 2026 supplementary paper and the CBSE Sample Paper 2026-27, as solved in the video above.*

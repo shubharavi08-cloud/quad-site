@@ -129,7 +129,5 @@ Yes. It saves a lot of time whenever the last term is given, for example in "sum
 - Practise these questions as a game: [QUAD Quest](https://quadacademy.org/quest.html?c=m5&utm_source=site&utm_medium=post&utm_campaign=quad-20261126-m05-arithmetic-progressions)
 - One board question a day for 90 days: [Board Countdown](https://quadacademy.org/countdown/?utm_source=site&utm_medium=post&utm_campaign=quad-20261126-m05-arithmetic-progressions)
 - The chapter before, solved the same way: [Quadratic Equations, board questions solved](/blog/quadratic-equations-board-questions/)
-- Two-hour live board revision class: [₹49 Masterclass](/masterclass/)
-- Board Boost batch for Class 10: [Board Boost](/board-boost/)
 
 *Sources: NCERT Class 10 Mathematics (rationalised), Chapter 5 Arithmetic Progressions, Exercises 5.1 to 5.3; question types from CBSE board papers and the CBSE Sample Paper 2026-27.*

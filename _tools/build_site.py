@@ -153,16 +153,6 @@ def read_post(f):
 
 # ------------------------------------------------------------------ blocks
 SIDE = f"""<aside class="side">
-  <div class="sbox y">
-    <h3>₹49 Board Masterclass</h3>
-    <p>2 hours live: the 20 questions that come almost every year, solved live, with a PDF to keep. Maths Sun 22 Nov, Science Sun 29 Nov, 10:30 am.</p>
-    <a class="btn o" href="/masterclass/">See the Masterclass</a>
-  </div>
-  <div class="sbox">
-    <h3>Board Boost · live batches</h3>
-    <p>6 weeks from Mon 7 Dec: 18 live classes, a scored mock every Sunday, weekly parent reports. From ₹1,499.</p>
-    <a class="btn" href="/board-boost/">Batches &amp; fees</a>
-  </div>
   <div class="sbox">
     <h3>Join our WhatsApp Channel for daily updates</h3>
     <p>One board-exam trick a day, new revision videos and free PDFs: <a href="https://whatsapp.com/channel/0029Vb9DNhtADTOEAMwyH723" target="_blank" rel="noopener">follow QUAD Academy on WhatsApp</a></p>
@@ -227,7 +217,7 @@ def index_page(posts):
     <div class="kicker"><span class="pill y">QUAD Blog</span><span class="pill">CBSE Class 10 · Boards 2027</span></div>
     <h1>Board prep, <span class="hl">one post</span> <span class="t">at a time</span></h1>
     <p class="lede">Real board questions solved step by step, the mistakes that cost marks, and study plans that work. Written by the QUAD team for Class 10 Maths and Science.</p>
-    <div class="cta"><a class="btn y" href="#posts">Read the posts</a><a class="btn" href="/masterclass/">₹49 Masterclass</a></div>
+    <div class="cta"><a class="btn y" href="#posts">Read the posts</a><a class="btn" href="/free/">Free PDFs</a></div>
   </div>
   <div class="board tilt" aria-label="Blog at a glance">
     <h3>On the blog</h3>
@@ -499,83 +489,6 @@ def free_page(root):
   <div class="cta" style="margin-top:4px"><a class="btn g" href="{WA_CHANNEL}">Join the QUAD WhatsApp Channel</a></div>
 </div>
 
-<section>
-  <h2>Want a <span class="t">real teacher</span> too?</h2>
-  <p class="sub">See the most-asked board questions solved live in our two-hour ₹49 Masterclass, or join the six-week Board Boost live batch from Mon 7 Dec 2026.</p>
-  <div class="cta" style="margin-top:0"><a class="btn y" href="/masterclass/">₹49 Masterclass</a><a class="btn o" href="/board-boost/">Board Boost · live batches</a></div>
-</section>"""
-    return page("Free CBSE Class 10 Maths & Science Revision PDFs · Notes, Mind Maps, Mock Tests · QUAD Academy",
-                "Free CBSE Class 10 Maths and Science PDFs for Boards 2027: complete chapter guides, revision notes, mind maps, "
-                "solutions books and board-pattern mock tests with answer keys. No sign-up.",
-                body, active="/free/", og_url=BASE + "free/", og_image=BASE + "quad_logo.jpg", extra_head=style)
-
-
-# ------------------------------------------------------------------ main
-
-# ------------------------------------------------------------------ 90-day Board Countdown (/countdown/), approved 9 Nov 2026
-CD_START = "2026-11-20"  # Day 1 (IST). One question a day for 90 days; answer + video the next day.
-CD_DAYS = 90
-
-
-def countdown_data(root):
-    """90 questions from the verified QUAD Quest sets, chapters interleaved Maths/Science so every day is a new chapter."""
-    _, _, iq = read_catalog(root)
-    order = []
-    for i in range(1, 15):
-        order.append(("m", i))
-        if i <= 13:
-            order.append(("s", i))
-    sets = {}
-    for k, i in order:
-        d = json.loads((root / f"quest/data/{k}{i}.json").read_text(encoding="utf-8"))
-        qs = [q for q in d["questions"] if q["kind"] != "proof" and "figure" not in q["text"].lower() and " fig" not in q["text"].lower()]
-        sets[(k, i)] = (d, qs)
-    start = dt.date.fromisoformat(CD_START)
-    out, rnd = [], 0
-    while len(out) < CD_DAYS:
-        for k, i in order:
-            d, qs = sets[(k, i)]
-            if rnd >= len(qs) or len(out) >= CD_DAYS:
-                continue
-            q = qs[rnd]
-            subj = "Maths" if k == "m" else "Science"
-            v = iq.get((subj, i))
-            vid = v["id"] if v and not v["hold"] else ""
-            day = len(out) + 1
-            out.append({"d": day, "date": (start + dt.timedelta(days=day - 1)).isoformat(), "s": subj, "c": i, "ch": d["chapter"],
-                        "key": f"{k}{i}", "title": q["title"], "text": q["text"], "opts": q.get("opts") or [], "marks": q.get("marks"),
-                        "src": q.get("src", ""), "ans": q["ans"], "steps": q.get("steps") or [], "remember": q.get("remember", ""),
-                        "trap": q.get("trap", ""), "v": vid, "t": q.get("t", 0) if vid else 0})
-        rnd += 1
-    return out
-
-
-def countdown_page(root):
-    data = json.dumps(countdown_data(root), ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
-    utm = "utm_source=site&utm_medium=countdown&utm_campaign=quad-countdown"
-    body = f"""<div class="hero">
-  <div>
-    <div class="kicker"><span class="pill y">Free · one question a day</span><span class="pill">CBSE Class 10 · Boards 2027</span></div>
-    <h1>90-Day <span class="hl">Board</span> <span class="t">Countdown</span></h1>
-    <p class="lede">One board-pattern question every day for 90 days, Maths and Science in turn, a new chapter each day. Try it today; the full answer, the steps and the video solution open here tomorrow. Every past day stays on this page, so you can catch up any time.</p>
-    <div class="cta">
-      <a class="btn y" href="#today">Today's question</a>
-      <a class="btn" href="{WA_CHANNEL}" target="_blank" rel="noopener">Join on WhatsApp</a>
-    </div>
-  </div>
-  <div class="board tilt" aria-label="Countdown at a glance">
-    <h3>Countdown · at a glance</h3>
-    <div class="row"><span>Starts</span><span class="y">Fri 20 Nov 2026</span></div>
-    <div class="row"><span>Today</span><span class="y" id="cd-day">—</span></div>
-    <div class="row"><span>Days left</span><span class="y" id="cd-left">—</span></div>
-    <div class="row"><span>Subjects</span><span class="y">Maths · Science</span></div>
-  </div>
-</div>
-
-<section id="today">
-  <h2>Today's <span class="t">question</span></h2>
-  <div id="cd-today"></div>
-</section>
 
 <section id="yesterday" hidden>
   <h2>Yesterday's <span class="t">answer</span></h2>
@@ -599,7 +512,7 @@ def countdown_page(root):
 
 <section>
   <h2>Want more <span class="t">practice?</span></h2>
-  <div class="cta" style="margin-top:0"><a class="btn y" href="/quest.html?{utm}">Play QUAD Quest</a><a class="btn" href="/free/?{utm}">Free chapter guides</a><a class="btn" href="/masterclass/">₹49 Masterclass</a><a class="btn o" href="/board-boost/">Board Boost · live batches</a></div>
+  <div class="cta" style="margin-top:0"><a class="btn y" href="/quest.html?{utm}">Play QUAD Quest</a><a class="btn" href="/free/?{utm}">Free chapter guides</a></div>
 </section>"""
     extra = """<style>
 .cdq{background:var(--card);border:3px solid var(--line);border-radius:18px;padding:20px 22px;min-width:0}
@@ -675,7 +588,7 @@ def main():
     (blog / "feed.xml").write_text(feed(posts), encoding="utf-8")
     (blog / "posts.json").write_text(json.dumps(manifest(posts), ensure_ascii=False, indent=1), encoding="utf-8")
     (root / "masterclass").mkdir(exist_ok=True)
-    (root / "masterclass/index.html").write_text(masterclass_page(), encoding="utf-8")
+    # 25 Dec 2026: live batches and the Masterclass are paused; masterclass/index.html is a static redirect, not rebuilt.
     (root / "free").mkdir(exist_ok=True)
     (root / "free/index.html").write_text(free_page(root), encoding="utf-8")
     (root / "countdown").mkdir(exist_ok=True)

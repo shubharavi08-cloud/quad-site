@@ -126,7 +126,5 @@ Always write the gametes of each parent along the top and side before you fill t
 - Free Chapter 8 guide and revision notes: [quadacademy.org/free/](https://quadacademy.org/free/?utm_source=site&utm_medium=post&utm_campaign=quad-20261116-s08-heredity)
 - Practise these Heredity questions as a game: [QUAD Quest](https://quadacademy.org/quest.html?c=s8&utm_source=site&utm_medium=post&utm_campaign=quad-20261116-s08-heredity)
 - More solved chapters: [How Do Organisms Reproduce](/blog/how-do-organisms-reproduce-board-questions/) · [Control and Coordination](/blog/control-and-coordination-board-questions/)
-- Two-hour live board revision class: [₹49 Masterclass](/masterclass/)
-- Board Boost batch for Class 10: [Board Boost](/board-boost/)
 
 *Sources: NCERT Class 10 Science, Chapter 8 Heredity (rationalised 2023-24 onwards); questions from recent CBSE board papers.*

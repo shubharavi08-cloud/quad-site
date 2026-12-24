@@ -123,7 +123,5 @@ Before you substitute, write one line: "u = −…, f = ±…" and decide the si
 - Practise these questions as a game: [QUAD Quest](https://quadacademy.org/quest.html?c=s9&utm_source=site&utm_medium=post&utm_campaign=quad-20261118-s09-light)
 - One board question a day for 90 days, from Fri 20 Nov: [Board Countdown](https://quadacademy.org/countdown/?utm_source=site&utm_medium=post&utm_campaign=quad-20261118-s09-light)
 - The chapter before this one: [Heredity, board questions solved](/blog/heredity-board-questions/) · Also: [Acids, Bases and Salts](/blog/acids-bases-and-salts-board-questions/)
-- Two-hour live board revision class: [₹49 Masterclass](/masterclass/)
-- Board Boost batch for Class 10: [Board Boost](/board-boost/)
 
 *Sources: NCERT Class 10 Science, Chapter 9 Light – Reflection and Refraction (sections 9.2 and 9.3); questions from recent CBSE board papers.*

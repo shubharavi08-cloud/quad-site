@@ -125,7 +125,5 @@ Draw the chain left to right with the producer first. Each arrow to the right me
 - Practise these questions as a game: [QUAD Quest](https://quadacademy.org/quest.html?c=s13&utm_source=site&utm_medium=post&utm_campaign=quad-20261121-s13-our-environment)
 - One board question a day for 90 days: [Board Countdown](https://quadacademy.org/countdown/?utm_source=site&utm_medium=post&utm_campaign=quad-20261121-s13-our-environment)
 - Another quick-marks chapter: [Human Eye and the Colourful World, board questions solved](/blog/human-eye-colourful-world-board-questions/)
-- Two-hour live board revision class: [₹49 Masterclass](/masterclass/)
-- Board Boost batch for Class 10: [Board Boost](/board-boost/)
 
 *Sources: NCERT Class 10 Science, Chapter 13 Our Environment (sections 13.1 and 13.2, including 13.1.2 on food chains and 13.2.1 on the ozone layer); questions from recent CBSE board papers.*

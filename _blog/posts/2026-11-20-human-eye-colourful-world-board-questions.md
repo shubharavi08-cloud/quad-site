@@ -116,7 +116,5 @@ Yes. Dispersion through a prism, the blue sky and the reddish sun at sunrise are
 - Practise these questions as a game: [QUAD Quest](https://quadacademy.org/quest.html?c=s10&utm_source=site&utm_medium=post&utm_campaign=quad-20261120-s10-human-eye)
 - One board question a day for 90 days, starting today: [Board Countdown](https://quadacademy.org/countdown/?utm_source=site&utm_medium=post&utm_campaign=quad-20261120-s10-human-eye)
 - The chapter before this one: [Light: Reflection and Refraction, board questions solved](/blog/light-reflection-refraction-board-questions/)
-- Two-hour live board revision class: [₹49 Masterclass](/masterclass/)
-- Board Boost batch for Class 10: [Board Boost](/board-boost/)
 
 *Sources: NCERT Class 10 Science, Chapter 10 The Human Eye and the Colourful World (sections 10.1 to 10.3 and 10.6); questions from recent CBSE board papers.*

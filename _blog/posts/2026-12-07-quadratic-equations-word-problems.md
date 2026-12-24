@@ -138,7 +138,5 @@ Try to factorise first: most board word problems have whole-number answers. If y
 - One board question a day: [Board Countdown](https://quadacademy.org/countdown/?utm_source=site&utm_medium=post&utm_campaign=quad-20261207-m4-word-problems)
 - The rest of Chapter 4 (discriminant, find k, nature of roots): [Quadratic Equations, 8 board questions solved](/blog/quadratic-equations-board-questions/)
 - The next chapter, which the homework leads into: [Arithmetic Progressions, board questions solved](/blog/arithmetic-progressions-board-questions/)
-- Two-hour live board revision class: [₹49 Masterclass](/masterclass/)
-- Live Class 10 Maths and Science batch: [Board Boost](/board-boost/?utm_source=site&utm_medium=post&utm_campaign=quad-20261207-m4-word-problems)
 
 *Sources: NCERT Class 10 Mathematics (rationalised), Chapter 4 Quadratic Equations, Exercises 4.1 to 4.3; board-style questions as solved in the video above.*

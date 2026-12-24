@@ -135,7 +135,5 @@ It sits in the Algebra unit of CBSE Class 10 Maths. Expect a 1-mark ratio questi
 - Practise these questions as a game: [QUAD Quest](https://quadacademy.org/quest.html?c=m3&utm_source=site&utm_medium=post&utm_campaign=quad-20261124-m03-pair-of-linear-equations)
 - One board question a day for 90 days: [Board Countdown](https://quadacademy.org/countdown/?utm_source=site&utm_medium=post&utm_campaign=quad-20261124-m03-pair-of-linear-equations)
 - The chapter before, solved the same way: [Polynomials, board questions solved](/blog/polynomials-board-questions/)
-- Two-hour live board revision class: [₹49 Masterclass](/masterclass/)
-- Board Boost batch for Class 10: [Board Boost](/board-boost/)
 
 *Sources: NCERT Class 10 Mathematics (rationalised), Chapter 3 Pair of Linear Equations in Two Variables, Exercises 3.1 to 3.3; question types from recent CBSE board papers and sample papers.*

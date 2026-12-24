@@ -131,7 +131,6 @@ Watch the video above, try each question first, then use the free Chapter 5 comp
 - Free Chapter 5 guide and revision notes: [quadacademy.org/free/](https://quadacademy.org/free/?utm_source=blog&utm_medium=post&utm_campaign=quad-20261113-s05-life-processes)
 - Practise Chapter 5 as a game: [QUAD Quest](https://quadacademy.org/quest.html?c=s5&utm_source=blog&utm_medium=post&utm_campaign=quad-20261113-s05-life-processes)
 - More solved chapters: [Carbon and its Compounds](/blog/carbon-and-its-compounds-board-questions/) · [Chemical Reactions and Equations](/blog/chemical-reactions-equations-board-questions/)
-- Two-hour live board revision class: [₹49 Masterclass](/masterclass/)
 - Live doubt hours on YouTube: Maths every Sunday and Science every Saturday, 7–8 pm.
 
 *Sources: NCERT Class 10 Science, Chapter 5 Life Processes (rationalised 2023-24 onwards).*

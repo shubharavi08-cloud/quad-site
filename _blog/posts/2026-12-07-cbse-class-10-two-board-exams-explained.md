@@ -34,6 +34,6 @@ In 2026 the second exam ran in May. According to [Collegedunia](https://colleged
 
 ## Where QUAD can help
 
-QUAD teaches Maths and Science for Class 10 with weekly mock tests. See the [Board Boost live batches](/board-boost/) and the [free chapter-wise guides](/blog/).
+QUAD has free Class 10 Maths and Science help. See the [free chapter-wise guides](/blog/).
 
 *Rules can change. Always read the latest circular on cbse.gov.in.*

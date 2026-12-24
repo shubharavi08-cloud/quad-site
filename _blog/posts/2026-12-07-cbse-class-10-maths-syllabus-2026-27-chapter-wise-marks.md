@@ -54,4 +54,4 @@ The paper mixes multiple-choice questions, short answers and long answers, plus 
 
 Use the [previous-year questions guide](/blog/previous-year-questions-smart-way/) to practise in the right order, and watch the days left on the [board countdown](/countdown/).
 
-Need help with a weak chapter? Look at the [Board Boost live batches](/board-boost/) or start with the [free notes and PDFs](/free/).
+Need help with a weak chapter? Start with the [free notes and PDFs](/free/).

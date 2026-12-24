@@ -121,7 +121,5 @@ It sits in the "Natural Phenomena and Effects of Current" unit with Light, the H
 - One board question a day: [Board Countdown](https://quadacademy.org/countdown/?utm_source=site&utm_medium=post&utm_campaign=quad-20261204-s11-electricity)
 - The chapter after, solved the same way: [Magnetic Effects of Electric Current, board questions solved](/blog/magnetic-effects-of-electric-current-board-questions/)
 - The light chapters from the same unit: [Light, board questions solved](/blog/light-reflection-refraction-board-questions/)
-- Two-hour live board revision class: [₹49 Masterclass](/masterclass/)
-- Live batch for Class 10 (seats close Sat 5 Dec): [Board Boost](/board-boost/?utm_source=site&utm_medium=post&utm_campaign=quad-20261204-s11-electricity)
 
 *Sources: NCERT Class 10 Science (rationalised), Chapter 11 Electricity (electric current and circuit, Ohm's law, factors affecting resistance, resistors in series and parallel, heating effect of current, electric power); questions from the CBSE 2026 board papers, as solved in the video above.*

@@ -125,7 +125,7 @@ aside.side{display:grid;gap:18px;position:sticky;top:90px}@media (max-width:920p
 """
 
 NAV = [("/quest.html", "Quest", "qlink"), ("/library/", "Library", ""), ("/science-lab/", "Virtual Lab", ""), ("/#videos", "Videos", ""), ("/#chapters", "Chapters", ""), ("/free/", "Free PDFs", ""), ("/countdown/", "Board Countdown", ""),
-       ("/blog/", "Blog", ""), ("/masterclass/", "₹49 Masterclass", ""), ("/board-boost/", "Board Boost · live batches", "boostlink")]
+       ("/blog/", "Blog", "")]
 
 
 def header(active=""):
@@ -147,7 +147,7 @@ FOOTER = """<footer>
         <span class="mark"><img src="/quad_logo.jpg" alt="QUAD Academy logo" loading="lazy"></span>
         <b>QUAD Academy</b>
         <span class="tl">Learn • Grow • Prepare • Build</span>
-        <p>Board-exam preparation for Class 10: free revision on YouTube, live batches and mock tests. <a href="https://www.youtube.com/@QuadAcademyOSH">@QuadAcademyOSH</a> · <a href="https://whatsapp.com/channel/0029Vb9DNhtADTOEAMwyH723">WhatsApp channel</a></p>
+        <p>Board-exam preparation for Class 10: free revision on YouTube, notes and practice. <a href="https://www.youtube.com/@QuadAcademyOSH">@QuadAcademyOSH</a> · <a href="https://whatsapp.com/channel/0029Vb9DNhtADTOEAMwyH723">WhatsApp channel</a></p>
       </div>
       <span class="amp" aria-hidden="true">&amp;</span>
       <div class="ent r">

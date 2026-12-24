@@ -140,7 +140,5 @@ Join our WhatsApp Channel for daily updates: [QUAD on WhatsApp](https://whatsapp
 - Free Chapter 12 revision notes and chapter guide: [quadacademy.org/free/](https://quadacademy.org/free/?utm_source=site&utm_medium=post&utm_campaign=quad-20261130-m12-surface-areas-volumes)
 - One board question a day: [Board Countdown](https://quadacademy.org/countdown/?utm_source=site&utm_medium=post&utm_campaign=quad-20261130-m12-surface-areas-volumes)
 - The chapter before, solved the same way: [Areas Related to Circles](/blog/areas-related-to-circles-board-questions/)
-- Two-hour live board revision class: [₹49 Masterclass](/masterclass/)
-- Live batch for Class 10 (seats close Sat 5 Dec): [Board Boost](/board-boost/?utm_source=site&utm_medium=post&utm_campaign=quad-20261130-m12-surface-areas-volumes)
 
 *Sources: NCERT Class 10 Mathematics (rationalised), Chapter 12 Surface Areas and Volumes, Exercises 12.1 and 12.2; questions from the CBSE 2025 and 2026 board papers, the 2026 supplementary paper and the CBSE Sample Paper 2026-27, as solved in the video above.*

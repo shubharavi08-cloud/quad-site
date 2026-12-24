@@ -118,7 +118,5 @@ Three: field lines around a bar magnet, the field around a straight wire (concen
 - Practise these questions as a game: [QUAD Quest](https://quadacademy.org/quest.html?c=s12&utm_source=site&utm_medium=post&utm_campaign=quad-20261202-s12-magnetic-effects)
 - One board question a day: [Board Countdown](https://quadacademy.org/countdown/?utm_source=site&utm_medium=post&utm_campaign=quad-20261202-s12-magnetic-effects)
 - The chapter after, solved the same way: [Our Environment, board questions solved](/blog/our-environment-board-questions/)
-- Two-hour live board revision class: [₹49 Masterclass](/masterclass/)
-- Live batch for Class 10 (seats close Sat 5 Dec): [Board Boost](/board-boost/?utm_source=site&utm_medium=post&utm_campaign=quad-20261202-s12-magnetic-effects)
 
 *Sources: NCERT Class 10 Science (rationalised), Chapter 12 Magnetic Effects of Electric Current (field lines, field due to a current-carrying conductor, the solenoid, force on a current-carrying conductor, domestic electric circuits); questions from the CBSE 2026 board papers, as solved in the video above.*

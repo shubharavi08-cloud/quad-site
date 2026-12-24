@@ -1,20 +1,9 @@
 # QUAD Academy
 
-> Live online board-exam preparation for Class 10 students in India (CBSE, ICSE and State Boards). Small live batches for Maths and Science taught by a real teacher, a scored mock test every Sunday, weekly parent reports on WhatsApp, and free revision videos on YouTube. A sister concern of OurSchoolHouse (ourschoolhouse.in), India's homeschooling support portal.
-
-## Board Boost · Batch 1 (CBSE Class 10, Board 2027)
-- Dates: Mon 7 Dec 2026 to Sat 16 Jan 2027 (6 weeks), live online, 25–40 students per batch
-- Maths Board Boost (Maths Standard 041): Mon, Wed, Fri, 6:30–7:30 pm IST, teacher Shwetha J
-- Science Board Boost (086): Tue, Thu, Sat, 6:30–7:30 pm IST, teacher Mihir R Shreshti
-- Each batch: 18 live classes, 6 weekly board-pattern mocks (Sunday, 90 min), 6 parent score reports on WhatsApp, 24×7 doubt group, answer books and notes, a free last-week doubt clinic
-- Fees: one subject ₹1,499 (early bird to 25 Nov 2026; ₹1,999 after); both subjects ₹2,499 (₹2,999 after). Bring a friend: both get ₹500 off. Full refund if the child leaves after the first class.
-- Every class is recorded; live classes and long-answer marking are done by a real teacher, not AI.
+> Free board-exam preparation for Class 10 students in India: Maths and Science revision videos on YouTube, chapter guides, notes, practice games and a virtual lab. Live batches are paused. A sister concern of OurSchoolHouse (ourschoolhouse.in), India's homeschooling support portal.
 
 ## Try first
-- [₹49 Board Masterclass](https://quadacademy.org/masterclass/) (2 hours live; Maths: Shwetha J, Science: Mihir R Shreshti): the 20 questions that come almost every year, solved live, with a PDF to keep and a doubt session. Maths Sun 22 Nov 2026, Science Sun 29 Nov 2026, 10:30 am–12:30 pm IST. Book on WhatsApp; the ₹49 is adjusted if you join a batch.
 - Free Sunday Board Booster: 45-minute class on the QUAD YouTube channel, Sundays 6:00–6:45 pm IST.
-- Winter Break Intensive: Sat 26 Dec 2026 to Sun 3 Jan 2027, Maths 10–11 am, Science 11:15 am–12:15 pm, ₹499 per subject, ₹899 both, free for Batch 1 students.
-- One-to-one tuition is available on request.
 
 ## Teachers
 - Shwetha J: co-founder of QUAD Academy, MA, MEd, 15+ years teaching Class 8–10 Maths and Science across CBSE, ICSE, State Board and NIOS; founder of Learn with Shwetha (one-to-one board-exam tuition, Bangalore); teaches the Maths batch.
@@ -28,8 +17,6 @@
 - [QUAD Blog](https://quadacademy.org/blog/): free articles with real CBSE Class 10 board questions solved step by step, common mistakes and study plans
 
 ## Links
-- [Board Boost page](https://quadacademy.org/board-boost/): batches, timetable, fees, FAQ
-- [₹49 Masterclass page](https://quadacademy.org/masterclass/): dates, what you get, how to book
 - [90-Day Board Countdown](https://quadacademy.org/countdown/): free, one board-pattern CBSE Class 10 Maths or Science question a day from 20 Nov 2026, with the answer, steps and video solution the next day
 - [Reserve a seat on WhatsApp](https://wa.me/918088443156): +91 80884 43156
 - [QUAD Academy on YouTube](https://www.youtube.com/channel/UCHbt889LZLim6aD4bz8XrLA): chapter-wise important questions and past-paper walkthroughs, Class 10 Maths and Science

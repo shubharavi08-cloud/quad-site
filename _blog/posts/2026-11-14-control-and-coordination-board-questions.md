@@ -138,7 +138,6 @@ Watch the video above, try each question first, then use the free Chapter 6 guid
 - Free Chapter 6 guide and revision notes: [quadacademy.org/free/](https://quadacademy.org/free/?utm_source=site&utm_medium=post&utm_campaign=quad-20261114-s06-control-coordination)
 - Practise Chapter 6 as a game: [QUAD Quest](https://quadacademy.org/quest.html?c=s6&utm_source=site&utm_medium=post&utm_campaign=quad-20261114-s06-control-coordination)
 - More solved chapters: [Life Processes](/blog/life-processes-board-questions/) · [Carbon and its Compounds](/blog/carbon-and-its-compounds-board-questions/)
-- Two-hour live board revision class: [₹49 Masterclass](/masterclass/)
 - Live doubt hours on YouTube: Maths every Sunday and Science every Saturday, 7–8 pm.
 
 *Sources: NCERT Class 10 Science, Chapter 6 Control and Coordination (rationalised 2023-24 onwards).*

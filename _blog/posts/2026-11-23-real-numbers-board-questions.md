@@ -143,7 +143,5 @@ The current NCERT book (rationalised syllabus) teaches HCF and LCM through prime
 - Practise these questions as a game: [QUAD Quest](https://quadacademy.org/quest.html?c=m1&utm_source=site&utm_medium=post&utm_campaign=quad-20261123-m01-real-numbers)
 - One board question a day for 90 days: [Board Countdown](https://quadacademy.org/countdown/?utm_source=site&utm_medium=post&utm_campaign=quad-20261123-m01-real-numbers)
 - Next chapter, solved the same way: [Polynomials, board questions solved](/blog/polynomials-board-questions/)
-- Two-hour live board revision class: [₹49 Masterclass](/masterclass/)
-- Board Boost batch for Class 10: [Board Boost](/board-boost/)
 
 *Sources: NCERT Class 10 Mathematics, Chapter 1 Real Numbers (sections 1.2 and 1.3, Exercises 1.1 and 1.2); questions from recent CBSE board papers and sample papers.*

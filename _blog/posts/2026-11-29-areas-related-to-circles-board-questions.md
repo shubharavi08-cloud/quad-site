@@ -132,7 +132,5 @@ Use π = 22/7 unless the question gives 3.14. If a question gives both the radiu
 - Practise these questions as a game: [QUAD Quest](https://quadacademy.org/quest.html?c=m11&utm_source=site&utm_medium=post&utm_campaign=quad-20261129-m11-areas-related-to-circles)
 - One board question a day for 90 days: [Board Countdown](https://quadacademy.org/countdown/?utm_source=site&utm_medium=post&utm_campaign=quad-20261129-m11-areas-related-to-circles)
 - The chapter before, solved the same way: [Circles, board questions solved](/blog/circles-board-questions/)
-- Two-hour live board revision class: [₹49 Masterclass](/masterclass/)
-- Board Boost batch for Class 10: [Board Boost](/board-boost/)
 
 *Sources: NCERT Class 10 Mathematics (rationalised), Chapter 11 Areas Related to Circles, Exercise 11.1; questions from the CBSE 2026 board papers and the CBSE Sample Paper 2026-27, as solved in the video above.*

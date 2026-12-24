@@ -134,7 +134,5 @@ It sits in the Algebra unit of CBSE Class 10 Maths. Expect at least one MCQ or A
 - Practise these questions as a game: [QUAD Quest](https://quadacademy.org/quest.html?c=m4&utm_source=site&utm_medium=post&utm_campaign=quad-20261125-m04-quadratic-equations)
 - One board question a day for 90 days: [Board Countdown](https://quadacademy.org/countdown/?utm_source=site&utm_medium=post&utm_campaign=quad-20261125-m04-quadratic-equations)
 - The chapter before, solved the same way: [Pair of Linear Equations, board questions solved](/blog/pair-of-linear-equations-board-questions/)
-- Two-hour live board revision class: [₹49 Masterclass](/masterclass/)
-- Board Boost batch for Class 10: [Board Boost](/board-boost/)
 
 *Sources: NCERT Class 10 Mathematics (rationalised), Chapter 4 Quadratic Equations, Exercises 4.1 to 4.3; question types from CBSE board papers 2022 to 2026 and the CBSE Sample Paper 2026-27.*

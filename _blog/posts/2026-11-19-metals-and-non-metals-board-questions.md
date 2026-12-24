@@ -123,7 +123,5 @@ Yes. It is the fastest way to answer MCQs on water, acids, displacement and extr
 - Practise these questions as a game: [QUAD Quest](https://quadacademy.org/quest.html?c=s3&utm_source=site&utm_medium=post&utm_campaign=quad-20261119-s03-metals-nonmetals)
 - One board question a day for 90 days, starting tomorrow, Fri 20 Nov: [Board Countdown](https://quadacademy.org/countdown/?utm_source=site&utm_medium=post&utm_campaign=quad-20261119-s03-metals-nonmetals)
 - The chapter before this one: [Acids, Bases and Salts, board questions solved](/blog/acids-bases-and-salts-board-questions/) · The chapter after: [Carbon and its Compounds](/blog/carbon-and-its-compounds-board-questions/)
-- Two-hour live board revision class: [₹49 Masterclass](/masterclass/)
-- Board Boost batch for Class 10: [Board Boost](/board-boost/)
 
 *Sources: NCERT Class 10 Science, Chapter 3 Metals and Non-metals (sections 3.2 to 3.5, Activity 3.12 and the reactivity series table); questions from recent CBSE board papers.*

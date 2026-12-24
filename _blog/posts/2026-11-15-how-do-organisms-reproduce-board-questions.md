@@ -117,7 +117,6 @@ Watch the video above, try each question first, then use the free Chapter 7 guid
 - Free Chapter 7 guide and revision notes: [quadacademy.org/free/](https://quadacademy.org/free/?utm_source=site&utm_medium=post&utm_campaign=quad-20261115-s07-how-organisms-reproduce)
 - Practise Chapter 7 as a game: [QUAD Quest](https://quadacademy.org/quest.html?c=s7&utm_source=site&utm_medium=post&utm_campaign=quad-20261115-s07-how-organisms-reproduce)
 - More solved chapters: [Control and Coordination](/blog/control-and-coordination-board-questions/) · [Life Processes](/blog/life-processes-board-questions/)
-- Two-hour live board revision class: [₹49 Masterclass](/masterclass/)
 - Live doubt hours on YouTube: Maths every Sunday and Science every Saturday, 7–8 pm.
 
 *Sources: NCERT Class 10 Science, Chapter 7 How Do Organisms Reproduce? (rationalised 2023-24 onwards).*

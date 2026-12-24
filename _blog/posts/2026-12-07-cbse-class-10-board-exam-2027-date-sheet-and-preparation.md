@@ -36,4 +36,4 @@ Use the [board countdown](/countdown/) to see the days left for your own exam. W
 - **Do the previous-year papers.** The [previous-year questions guide](/blog/previous-year-questions-smart-way/) shows how to use them well.
 - **Sleep and eat well in the last week.** A rested mind makes fewer silly mistakes.
 
-Want a teacher beside you? See the [Board Boost live batches](/board-boost/), or start with the free [₹49 masterclass](/masterclass/).
+Want more practice? Use the [free notes and PDFs](/free/) and play [QUAD Quest](/quest.html).

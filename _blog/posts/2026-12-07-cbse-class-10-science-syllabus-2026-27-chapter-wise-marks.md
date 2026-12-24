@@ -49,4 +49,4 @@ The remaining 20 marks are internal assessment, given by your school.
 
 The paper has multiple-choice, short-answer and long-answer questions and case-based questions. Marks are given for key words, labelled diagrams and units, so include them every time.
 
-Use the [previous-year questions guide](/blog/previous-year-questions-smart-way/) to practise, and track the days left on the [board countdown](/countdown/). For live help, see the [Board Boost batches](/board-boost/) or the [free notes and PDFs](/free/).
+Use the [previous-year questions guide](/blog/previous-year-questions-smart-way/) to practise, and track the days left on the [board countdown](/countdown/). For more help, see the [free notes and PDFs](/free/).
