@@ -33,8 +33,6 @@ QUAD_TOOLS = [
 OSH_TOOLS = [
  ('NIOS courses', '/academy/', '🎓', '#139fb3', 'OurSchoolHouse courses for NIOS learners, chapter by chapter.', 'NIOS'),
  ('AI Assistant: full guide', '/academy/ai-assistant/guide/', '🗺️', '#5a4fcf', 'Syllabus, eligibility, exam pattern and how to register.', 'Guide'),
- ('Coding Lab', '/osh/coding-lab/', '💻', '#2f9b5c', 'Write Python in the browser, with tasks that check themselves.', 'Free practice'),
- ('Cyber Lab (670)', '/academy/cyber-lab/', '🛡️', '#e63946', 'Safe practice terminal for the NIOS Cyber Security Assistant course.', 'Free practice'),
  ('Science Lab', '/science-lab/', '🧪', '#00a6a6', 'Gamified experiments from Grade 1 upwards, with points and stars.', 'All grades'),
  ('Maths Lab', '/lab/', '🧮', '#ff9f1c', 'Fun maths experiments and practice problems.', 'Lab'),
  ('Vedic Maths Gurukul Games', 'https://worldofwondersstudio.com/vedic-maths/?site=osh', '⚡', '#ff6b4f', 'Six mental-maths tricks, each a game with Ganak and Acharya ji. Classes 6–10.', 'Classes 6–10'),
