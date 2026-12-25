@@ -1,6 +1,6 @@
 """QUAD Academy: build /library/ = every piece of educational content from QUAD (CBSE) and OurSchoolHouse (NIOS, homeschooling).
    python3 build_quad.py <quad-site repo> <videos.json>
-Uses the site's own page shell (_tools/shell.py). Refresh: update videos.json (public videos only) and rerun."""
+Uses the site's own page shell (_tools/shell.py). Refresh: update videos.json (public videos only, never course or unlisted videos) and rerun."""
 import json, sys, os, datetime
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from lib_common import E, CSS, JS, MODAL, video_section, lang_chips, search_box
@@ -94,9 +94,9 @@ body = f"""
 <div class="hero1">
 <div class="kicker"><span class="pill y">QUAD · CBSE Class 10</span><span class="pill">Members area</span></div>
 <h1>The <span class="hl">learning library</span></h1>
-<p class="lede">CBSE Class 10 lesson videos and learning games are free. Courses, coding labs, NIOS and OurSchoolHouse videos, and PDFs are for members of QUAD Academy.</p>
+<p class="lede">CBSE Class 10 lesson videos, learning games and <a href="/free/">study notes (PDF)</a> are free. Courses, coding labs, NIOS and OurSchoolHouse videos are for members of QUAD Academy.</p>
 <div class="stats"><span><b>{qlong + qsh}</b> free CBSE videos</span><span><b>{olong + osh}</b> member videos</span><span><b>{len(VEDIC) + len(LABS)}</b> free learning games &amp; labs</span></div>
-<div id="memberbar" class="soon" style="margin:14px 0"><b>🔒 Members only</b> — courses, coding labs, NIOS/OSH videos and PDFs.
+<div id="memberbar" class="soon" style="margin:14px 0"><b>🔒 Members only</b> — courses, coding labs and NIOS/OSH videos.
 <div style="margin-top:8px"><button id="signin" class="btn" style="cursor:pointer">Sign in with Google</button> <span id="mstatus"></span></div></div>
 <div class="lib-tools">{search_box('Search a chapter, topic or lesson…')}{lang_chips(QV)}</div>
 </div>
@@ -108,7 +108,7 @@ body = f"""
 </section>
 {play}
 <section id="members" class="brandsec">
-<div class="soon" id="lockbox"><b>🔒 Locked for visitors</b><ul><li>Coding and cyber labs</li><li>NIOS and OurSchoolHouse courses and {olong + osh} videos</li><li>Free chapter guides, notes and mock tests (PDF)</li></ul>Open to QUAD members after sign-in.</div>
+<div class="soon" id="lockbox"><b>🔒 Locked for visitors</b><ul><li>Coding and cyber labs</li><li>NIOS and OurSchoolHouse courses and {olong + osh} videos</li></ul>Open to QUAD members after sign-in.</div>
 </section>
 <p class="empty">Nothing matches that search. Try a chapter name, like "Trigonometry" or "Acids".</p>
 {MODAL}
@@ -125,7 +125,7 @@ onAuthStateChanged(auth, async u => {
   btn.textContent = 'Sign out (' + u.email + ')'; st.textContent = 'Checking membership…';
   try {
     const r = await fetch(WORKER + '/api/library', { headers: { authorization: 'Bearer ' + await u.getIdToken(), 'x-device-id': deviceId() } });
-    if (r.status === 402) { st.textContent = 'This account has no active membership yet. Members get labs, courses and PDFs.'; return; }
+    if (r.status === 402) { st.textContent = 'This account has no active membership yet. Members get labs and courses.'; return; }
     if (!r.ok) { st.textContent = 'Could not open the members area. Try again later.'; return; }
     document.getElementById('members').innerHTML = await r.text(); st.textContent = 'Members area unlocked ✔';
     document.querySelectorAll('#members .more').forEach(b => { const t = b.textContent; b.addEventListener('click', () => { const o = b.previousElementSibling.classList.toggle('open'); b.textContent = o ? 'Show fewer' : t; }); });
@@ -159,7 +159,7 @@ extra_css = """<style>
 """ + CSS + "</style>"
 
 out = page("Learning Library · QUAD Academy and OurSchoolHouse · All Videos, Courses, Labs and Free PDFs",
-           f"Every QUAD Academy (CBSE Class 10) and OurSchoolHouse (NIOS, homeschooling) lesson in one place: free CBSE Class 10 videos and learning games; courses, NIOS videos and PDFs for members.",
+           f"Every QUAD Academy (CBSE Class 10) and OurSchoolHouse (NIOS, homeschooling) lesson in one place: free CBSE Class 10 videos, PDF notes and learning games; courses and NIOS videos for members.",
            body + f'<p class="sub" style="margin-top:20px">Library updated {TODAY}.</p>', active="/library/", og_url="https://quadacademy.org/library/",
            og_image="https://quadacademy.org/quad_logo.jpg",
            extra_head='<link rel="canonical" href="https://quadacademy.org/library/">\n<link rel="preconnect" href="https://i.ytimg.com">\n' + extra_css,
