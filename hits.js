@@ -49,3 +49,5 @@
     else if (/rzp\.io|razorpay/.test(h)) hit('pay-clicks');
   }, true);
 })();
+/* lead on to our games, books and homeschooling site: see network.js */
+(function(){if(document.getElementById('qn-js'))return;var s=document.createElement('script');s.id='qn-js';s.src='/network.js?v=1';document.head.appendChild(s)})();
