@@ -18,8 +18,8 @@ test("webhook: valid payment creates enrolment once; bad signature rejected; sho
   const env = { KV: kv(), RAZORPAY_WEBHOOK_SECRET: "wh", FIREBASE_PROJECT: "p" };
   const mk = async (amt, id) => { const b = JSON.stringify({ event: "payment.captured", payload: { payment: { entity: { id, amount: amt, notes: { uid: "u1", email: "a@b.c", course: "nios-maths-211" } } } } });
     return new Request("https://x/api/webhook", { method: "POST", body: b, headers: { "x-razorpay-signature": await hmacHex("wh", b) } }); };
-  assert.equal((await w.fetch(await mk(99900, "pay_1"), env)).status, 200); assert.ok(env.KV.m.has("enr:u1:nios-maths-211"));
-  const first = env.KV.m.get("enr:u1:nios-maths-211"); await w.fetch(await mk(99900, "pay_1"), env); assert.equal(env.KV.m.get("enr:u1:nios-maths-211"), first);
+  assert.equal((await w.fetch(await mk(49900, "pay_1"), env)).status, 200); assert.ok(env.KV.m.has("enr:u1:nios-maths-211"));
+  const first = env.KV.m.get("enr:u1:nios-maths-211"); await w.fetch(await mk(49900, "pay_1"), env); assert.equal(env.KV.m.get("enr:u1:nios-maths-211"), first);
   const env2 = { KV: kv(), RAZORPAY_WEBHOOK_SECRET: "wh" }; await w.fetch(await mk(100, "pay_2"), env2); assert.ok(!env2.KV.m.has("enr:u1:nios-maths-211"));
   const bad = new Request("https://x/api/webhook", { method: "POST", body: "{}", headers: { "x-razorpay-signature": "nope" } }); assert.equal((await w.fetch(bad, env)).status, 400);
 });
