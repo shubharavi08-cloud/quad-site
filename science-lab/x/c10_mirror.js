@@ -82,7 +82,7 @@ const build3=function(api){
   const hit=new T.Mesh(new T.SphereGeometry(.9,10,8),new T.MeshBasicMaterial({transparent:true,opacity:0,depthWrite:false}));hit.position.y=.5;torch.add(hit);w.draggables=[hit];
   let tgt=null;if(chal){tgt=new T.Mesh(new T.SphereGeometry(.32,20,14),new T.MeshStandardMaterial({color:0xe8e2f7,roughness:.4}));tgt.position.copy(posR(TG,R-.02));pivot.add(tgt)}
   const css='position:absolute;transform:translate(-50%,-50%);background:#fff;border-radius:999px;padding:3px 12px;font:700 '+(P?11:14)+'px "OSH Fredoka",ui-rounded,system-ui,sans-serif;pointer-events:none;z-index:5;white-space:nowrap;border:3px solid ';
-  const li=document.createElement('div'),lr=document.createElement('div');li.style.cssText=css+'#2aa5d8;color:#1f7fa8';lr.style.cssText=css+'#2e9d5b;color:#237a47';w.wrap.appendChild(li);w.wrap.appendChild(lr);
+  const li=document.createElement('div'),lr=document.createElement('div');li.style.cssText=css+'#2aa5d8;color:#1f7fa8';lr.style.cssText=css+'#2e9d5b;color:#237a47';li.className=lr.className='d3tidy';w.wrap.appendChild(li);w.wrap.appendChild(lr);
   const rb=document.createElement('button');rb.className='d3btn';rb.textContent='Reset view';if(P){rb.style.bottom='auto';rb.style.left='auto';rb.style.right='8px';rb.style.top='96px'}else rb.style.left='10px';w.wrap.appendChild(rb);
   const FD=P?15.5:14,FY=P?1.5:1.5,FULL=()=>w.focus(V(0,FY,0),FD);rb.onclick=FULL;w.resetView=FULL;w.focus(V(0,FY,0),FD,true);
   const clearG=g=>{while(g.children.length){const o=g.children.pop();o.geometry&&o.geometry.dispose()}};

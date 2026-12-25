@@ -18,7 +18,7 @@ const build2=function(api){
  const panM=VT.add(new TH.CylinderGeometry(1.6,1.6,.1,32),Mt(0xdfe6f5,.4,.3),0,.9,0,SC);
  const dt=VT.followLabel(()=>new TH.Vector3(pxw,.3,jz+.75));dt.style.cssText+=';font-weight:900;color:#7bffb0;background:#13204d;border-radius:6px;padding:0 8px';dt.textContent='0.0';
  {const sl=VT.followLabel(()=>new TH.Vector3(pxw,-.45,jz+1.2));sl.textContent='Weighing scale';sl.style.cssText+=';font-weight:700;font-size:11px'}
- const lg=document.createElement('div');lg.style.cssText='position:absolute;pointer-events:none;left:10px;top:'+(P?'44px':'50px')+';display:flex;gap:14px;font-weight:800;color:#2b2350;font-size:13px;background:#fffd;border-radius:10px;padding:4px 10px';stage.querySelector('.d3wrap').appendChild(lg);
+ const lg=document.createElement('div');lg.style.cssText='position:absolute;pointer-events:none;left:10px;top:'+(P?'44px':'50px')+';display:flex;gap:14px;font-weight:800;color:#2b2350;font-size:13px;background:#fffd;border-radius:10px;padding:4px 10px';lg.className='d3tidy';stage.querySelector('.d3wrap').appendChild(lg);
  const tgt=()=>D[el].iso.reduce((s,i)=>s+i[0]*i[1],0)/100;
  let piles=[],labs=[];
  const clearLabels=()=>{labs.forEach(l=>l.style.display='none');labs=[]};

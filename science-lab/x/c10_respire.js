@@ -82,8 +82,8 @@ const build3=function(api){
   w.draggables=Object.values(IT).map(g=>g.userData.hit);
   const names={sugar:'Sugar',yeast:'Yeast',warm:'Warm water',cold:'Cold water'};
   const css='position:absolute;transform:translate(-50%,-50%);background:#fff;border-radius:999px;padding:2px 10px;font:700 '+(P?10:13)+'px "OSH Fredoka",ui-rounded,system-ui,sans-serif;color:#2b2350;pointer-events:none;z-index:5;white-space:nowrap;border:3px solid #e1d7ff';
-  const lab={};Object.keys(names).forEach(k=>{const d=document.createElement('div');d.style.cssText=css;d.textContent=names[k];w.wrap.appendChild(d);lab[k]=d});
-  const lL=document.createElement('div');lL.style.cssText=css;lL.textContent='Limewater';w.wrap.appendChild(lL);
+  const lab={};Object.keys(names).forEach(k=>{const d=document.createElement('div');d.style.cssText=css;d.textContent=names[k];d.className='d3tidy';w.wrap.appendChild(d);lab[k]=d});
+  const lL=document.createElement('div');lL.style.cssText=css;lL.textContent='Limewater';lL.className='d3tidy';w.wrap.appendChild(lL);
   const pq=document.createElement('div');pq.style.cssText='position:absolute;left:10px;top:'+(P?'96px':'60px')+';background:rgba(255,255,255,.94);border:3px solid #e1d7ff;border-radius:12px;padding:5px 9px;font:700 '+(P?11:13)+'px "OSH Fredoka",ui-rounded,system-ui,sans-serif;color:#2b2350;pointer-events:none;z-index:6;line-height:1.5';w.wrap.appendChild(pq);
   const rb=document.createElement('button');rb.className='d3btn';rb.textContent='Reset view';if(P){rb.style.bottom='auto';rb.style.left='auto';rb.style.right='8px';rb.style.top='70px'}else rb.style.left='10px';w.wrap.appendChild(rb);
   const FD=P?13.5:14,FY=P?-.7:.2,FULL=()=>w.focus(V(0,FY,0),FD);rb.onclick=FULL;w.resetView=FULL;w.focus(V(0,FY,0),FD,true);

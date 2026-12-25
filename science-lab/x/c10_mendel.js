@@ -86,7 +86,7 @@ const build3=function(api){
   const rb=document.createElement('button');rb.className='d3btn';rb.textContent='Reset view';if(P){rb.style.bottom='auto';rb.style.left='auto';rb.style.right='8px';rb.style.top='70px'}else rb.style.left='10px';w.wrap.appendChild(rb);rb.onclick=()=>FULL();
   const FD=P?16:15.5,FY=P?-1.3:-.5,FULL=()=>w.focus(V(0,FY,0),FD);w.resetView=FULL;w.focus(V(0,FY,0),FD,true);
   const css='position:absolute;transform:translate(-50%,-50%);background:#fff;border-radius:999px;padding:3px 12px;font:700 '+(P?11:14)+'px "OSH Fredoka",ui-rounded,system-ui,sans-serif;color:#2b2350;pointer-events:none;z-index:5;white-space:nowrap;border:3px solid ';
-  const lm=document.createElement('div'),ld=document.createElement('div');lm.style.cssText=css+'#e07aa8';ld.style.cssText=css+'#b9a86a';w.wrap.appendChild(lm);w.wrap.appendChild(ld);
+  const lm=document.createElement('div'),ld=document.createElement('div');lm.style.cssText=css+'#e07aa8';ld.style.cssText=css+'#b9a86a';lm.className=ld.className='d3tidy';w.wrap.appendChild(lm);w.wrap.appendChild(ld);
   const pq=document.createElement('div');pq.style.cssText='position:absolute;'+(P?'left:8px;bottom:8px':'right:12px;top:58px')+';background:rgba(255,255,255,.94);border:3px solid #e1d7ff;border-radius:12px;padding:6px 8px;font:700 '+(P?11:13)+'px "OSH Fredoka",ui-rounded,system-ui,sans-serif;color:#2b2350;pointer-events:none;z-index:6';w.wrap.appendChild(pq);
   const tally={},kids=[];let busy=false;const kg=G();pivot.add(kg);
   const col=a=>'<b style="color:'+(a==='T'?'#c0281d':a==='?'?'#7a7a7a':'#1f7fa8')+'">'+a+'</b>';
