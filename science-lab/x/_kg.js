@@ -116,5 +116,12 @@ function placeGame(api,o){
  api.stage._kg={S,place:(j,s)=>attempt(j,s,S.play.querySelector('[data-j="'+j+'"]')),items:()=>items,slots:()=>slots,order};
  return S}
 
-QLab.kg={shell,shuf,run(api,o){if(QLab.km&&QLab.km.has(o.type))return QLab.km.run(api,o);return o.type==='sort'?sort(api,o):placeGame(api,o)}};
+
+/* converts "art:name" tokens in emoji fields into drawings (works for any kit engine) */
+function artWatch(root){if(!root||root._aw||!QLab.art)return;root._aw=1;
+ if(!document.getElementById('kawcss')){const c=document.createElement('style');c.id='kawcss';c.textContent='.artic svg{width:100%!important;height:100%!important;display:block}.kg-tok .artic{vertical-align:middle}';document.head.appendChild(c)}
+ const sz=el=>el.closest('.kg-big')?150:el.classList.contains('kg-tok')?46:el.closest('.kg-tray')?88:el.closest('.kg-slot')?70:96;
+ const fix=()=>{root.querySelectorAll('.e,.se,.be,.kg-tok,.sl,.ic').forEach(el=>{if(el.children.length)return;const t=(el.textContent||'').trim();if(/^art:\w+$/.test(t)&&QLab.art.has(t.slice(4))){el.innerHTML=QLab.art.tok(t,sz(el));el.style.fontSize='0'}})};
+ new MutationObserver(fix).observe(root,{childList:true,subtree:true,characterData:true});fix()}
+QLab.kg={shell,shuf,run(api,o){try{artWatch(api.stage||document.body)}catch(e){}if(QLab.km&&QLab.km.has(o.type))return QLab.km.run(api,o);return o.type==='sort'?sort(api,o):placeGame(api,o)}};
 })();
