@@ -25,6 +25,7 @@ QUAD_TOOLS = [
  ('Board papers, solved', '/#papers', '📝', '#ff6b4f', 'Real CBSE board papers worked through question by question.', 'CBSE Class 10'),
  ('Free PDFs', '/free/', '📄', '#2f9b5c', 'Chapter guides, revision notes, mind maps and mock tests with answer keys.', 'Free download'),
  ('90-Day Board Countdown', '/countdown/', '⏳', '#7b5cff', 'One board-pattern question a day, with the answer the next day.', 'Daily'),
+ ('QUAD Maths Mela', '/maths-mela/', '🎪', '#ff6b4f', '28 games: abacus, Vedic, mental and speed maths.', 'Games'),
  ('Maths Lab', '/lab/', '🧮', '#ff9f1c', 'Hands-on maths experiments and step-by-step practice.', 'Lab'),
  ('Virtual Science Lab', '/science-lab/', '🧪', '#00a6a6', 'Do the experiments on screen: physics, chemistry and biology.', 'Lab'),
  ('Blog', '/blog/', '✍️', '#0f5258', 'Important board questions, chapter by chapter, with worked answers.', 'Read'),
@@ -81,8 +82,8 @@ def game_card(name, n):
     return (f'<a class="gc tc" href="{href}" target="_blank" rel="noopener" data-q="{E("vedic maths game " + name.lower())}">'
             f'<img class="gimg" loading="lazy" decoding="async" src="{WOW_SITE}img/games/vm-t{n}.webp" alt="" width="400" height="225">'
             f'<b>{E(name)}</b><span>Vedic Maths game · Trick {n}</span><em>Classes 6–10</em></a>')
-LAB_LINKS = ('/quest.html', '/science-lab/', '/lab/')  # already free and linked from the home page
-LABS = [t for h in LAB_LINKS for t in QUAD_TOOLS + OSH_TOOLS if t[1] == h][:len(LAB_LINKS) + 2]
+LAB_LINKS = ('/maths-mela/', '/quest.html', '/science-lab/', '/lab/')  # already free and linked from the home page
+LABS = [t for h in LAB_LINKS for t in QUAD_TOOLS + OSH_TOOLS if t[1] == h]
 LABS = list({t[1]: t for t in LABS}.values())
 play = f"""<section id="play" class="brandsec gsec"><h2>🎮 Learning games &amp; labs</h2><p class="sub">Learn by playing. Open to everyone.</p>
 <div class="tgrid">{''.join(game_card(n, i) for n, i in VEDIC)}</div>

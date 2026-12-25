@@ -17,6 +17,8 @@
 .btn.lab{background:#fff;border-color:var(--teal);color:#0d7383}
 .labcard{display:grid;grid-template-columns:auto 1fr auto;gap:16px;align-items:center;background:linear-gradient(135deg,#d8f5fa,#fff3b8);border:2px solid var(--line);border-radius:20px;padding:18px 20px}
 .labcard .big{font-size:2.6rem}
+.labcard.mela{margin-bottom:14px}.labcard.mela img{display:block;width:150px;height:100px;object-fit:cover;border-radius:12px}
+@media (max-width:680px){.labcard.mela img{width:96px;height:96px}}
 .labcard h2{margin:0}.labcard p{margin:.2rem 0 0;color:var(--ink-2)}
 @media (max-width:680px){.labcard{grid-template-columns:auto 1fr}.labcard .btn{grid-column:1/-1;text-align:center}}
 </style><title>QUAD Academy · Free CBSE Class 10 Maths &amp; Science Revision Videos</title>
@@ -260,7 +262,7 @@ footer a{color:#fff}
       <a href="quest.html" class="qlink">Quest · new</a>
       <a href="library/">📚 Library</a>
       <details class="ndd"><summary>Learn</summary><div class="ddm"><a href="library/">Everything (QUAD + OSH)</a><a href="#videos">Videos</a><a href="#chapters">Chapters</a><a href="#papers">Board papers</a><a href="free/">Free PDFs</a></div></details>
-      <details class="ndd"><summary>Labs</summary><div class="ddm"><a href="/lab/">Maths Lab</a><a href="/science-lab/">Virtual Science Lab</a></div></details>
+      <details class="ndd"><summary>Labs</summary><div class="ddm"><a href="/maths-mela/">Maths Mela games</a><a href="/lab/">Maths Lab</a><a href="/science-lab/">Virtual Science Lab</a></div></details>
       <details class="ndd"><summary>More</summary><div class="ddm"><a href="countdown/">Board Countdown</a><a href="blog/">Blog</a><a href="#contact">Contact</a></div></details>
       
     </nav>
@@ -293,6 +295,7 @@ footer a{color:#fff}
   </div>
 
   <section id="lab">
+    <div class="labcard mela"><a href="/maths-mela/" tabindex="-1" aria-hidden="true"><img src="maths-mela/img/hero.jpg" alt="" width="150" height="100" loading="lazy"></a><div><h2>Maths <span class="t">Mela</span></h2><p>28 games: abacus, Vedic, mental and speed maths. Free to play now.</p></div><a class="btn y" href="/maths-mela/">Play the games</a></div>
     <div class="labcard"><span class="big" aria-hidden="true">🧪</span><div><h2>Virtual <span class="t">Lab</span></h2><p>Do the experiments yourself. ⚗️ 🔬 🔥 🧲</p></div><a class="btn y" href="/science-lab/">Enter the lab</a></div>
   </section>
 

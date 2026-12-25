@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<!-- guard:start (copy guard) -->
+<style>body{-webkit-touch-callout:none;-webkit-user-select:none;user-select:none}input,textarea,[contenteditable]{-webkit-user-select:text;user-select:text;-webkit-touch-callout:default}img{-webkit-user-drag:none;-webkit-touch-callout:none}</style>
+<script>(function(){
+var L=location,h=L.hostname.toLowerCase();
+var ok=/(^|\.)quadacademy\.org$/.test(h)||/^(www-)?quadacademy-org\.translate\.goog$/.test(h)||h==='localhost'||h==='127.0.0.1'||L.protocol==='capacitor:'||L.pathname.indexOf('/android_asset/')===0;
+if(!ok){window.stop();document.documentElement.innerHTML='<head><meta name="viewport" content="width=device-width,initial-scale=1"></head><body style="margin:0;min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;padding:24px;box-sizing:border-box;background:#2a1650;color:#fff;font:600 18px/1.5 system-ui,sans-serif;text-align:center"><div>These games play only on QUAD Academy.<br>\u0c88 \u0c86\u0c9f\u0c97\u0cb3\u0ca8\u0ccd\u0ca8\u0cc1 \u0ca8\u0cae\u0ccd\u0cae \u0ca4\u0cbe\u0ca3\u0ca6\u0cb2\u0ccd\u0cb2\u0cbf \u0cae\u0cbe\u0ca4\u0ccd\u0cb0 \u0c86\u0ca1\u0cac\u0cb9\u0cc1\u0ca6\u0cc1.</div><a href="https://quadacademy.org/maths-mela/" style="background:#ffd166;color:#2a1650;padding:12px 22px;border-radius:999px;text-decoration:none">quadacademy.org</a></body>';return;}
+function field(t){return t&&t.closest&&t.closest('input,textarea,[contenteditable]')}
+function no(e){if(!field(e.target))e.preventDefault()}
+addEventListener('contextmenu',no,true);addEventListener('dragstart',no,true);
+addEventListener('keydown',function(e){if((e.ctrlKey||e.metaKey)&&(e.code==='KeyS'||e.code==='KeyU'))e.preventDefault()},true);
+})();</script>
+<!-- guard:end -->
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>QUAD Maths Mela: abacus, Vedic, mental and speed maths games</title>
+<meta name="description" content="Play 28 maths games from QUAD Academy: a soroban abacus you move by hand, Vedic maths step by step, mental maths with pictures and a rickshaw speed race.">
+<link rel="canonical" href="https://quadacademy.org/maths-mela/">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="QUAD Maths Mela">
+<meta property="og:description" content="Abacus, Vedic, mental and speed maths games. Free to play now.">
+<meta property="og:image" content="https://quadacademy.org/maths-mela/img/hero.jpg">
+<meta property="og:url" content="https://quadacademy.org/maths-mela/">
+<link rel="icon" href="img/logo.jpg">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;700;800;900&family=Gochi+Hand&display=swap">
+<link rel="stylesheet" href="mela.css">
+</head>
+<body>
+<header class="top">
+  <button id="back" class="ib" type="button" aria-label="Back" hidden>&#8249;</button>
+  <div class="brand"><a href="/" aria-label="QUAD Academy home"><img src="img/logo.jpg" alt="QUAD Academy logo"></a><span><b>QUAD Maths Mela</b><small id="crumb">QUAD Academy</small></span></div>
+  <div class="starbox" title="Stars won"><span>&#9733;</span><b id="total">0</b></div>
+</header>
+<main id="app"></main>
+<div id="pad" class="pad" hidden aria-label="Number pad"></div>
+<script src="core.js"></script>
+<script src="vedic.js"></script>
+<script src="mental.js"></script>
+<script src="speed.js"></script>
+<script src="abacus.js"></script>
+<script>Mela.start()</script>
+<script src="/hits.js" defer></script>
+</body>
+</html>
