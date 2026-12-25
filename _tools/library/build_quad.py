@@ -32,7 +32,6 @@ QUAD_TOOLS = [
 ]
 OSH_TOOLS = [
  ('NIOS courses', '/academy/', '🎓', '#139fb3', 'OurSchoolHouse courses for NIOS learners, chapter by chapter.', 'NIOS'),
- ('AI Assistant course (672)', '/academy/ai-assistant/', '🤖', '#7b5cff', 'Video lessons on Python, NumPy, pandas and machine learning, with mock tests.', 'NIOS vocational'),
  ('AI Assistant: full guide', '/academy/ai-assistant/guide/', '🗺️', '#5a4fcf', 'Syllabus, eligibility, exam pattern and how to register.', 'Guide'),
  ('Coding Lab', '/osh/coding-lab/', '💻', '#2f9b5c', 'Write Python in the browser, with tasks that check themselves.', 'Free practice'),
  ('Cyber Lab (670)', '/academy/cyber-lab/', '🛡️', '#e63946', 'Safe practice terminal for the NIOS Cyber Security Assistant course.', 'Free practice'),
