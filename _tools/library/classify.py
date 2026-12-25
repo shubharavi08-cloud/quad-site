@@ -1,6 +1,7 @@
 import re,json
 def R(*w): return re.compile('|'.join(w),re.I)
 WOW=[
+ ('games','Game videos & how to play','🎮',R('how to play','gameplay','play free','play the game','new game','ಆಡುವುದು ಹೇಗೆ','कैसे खेलें')),
  ('albums','Albums & jukeboxes','🎶',R('jukebox','album','ಆಲ್ಬಮ್','Puja Songs 2026','Songs 2026 🪔','full story all 9')),
  ('heart','Songs for the heart','💛',R('purana sandook','vachana','banavasi','birha','बिरहा','पिया','ख़त','खत','पुराना संदूक','teri yaad','तेरी याद','bhavageethe','ಭಾವ','folk fusion','paanch minute','husband','purandara','kabir.*song','ಬೆಳಗಿನ ಬೆರಗು','ghazal','doha','memory song')),
  ('thought','A Thought a Day · Gita stories','🌱',R('thought a day','ದಿನಕ್ಕೊಂದು','रोज़ एक विचार','gita stor','गीता कहानि','ಗೀತೆಯ ಕಥೆ','can.t decide')),
