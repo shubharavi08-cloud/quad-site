@@ -143,6 +143,50 @@ function family(api,o){
  o._restart=start;start();
  api.stage._kg={S,solve:()=>{if(stage==='drop')join();else if(stage==='ask'){const d=pairs[pi].diffs[qi];pick(d.who,S.play.querySelector('.kf-btn[data-k="'+d.who+'"]'))}else if(stage==='fin')S.play.querySelector('.kf-fin').click()},get stage(){return stage},get i(){return idx}};return S}
 
-const E={pick,fill,numline,clock,family};
+
+function stripscene(c,k,hl){
+ const W=420,H=178,a=QLab.art,n=c.stages.length,gap=W/n,L=[];let ex='';
+ c.stages.forEach((st,i)=>{const x=gap*(i+.5);
+  if(i<k)L.push({n:st.n,x:x,y:H-34,s:st.s||.5});
+  else ex+='<g><circle cx="'+x+'" cy="'+(H-78)+'" r="26" fill="#ffffff90" stroke="#7d6bd6" stroke-width="4" stroke-dasharray="7 6"/><text x="'+x+'" y="'+(H-68)+'" text-anchor="middle" font-family="Fredoka,system-ui" font-weight="900" font-size="30" fill="#7d6bd6">'+(i+1)+'</text></g>';
+  const col=i<k?'#7d6bd6':'#b4acd8';
+  ex+='<g><rect x="'+(x-gap/2+5)+'" y="'+(H-27)+'" width="'+(gap-10)+'" height="22" rx="11" fill="'+col+'" stroke="#fff" stroke-width="2"/><text x="'+x+'" y="'+(H-11)+'" text-anchor="middle" font-family="Fredoka,system-ui" font-weight="800" font-size="'+(gap<100?13:15)+'" fill="#fff">'+(i<k?st.name:'Stage '+(i+1))+'</text></g>';
+  if(i<k&&i<n-1&&i+1<k){const ax=x+gap/2;ex+='<g><circle cx="'+ax+'" cy="'+(H-86)+'" r="15" fill="#fff" stroke="#e2468f" stroke-width="3.5"/><path d="M'+(ax-7)+','+(H-86)+' h12 m-5,-6 l6,6 l-6,6" fill="none" stroke="#e2468f" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/></g>'}
+ });
+ const sv=a.scene([{n:'grass',x:W/2,y:H-28,w:W}].concat(L),W,H);
+ return sv.replace('</svg>',ex+'</svg>')}
+function stages(api,o){
+ const K=QLab.kg,S=K.shell(api,o);if(!document.getElementById('kfcss')){const s=document.createElement('style');s.id='kfcss';s.textContent=FCSS;document.head.appendChild(s)}
+ let ci,k,qi,idx,tries,stage,order;
+ const ART=(n,s)=>QLab.art.svg(n,{bg:false,w:200,h:150,s:s||1});
+ const sh=a=>a.map(v=>[Math.random(),v]).sort((x,y)=>x[0]-y[0]).map(v=>v[1]);
+ function start(){ci=0;idx=0;S.score=0;S.streak=0;S.mist=0;S.total=o.cycles.reduce((a,c)=>a+c.stages.length+c.stages.length-1,0);S.hud();S.dots(S.total);S.play.innerHTML='<div class="kf-album" data-k="alb"></div><div data-k="cur"></div>';next()}
+ const cur=()=>S.play.querySelector('[data-k="cur"]');
+ function next(){if(ci>=o.cycles.length)return finish();const c=o.cycles[ci];k=0;qi=0;tries=0;stage='order';order=sh(c.stages.map((_,i)=>i));if(order.join()===c.stages.map((_,i)=>i).join())order.reverse();
+  cur().innerHTML='<div class="kf-ask" data-k="ask"></div><div class="kf-frame" data-k="fr"></div><div class="kf-btns" data-k="btns" style="grid-template-columns:'+(c.stages.length>3?'1fr 1fr':'1fr 1fr 1fr')+'"></div><table class="kf-tab" data-k="tab" style="display:none"><tr><th style="background:#8d8db0">Step</th><th style="background:#7d6bd6" colspan="2">What changed?</th></tr></table>';
+  draw();S.say(c.intro||'Put the pictures in order. Tap what comes first!')}
+ function draw(){const c=o.cycles[ci],q=cur();q.querySelector('[data-k="fr"]').innerHTML=stripscene(c,k);
+  q.querySelector('[data-k="ask"]').textContent=k===0?'What comes FIRST in '+c.title+'?':'What comes NEXT?';
+  const bt=q.querySelector('[data-k="btns"]');bt.innerHTML='';
+  order.filter(i=>i>=k).forEach(i=>{const st=c.stages[i],b=document.createElement('button');b.className='kf-btn';b.dataset.k=i;b.innerHTML='<span class="ic">'+ART(st.n,st.s?st.s*1.8:1.1)+'</span>'+st.name;b.onclick=()=>place(i,b);bt.appendChild(b)})}
+ function place(i,b){if(S.locked||stage!=='order')return;const c=o.cycles[ci];
+  if(i===k){S.locked=true;b.classList.add('good');S.right(idx++,tries===0,c.stages[i].note||(c.stages[i].name+' is stage '+(k+1)+'.'));k++;tries=0;
+   setTimeout(()=>{S.locked=false;if(k>=c.stages.length){stage='ask';cur().querySelector('[data-k="fr"]').innerHTML=stripscene(c,k);cur().querySelector('[data-k="fr"]').classList.add('done');cur().querySelector('[data-k="tab"]').style.display='';qi=0;S.say('The whole life cycle! Now find what changed at each step.');setTimeout(ask,700)}else draw()},900)}
+  else{tries++;b.classList.add('bad');setTimeout(()=>b.classList.remove('bad'),450);S.dot(idx,false);if(tries>=2){const g=S.play.querySelector('.kf-btn[data-k="'+k+'"]');g&&g.classList.add('hint');S.wrong('Think: what must come first? The glowing one is next.')}else S.wrong('Not yet. Which picture comes next in the life cycle?')}}
+ function ask(){const c=o.cycles[ci],d=c.changes[qi];tries=0;S.locked=false;const q=cur();
+  q.querySelector('[data-k="ask"]').textContent=d.q;const bt=q.querySelector('[data-k="btns"]');bt.style.gridTemplateColumns='1fr';bt.innerHTML='';
+  sh(d.opts.map((t,j)=>j)).forEach(j=>{const b=document.createElement('button');b.className='kf-btn';b.dataset.k=j;b.style.fontSize='19px';b.style.padding='10px 8px';b.textContent=d.opts[j];b.onclick=()=>pick(j,b);bt.appendChild(b)})}
+ function pick(j,b){if(S.locked||stage!=='ask')return;const c=o.cycles[ci],d=c.changes[qi];
+  if(j===d.a){S.locked=true;b.classList.add('good');const tb=cur().querySelector('[data-k="tab"]'),tr=document.createElement('tr');tr.className='new';tr.innerHTML='<td>'+c.stages[qi].name+' ➜ '+c.stages[qi+1].name+'</td><td colspan="2">'+d.opts[d.a]+'</td>';tb.appendChild(tr);S.right(idx++,tries===0,d.w||d.opts[d.a]);qi++;
+   setTimeout(()=>{if(qi>=c.changes.length)cycleDone();else ask()},1200)}
+  else{tries++;b.classList.add('bad');setTimeout(()=>b.classList.remove('bad'),450);S.dot(idx,false);if(tries>=2){const g=S.play.querySelector('.kf-btn[data-k="'+d.a+'"]');g&&g.classList.add('hint');S.wrong('Look at the two pictures again. The glowing answer is right.')}else S.wrong('Not that one. Look at the two pictures and try again!')}}
+ function cycleDone(){const c=o.cycles[ci],q=cur(),alb=S.play.querySelector('[data-k="alb"]');
+  const card=document.createElement('div');card.className='kf-card';card.innerHTML='<h4>'+c.title+'</h4>'+stripscene(c,c.stages.length)+q.querySelector('.kf-tab').outerHTML;alb.appendChild(card);q.innerHTML='';
+  S.say('⭐ You learned the '+c.title+'. It stays in your album!','ok');ci++;stage='wait';S.locked=true;setTimeout(()=>{S.locked=false;next()},1400)}
+ function finish(){stage='fin';cur().innerHTML='<button class="kf-fin">⭐ Finish</button>';S.say('🎉 Look at your album. Every life cycle and what changes!');S.play.querySelector('.kf-fin').onclick=()=>S.end()}
+ o._restart=start;start();
+ api.stage._kg={S,solve:()=>{const c=o.cycles[ci];if(stage==='order')place(k,S.play.querySelector('.kf-btn[data-k="'+k+'"]'));else if(stage==='ask')pick(c.changes[qi].a,S.play.querySelector('.kf-btn[data-k="'+c.changes[qi].a+'"]'));else if(stage==='fin')S.play.querySelector('.kf-fin').click()},get stage(){return stage},get i(){return idx}};return S}
+
+const E={pick,fill,numline,clock,family,stages};
 QLab.km={has:t=>!!E[t],run:(api,o)=>E[o.type](api,o),GEN};
 })();
