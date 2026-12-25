@@ -96,7 +96,7 @@ function open(c){
  '<div class="tabs"><button type="button" data-t="play" class="on">1 · Play with it</button><button type="button" data-t="do">2 · Solve step by step</button></div><section id="stage"></section>'+
  '<footer>OurSchoolHouse Maths Lab · Free. No ads. Your stars are saved only on your own device.</footer>';
  const score=()=>{const s=P[c.id]||{solved:0,stars:0};document.getElementById('score').textContent='⭐ '+s.stars+' · '+s.solved+' solved'};score();
- const v=app().querySelector('.vid button');if(v)v.onclick=()=>{v.parentNode.innerHTML='<iframe src="https://www.youtube-nocookie.com/embed/'+c.video+'?rel=0&playsinline=1&autoplay=1" title="QUAD lesson: '+c.title+'" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>'};
+ const v=app().querySelector('.vid button');if(v)v.onclick=()=>{v.parentNode.innerHTML='<iframe src="https://www.youtube-nocookie.com/embed/'+c.video+'?rel=0&playsinline=1&autoplay=1" title="QUAD lesson: '+c.title+'" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe><a class="yt" target="_blank" rel="noopener" href="https://www.youtube.com/watch?v='+c.video+'">Video not playing? Open it on YouTube</a>'};
  const stage=document.getElementById('stage');let n=0;
  function question(){stage.innerHTML='<div class="kinds">'+c.sets.map((s,k)=>'<button type="button" class="'+(k===n%c.sets.length?'on':'')+'" data-k="'+k+'">'+s[0]+'</button>').join('')+'</div><div class="pr"></div>';
   stage.querySelectorAll('.kinds button').forEach(b=>b.onclick=()=>{n=+b.dataset.k;question()});
