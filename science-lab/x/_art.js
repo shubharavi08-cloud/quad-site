@@ -74,6 +74,64 @@ frog(o){o=o||{};const id='r'+(U++);
  <path d="M-34,-20 q4,10 18,10 q-10,-4 -18,-10" fill="#fff" opacity=".0"/>
  <circle cx="-14" cy="-60" r="13" ${st('#7be04b')}/><circle cx="14" cy="-60" r="13" ${st('#7be04b')}/>${eye(-14,-61,8)}${eye(14,-61,8)}
  <path d="M-26,-40 q26,8 52,0" fill="none" stroke="${OL}" stroke-width="2.4" stroke-linecap="round"/>`},
+
+cat(o){o=o||{};const b=!!o.baby,id='ct'+(U++),bw=b?30:50,bh=b?19:30,hr=b?22:19,ty=b?-bh-6:-bh-14,col=b?'#f4c28a':'#e8913a',dk=b?'#d99a5a':'#b86a22',lg=b?10:15;
+ const hx=-bw+4,hy=-(bh*2)+(b?4:-2);
+ return `<defs><radialGradient id="${id}b" cx=".4" cy=".25" r=".95"><stop offset="0" stop-color="${b?'#ffe0b8':'#ffbf6e'}"/><stop offset="1" stop-color="${col}"/></radialGradient></defs>
+ <ellipse cx="0" cy="2" rx="${bw+14}" ry="5" fill="#000" opacity=".13"/>
+ <path d="M${bw-4},${-bh-2} q${b?16:26},${b?-14:-26} ${b?10:16},${b?-30:-52} q${b?-6:-10},${b?20:34} ${b?-16:-26},${b?24:40}" fill="none" stroke="${OL}" stroke-width="${b?9:12}" stroke-linecap="round"/><path d="M${bw-4},${-bh-2} q${b?16:26},${b?-14:-26} ${b?10:16},${b?-30:-52} q${b?-6:-10},${b?20:34} ${b?-16:-26},${b?24:40}" fill="none" stroke="${col}" stroke-width="${b?5:7.5}" stroke-linecap="round"/>
+ <rect x="${-bw+8}" y="${-lg-2}" width="${b?8:10}" height="${lg+2}" rx="4" ${st(dk)}/><rect x="${bw-18}" y="${-lg-2}" width="${b?8:10}" height="${lg+2}" rx="4" ${st(dk)}/>
+ <ellipse cx="0" cy="${-bh-lg+2}" rx="${bw}" ry="${bh}" ${st('url(#'+id+'b)')}/>
+ <g stroke="${dk}" stroke-width="${b?3:4}" stroke-linecap="round" fill="none"><path d="M${bw*.1},${-bh*2-lg+6} q4,10 0,${b?10:16}"/><path d="M${bw*.45},${-bh*2-lg+8} q4,10 0,${b?9:14}"/><path d="M${-bw*.25},${-bh*2-lg+5} q4,10 0,${b?10:16}"/></g>
+ <rect x="${-bw+16}" y="${-lg-2}" width="${b?8:10}" height="${lg+2}" rx="4" ${st('#fff3e0')}/><rect x="${bw-30}" y="${-lg-2}" width="${b?8:10}" height="${lg+2}" rx="4" ${st('#fff3e0')}/>
+ <circle cx="${hx}" cy="${hy-lg}" r="${hr+(b?2:0)}" ${st('url(#'+id+'b)')}/>
+ <path d="M${hx-hr+2},${hy-lg-hr+8} l${-2},${-hr*.9} l${hr*.7},${hr*.35}z M${hx+hr-2},${hy-lg-hr+8} l${2},${-hr*.9} l${-hr*.7},${hr*.35}z" ${st(col)}/>
+ <path d="M${hx-hr+5},${hy-lg-hr+4} l-1,-${hr*.5} l${hr*.4},${hr*.2}z M${hx+hr-5},${hy-lg-hr+4} l1,-${hr*.5} l${-hr*.4},${hr*.2}z" fill="#ffb3c1"/>
+ ${eye(hx-hr*.38,hy-lg-2,b?6.4:5.2)}${eye(hx+hr*.3,hy-lg-2,b?6.4:5.2)}
+ <path d="M${hx-3},${hy-lg+hr*.22} l3,3 l3,-3z" ${st('#ff8aa8',1.6)}/><path d="M${hx},${hy-lg+hr*.22+3} v3 M${hx-6},${hy-lg+hr*.22+6} q6,4 6,-3 q0,7 6,3" fill="none" stroke="${OL}" stroke-width="1.8" stroke-linecap="round"/>
+ <g stroke="${OL}" stroke-width="1.4" stroke-linecap="round"><path d="M${hx-hr+2},${hy-lg+4} l-${hr*.8},-2 M${hx-hr+2},${hy-lg+7} l-${hr*.8},3 M${hx+hr-2},${hy-lg+4} l${hr*.8},-2 M${hx+hr-2},${hy-lg+7} l${hr*.8},3"/></g>`},
+kitten(o){return A.cat(Object.assign({},o,{baby:true}))},
+dog(o){o=o||{};const b=!!o.baby,id='dg'+(U++),bw=b?30:52,bh=b?18:27,lg=b?10:22,hr=b?20:17,col=b?'#e8bd86':'#b9793a',dk=b?'#c9965a':'#8a5424';
+ const hx=-bw-(b?2:6),hy=-(bh*2)-lg+(b?6:-6);
+ return `<defs><radialGradient id="${id}b" cx=".4" cy=".25" r=".95"><stop offset="0" stop-color="${b?'#fff0d4':'#e4a560'}"/><stop offset="1" stop-color="${col}"/></radialGradient></defs>
+ <ellipse cx="0" cy="2" rx="${bw+16}" ry="5" fill="#000" opacity=".13"/>
+ <path d="M${bw-4},${-bh-lg-4} q${b?14:20},${b?-6:-14} ${b?12:16},${b?-22:-30}" fill="none" stroke="${OL}" stroke-width="${b?9:11}" stroke-linecap="round"/><path d="M${bw-4},${-bh-lg-4} q${b?14:20},${b?-6:-14} ${b?12:16},${b?-22:-30}" fill="none" stroke="${col}" stroke-width="${b?5:7}" stroke-linecap="round"/>
+ <rect x="${-bw+6}" y="${-lg-2}" width="${b?9:11}" height="${lg+2}" rx="4" ${st(dk)}/><rect x="${bw-16}" y="${-lg-2}" width="${b?9:11}" height="${lg+2}" rx="4" ${st(dk)}/>
+ <ellipse cx="0" cy="${-bh-lg+2}" rx="${bw}" ry="${bh}" ${st('url(#'+id+'b)')}/>
+ <ellipse cx="${bw*.2}" cy="${-bh-lg+6}" rx="${bw*.45}" ry="${bh*.6}" fill="${b?'#fff':'#f6e3c4'}" opacity=".85"/>
+ <rect x="${-bw+16}" y="${-lg-2}" width="${b?9:11}" height="${lg+2}" rx="4" ${st('#fff3e0')}/><rect x="${bw-28}" y="${-lg-2}" width="${b?9:11}" height="${lg+2}" rx="4" ${st('#fff3e0')}/>
+ <ellipse cx="${hx+2}" cy="${hy+4}" rx="${hr+(b?3:1)}" ry="${hr}" ${st('url(#'+id+'b)')}/>
+ <path d="M${hx-hr-6},${hy+8} q-${hr},${hr*.4} -${hr*.9},${hr*.2+2} q${hr*.1},${hr*.5} ${hr+6},${hr*.5}z" ${st('#6b3f18')}/>
+ <path d="M${hx+hr-2},${hy-hr+4} q${hr*.9},${hr*.2} ${hr*.8},${hr*1.7} q-${hr*.9},${hr*.1} -${hr*1.3},-${hr*1.1}z" ${st('#6b3f18')}/>
+ <ellipse cx="${hx-hr-1}" cy="${hy+hr*.75}" rx="${hr*.85}" ry="${hr*.55}" ${st('#fff3e0')}/><ellipse cx="${hx-hr-hr*.6}" cy="${hy+hr*.42}" rx="${hr*.28}" ry="${hr*.2}" fill="#2a1a20"/>
+ <path d="M${hx-hr-2},${hy+hr*.95} q6,4 11,0" fill="none" stroke="${OL}" stroke-width="1.8" stroke-linecap="round"/>
+ ${eye(hx-hr*.15,hy-1,b?6:4.8)}<path d="M${hx-hr*.6},${hy-hr*.55} q5,-4 10,-1" fill="none" stroke="${OL}" stroke-width="2" stroke-linecap="round"/>`},
+puppy(o){return A.dog(Object.assign({},o,{baby:true}))},
+duck(o){o=o||{};const b=!!o.baby,id='dk'+(U++),bw=b?22:40,bh=b?15:24,col=b?'#ffe14a':'#fffdf5',sh=b?'#ffc21a':'#dfd8c8';
+ return `<defs><radialGradient id="${id}b" cx=".4" cy=".25" r=".95"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="${sh}"/></radialGradient></defs>
+ <ellipse cx="0" cy="2" rx="${bw+10}" ry="4.5" fill="#000" opacity=".13"/>
+ <path d="M-6,${b?-8:-10} v${b?8:10} m${b?12:16},0 v-${b?8:10}" stroke="#ff9a1c" stroke-width="${b?3.4:4.4}" stroke-linecap="round" fill="none"/><path d="M-6,0 h-9 l3,-4 M${b?6:10},0 h9 l-3,-4 M-6,0 l-10,0" stroke="#ff9a1c" stroke-width="3" stroke-linecap="round" fill="none"/><ellipse cx="${b?7:10}" cy="-1" rx="${b?9:11}" ry="3.4" ${st('#ff9a1c',1.8)}/><ellipse cx="-8" cy="-1" rx="${b?9:11}" ry="3.4" ${st('#ff9a1c',1.8)}/>
+ <path d="M${bw-6},${-bh-8} q${b?10:16},-4 ${b?8:12},${b?-12:-18} q-${b?4:6},${b?8:14} -${b?14:22},${b?10:16}z" ${st(col)}/>
+ <ellipse cx="0" cy="${-bh-6}" rx="${bw}" ry="${bh}" ${st('url(#'+id+'b)')}/>
+ <path d="M${-bw*.2},${-bh-8} q${bw*.5},${bh*.9} ${bw*.9},${-bh*.1} q-${bw*.3},-${bh*.9} -${bw*.9},${bh*.1}z" ${st(b?'#ffd02e':'#ece5d4',2)}/>
+ <circle cx="${-bw+(b?6:8)}" cy="${-bh*2-(b?4:12)}" r="${b?15:13}" ${st('url(#'+id+'b)')}/>
+ <path d="M${-bw+(b?-6:-3)},${-bh*2-(b?2:10)} q-${b?14:18},${b?-1:0} -${b?15:19},${b?8:7} q${b?12:16},${b?9:6} ${b?15:19},${b?-1:-2}z" ${st('#ffa21c',2)}/>
+ ${eye(-bw+(b?8:11),-bh*2-(b?8:16),b?5:4.2)}`},
+duckling(o){return A.duck(Object.assign({},o,{baby:true}))},
+sheep(o){o=o||{};const b=!!o.baby,id='sh'+(U++),bw=b?26:46,bh=b?17:28,lg=b?10:20;
+ const puff=(cx,cy,r)=>`<circle cx="${cx}" cy="${cy}" r="${r}" ${st('#fffdf8',2.2)}/>`;
+ let w='';[[-1,0],[-0.5,-.8],[0,-1],[.5,-.8],[1,0],[-.5,.5],[.5,.5],[0,.1]].forEach(a=>w+=puff(a[0]*bw*.8,-bh-lg+a[1]*bh*.9,bh*(b?.62:.58)));
+ return `<ellipse cx="0" cy="2" rx="${bw+14}" ry="5" fill="#000" opacity=".13"/>
+ <rect x="${-bw+10}" y="${-lg-2}" width="${b?7:9}" height="${lg+2}" rx="3.5" ${st('#4a3a40')}/><rect x="${bw-18}" y="${-lg-2}" width="${b?7:9}" height="${lg+2}" rx="3.5" ${st('#4a3a40')}/>
+ ${w}
+ <rect x="${-bw+20}" y="${-lg-2}" width="${b?7:9}" height="${lg+2}" rx="3.5" ${st('#5a4a50')}/><rect x="${bw-28}" y="${-lg-2}" width="${b?7:9}" height="${lg+2}" rx="3.5" ${st('#5a4a50')}/>
+ <ellipse cx="${-bw-(b?2:4)}" cy="${-bh*2-lg+(b?6:4)}" rx="${b?13:14}" ry="${b?13:15}" ${st('#5a4a50')}/>
+ <path d="M${-bw-(b?14:18)},${-bh*2-lg+(b?3:1)} q-${b?8:10},${b?-2:-6} -${b?6:7},${b?4:2} q${b?4:5},${b?4:3} ${b?8:10},${b?2:3}z" ${st('#5a4a50',2)}/>
+ <ellipse cx="${-bw+(b?8:10)}" cy="${-bh*2-lg-(b?8:10)}" rx="${b?10:12}" ry="${b?7:8}" transform="rotate(${b?-14:-8} ${-bw+10} ${-bh*2-lg-10})" ${st('#5a4a50')}/>
+ <ellipse cx="${-bw+(b?8:10)}" cy="${-bh*2-lg+(b?-2:-4)}" rx="${b?12:13}" ry="${b?10:11}" ${st('#fffdf8',2.2)}/>
+ ${eye(-bw-(b?5:7),-bh*2-lg+(b?2:0),b?5:4.4).replace('#fff','#fff')}
+ <path d="M${-bw-(b?12:14)},${-bh*2-lg+(b?11:12)} q4,3 8,0" fill="none" stroke="#f3a0b8" stroke-width="2.4" stroke-linecap="round"/>`},
+lamb(o){return A.sheep(Object.assign({},o,{baby:true}))},
 sun(o){return `<circle cx="0" cy="-30" r="22" fill="#ffd23c" stroke="#f0a020" stroke-width="3"/><g stroke="#f0a020" stroke-width="4" stroke-linecap="round">${Array.from({length:10},(_,i)=>{const a=i*Math.PI/5;return '<path d="M'+(Math.cos(a)*30)+','+(-30+Math.sin(a)*30)+' L'+(Math.cos(a)*40)+','+(-30+Math.sin(a)*40)+'"/>'}).join('')}</g>`},
 grass(o){const w=(o&&o.w)||300;let s='';for(let x=-w/2;x<w/2;x+=9){s+='<path d="M'+x+',0 q2,-'+(10+((x*7)%9+9)%9)+' 5,-'+(14+((x*5)%7+7)%7)+' q-1,8 -1,'+(14+((x*5)%7+7)%7)+'z" fill="'+(((x/9)|0)%2?'#4fb04a':'#6cc552')+'"/>'}return s},
 pond(o){const w=(o&&o.w)||160;return `<ellipse cx="0" cy="-6" rx="${w/2}" ry="16" fill="#5fc4f0" stroke="#2f8fc0" stroke-width="3"/><ellipse cx="-14" cy="-8" rx="${w/5}" ry="4" fill="#fff" opacity=".45"/>`}
