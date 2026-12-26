@@ -487,8 +487,79 @@ def free_page(root):
   <h2>Join our WhatsApp Channel for daily updates</h2>
   <p>One board-exam trick a day, new chapter PDFs and videos the moment they are out. Free, and you can leave any time.</p>
   <div class="cta" style="margin-top:4px"><a class="btn g" href="{WA_CHANNEL}">Join the QUAD WhatsApp Channel</a></div>
+</div>"""
+    return page("Free CBSE Class 10 Maths & Science Revision PDFs · Notes, Mind Maps, Mock Tests · QUAD Academy",
+                "Free CBSE Class 10 Maths and Science PDFs for Boards 2027: complete chapter guides, revision notes, mind maps, "
+                "solutions books and board-pattern mock tests with answer keys. No sign-up.",
+                body, active="/free/", og_url=BASE + "free/", og_image=BASE + "quad_logo.jpg", extra_head=style)
+
+
+# ------------------------------------------------------------------ main
+
+# ------------------------------------------------------------------ 90-day Board Countdown (/countdown/), approved 9 Nov 2026
+CD_START = "2026-11-20"  # Day 1 (IST). One question a day for 90 days; answer + video the next day.
+CD_DAYS = 90
+
+
+def countdown_data(root):
+    """90 questions from the verified QUAD Quest sets, chapters interleaved Maths/Science so every day is a new chapter."""
+    _, _, iq = read_catalog(root)
+    order = []
+    for i in range(1, 15):
+        order.append(("m", i))
+        if i <= 13:
+            order.append(("s", i))
+    sets = {}
+    for k, i in order:
+        d = json.loads((root / f"quest/data/{k}{i}.json").read_text(encoding="utf-8"))
+        qs = [q for q in d["questions"] if q["kind"] != "proof" and "figure" not in q["text"].lower() and " fig" not in q["text"].lower()]
+        sets[(k, i)] = (d, qs)
+    start = dt.date.fromisoformat(CD_START)
+    out, rnd = [], 0
+    while len(out) < CD_DAYS:
+        for k, i in order:
+            d, qs = sets[(k, i)]
+            if rnd >= len(qs) or len(out) >= CD_DAYS:
+                continue
+            q = qs[rnd]
+            subj = "Maths" if k == "m" else "Science"
+            v = iq.get((subj, i))
+            vid = v["id"] if v and not v["hold"] else ""
+            day = len(out) + 1
+            out.append({"d": day, "date": (start + dt.timedelta(days=day - 1)).isoformat(), "s": subj, "c": i, "ch": d["chapter"],
+                        "key": f"{k}{i}", "title": q["title"], "text": q["text"], "opts": q.get("opts") or [], "marks": q.get("marks"),
+                        "src": q.get("src", ""), "ans": q["ans"], "steps": q.get("steps") or [], "remember": q.get("remember", ""),
+                        "trap": q.get("trap", ""), "v": vid, "t": q.get("t", 0) if vid else 0})
+        rnd += 1
+    return out
+
+
+def countdown_page(root):
+    data = json.dumps(countdown_data(root), ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
+    utm = "utm_source=site&utm_medium=countdown&utm_campaign=quad-countdown"
+    body = f"""<div class="hero">
+  <div>
+    <div class="kicker"><span class="pill y">Free · one question a day</span><span class="pill">CBSE Class 10 · Boards 2027</span></div>
+    <h1>90-Day <span class="hl">Board</span> <span class="t">Countdown</span></h1>
+    <p class="lede">One board-pattern question every day for 90 days, Maths and Science in turn, a new chapter each day. Try it today; the full answer, the steps and the video solution open here tomorrow. Every past day stays on this page, so you can catch up any time.</p>
+    <div class="cta">
+      <a class="btn y" href="#today">Today's question</a>
+      <a class="btn" href="{WA_CHANNEL}" target="_blank" rel="noopener">Join on WhatsApp</a>
+    </div>
+  </div>
+  <div class="board tilt" aria-label="Countdown at a glance">
+    <h3>Countdown · at a glance</h3>
+    <div class="row"><span>Starts</span><span class="y">Fri 20 Nov 2026</span></div>
+    <div class="row"><span>Today</span><span class="y" id="cd-day">—</span></div>
+    <div class="row"><span>Days left</span><span class="y" id="cd-left">—</span></div>
+    <div class="row"><span>Subjects</span><span class="y">Maths · Science</span></div>
+  </div>
 </div>
 
+<section id="today">
+  <h2>Today's <span class="t">question</span></h2>
+  <div id="cd-today"></div>
+</section>
 
 <section id="yesterday" hidden>
   <h2>Yesterday's <span class="t">answer</span></h2>
